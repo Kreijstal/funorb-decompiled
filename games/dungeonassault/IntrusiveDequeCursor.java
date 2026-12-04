@@ -50,7 +50,7 @@ final class IntrusiveDequeCursor {
             ld.field_g = param9;
             MouseInput.field_g = param8;
             ByteArrayPoolSupport.field_b = param0;
-            fa.field_j = param11;
+            SoundEffectHandle.field_j = param11;
             StateStyledWidget.field_E = param3;
             LoginPanel.field_Q = param2;
             if (param12 != -27) {

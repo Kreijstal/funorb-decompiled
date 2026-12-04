@@ -180,7 +180,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ResizableModalDialog.a((CharSequence) ((Object) var4), 10) &&
-                        !(ri.a((byte) 96, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(ri.parseSignedDecimalInt((byte) 96, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) -112, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -270,7 +270,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              sm.a((Throwable) (var1), 1, (String) null);
+              LogoMeshMaterial.a((Throwable) (var1), 1, (String) null);
               this.showErrorPage((byte) -112, "crash");
             }
             this.shutdownApplet((byte) 116, true);
@@ -853,7 +853,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              sm.a(var8_ref, 1, (String) null);
+              LogoMeshMaterial.a(var8_ref, 1, (String) null);
               this.showErrorPage((byte) -112, "crash");
             }
             return;

@@ -123,7 +123,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            UiWidget.a((byte) -106, param2);
+            UiWidget.updateBrowserNavigationLinks((byte) -106, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -207,7 +207,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param0.statusCode != 5) {
                 var5.addActionButton(-1, 6824, DisplayNameSelectionPanel.field_O);
               } else {
-                var5.addActionButton(11, 6824, oh.field_b);
+                var5.addActionButton(11, 6824, InsetIconLabelRenderer.field_b);
                 var5.addActionButton(17, 6824, DungeonOverviewScreen.field_u);
               }
             }
@@ -247,14 +247,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final static void k(byte param0) {
-        if (lg.field_w != null) {
-          lg.field_w.snapAndPruneDialogs(-33);
+        if (IndexedParticleEmitter.field_w != null) {
+          IndexedParticleEmitter.field_w.snapAndPruneDialogs(-33);
         }
         if (param0 < -69) {
           if (null != MusicPatchPcmStream.field_r) {
             MusicPatchPcmStream.field_r.freezeNormalProgressAnimation((byte) -115);
           }
-          tb.a((byte) -81);
+          DualLinkHashTable.a((byte) -81);
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
@@ -262,7 +262,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (null != MusicPatchPcmStream.field_r) {
           MusicPatchPcmStream.field_r.freezeNormalProgressAnimation((byte) -115);
         }
-        tb.a((byte) -81);
+        DualLinkHashTable.a((byte) -81);
     }
 
     final static RgbSprite a(byte param0, int param1) {

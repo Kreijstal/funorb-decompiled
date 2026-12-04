@@ -110,7 +110,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var9Lifetime1 = jg.a(8191, var6Lifetime1) >> 8;
           if (param0 != 439027688) {
             var20 = (String) null;
-            SecondaryNodeDequeIterator.a(-29, (String) null);
+            SecondaryNodeDequeIterator.rejectNumericEmailDomainSuffix(-29, (String) null);
           }
           if (-1 != RaiderSelectionWidget.field_S &&
             SpriteAnimation.field_h != -1) {
@@ -173,7 +173,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.nextNode != this.deque.sentinel;
     }
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError rejectNumericEmailDomainSuffix(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

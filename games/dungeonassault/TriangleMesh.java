@@ -173,9 +173,9 @@ final class TriangleMesh {
               var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / am.field_g;
               var3 = -30 + var2_int;
               if (!oo.field_a) {
-                lg.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
+                IndexedParticleEmitter.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
               } else {
-                lg.a(-256 * var3 / 30, param0 + 65035, (-var3 + var7Lifetime2.field_E) * 256 / 30, 199, 245, var7Lifetime2);
+                IndexedParticleEmitter.a(-256 * var3 / 30, param0 + 65035, (-var3 + var7Lifetime2.field_E) * 256 / 30, 199, 245, var7Lifetime2);
               }
             }
           }

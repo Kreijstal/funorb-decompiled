@@ -66,7 +66,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         }
         try {
           var4 = -1L;
-          UiWidget.a(false, var2, var4, param1, var3);
+          UiWidget.writeBrowserCookie(false, var2, var4, param1, var3);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "np.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

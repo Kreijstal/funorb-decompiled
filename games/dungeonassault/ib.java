@@ -59,8 +59,8 @@ final class ib {
         VerticalScrollbar.detachCanvasInputListeners(RegistrationAgreementPane.field_R, -32);
         RegistrationAgreementPane.field_R.exitFullscreen(i.field_A, 0);
         RegistrationAgreementPane.field_R = null;
-        if (il.field_c != null) {
-          il.field_c.restoreWindowedSize(6733);
+        if (CachedSpriteReference.field_c != null) {
+          CachedSpriteReference.field_c.restoreWindowedSize(6733);
         }
         if (param0 != 930) {
           ib.a((byte) -44);
@@ -92,11 +92,11 @@ final class ib {
             String var4 = (String) null;
             ib.applyDefaultTextColor((byte) 67, 45, (String) null);
           }
-          var3.field_e = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle", param0, -1998);
-          var3.field_u = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "select", param0, -1998);
-          var3.field_t = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "victory", param0, -1998);
-          var3.field_v = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "defeat", param0, -1998);
-          var3.field_l = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "death", param0, -1998);
+          var3.field_e = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "idle", param0, -1998);
+          var3.field_u = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "select", param0, -1998);
+          var3.field_t = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "victory", param0, -1998);
+          var3.field_v = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "defeat", param0, -1998);
+          var3.field_l = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "death", param0, -1998);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ib.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -177,7 +177,7 @@ final class ib {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = uo.field_b[nb.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], var22);
+            var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], var22);
           } else {
             var16 = ModalDialog.field_P[var2];
             var12 = var16;
@@ -189,7 +189,7 @@ final class ib {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = mp.bitwiseOr(uo.field_b[nb.bitwiseAnd((int) var21[var7], 255)], nb.bitwiseAnd(var16[var7] << 24, -16777216));
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], var17));
           }
         }
         sb.a(500);

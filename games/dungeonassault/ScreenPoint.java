@@ -177,7 +177,7 @@ final class ScreenPoint {
           }
           var1 = dm.a(param0 + 121);
           wo.field_e = new LoginPanel(var1, (String) null, true, false, false);
-          lg.field_w.showDialog(ta.field_a, -1);
+          IndexedParticleEmitter.field_w.showDialog(ta.field_a, -1);
           ta.field_a.replaceContent(1, wo.field_e);
           ta.field_a.finishResize((byte) 59);
           return;

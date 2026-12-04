@@ -95,7 +95,7 @@ final class ob extends WidgetTreeNode {
           }
           if (0 < var8 &&
             0 < var7) {
-            DungeonSoundEffectPlayback.a(var8, 0, SoftwareRasterizer.field_b, var6, param0.field_B, var7, param2, var5_int, 0, var9, var10);
+            DungeonSoundEffectPlayback.blitSpriteWithOpacity(var8, 0, SoftwareRasterizer.field_b, var6, param0.field_B, var7, param2, var5_int, 0, var9, var10);
             return;
           }
           return;
@@ -191,7 +191,7 @@ final class ob extends WidgetTreeNode {
           }
           var3 = var2.field_y;
           var4 = var2.field_v;
-          ie.a(99);
+          ButtonGroupLink.a(99);
           dm.field_g = new RgbSprite(var3, 3 * var4 / 4);
           dm.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

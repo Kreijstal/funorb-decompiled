@@ -34,7 +34,7 @@ final class PcmOutputWorker implements Runnable {
           return null;
         }
         if (!(MusicPatchNode.field_z + ConfirmedEmailAvailabilityValidator.field_p <= no.field_a)) {
-          return vj.field_c;
+          return ScreenWipeTransition.field_c;
         }
         return null;
     }
@@ -211,7 +211,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          sm.a((Throwable) ((Object) exception), 1, (String) null);
+          LogoMeshMaterial.a((Throwable) ((Object) exception), 1, (String) null);
         } finally {
           this.field_d = false;
         }
@@ -220,7 +220,7 @@ final class PcmOutputWorker implements Runnable {
     final static void a(qk param0, byte param1, int param2, int param3, int param4, qk param5) {
         try {
           TextHotspotBounds.field_j = param4;
-          oh.field_t = param3;
+          InsetIconLabelRenderer.field_t = param3;
           om.field_d = param5;
           DungeonImageButton.field_G = param0;
           RaiderDefinition.field_q = param2;

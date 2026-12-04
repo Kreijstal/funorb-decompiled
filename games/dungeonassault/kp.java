@@ -14,7 +14,7 @@ final class kp {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           ContentTransitionDialog.i((byte) -32);
           LoginRequestType.clearGlobalPointerInputListener(52);
-          UiWidget.b((byte) -99);
+          UiWidget.closeArchiveAndCacheServices((byte) -99);
           if (ef.b(0)) {
             DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
             op.a(0, 0);
@@ -28,7 +28,7 @@ final class kp {
         }
         ContentTransitionDialog.i((byte) -32);
         LoginRequestType.clearGlobalPointerInputListener(52);
-        UiWidget.b((byte) -99);
+        UiWidget.closeArchiveAndCacheServices((byte) -99);
         if (ef.b(0)) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
           op.a(0, 0);

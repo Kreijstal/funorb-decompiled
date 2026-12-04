@@ -67,24 +67,24 @@ abstract class ArchiveRequest extends DualLinkNode {
           ib.loadRaiderAnimationSet("chaos_champion", true, 31);
           ib.loadRaiderAnimationSet("demonette", true, 33);
           ib.loadRaiderAnimationSet("dryad", true, 34);
-          DungeonSoundEffectPlayback.a(11404, "giantrats", 15);
-          DungeonSoundEffectPlayback.a(11404, "rotworms", 16);
-          DungeonSoundEffectPlayback.a(11404, "troglodytes", 17);
-          DungeonSoundEffectPlayback.a(11404, "giantsnake", 18);
-          DungeonSoundEffectPlayback.a(11404, "giantspider", 19);
-          DungeonSoundEffectPlayback.a(11404, "skeleton", 20);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "giantrats", 15);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "rotworms", 16);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "troglodytes", 17);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "giantsnake", 18);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "giantspider", 19);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "skeleton", 20);
           ic.a(21, 27029, "corrosive_slime");
-          DungeonSoundEffectPlayback.a(11404, "razor_construct", 22);
-          DungeonSoundEffectPlayback.a(11404, "vampirebats", 24);
-          DungeonSoundEffectPlayback.a(11404, "imp", 25);
-          DungeonSoundEffectPlayback.a(11404, "stone_golem", 26);
-          DungeonSoundEffectPlayback.a(11404, "spectre", 27);
-          DungeonSoundEffectPlayback.a(11404, "banshee", 28);
-          DungeonSoundEffectPlayback.a(11404, "hellbeast", 29);
-          DungeonSoundEffectPlayback.a(11404, "pitdemon", 31);
-          DungeonSoundEffectPlayback.a(11404, "vampirelord", 32);
-          DungeonSoundEffectPlayback.a(11404, "hellbeast", 33);
-          DungeonSoundEffectPlayback.a(11404, "demonlord", 34);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "razor_construct", 22);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "vampirebats", 24);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "imp", 25);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "stone_golem", 26);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "spectre", 27);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "banshee", 28);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "hellbeast", 29);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "pitdemon", 31);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "vampirelord", 32);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "hellbeast", 33);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(11404, "demonlord", 34);
           ic.a(0, 27029, "empty_room");
           ic.a(3, 27029, "empty_room");
           ic.a(2, 27029, "empty_room");
@@ -101,15 +101,15 @@ abstract class ArchiveRequest extends DualLinkNode {
           ic.a(13, 27029, "whirling_blades");
           ic.a(35, 27029, "tripwire_bell");
           ic.a(36, 27029, "glass");
-          k.field_c = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "laugh", "skull", -1998);
-          ContentTransitionDialog.field_ib = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "tumble", "dice", -1998);
+          k.field_c = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "laugh", "skull", -1998);
+          ContentTransitionDialog.field_ib = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "tumble", "dice", -1998);
           AccountRegistrationPanel.field_M = new SpriteAnimation[4];
           for (var2 = 0; var2 < 4; var2++) {
-            AccountRegistrationPanel.field_M[var2] = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle" + (1 + var2), "dragon", -1998);
+            AccountRegistrationPanel.field_M[var2] = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "idle" + (1 + var2), "dragon", -1998);
           }
-          bo.field_Lb = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "eye_open", "dragon", -1998);
-          FindDragonDialog.field_v = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "victory", "dragon", -1998);
-          ImageProducerRasterBuffer.field_j = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "defeat", "dragon", -1998);
+          bo.field_Lb = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "eye_open", "dragon", -1998);
+          FindDragonDialog.field_v = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "victory", "dragon", -1998);
+          ImageProducerRasterBuffer.field_j = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "defeat", "dragon", -1998);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "vf.P(" + param0 + ')');
         }

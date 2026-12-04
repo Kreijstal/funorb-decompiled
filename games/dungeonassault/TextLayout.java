@@ -72,17 +72,17 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static fa registerSoundEffectStream(PcmSampleStream param0, int param1) {
-        fa var2 = null;
+    final static SoundEffectHandle registerSoundEffectStream(PcmSampleStream param0, int param1) {
+        SoundEffectHandle var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;
-        fa stackIn_3_0 = null;
+        SoundEffectHandle stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new fa(param0, param0);
+          var2 = new SoundEffectHandle(param0, param0);
           IntroSequenceScreen.field_v.addFirst(var2, false);
           IntrusiveNodeHashTable.field_j.addChildStream(param0);
           if (param1 != 0) {

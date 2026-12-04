@@ -455,10 +455,10 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           DisplayNameAvailabilityCheck.field_g[6] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[42] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[48] = new DungeonTileState(3);
-          mp.a(param2, il.field_d, -127, 0, 2);
-          mp.a(param2, il.field_d, -127, 6, 2);
-          mp.a(param2, il.field_d, -127, 42, 2);
-          mp.a(param2, il.field_d, -128, 48, 2);
+          mp.a(param2, CachedSpriteReference.field_d, -127, 0, 2);
+          mp.a(param2, CachedSpriteReference.field_d, -127, 6, 2);
+          mp.a(param2, CachedSpriteReference.field_d, -127, 42, 2);
+          mp.a(param2, CachedSpriteReference.field_d, -128, 48, 2);
           mp.a(param2, oa.field_e, -128, 0, 1);
           var3_int = -91 % ((-10 - param1) / 37);
           mp.a(param2, oa.field_e, -127, 6, 1);
@@ -491,7 +491,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 if (uj.a(param2, 37, 2) != 0) {
                   var6 = oa.field_e;
                 } else {
-                  var6 = il.field_d;
+                  var6 = CachedSpriteReference.field_d;
                 }
                 DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[uj.a(param2, 37, var6.length)]);
               }
@@ -547,7 +547,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         try {
           var4_int = param3.getGroupIdByName(param0, 1000);
           var5 = param3.getFileIdByName(param2, param1, var4_int);
-          stackIn_1_0 = li.a(var4_int, var5, param3, 4);
+          stackIn_1_0 = li.loadRgbSpriteFramesById(var4_int, var5, param3, 4);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

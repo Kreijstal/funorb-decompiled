@@ -34,7 +34,7 @@ final class oe extends IntrusiveNode {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4_ref = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              sm.a((Throwable) null, 1, "MGR1: " + param3);
+              LogoMeshMaterial.a((Throwable) null, 1, "MGR1: " + param3);
             }
             if (param0 > 112) {
               return;

@@ -51,7 +51,7 @@ final class IntHashTable {
           if (var1 == -1) {
             fj.field_f = null;
           } else {
-            fj.field_f = new rh(0, 0, 40, 80, 255, 197376, 224);
+            fj.field_f = new FlickeringFlameEffect(0, 0, 40, 80, 255, 197376, 224);
           }
         }
         if (param0 != 0) {
@@ -65,7 +65,7 @@ final class IntHashTable {
           } else {
             if (var2 != -1) {
               GameAppletShell.field_f = var2;
-              SocketConnector.field_g = new rh(0, 0, 40, 80, 16711680, 768, 224);
+              SocketConnector.field_g = new FlickeringFlameEffect(0, 0, 40, 80, 16711680, 768, 224);
             }
           }
         }
@@ -176,60 +176,60 @@ final class IntHashTable {
 
     final static void loadDungeonAudioEffects(int param0) {
         ProxySocketConnector.field_k = new SoundCache(GuestPlayConfirmationForm.field_W, DualLinkNode.field_r);
-        BufferedRandomAccessFile.a(false, 30, "menu_select");
+        BufferedRandomAccessFile.loadNamedSoundEffect(false, 30, "menu_select");
         AnimatedTooltipDisplay.field_v = sh.a(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
         hp.field_c = sh.a(-95, "da_ambience_insect", new int[]{256, 256, 168});
         Bzip2State.field_q = sh.a(param0 ^ -92, "da_door_open", new int[]{110, 100});
-        om.field_b = BufferedRandomAccessFile.a(false, 140, "da_ambience_burning_torches_loop_4000ms");
-        k.field_f = BufferedRandomAccessFile.a(false, 256, "da_ambience_running_water_loop_1000ms");
-        MouseInput.field_f = BufferedRandomAccessFile.a(false, 51, "da_menu_fire");
-        EmailFormatValidator.field_n = BufferedRandomAccessFile.a(false, 256, "da_gold_stealing");
+        om.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 140, "da_ambience_burning_torches_loop_4000ms");
+        k.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_ambience_running_water_loop_1000ms");
+        MouseInput.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 51, "da_menu_fire");
+        EmailFormatValidator.field_n = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_gold_stealing");
         MarkerSliderWidget.field_O = sh.a(-62, "da_gold_bar", new int[]{125, 125, 125, 125});
-        bc.field_b = BufferedRandomAccessFile.a(false, 256, "da_dice_roll_dry");
-        ef.field_d = BufferedRandomAccessFile.a(false, 171, "da_hoardroom_angry_dragon");
+        bc.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_dice_roll_dry");
+        ef.field_d = BufferedRandomAccessFile.loadNamedSoundEffect(false, 171, "da_hoardroom_angry_dragon");
         u.field_T = new cf[9];
-        u.field_T[0] = BufferedRandomAccessFile.a(false, 256, "01-the land of dungaria");
-        u.field_T[1] = BufferedRandomAccessFile.a(false, 256, "02-once it was a battlefield");
-        u.field_T[2] = BufferedRandomAccessFile.a(false, 256, "03-the world itself was in danger");
-        u.field_T[3] = BufferedRandomAccessFile.a(false, 256, "04-now the dragons sleep");
-        u.field_T[4] = BufferedRandomAccessFile.a(false, 256, "05-but still they battle");
-        u.field_T[5] = BufferedRandomAccessFile.a(false, 256, "06-thru the life and death of others");
-        u.field_T[6] = BufferedRandomAccessFile.a(false, 256, "07-take upon yourself");
-        u.field_T[7] = BufferedRandomAccessFile.a(false, 256, "08-defend your hoard");
-        u.field_T[8] = BufferedRandomAccessFile.a(false, 256, "09-become the dragon king");
+        u.field_T[0] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "01-the land of dungaria");
+        u.field_T[1] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "02-once it was a battlefield");
+        u.field_T[2] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "03-the world itself was in danger");
+        u.field_T[3] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "04-now the dragons sleep");
+        u.field_T[4] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "05-but still they battle");
+        u.field_T[5] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "06-thru the life and death of others");
+        u.field_T[6] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "07-take upon yourself");
+        u.field_T[7] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "08-defend your hoard");
+        u.field_T[8] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "09-become the dragon king");
         ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
         GlowingOrbAnimation.loadRoomAnimationSet(256, 2, 256, -18228, "saurus");
         ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
         GlowingOrbAnimation.loadRoomAnimationSet(197, 4, 170, -18228, "ork");
-        to.a(119, -116, 136, 140, "witch", 5);
+        to.loadRaiderActionAnimationSet(119, -116, 136, 140, "witch", 5);
         GlowingOrbAnimation.loadRoomAnimationSet(125, 6, 115, -18228, "beastman");
         ByteArrayPoolSupport.a(256, "saurus_defeat", 7, 256, 124, 256, "saurus_reveal", "saurus_reveal");
         GlowingOrbAnimation.loadRoomAnimationSet(146, 8, 197, -18228, "mercenary_knight");
-        to.a(150, -78, 150, 146, "priest", param0);
+        to.loadRaiderActionAnimationSet(150, -78, 150, 146, "priest", param0);
         GlowingOrbAnimation.loadRoomAnimationSet(170, 10, 197, -18228, "ork");
         ByteArrayPoolSupport.a(140, "goblin_defeat", 11, 139, 126, 138, "goblin_scout_special", "goblin_scout_reveal");
-        to.a(120, param0 ^ -117, 120, 159, "necromancer", 12);
+        to.loadRaiderActionAnimationSet(120, param0 ^ -117, 120, 159, "necromancer", 12);
         GlowingOrbAnimation.loadRoomAnimationSet(200, 13, 200, -18228, "ogre");
-        to.a(138, -110, 214, 134, "enchantress", 14);
+        to.loadRaiderActionAnimationSet(138, -110, 214, 134, "enchantress", 14);
         GlowingOrbAnimation.loadRoomAnimationSet(256, 15, 256, -18228, "saurus");
         ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
         ByteArrayPoolSupport.a(165, "troll_defeat", 17, 149, 127, 165, "troll_reveal", "troll_reveal");
-        to.a(160, param0 ^ -119, 134, 130, "northman_ranger", 18);
-        to.a(100, -120, 146, 134, "dwarf_renegade", 19);
+        to.loadRaiderActionAnimationSet(160, param0 ^ -119, 134, 130, "northman_ranger", 18);
+        to.loadRaiderActionAnimationSet(100, -120, 146, 134, "dwarf_renegade", 19);
         GlowingOrbAnimation.loadRoomAnimationSet(139, 20, 200, -18228, "thief");
         GlowingOrbAnimation.loadRoomAnimationSet(171, 21, 156, -18228, "zealot");
         GlowingOrbAnimation.loadRoomAnimationSet(156, 22, 125, param0 - 18237, "darkelf_assassin");
         GlowingOrbAnimation.loadRoomAnimationSet(138, 23, 148, -18228, "baerserker");
         GlowingOrbAnimation.loadRoomAnimationSet(200, 24, 200, -18228, "ogre");
         GlowingOrbAnimation.loadRoomAnimationSet(200, 25, 155, -18228, "spy");
-        to.a(138, -93, 137, 135, "shapeshifter", 26);
+        to.loadRaiderActionAnimationSet(138, -93, 137, 135, "shapeshifter", 26);
         GlowingOrbAnimation.loadRoomAnimationSet(150, 27, 164, param0 - 18237, "black_knight");
         GlowingOrbAnimation.loadRoomAnimationSet(186, 28, 196, param0 ^ -18235, "minotaur");
-        to.a(119, -126, 136, 140, "warlock", 29);
+        to.loadRaiderActionAnimationSet(119, -126, 136, 140, "warlock", 29);
         GlowingOrbAnimation.loadRoomAnimationSet(172, 30, 173, param0 - 18237, "death_knight");
         GlowingOrbAnimation.loadRoomAnimationSet(147, 31, 200, -18228, "chaos_champion");
         GlowingOrbAnimation.loadRoomAnimationSet(74, 33, 73, -18228, "daemonette");
-        to.a(190, -99, 198, 197, "dryad", 34);
+        to.loadRaiderActionAnimationSet(190, -99, 198, 197, "dryad", 34);
         DisplayMode.a(90, 15, 100, "giant_rats", -1);
         DisplayMode.a(125, 16, 76, "rot_worms", -1);
         DisplayMode.a(175, 17, 134, "troglodyte", -1);
@@ -253,17 +253,17 @@ final class IntHashTable {
         InstructionsScreen.loadGuardianRoomSound(160, -51, "tripwire_bell", 35);
         InstructionsScreen.loadGuardianRoomSound(60, 124, "hallofglass", 36);
         InstructionsScreen.loadGuardianRoomSound(58, 110, "magical_guardian", 37);
-        lg.a(63, 200, "hidden_pit", 4);
-        lg.a(63, 125, "snakes", 5);
-        lg.a(63, 178, "hidden_nails", 6);
-        lg.a(63, 200, "hidden_pit", 7);
-        lg.a(63, 145, "teleport", 8);
-        lg.a(63, 178, "hidden_nails", 9);
-        lg.a(63, 150, "bottomless_pit", 10);
-        lg.a(63, 194, "crusher", 11);
-        lg.a(63, 180, "crossbow", 12);
-        lg.a(63, 74, "whirling_blades", 13);
-        lg.a(63, 117, "poison_gas", 14);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 200, "hidden_pit", 4);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 125, "snakes", 5);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 178, "hidden_nails", 6);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 200, "hidden_pit", 7);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 145, "teleport", 8);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 178, "hidden_nails", 9);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 150, "bottomless_pit", 10);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 194, "crusher", 11);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 180, "crossbow", 12);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 74, "whirling_blades", 13);
+        IndexedParticleEmitter.loadTrapRoomSound(63, 117, "poison_gas", 14);
     }
 
     static {

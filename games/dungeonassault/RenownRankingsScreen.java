@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RenownRankingsScreen extends DungeonAssaultScreen {
-    private rh field_w;
+    private FlickeringFlameEffect field_w;
     private RgbSprite field_u;
     static IntrusiveDeque field_s;
-    private rh field_r;
+    private FlickeringFlameEffect field_r;
     static String field_x;
     private RgbSprite field_v;
     static String field_t;
@@ -40,8 +40,8 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           this.field_b.renderDialogBackgroundBuffer((byte) -126);
         }
         RenownRankingsScreen.applyScreenLighting();
-        this.field_r.d();
-        this.field_w.d();
+        this.field_r.advanceTorchFlame();
+        this.field_w.advanceTorchFlame();
         var7 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var7 != null) {
           var7.drawWidgetAtHorizontalOffset(0);
@@ -70,7 +70,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
         }
-        oh.drawHoveredTooltipOverlay((byte) 125);
+        InsetIconLabelRenderer.drawHoveredTooltipOverlay((byte) 125);
     }
 
     final void updateScreen(boolean param0) {
@@ -112,7 +112,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           } else {
             var5 = (FindDragonDialog) (this.field_b);
             if (var5.field_u != null) {
-              ri.a(var5.field_u.toString(), -109);
+              ri.requestDragonSearch(var5.field_u.toString(), -109);
             }
           }
           this.field_b.disposeDialogWidgets(-123);
@@ -146,10 +146,10 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (ScrollableWidgetContainer.c(true)) {
           DraggableWidgetContainer.f((byte) 100);
         } else {
-          ri.a(CrossfadingMidiPcmStream.field_u, -113);
+          ri.requestDragonSearch(CrossfadingMidiPcmStream.field_u, -113);
         }
-        this.field_r = new rh(58, 394, 80, 160, 255, 197376, 240);
-        this.field_w = new rh(580, 394, 80, 160, 255, 197376, 240);
+        this.field_r = new FlickeringFlameEffect(58, 394, 80, 160, 255, 197376, 240);
+        this.field_w = new FlickeringFlameEffect(580, 394, 80, 160, 255, 197376, 240);
         this.createRankingScreenControls((byte) -111);
         this.setRankingScrollOffset((byte) -124, 0);
         if (!ScrollableWidgetContainer.c(true)) {
@@ -679,7 +679,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           return;
         }
         if (param0 >= -96) {
-          this.field_w = (rh) null;
+          this.field_w = (FlickeringFlameEffect) null;
         }
         RenownRankingEntry[] var9 = new RenownRankingEntry[10];
         RenownRankingEntry[] var3 = var9;

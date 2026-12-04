@@ -29,7 +29,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = DungeonAssault.field_K;
         int var2 = this.field_s >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_s);
-        UiWidget.a(var3, (byte) 66);
+        UiWidget.pushSpriteRasterTarget(var3, (byte) 66);
         for (var4 = 0; var4 < this.field_s; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((this.field_s - var4) * var4);
@@ -59,7 +59,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9Lifetime1;
         int var12Lifetime1;
         int var6Lifetime1;
-        UiWidget.a(var14, (byte) -94);
+        UiWidget.pushSpriteRasterTarget(var14, (byte) -94);
         int var5 = this.field_s >> 1;
         for (var6 = 0; var6 < this.field_s; var6++) {
           var7 = (var6 >> 1) * (this.field_B * 2 - 1) % (this.field_B * 2);
@@ -104,7 +104,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           CachedArchiveSource.c(true);
           if (SoftwareRasterizer.field_j <= param2 + this.field_D.field_y) {
-            UiWidget.a(this.field_P, (byte) -107);
+            UiWidget.pushSpriteRasterTarget(this.field_P, (byte) -107);
             param3.draw(-this.field_O, 0);
             param3.draw(-this.field_O + 2 * this.field_B, 0);
             this.field_T.drawMultiply(0, 0);
@@ -112,7 +112,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_P.draw(param2, param1);
           }
           if (SoftwareRasterizer.field_h >= var5_int - this.field_D.field_y) {
-            UiWidget.a(this.field_P, (byte) -94);
+            UiWidget.pushSpriteRasterTarget(this.field_P, (byte) -94);
             for (var7Lifetime1 = this.field_x + (-this.field_D.field_y + this.field_O); var7Lifetime1 > this.field_B * 2; var7Lifetime1 = var7Lifetime1 - this.field_B * 2) {
             }
             param3.draw(-var7Lifetime1, 0);

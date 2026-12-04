@@ -35,7 +35,7 @@ final class dk implements WidgetRenderer {
           }
           var6_int = param1.field_q + param2;
           var7 = param3 + param1.field_v;
-          DualLinkNode.a(param0 ^ 32, var6_int, param1.field_x, param1.field_s, var7);
+          DualLinkNode.drawBeveledFrame(param0 ^ 32, var6_int, param1.field_x, param1.field_s, var7);
           var8 = sl.field_c[1];
           if (param1 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param1)).field_E) {

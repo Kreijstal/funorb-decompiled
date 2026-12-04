@@ -97,15 +97,15 @@ final class om {
           if (!RaiderSelectionWidget.field_Z.tryLoadGroupByName(false, "benefits")) {
             return false;
           }
-          ArchiveLoadStep.field_j = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
-          DungeonWidget.field_s = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
+          ArchiveLoadStep.field_j = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
+          DungeonWidget.field_s = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
-          sh.field_a = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
+          sh.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
           g.field_Gb = new RgbSprite[4];
-          g.field_Gb[0] = rc.a("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
-          g.field_Gb[1] = rc.a("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
-          g.field_Gb[2] = rc.a("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
-          g.field_Gb[3] = rc.a("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
+          g.field_Gb[0] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
+          g.field_Gb[1] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
+          g.field_Gb[2] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
+          g.field_Gb[3] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
           for (var2 = g.field_Gb.length - 1; var2 >= 0; var2--) {
             g.field_Gb[var2].makeTransparentPixelsOpaque();
           }

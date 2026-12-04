@@ -6,7 +6,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     static long field_j;
     static PackedBitSet field_n;
     int field_p;
-    fa field_k;
+    SoundEffectHandle field_k;
     static MenuSelectionInput field_i;
     static String field_q;
     static int field_m;
@@ -36,7 +36,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         field_q = null;
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean hasValidDisplayName(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -63,7 +63,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, String param1, int param2) {
+    final static void loadRoomEncounterAnimations(int param0, String param1, int param2) {
         DungeonRoomType var3 = gh.field_i[param2];
         if (param0 != 11404) {
           return;
@@ -72,9 +72,9 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
           return;
         }
         try {
-          var3.field_d = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle", param1, param0 ^ -11074);
-          var3.field_u = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "victory", param1, -1998);
-          var3.field_m = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "defeat", param1, -1998);
+          var3.field_d = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "idle", param1, param0 ^ -11074);
+          var3.field_u = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "victory", param1, -1998);
+          var3.field_m = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "defeat", param1, -1998);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "o.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -83,12 +83,12 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     final static int a(int param0, int param1, boolean param2, int param3) {
         if (param0 != 16711680) {
           String var5 = (String) null;
-          DungeonSoundEffectPlayback.a(-52, (String) null, 46);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(-52, (String) null, 46);
         }
         return ArchiveLoadQueue.pollAccountDialogAction(false);
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int getMenuOptionTop(int param0, byte param1, int param2) {
         int var3 = TextLineMetrics.field_f[param0][param2];
         if (ke.a(57, var3)) {
           return 439;
@@ -140,7 +140,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
           }
           if (!param4) {
             var8 = (int[]) null;
-            DungeonSoundEffectPlayback.a(52, -4, (int[]) null, -63, (int[]) null, -53, -87, 107, -97, 7, 14);
+            DungeonSoundEffectPlayback.blitSpriteWithOpacity(52, -4, (int[]) null, -63, (int[]) null, -53, -87, 107, -97, 7, 14);
           }
           if (gn.field_d <= param2) {
             stackIn_28_0 = !(TextHotspotBounds.field_s[param2 - gn.field_d] > param3.field_z);
@@ -185,7 +185,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    DungeonSoundEffectPlayback(fa param0, int param1) {
+    DungeonSoundEffectPlayback(SoundEffectHandle param0, int param1) {
         try {
           this.field_p = param1;
           this.field_k = param0;
@@ -194,7 +194,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    final static void blitSpriteWithOpacity(int param0, int param1, int[] param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         int var12 = 0;
         int var13 = 0;
         int incrementValue$1 = 0;
@@ -250,7 +250,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         ByteArrayPoolSupport.field_g = false;
         if (param0 <= 110) {
           String var2 = (String) null;
-          DungeonSoundEffectPlayback.a(-101, (String) null, 102);
+          DungeonSoundEffectPlayback.loadRoomEncounterAnimations(-101, (String) null, 102);
         }
     }
 

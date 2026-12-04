@@ -10,7 +10,7 @@ final class ri {
     static int field_b;
     static String field_f;
 
-    final static DefaultTextWidgetRenderer a(byte param0) {
+    final static DefaultTextWidgetRenderer getDefaultLabelRenderer(byte param0) {
         if (param0 <= 25) {
           field_d = (RgbSprite[]) null;
           if (null == IntrusiveNode.field_b) {
@@ -26,7 +26,7 @@ final class ri {
         return IntrusiveNode.field_b;
     }
 
-    final static void a(String param0, String[] param1, int param2, int param3) {
+    final static void handleAccountNameResponse(String param0, String[] param1, int param2, int param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -42,7 +42,7 @@ final class ri {
         var5 = DungeonAssault.field_K;
         try {
           if (param3 > -14) {
-            ri.a((byte) 7);
+            ri.getDefaultLabelRenderer((byte) 7);
           }
           SpriteAnimationPlayer.field_d = SecondaryNodeDeque.field_b;
           if (param2 != 255) {
@@ -97,14 +97,14 @@ final class ri {
         field_c = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void requestDragonSearch(String param0, int param1) {
         try {
           jn.field_c = true;
           TextFieldValidator.field_j = param0.trim();
-          oh.field_s = 10;
+          InsetIconLabelRenderer.field_s = 10;
           if (param1 >= -64) {
             CharSequence var3 = (CharSequence) null;
-            ri.a((byte) -116, (CharSequence) null);
+            ri.parseSignedDecimalInt((byte) -116, (CharSequence) null);
           }
           jm.a(-17573);
         } catch (RuntimeException runtimeException) {
@@ -112,7 +112,7 @@ final class ri {
         }
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int parseSignedDecimalInt(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         String var3 = null;
         int stackIn_3_0 = 0;
@@ -123,7 +123,7 @@ final class ri {
         try {
           if (param0 <= 10) {
             var3 = (String) null;
-            ri.a((String) null, 93);
+            ri.requestDragonSearch((String) null, 93);
           }
           stackIn_3_0 = mm.parseIntInRadix(param1, true, 10, 3703);
           return stackIn_3_0;

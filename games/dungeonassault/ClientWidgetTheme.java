@@ -12,7 +12,7 @@ final class ClientWidgetTheme {
     static int field_t;
     WidgetRenderer field_q;
     WidgetRenderer field_m;
-    static tb field_p;
+    static DualLinkHashTable field_p;
     WidgetRenderer field_c;
     int field_l;
     static String field_b;
@@ -165,7 +165,7 @@ final class ClientWidgetTheme {
           var8.field_f = 0;
           var8.setSharedFrameSprites(FullscreenFocusCanvas.a((byte) -64, 8947848), 0);
           var8.createStateStyle(1, (byte) -107).setFrameSprites(FullscreenFocusCanvas.a((byte) -93, 11184810), true).setTextColor(-7695, 2236962);
-          this.field_q = (WidgetRenderer) ((Object) new oh(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_q = (WidgetRenderer) ((Object) new InsetIconLabelRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new jn(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new im(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var9 = new StateStyledWidget();

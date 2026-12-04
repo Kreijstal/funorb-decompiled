@@ -9,7 +9,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     static int field_f;
     static String field_d;
 
-    final static int a(boolean param0, String param1, int param2) {
+    final static int measureMenuTextWidth(boolean param0, String param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -51,7 +51,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
-              oh.isSupportedCp1252KeyCharacter(-161, (char) var2_int)) {
+              InsetIconLabelRenderer.isSupportedCp1252KeyCharacter(-161, (char) var2_int)) {
               var3 = 127 & ka.field_c + 1;
               if (var3 != ArchiveSourceManager.field_i) {
                 StandardContentDialog.field_Db[ka.field_c] = -1;
@@ -80,7 +80,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void a(int param0, byte param1, int param2, IndexedSprite param3, int param4, byte param5) {
+    final static void drawIndexedVerticalSpan(int param0, byte param1, int param2, IndexedSprite param3, int param4, byte param5) {
         int incrementValue$1 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -185,7 +185,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static int a(BitmapFont param0, byte param1, String[] param2, int param3, String param4) {
+    final static int wrapBalancedText(BitmapFont param0, byte param1, String[] param2, int param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

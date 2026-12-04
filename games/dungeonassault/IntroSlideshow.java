@@ -33,7 +33,7 @@ final class IntroSlideshow {
     int field_r;
     static String field_v;
 
-    final void a(boolean param0) {
+    final void advanceSlideshowTick(boolean param0) {
         if (!param0) {
           return;
         }
@@ -47,11 +47,11 @@ final class IntroSlideshow {
         }
         AgeValidator.field_s = true;
         MenuScreen.field_t = true;
-        lg.field_w.closeAllDialogs(1);
+        IndexedParticleEmitter.field_w.closeAllDialogs(1);
         gh.a(23321, ProxySocketConnector.field_o, false);
     }
 
-    private final int a(RgbSprite[] param0, RgbSprite[] param1, int[] param2, BitmapFont param3, int param4, String[] param5, int param6) {
+    private final int initializeSlideshowTimeline(RgbSprite[] param0, RgbSprite[] param1, int[] param2, BitmapFont param3, int param4, String[] param5, int param6) {
         int var11 = 0;
         int var8_int = 0;
         RuntimeException var8 = null;
@@ -189,7 +189,7 @@ final class IntroSlideshow {
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        sm.field_c = param2;
+        LogoMeshMaterial.field_c = param2;
         om.field_a = param0;
         AgeValidator.field_p = param3;
         if (param1 > -35) {
@@ -197,7 +197,7 @@ final class IntroSlideshow {
         }
     }
 
-    final void a(int param0) {
+    final void drawSlideshowAtTick(int param0) {
         int stackIn_21_0 = 0;
         int stackIn_22_1 = 0;
         int stackIn_24_1;
@@ -225,9 +225,9 @@ final class IntroSlideshow {
             var4 = this.field_d[var2] - this.field_z[var2];
             var5 = (double)var3 / (double)var4;
             if (12 <= bc.field_a) {
-              this.field_l[var2].drawRotatedAboutBilinear((int)to.a(this.field_A[var2], this.field_e[var2], var5, -94), (int)to.a(this.field_y[var2], this.field_m[var2], var5, -92), (int)to.a(this.field_j[var2], this.field_f[var2], var5, 122), (int)to.a(this.field_q[var2], this.field_x[var2], var5, -104), (int)to.a(this.field_c[var2], this.field_h[var2], var5, -82), (int)to.a(this.field_n[var2], this.field_s[var2], var5, -95));
+              this.field_l[var2].drawRotatedAboutBilinear((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, -94), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -92), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 122), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -104), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -82), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, -95));
             } else {
-              this.field_l[var2].drawRotatedAboutNearest((int)to.a(this.field_A[var2], this.field_e[var2], var5, 127), (int)to.a(this.field_y[var2], this.field_m[var2], var5, -109), (int)to.a(this.field_j[var2], this.field_f[var2], var5, 76), (int)to.a(this.field_q[var2], this.field_x[var2], var5, -110), (int)to.a(this.field_c[var2], this.field_h[var2], var5, -45), (int)to.a(this.field_n[var2], this.field_s[var2], var5, 77));
+              this.field_l[var2].drawRotatedAboutNearest((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, 127), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -109), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 76), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -110), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -45), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, 77));
             }
             SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_i, this.field_r, 0);
             SoftwareRasterizer.fillRectangle(0, SoftwareRasterizer.field_c - this.field_r, SoftwareRasterizer.field_i, this.field_r, 0);
@@ -278,7 +278,7 @@ final class IntroSlideshow {
 
     IntroSlideshow(RgbSprite[] param0, int[] param1, int param2, BitmapFont param3, String[] param4, RgbSprite[] param5) {
         try {
-          this.field_g = this.a(param5, param0, param1, param3, param2, param4, 2048);
+          this.field_g = this.initializeSlideshowTimeline(param5, param0, param1, param3, param2, param4, 2048);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "tk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

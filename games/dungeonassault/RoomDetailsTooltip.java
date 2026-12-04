@@ -143,7 +143,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         var2 = this.field_h.field_o;
         if (var2 == null &&
           this.field_h.field_b) {
-          var2 = lg.field_s;
+          var2 = IndexedParticleEmitter.field_s;
         }
         var3 = null;
         if (var2 != null) {

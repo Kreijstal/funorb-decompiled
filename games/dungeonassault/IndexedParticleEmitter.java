@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class lg {
+final class IndexedParticleEmitter {
     private int field_c;
     private Random field_o;
     static String field_s;
@@ -33,7 +33,7 @@ final class lg {
     static ModalDialogHost field_w;
     static String field_h;
 
-    final void a(int param0, boolean param1) {
+    final void advanceParticles(int param0, boolean param1) {
         int var3 = 0;
         int var4;
         RgbSprite var5;
@@ -58,7 +58,7 @@ final class lg {
         }
         if (param1) {
           var5 = (RgbSprite) null;
-          lg.a(54, -127, 107, -64, -29, (RgbSprite) null);
+          IndexedParticleEmitter.a(54, -127, 107, -64, -29, (RgbSprite) null);
         }
     }
 
@@ -77,12 +77,12 @@ final class lg {
           var2 = var3;
         }
         if (param1 <= 92) {
-          lg.a(-80);
+          IndexedParticleEmitter.a(-80);
         }
         return (char)var2;
     }
 
-    final void b(int param0) {
+    final void rasterizeParticles(int param0) {
         int var5 = 0;
         int var2;
         int var3;
@@ -155,17 +155,17 @@ final class lg {
         }
     }
 
-    final static void a(int param0, int param1, String param2, int param3) {
+    final static void loadTrapRoomSound(int param0, int param1, String param2, int param3) {
         cf dupTemp$0 = null;
         if (param0 != 63) {
-          lg.decodeCp1252Byte((byte) 23, 52);
+          IndexedParticleEmitter.decodeCp1252Byte((byte) 23, 52);
         }
         DungeonRoomType var4 = gh.field_i[param3];
         if (var4 == null) {
           return;
         }
         try {
-          dupTemp$0 = BufferedRandomAccessFile.a(false, param1, "da_trap_" + param2);
+          dupTemp$0 = BufferedRandomAccessFile.loadNamedSoundEffect(false, param1, "da_trap_" + param2);
           var4.field_a = dupTemp$0;
           var4.field_x = dupTemp$0;
         } catch (RuntimeException runtimeException) {
@@ -203,7 +203,7 @@ final class lg {
           var6_int = (-param2 + param0 << 8) / param5.field_E;
           param3 = param3 + param5.field_A;
           if (param1 != 65280) {
-            lg.clearStaticReferences(false);
+            IndexedParticleEmitter.clearStaticReferences(false);
           }
           var7 = var6_int * param5.field_w + (param2 << 8);
           param4 = param4 + param5.field_w;
@@ -286,7 +286,7 @@ final class lg {
         }
     }
 
-    lg(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    IndexedParticleEmitter(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         this.field_B = param3;
         this.field_k = new int[10000];
         this.field_f = param2;

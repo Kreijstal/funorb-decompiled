@@ -13,7 +13,7 @@ final class rc {
         field_b = null;
     }
 
-    final static RgbSprite a(String param0, ResourceArchive param1, String param2, byte param3) {
+    final static RgbSprite loadArchiveImageAsRgbSprite(String param0, ResourceArchive param1, String param2, byte param3) {
         int var5 = 0;
         RuntimeException var4 = null;
         int var6 = 0;
@@ -106,7 +106,7 @@ final class rc {
         var10 = DungeonAssault.field_K;
         try {
           var1_int = 108 % ((0 - param0) / 52);
-          DungeonTooltip.field_c = -(fa.field_i >> 1) + WeightedCacheEntry.field_C;
+          DungeonTooltip.field_c = -(SoundEffectHandle.field_i >> 1) + WeightedCacheEntry.field_C;
           var2 = DungeonTooltip.field_c;
           for (var3 = 0; StripedProgressWidget.field_K.length > var3; var3++) {
             var4 = HorizontalScrollbar.field_A[var3];
@@ -114,7 +114,7 @@ final class rc {
               var5 = ui.field_b;
             } else {
               if (var4 == RaiderDefinition.field_h.field_b) {
-                var5 = il.field_a;
+                var5 = CachedSpriteReference.field_a;
               } else {
                 var5 = Bzip2State.field_l;
               }

@@ -238,7 +238,7 @@ class RichTextWidget extends InteractiveWidget {
                 if (field_M) {
                 }
               }
-              if (fa.field_j) {
+              if (SoundEffectHandle.field_j) {
                 IntHashTable.field_c.readUnsignedByte(true);
                 IntHashTable.field_c.readUnsignedByte(true);
                 IntHashTable.field_c.readInt(-59);

@@ -56,7 +56,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               ((DialogMessagePane) (Object) stackIn_13_0).addActionButton(stackIn_13_1, stackIn_13_2, stackIn_14_3);
             }
           } else {
-            var6.addActionButton(11, 6824, oh.field_b);
+            var6.addActionButton(11, 6824, InsetIconLabelRenderer.field_b);
             var6.addActionButton(17, param0 - 20065, DungeonOverviewScreen.field_u);
           }
           if (param2 != 3) {
@@ -236,9 +236,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           boolean decompiledFrameRemainder0 = true;
           no.field_a = no.field_a + 1;
           if (param0 == null) {
-            decompiledFrameRemainder0 = (vj.field_c == null);
+            decompiledFrameRemainder0 = (ScreenWipeTransition.field_c == null);
           } else {
-            decompiledFrameRemainder0 = !(param0.equals(vj.field_c));
+            decompiledFrameRemainder0 = !(param0.equals(ScreenWipeTransition.field_c));
           }
           if (decompiledFrameRemainder0) {
             if (!CachedArchiveSource.field_f) {
@@ -281,7 +281,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             no.field_a = 0;
             IntrusiveNodeHashTable.field_c = mm.field_q;
           }
-          vj.field_c = param0;
+          ScreenWipeTransition.field_c = param0;
           if (CachedArchiveSource.field_f &&
             NanoFrameTimer.field_i == no.field_a) {
             no.field_a = 0;

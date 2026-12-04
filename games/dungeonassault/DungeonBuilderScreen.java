@@ -24,8 +24,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
     private ButtonSelectionGroup field_R;
     static String[] field_J;
     static RgbSprite[] field_G;
-    private rh field_N;
-    private rh field_I;
+    private FlickeringFlameEffect field_N;
+    private FlickeringFlameEffect field_I;
     static String field_r;
     private SpriteAnimationPlayer field_H;
 
@@ -428,7 +428,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           PackedBitSet.field_c.drawAdditive(205, 83, 256);
           PackedBitSet.field_c.drawAdditive(205, 83, var5);
           if (this.field_w.field_B) {
-            PacketBuffer.a(95, 205, (byte) -95, im.field_e, 16744448, 192);
+            PacketBuffer.drawClippedTintedMask(95, 205, (byte) -95, im.field_e, 16744448, 192);
           }
           decompiledSharedTail0 = (var15 != 0);
         }
@@ -437,7 +437,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           PackedBitSet.field_c.drawAdditive(-(im.field_e.field_y >> 1) + 356, -(im.field_e.field_v >> 1) + 267, 256);
           PackedBitSet.field_c.drawAdditive(356 - (im.field_e.field_y >> 1), 267 - (im.field_e.field_v >> 1), var5);
           if (this.field_w.field_B) {
-            PacketBuffer.a(-(im.field_e.field_v >> 1) + 265, -(im.field_e.field_y >> 1) + 354, (byte) -86, im.field_e, 16744448, 96);
+            PacketBuffer.drawClippedTintedMask(-(im.field_e.field_v >> 1) + 265, -(im.field_e.field_y >> 1) + 354, (byte) -86, im.field_e, 16744448, 96);
           }
         }
         var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
@@ -513,8 +513,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                 jn.field_a.draw(var10, var11Lifetime1);
               }
             }
-            this.field_N.d();
-            this.field_I.d();
+            this.field_N.advanceTorchFlame();
+            this.field_I.advanceTorchFlame();
           }
           break;
         }
@@ -536,7 +536,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
         }
-        oh.drawHoveredTooltipOverlay((byte) 54);
+        InsetIconLabelRenderer.drawHoveredTooltipOverlay((byte) 54);
         return;
     }
 
@@ -571,7 +571,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         try {
           gn.field_i = ByteArrayPoolSupport.a(param3, "commonui", "frame_top", -62);
           RenownRankingEntry.field_l = ByteArrayPoolSupport.a(param3, "commonui", "frame_bottom", -91);
-          ArchiveLoadStep.field_e = oh.loadRgbSpriteByName(param3, "commonui", 11091, "jagex_logo_grey");
+          ArchiveLoadStep.field_e = InsetIconLabelRenderer.loadRgbSpriteByName(param3, "commonui", 11091, "jagex_logo_grey");
           na.field_C = ByteArrayPoolSupport.a(param3, "commonui", "button", -94);
           sl.field_c = SingleChildWidgetContainer.a("commonui", "validation", 0, param3);
           ta.field_e = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo12", 0, "commonui"));
@@ -618,7 +618,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
               continue scanLoop1;
             }
             var9 = var17.field_v;
-            ie.a(95);
+            ButtonGroupLink.a(95);
             var17.bindAsRenderTarget();
             stackIn_18_0 = 0;
             break;
@@ -1286,7 +1286,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         int var3 = 300;
         RoomDetailsTooltip.field_g = new RgbSprite(var2, var3);
         if (param0 != 2798) {
-          this.field_N = (rh) null;
+          this.field_N = (FlickeringFlameEffect) null;
         }
         NormalMappedRenderTargetStack.pushColorRenderTarget(RoomDetailsTooltip.field_g);
         nb.field_d.drawDownscaledAreaAveraged(0, 0, var2, var3);
@@ -1303,7 +1303,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_A = ResizableModalDialog.a(24, 87, 66, uj.field_c, this.field_M);
         this.field_L = ResizableModalDialog.a(55, 96, 66, DungeonImageButton.field_E, this.field_M);
         this.field_C = ResizableModalDialog.a(86, 110, 66, jj.field_b, this.field_M);
-        this.field_P = ResizableModalDialog.a(117, 87, 66, tb.field_c, this.field_M);
+        this.field_P = ResizableModalDialog.a(117, 87, 66, DualLinkHashTable.field_c, this.field_M);
         this.field_y = ResizableModalDialog.a(148, 91, 66, kd.field_f, this.field_M);
         this.field_p.addFirst(ContentTransitionDialog.field_nb, false);
         this.field_p.addFirst(this.field_Q, false);
@@ -1753,8 +1753,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.initializeDungeonBuilderControls(18239);
         this.initializeDungeonBoardArtwork(14);
         this.field_H = null;
-        this.field_N = new rh(204, 394, 80, 160, 16711680, 768, 249);
-        this.field_I = new rh(600, 111, 80, 160, 16711680, 768, 249);
+        this.field_N = new FlickeringFlameEffect(204, 394, 80, 160, 16711680, 768, 249);
+        this.field_I = new FlickeringFlameEffect(600, 111, 80, 160, 16711680, 768, 249);
         TriangleMesh.a(-13716, this.field_v[15], 18);
     }
 

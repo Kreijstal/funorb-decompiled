@@ -3,7 +3,7 @@
  */
 final class SpriteAnimation {
     int field_g;
-    il[] field_l;
+    CachedSpriteReference[] field_l;
     int field_m;
     int[] field_k;
     int[] field_j;
@@ -23,7 +23,7 @@ final class SpriteAnimation {
         if (param0 < 83) {
           field_o = (ScrollableWidgetContainer) null;
         }
-        stackIn_6_0 = (il.field_c != null) && (il.field_c.canUseAdaptiveSize(-108));
+        stackIn_6_0 = (CachedSpriteReference.field_c != null) && (CachedSpriteReference.field_c.canUseAdaptiveSize(-108));
         return stackIn_6_0;
     }
 
@@ -85,10 +85,10 @@ final class SpriteAnimation {
         RgbSprite var3Lifetime1;
         var5 = DungeonAssault.field_K;
         if (this.field_l == null) {
-          this.field_l = new il[this.field_c];
+          this.field_l = new CachedSpriteReference[this.field_c];
         }
         if (null != this.field_l[param1]) {
-          var3 = this.field_l[param1].a(16);
+          var3 = this.field_l[param1].getSprite(16);
           if (var3 != null) {
             return var3;
           }
@@ -96,7 +96,7 @@ final class SpriteAnimation {
         for (var3_int = 0; var3_int < this.field_c; var3_int++) {
           if (this.field_k[var3_int] == this.field_k[param1] &&
             null != this.field_l[var3_int]) {
-            var4_ref_cn = this.field_l[var3_int].a(16);
+            var4_ref_cn = this.field_l[var3_int].getSprite(16);
             if (var4_ref_cn != null) {
               this.field_l[param1] = this.field_l[var3_int];
               return var4_ref_cn;
@@ -104,9 +104,9 @@ final class SpriteAnimation {
           }
         }
         var4 = -62 / ((56 - param0) / 55);
-        var6 = GuestPlayConfirmationForm.a(this.field_b, this.field_m, this.field_i, 2316, this.field_g, Integer.toString(this.field_k[param1]), this.field_d);
+        var6 = GuestPlayConfirmationForm.loadAnimationFrameSprite(this.field_b, this.field_m, this.field_i, 2316, this.field_g, Integer.toString(this.field_k[param1]), this.field_d);
         var3Lifetime1 = var6;
-        this.field_l[param1] = new il(var6);
+        this.field_l[param1] = new CachedSpriteReference(var6);
         return var3Lifetime1;
     }
 
@@ -141,12 +141,12 @@ final class SpriteAnimation {
         }
         var6 = null;
         if (var5.field_k[param1] != null) {
-          var6 = var5.field_k[param1].a(param3 ^ 16);
+          var6 = var5.field_k[param1].getSprite(param3 ^ 16);
         }
         if (var6 == null) {
           var8 = SoundCache.resizeSprite(-121, this.getAnimationFrame((byte) -105, param1), param0, param2);
           var6 = var8;
-          var5.field_k[param1] = new il(var8);
+          var5.field_k[param1] = new CachedSpriteReference(var8);
         }
         return (RgbSprite) (var6);
     }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class vj {
+final class ScreenWipeTransition {
     private int[] field_a;
     static String field_c;
     private int field_e;
@@ -15,7 +15,7 @@ final class vj {
     private int field_b;
     private int field_f;
 
-    final static bo a(String param0, int param1) {
+    final static bo findSocialContactByName(String param0, int param1) {
         String var2 = null;
         bo var3 = null;
         String var4 = null;
@@ -36,14 +36,14 @@ final class vj {
           }
           if (param1 < 41) {
             var6 = (String) null;
-            vj.a((String) null, -65);
+            ScreenWipeTransition.findSocialContactByName((String) null, -65);
           }
           var7 = (CharSequence) ((Object) param0);
           var2 = jm.normalizeDisplayName((byte) 59, var7);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (bo) (ClientWidgetTheme.field_p.a((byte) 26, (long)var2.hashCode()));
+          var3 = (bo) (ClientWidgetTheme.field_p.findByKey((byte) 26, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Hb);
             var4 = jm.normalizeDisplayName((byte) 59, var8);
@@ -54,7 +54,7 @@ final class vj {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (bo) (ClientWidgetTheme.field_p.c((byte) 72));
+            var3 = (bo) (ClientWidgetTheme.field_p.nextEntryWithMatchingKey((byte) 72));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -80,7 +80,7 @@ final class vj {
         field_d = null;
     }
 
-    final void a(boolean param0, int param1) {
+    final void drawScreenWipe(boolean param0, int param1) {
         int var9 = 0;
         int var10 = 0;
         int[] var3;
@@ -127,7 +127,7 @@ final class vj {
         mm.field_q = param2;
     }
 
-    vj(int param0, int param1, int param2, int param3, int param4) {
+    ScreenWipeTransition(int param0, int param1, int param2, int param3, int param4) {
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;

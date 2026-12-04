@@ -7,7 +7,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static IntrusiveDeque field_I;
     int field_L;
     static int field_H;
-    static vj field_G;
+    static ScreenWipeTransition field_G;
     static String field_E;
     static String field_C;
     static RgbSprite field_F;

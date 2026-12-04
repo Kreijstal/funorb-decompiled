@@ -3,7 +3,7 @@
  */
 final class fj {
     static int[] field_g;
-    static rh field_f;
+    static FlickeringFlameEffect field_f;
     static String[] field_a;
     static String field_c;
     static Boolean field_e;

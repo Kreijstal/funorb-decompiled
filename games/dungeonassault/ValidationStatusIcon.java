@@ -1103,7 +1103,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("reloadgame", 104);
                 if (var2 != null) {
-                  oh.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  InsetIconLabelRenderer.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("toserverlist", 84);
                 if (var2 != null) {
@@ -1565,7 +1565,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("login_justplay_tooltip", 123);
                 if (null != var2) {
-                  oh.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  InsetIconLabelRenderer.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("login_back_tooltip", 120);
                 if (null != var2) {
@@ -1709,7 +1709,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_invalidage", 95);
                 if (var2 != null) {
-                  sm.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LogoMeshMaterial.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_yearrange", 48);
                 if (var2 != null) {
@@ -2331,7 +2331,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("achieved", 49);
                 if (null != var2) {
-                  fa.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SoundEffectHandle.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("orbpoints", 72);
                 if (var2 != null) {
@@ -2587,7 +2587,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("keychar_the_character_under_questionmark", 62);
                 if (null != var2) {
-                  lg.decodeCp1252Byte(var2[0], 99);
+                  IndexedParticleEmitter.decodeCp1252Byte(var2[0], 99);
                 }
                 var2 = rp.readNamedGameTextBytes("rating_noratings", 48);
                 if (null != var2) {
@@ -2715,7 +2715,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_button_accept", 50);
                 if (null != var2) {
-                  lg.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  IndexedParticleEmitter.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_accept_afteraccept", param0 + 27131);
                 if (var2 != null) {
@@ -2755,7 +2755,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_unavailable_try_signed_applet", param0 ^ -27012);
                 if (null != var2) {
-                  oh.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  InsetIconLabelRenderer.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_focus", 50);
                 if (null != var2) {
@@ -3341,13 +3341,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
               !(var9 <= ta.field_b.field_y) ||
               !(ta.field_b.field_v >= var10));
             if (!decompiledSharedTail0) {
-              UiWidget.a(ta.field_b, (byte) -111);
+              UiWidget.pushSpriteRasterTarget(ta.field_b, (byte) -111);
               SoftwareRasterizer.clearRaster();
               decompiledSharedTail0 = (var11 != 0);
             }
             if (decompiledSharedTail0) {
               ta.field_b = new RgbSprite(var9, var10);
-              UiWidget.a(ta.field_b, (byte) 108);
+              UiWidget.pushSpriteRasterTarget(ta.field_b, (byte) 108);
             }
             var7.drawRotatedAboutBilinear(112, 144, var7.field_E << 4, var7.field_G << 4, -this.field_O << 10, 4096);
             CachedArchiveSource.c(true);

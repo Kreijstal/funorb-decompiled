@@ -163,7 +163,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!DungeonSoundEffectPlayback.a((byte) 31, var4)) {
+          if (!DungeonSoundEffectPlayback.hasValidDisplayName((byte) 31, var4)) {
             stackIn_3_0 = VerticalScrollbar.field_J;
             return stackIn_3_0;
           }

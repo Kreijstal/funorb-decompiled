@@ -9,7 +9,7 @@ final class mi {
     static String field_b;
     static ResourceArchive field_e;
 
-    final static void a(pp param0, String param1, BitmapFont param2, int param3, RgbSprite param4) {
+    final static void updateTextButtonArtwork(pp param0, String param1, BitmapFont param2, int param3, RgbSprite param4) {
         int var9_int = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -119,7 +119,7 @@ final class mi {
         li.field_g = param3;
     }
 
-    final static void a(int param0) {
+    final static void loadDungeonMusicTracks(int param0) {
         SaveChangesDialog.field_w = dk.a(120, 1, "da_title3");
         jd.field_o = dk.a(170, 1, "da_intro");
         CipherPacketBuffer.field_u = dk.a(150, 1, "da_highscores");

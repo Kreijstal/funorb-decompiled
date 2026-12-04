@@ -11,7 +11,7 @@ abstract class SocketConnector {
     static String field_d;
     static String field_e;
     String field_a;
-    static rh field_g;
+    static FlickeringFlameEffect field_g;
     static String[] field_b;
 
     final java.net.Socket openDirectSocket(int param0) throws IOException {

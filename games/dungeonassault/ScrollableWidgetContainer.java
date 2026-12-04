@@ -59,7 +59,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_22_0 = SecondaryNodeDequeIterator.a(-49, var3[-1 + var3.length]);
+              stackIn_22_0 = SecondaryNodeDequeIterator.rejectNumericEmailDomainSuffix(-49, var3[-1 + var3.length]);
               return stackIn_22_0;
             }
             var6 = var4[var5];
@@ -91,8 +91,8 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           return;
         }
         this.synchronizeScrollLayout(76);
-        this.field_U = fa.a(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
-        this.field_Q = fa.a(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
+        this.field_U = SoundEffectHandle.a(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
+        this.field_Q = SoundEffectHandle.a(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
         int var4 = 83 % ((param2 - 41) / 61);
         super.drawWidgetBackground(param0, param1, (byte) -87);
         if (this.field_T.field_w) {

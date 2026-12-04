@@ -31,7 +31,7 @@ final class ah {
         if (param0) {
           ah.clearStaticReferences(-19);
         }
-        UiWidget.a(hc.field_a, (byte) -91);
+        UiWidget.pushSpriteRasterTarget(hc.field_a, (byte) -91);
         RasterProjectionViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         SecondaryNodeDequeIterator.a(439027688);
@@ -50,13 +50,13 @@ final class ah {
           if (20 <= var6) {
             if (30 <= var6) {
               var7 = (-(var6 * 256) + 12800) / 20;
-              ie.field_l.drawAdditive(var3, var4, var7);
+              ButtonGroupLink.field_l.drawAdditive(var3, var4, var7);
             } else {
-              ie.field_l.drawAdditive(var3, var4, 256);
+              ButtonGroupLink.field_l.drawAdditive(var3, var4, 256);
             }
           } else {
             var7 = var6 * 256 / 20;
-            ie.field_l.drawAdditive(var3, var4, var7);
+            ButtonGroupLink.field_l.drawAdditive(var3, var4, var7);
           }
         }
         var6Lifetime1 = -140 + MouseWheelInput.field_d;
@@ -238,7 +238,7 @@ final class ah {
         NormalMappedRenderTargetStack.restoreRenderTarget();
         ke.field_e = 0;
         pa.field_a = var4;
-        sl.field_b = new rh(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);
+        sl.field_b = new FlickeringFlameEffect(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);
     }
 
     static {

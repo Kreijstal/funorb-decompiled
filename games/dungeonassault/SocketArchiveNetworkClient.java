@@ -294,7 +294,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_D.queueWrite(this.field_o.payload, false, 0, this.field_o.payload.length);
             if (param0 != -30001) {
               var4 = (String) null;
-              SocketArchiveNetworkClient.a((ResourceArchive) null, (String) null, (String) null, -28);
+              SocketArchiveNetworkClient.loadSpriteAnimationConfig((ResourceArchive) null, (String) null, (String) null, -28);
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -316,7 +316,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, float param1, String param2) {
+    final static void setLoadingStatus(int param0, float param1, String param2) {
         try {
           IsometricDungeonViewport.field_e = param2;
           if (param0 != 10) {
@@ -468,7 +468,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static SpriteAnimation a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static SpriteAnimation loadSpriteAnimationConfig(ResourceArchive param0, String param1, String param2, int param3) {
         int var7 = 0;
         SpriteAnimation stackIn_6_0 = null;
         SpriteAnimation stackIn_8_0 = null;

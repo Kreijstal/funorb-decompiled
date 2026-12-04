@@ -84,7 +84,7 @@ final class PackedBitSet {
           if (RadialSelectorWidget.a(param1, (byte) -124)) {
             return false;
           }
-          if (sm.a(1, param1)) {
+          if (LogoMeshMaterial.a(1, param1)) {
             return false;
           }
           if (param0.length() == 0) {

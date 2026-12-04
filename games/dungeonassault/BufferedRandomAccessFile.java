@@ -175,16 +175,16 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(int param0, boolean param1, String param2, boolean param3) {
+    final static void openAccountLoginDialog(int param0, boolean param1, String param2, boolean param3) {
         ValidationStatusWidget.a(-1);
-        lg.field_w.closeAllDialogs(1);
+        IndexedParticleEmitter.field_w.closeAllDialogs(1);
         wo.field_e = new LoginPanel(DiskArchiveRequest.field_C, (String) null, MenuScreen.field_t, param3, param1);
         if (param0 != 8192) {
           return;
         }
         try {
-          ta.field_a = new StandardContentDialog(lg.field_w, wo.field_e);
-          lg.field_w.showDialog(ta.field_a, -1);
+          ta.field_a = new StandardContentDialog(IndexedParticleEmitter.field_w, wo.field_e);
+          IndexedParticleEmitter.field_w.showDialog(ta.field_a, -1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -250,7 +250,7 @@ final class BufferedRandomAccessFile {
             var5.unlink(false);
             return;
           }
-          sm.a((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.a((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
           AsyncUrlDownload.a(-51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -452,7 +452,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static cf a(boolean param0, int param1, String param2) {
+    final static cf loadNamedSoundEffect(boolean param0, int param1, String param2) {
         PcmSample var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_2_0 = null;

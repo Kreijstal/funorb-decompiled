@@ -54,9 +54,9 @@ final class cf {
         }
     }
 
-    final static fa a(int param0, PcmSample param1, int param2) {
+    final static SoundEffectHandle a(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
-        fa stackIn_3_0 = null;
+        SoundEffectHandle stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

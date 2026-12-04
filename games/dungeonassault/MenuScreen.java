@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MenuScreen extends DungeonAssaultScreen {
-    private rh field_r;
+    private FlickeringFlameEffect field_r;
     static RgbSprite field_z;
-    private rh field_v;
+    private FlickeringFlameEffect field_v;
     private RgbSprite[] field_s;
     static boolean field_t;
     private int field_B;
@@ -28,7 +28,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var3 = TextLineMetrics.field_f[this.field_B][param1];
         var4 = RichTextWidget.b(param1, this.field_B, param0);
         var5 = qd.a(param1, 380, this.field_B);
-        var6 = DungeonSoundEffectPlayback.a(this.field_B, (byte) 122, param1);
+        var6 = DungeonSoundEffectPlayback.getMenuOptionTop(this.field_B, (byte) 122, param1);
         var7 = ImageProducerRasterBuffer.a(param1, this.field_B, -96);
         if (!ke.a(105, var3) &&
           this.field_B != 3) {
@@ -75,7 +75,7 @@ final class MenuScreen extends DungeonAssaultScreen {
 
     private final int getMenuOptionTop(int param0, int param1) {
         int var3 = -74 % ((58 - param1) / 60);
-        return DungeonSoundEffectPlayback.a(this.field_B, (byte) 109, param0);
+        return DungeonSoundEffectPlayback.getMenuOptionTop(this.field_B, (byte) 109, param0);
     }
 
     private final void blendBlackMenuPanel(int param0, int param1, int param2, int param3, int param4) {
@@ -89,7 +89,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           return;
         }
         if (param1 != -2) {
-          this.field_v = (rh) null;
+          this.field_v = (FlickeringFlameEffect) null;
         }
         var3.field_D.setScaledVolume(param0);
         var3.field_L.setScaledVolume(param0);
@@ -187,9 +187,9 @@ final class MenuScreen extends DungeonAssaultScreen {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
           this.field_b.drawDialog(-113);
         }
-        oh.drawHoveredTooltipOverlay((byte) 113);
-        this.field_r.d();
-        this.field_v.d();
+        InsetIconLabelRenderer.drawHoveredTooltipOverlay((byte) 113);
+        this.field_r.advanceTorchFlame();
+        this.field_v.advanceTorchFlame();
         return;
     }
 
@@ -558,18 +558,18 @@ final class MenuScreen extends DungeonAssaultScreen {
               SocketConnector.field_g.field_g = -var3 + 94 + (16 + var4.field_o);
               SocketConnector.field_g.field_b = var4.field_p + 32;
               if (0 == (li.field_k & 1)) {
-                SocketConnector.field_g.a(var6_ref_cn, -12, 32);
+                SocketConnector.field_g.igniteSpriteSilhouette(var6_ref_cn, -12, 32);
               } else {
-                SocketConnector.field_g.a();
+                SocketConnector.field_g.drawFlames();
               }
             }
             if (ak.field_n == var4.field_i) {
               fj.field_f.field_b = 32 + var4.field_p;
               fj.field_f.field_g = 94 - var3 + 16 + var4.field_o;
               if ((1 & li.field_k) != 0) {
-                fj.field_f.a();
+                fj.field_f.drawFlames();
               } else {
-                fj.field_f.a(var6_ref_cn, -12, 32);
+                fj.field_f.igniteSpriteSilhouette(var6_ref_cn, -12, 32);
               }
             }
             var4 = (AchievementIconEntry) (nj.field_f.nextBackward(4));
@@ -611,7 +611,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           stackIn_42_1[stackIn_42_2] = Integer.toString(stackIn_43_3, 16);
           stackIn_45_2 = 2;
           if (var5 != 0) {
-            stackIn_46_3 = fa.field_m;
+            stackIn_46_3 = SoundEffectHandle.field_m;
           } else {
             stackIn_46_3 = InstructionsScreen.field_x;
           }
@@ -707,7 +707,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         var7 = RichTextWidget.b(param0, this.field_B, false);
         var8 = qd.a(param0, 380, this.field_B);
-        var9 = DungeonSoundEffectPlayback.a(this.field_B, (byte) 105, param0);
+        var9 = DungeonSoundEffectPlayback.getMenuOptionTop(this.field_B, (byte) 105, param0);
         if (var4 == 13 ||
           var4 == 14) {
           var6 = 120 + IterableNodeHashTable.field_b;
@@ -908,8 +908,8 @@ final class MenuScreen extends DungeonAssaultScreen {
             var11 += 40;
           }
         }
-        this.field_r = new rh(58, 394, 80, 160, 255, 197376, 240);
-        this.field_v = new rh(580, 394, 80, 160, 255, 197376, 240);
+        this.field_r = new FlickeringFlameEffect(58, 394, 80, 160, 255, 197376, 240);
+        this.field_v = new FlickeringFlameEffect(580, 394, 80, 160, 255, 197376, 240);
         this.field_s = new RgbSprite[this.field_x.field_i];
         this.field_u = new TexturedTitleSprite[this.field_x.field_i];
         this.field_A = new RgbSprite[this.field_x.field_i];

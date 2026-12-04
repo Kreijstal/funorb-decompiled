@@ -62,7 +62,7 @@ final class TextTemplateVariables {
           return ef.field_e;
         }
         if (param1 == 14) {
-          return ie.field_i;
+          return ButtonGroupLink.field_i;
         }
         if (param1 == 15) {
           return na.field_A;
@@ -182,7 +182,7 @@ final class TextTemplateVariables {
             return;
           }
           oe.field_m.drawFlippedHorizontal(var12, var13);
-          jn.field_n.b(486513968);
+          jn.field_n.rasterizeParticles(486513968);
           var14 = 14;
           var15 = 37;
           var16 = jn.field_n.field_j >> 16;

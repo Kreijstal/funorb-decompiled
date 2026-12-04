@@ -125,7 +125,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           if (im.field_b.hasCompleted(36) &&
             !param1.equals(im.field_b.getCheckedName(-2085))) {
-            im.field_b = oh.createDisplayNameAvailabilityCheck(param1, -8);
+            im.field_b = InsetIconLabelRenderer.createDisplayNameAvailabilityCheck(param1, -8);
           }
           if (param0 >= -88) {
             field_L = (gn) null;

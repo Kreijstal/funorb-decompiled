@@ -15,7 +15,7 @@ final class jn implements WidgetRenderer {
     private int field_j;
     private int field_e;
     private int field_h;
-    static lg field_n;
+    static IndexedParticleEmitter field_n;
 
     public final void paintWidget(byte param0, UiWidget param1, int param2, int param3, boolean param4) {
         int var13 = 0;

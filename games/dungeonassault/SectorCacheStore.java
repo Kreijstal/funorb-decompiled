@@ -12,7 +12,7 @@ final class SectorCacheStore {
     private BufferedRandomAccessFile field_f;
     private BufferedRandomAccessFile field_g;
 
-    final static void a(PcmSampleStream param0, int param1) {
+    final static void detachSoundEffectStream(PcmSampleStream param0, int param1) {
         try {
           if (param1 != -28711) {
             String var3 = (String) null;
@@ -452,7 +452,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean pollStartupArchiveLoads(int param0) {
         if (param0 != 255) {
           return false;
         }

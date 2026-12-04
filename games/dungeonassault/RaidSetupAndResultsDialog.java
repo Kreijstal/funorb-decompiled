@@ -211,12 +211,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             if (param3 <= 0) {
               return;
             }
-            this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
+            this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
             param3 -= 16;
             if (0 >= param3) {
               return;
             }
-            this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24 + 15, (byte) 9, param1 + 22, param3);
+            this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24 + 15, (byte) 9, param1 + 22, param3);
             param3 -= 16;
             param2 -= 24;
           }
@@ -231,12 +231,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             if (param3 <= 0) {
               return;
             }
-            this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
+            this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
             param3 -= 16;
             if (param3 <= 0) {
               return;
             }
-            this.drawAnimatedTreasureSprite(tb.field_a, -24 + (param2 + 15), (byte) 9, 22 + param1, param3);
+            this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, -24 + (param2 + 15), (byte) 9, 22 + param1, param3);
             param2 -= 24;
             param3 -= 16;
           }
@@ -247,12 +247,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           if (param3 <= 0) {
             return;
           }
-          this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
+          this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
           param3 -= 16;
           if (0 >= param3) {
             return;
           }
-          this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24 + 15, (byte) 9, param1 + 22, param3);
+          this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24 + 15, (byte) 9, param1 + 22, param3);
           param3 -= 16;
           param2 -= 24;
         }
@@ -267,12 +267,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           if (param3 <= 0) {
             return;
           }
-          this.drawAnimatedTreasureSprite(tb.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
+          this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, param2 - 24, (byte) 9, param1 + 2, param3);
           param3 -= 16;
           if (param3 <= 0) {
             return;
           }
-          this.drawAnimatedTreasureSprite(tb.field_a, -24 + (param2 + 15), (byte) 9, 22 + param1, param3);
+          this.drawAnimatedTreasureSprite(DualLinkHashTable.field_a, -24 + (param2 + 15), (byte) 9, 22 + param1, param3);
           param2 -= 24;
           param3 -= 16;
         }
@@ -668,7 +668,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                       var10 = this.field_p.field_Y.field_A[var7].field_n.field_F;
                       var11 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var10.toUpperCase()}, rp.field_a, 30496);
                       var5 = var11;
-                      this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var11);
+                      this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var11);
                       this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
                       this.d((byte) -88);
                       return;
@@ -680,7 +680,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                     var5 = TextLayout.field_f;
                   }
                 }
-                this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var5);
+                this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var5);
                 this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
                 this.d((byte) -88);
                 return;
@@ -742,7 +742,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               var12 = TextLayout.field_f;
               var16 = var12;
               var16 = var12;
-              this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var12);
+              this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var12);
               this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
               this.d((byte) -88);
               return;
@@ -751,7 +751,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               var13 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, od.field_c, 30496);
               var16 = var13;
               var16 = var13;
-              this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var13);
+              this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var13);
               this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
               this.d((byte) -88);
               return;
@@ -761,7 +761,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             while (true) {
               if (var7Lifetime1 >= 4) {
                 var15 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var14)).toUpperCase()}, rp.field_a, 30496);
-                this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var15);
+                this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var15);
                 this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
                 this.d((byte) -88);
                 return;
@@ -774,7 +774,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             }
             var16 = this.field_p.field_Y.field_A[var7Lifetime1].field_n.field_F;
             var17 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var16.toUpperCase()}, rp.field_a, 30496);
-            this.showRaidResultMessage(true, 16711680, sm.field_e + "<br><br>" + var17);
+            this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var17);
             this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
             this.d((byte) -88);
             return;
@@ -796,7 +796,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         if (this.field_t == 5) {
           this.field_f.addFirst(this.field_n, param0);
-          mi.a(this.field_s, pe.field_n, IntrusiveNode.field_c, 13195, jm.field_i);
+          mi.updateTextButtonArtwork(this.field_s, pe.field_n, IntrusiveNode.field_c, 13195, jm.field_i);
           this.field_t = 0;
           return;
         }

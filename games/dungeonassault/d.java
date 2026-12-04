@@ -89,7 +89,7 @@ final class d {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          sm.a((Throwable) ((Object) var6), 1, "CC1");
+          LogoMeshMaterial.a((Throwable) ((Object) var6), 1, "CC1");
           kp.field_a = null;
           AnimatedTooltipDisplay.field_t = null;
           return new ChatMessage(param0);
@@ -98,7 +98,7 @@ final class d {
     }
 
     final static void a(int param0, int param1, int param2, int param3, boolean param4) {
-        ie.a(121);
+        ButtonGroupLink.a(121);
         if (param4) {
           return;
         }

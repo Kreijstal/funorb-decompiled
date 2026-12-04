@@ -110,7 +110,7 @@ final class VerticalScrollbar extends DungeonWidget {
 
     final static void clearAppletSessionAndReload(int param0, java.applet.Applet param1) {
         try {
-          sm.writeAppletSessionCookie(param1, 31500, "");
+          LogoMeshMaterial.writeAppletSessionCookie(param1, 31500, "");
           if (param0 != 5189) {
             VerticalScrollbar.c(66, -39, (byte) -110);
           }

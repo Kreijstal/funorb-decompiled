@@ -16,10 +16,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     static TriangleMesh[] field_w;
     private int field_G;
     static TexturedTitleSprite field_x;
-    private rh field_D;
+    private FlickeringFlameEffect field_D;
     static String field_v;
     private SpriteAnimationPlayer field_F;
-    private rh field_y;
+    private FlickeringFlameEffect field_y;
 
     private final int findStableSlotAt(int param0, int param1, int param2) {
         int var5 = 0;
@@ -171,8 +171,8 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           var4Lifetime1 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         this.drawStableRaiderPortraits(0);
-        this.field_y.d();
-        this.field_D.d();
+        this.field_y.advanceTorchFlame();
+        this.field_D.advanceTorchFlame();
         if (this.field_b != null) {
           for (var5_int = 0; SoftwareRasterizer.field_b.length > var5_int; var5_int++) {
             SoftwareRasterizer.field_b[var5_int] = nb.bitwiseAnd(-50529028, SoftwareRasterizer.field_b[var5_int]) >>> 2;
@@ -199,7 +199,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
             var8.drawWithOpacity(var6, var7, 128);
           }
         }
-        oh.drawHoveredTooltipOverlay((byte) 99);
+        InsetIconLabelRenderer.drawHoveredTooltipOverlay((byte) 99);
     }
 
     final static String[] splitOnCharacter(int param0, char param1, String param2) {
@@ -480,8 +480,8 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         this.field_u = mf.a(255, 96, 12, 96, (byte) 85);
         this.field_z = mf.a(16711680, 96, 12, 96, (byte) -87);
         this.field_I = mf.a(8454143, 96, 12, 96, (byte) -43);
-        this.field_y = new rh(205, 371, 80, 160, 16711680, 768, 249);
-        this.field_D = new rh(-oe.field_m.field_d + 640, 371, 80, 160, 16711680, 768, 249);
+        this.field_y = new FlickeringFlameEffect(205, 371, 80, 160, 16711680, 768, 249);
+        this.field_D = new FlickeringFlameEffect(-oe.field_m.field_d + 640, 371, 80, 160, 16711680, 768, 249);
         TriangleMesh.a(-13716, SaveChangesDialog.field_y[1], 20);
     }
 
@@ -535,7 +535,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         SpriteAnimationPlayer.field_f.selectButton(LoginCredentials.field_b, -256);
         this.a(0, 0);
         this.field_q = new AnimatedTooltipDisplay(262, 412, 280, 56);
-        this.field_q.displayFormattedTooltipText(true, lg.field_h, (byte) 91, a.field_m, 16777215);
+        this.field_q.displayFormattedTooltipText(true, IndexedParticleEmitter.field_h, (byte) 91, a.field_m, 16777215);
         LoginCredentials.field_b.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
         hi.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, ib.field_c, 30496)));
         DungeonModalDialog.field_h.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{IntrusiveDequeCursor.field_c}, ib.field_c, param0 ^ 30561)));
@@ -807,7 +807,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           var3 = SocketConnector.field_i[this.field_C];
         }
         if (var3 == null) {
-          mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+          mi.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
           NetworkGameClient.field_y.field_w = false;
         } else {
           var4 = ((Raider) (var3)).field_n;
@@ -816,15 +816,15 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               ((Raider) (var3)).field_g >= var4.field_r &&
               ((Raider) (var3)).field_f >= var4.field_b &&
               ((Raider) (var3)).field_k >= var4.field_o) {
-              mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+              mi.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
               NetworkGameClient.field_y.field_w = false;
               return;
             }
-            mi.a(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+            mi.updateTextButtonArtwork(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
             NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           } else {
-            mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+            mi.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
             NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -102)}, PlainTextTooltip.field_g, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           }
@@ -912,7 +912,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     }
 
     RaiderRecruitmentScreen() {
-        this.field_B = new TexturedTitleSprite(IntrusiveNode.field_c, lg.field_h, RegistrationAgreementPane.field_M);
+        this.field_B = new TexturedTitleSprite(IntrusiveNode.field_c, IndexedParticleEmitter.field_h, RegistrationAgreementPane.field_M);
         TexturedTitleSprite discarded$0 = new TexturedTitleSprite(DungeonOverviewScreen.field_v, ak.field_m.toUpperCase(), RegistrationAgreementPane.field_M);
     }
 

@@ -37,14 +37,14 @@ final class EmailValidationError {
             bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!ArchiveLoadStep.field_k) {
-              var1_intLifetime1 = fa.a((byte) 8, 0, -(20 + ui.field_a));
+              var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + ui.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;
               }
               bo.a(5, jn.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
               bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + ui.field_a), ArchiveRequest.field_w);
             } else {
-              var1_intLifetime1 = fa.a((byte) -37, -(20 + hc.field_b), 0);
+              var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + hc.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
                 var1_intLifetime1 = 0;
               }
@@ -66,7 +66,7 @@ final class EmailValidationError {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findMenuActionAt(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -87,10 +87,10 @@ final class EmailValidationError {
           while (DungeonRaidScreen.field_A.length > var3_int) {
             var5 = to.field_c[var3_int];
             if (var5 >= 0) {
-              var6 = KeyboardInput.a(true, DungeonRaidScreen.field_A[var3_int], param0 ^ 776707894);
+              var6 = KeyboardInput.measureMenuTextWidth(true, DungeonRaidScreen.field_A[var3_int], param0 ^ 776707894);
               var4 = var4 + TextHotspotBounds.field_j;
               var7 = PasswordValidator.field_r - (var6 >> 1);
-              if (PacketBuffer.a(var4, mj.field_g + (RaiderDefinition.field_q << 1), param1, (oh.field_t << 1) + var6, -oh.field_t + var7, param2, 100)) {
+              if (PacketBuffer.containsPointInRectangle(var4, mj.field_g + (RaiderDefinition.field_q << 1), param1, (InsetIconLabelRenderer.field_t << 1) + var6, -InsetIconLabelRenderer.field_t + var7, param2, 100)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

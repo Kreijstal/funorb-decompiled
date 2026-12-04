@@ -10,7 +10,7 @@ final class kd {
     static int field_c;
     static int[] field_g;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = DungeonAssault.field_K;
         if (param3 >= param7) {
@@ -45,7 +45,7 @@ final class kd {
         sn.a(param0 ^ 61, param0);
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         TriangleMesh var5 = null;
@@ -69,7 +69,7 @@ final class kd {
           var10 = var8;
           var3 = var10.readUnsignedByte(true);
           var10.beginBitAccess(false);
-          UsernameLoginCredentials.field_n = IndexedSpriteState.a(var10, (byte) -128);
+          UsernameLoginCredentials.field_n = IndexedSpriteState.decodeStartupLogoMaterials(var10, (byte) -128);
           RaiderRecruitmentScreen.field_w = new TriangleMesh[var3];
           MasteryOrbWidget.field_R = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class FlickeringFlameEffect {
     int field_g;
     private RgbSprite field_d;
     private int field_c;
@@ -11,11 +11,11 @@ final class rh {
     int field_e;
     private int field_f;
 
-    final void b() {
-        this.c();
+    final void advanceWithoutFuel() {
+        this.propagateAndDrawFlames();
     }
 
-    final void a(RgbSprite param0, int param1, int param2) {
+    final void igniteSpriteSilhouette(RgbSprite param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -79,12 +79,12 @@ final class rh {
             var5 = var5 + var9;
             var6 = var6 + var10;
           }
-          this.c();
+          this.propagateAndDrawFlames();
           return;
         }
     }
 
-    final void e() {
+    final void advanceRoomFlame() {
         int var2 = 0;
         int var1 = (int)(32.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a << 4)));
         if (var1 < 0) {
@@ -97,10 +97,10 @@ final class rh {
           this.field_d.field_B[this.field_c * this.field_f - this.field_c - (this.field_c >> 1) - 1 + var2] = this.field_e + DraggableWidgetContainer.b(0, var1 + 1) * this.field_h;
           this.field_d.field_B[this.field_c * this.field_f - (this.field_c >> 1) - 1 + var2] = this.field_e + DraggableWidgetContainer.b(0, var1 + 1) * this.field_h;
         }
-        this.c();
+        this.propagateAndDrawFlames();
     }
 
-    private final void c() {
+    private final void propagateAndDrawFlames() {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -146,7 +146,7 @@ final class rh {
         this.field_d.drawAdditive(this.field_g - (this.field_c >> 1), this.field_b - this.field_f, 256);
     }
 
-    final void d() {
+    final void advanceTorchFlame() {
         int var2 = 0;
         int var1 = (int)(32.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a << 4)));
         if (var1 < 0) {
@@ -158,15 +158,15 @@ final class rh {
         for (var2 = 0; var2 < 3; var2++) {
           this.field_d.field_B[this.field_c * this.field_f - this.field_c - (this.field_c >> 1) - 1 + var2] = this.field_e + DraggableWidgetContainer.b(0, var1 + 1) * this.field_h;
         }
-        this.c();
+        this.propagateAndDrawFlames();
     }
 
-    final void a() {
+    final void drawFlames() {
         this.field_d.drawAdditive(this.field_g - (this.field_c >> 1), this.field_b - this.field_f, 256);
         this.field_d.drawAdditive(this.field_g - (this.field_c >> 1), this.field_b - this.field_f, 256);
     }
 
-    rh(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    FlickeringFlameEffect(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.field_g = param0;
         this.field_b = param1;
         this.field_c = param2;

@@ -10,7 +10,7 @@ final class QuickChatParameterType {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 65280) {
-          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, lg.field_n};
+          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, IndexedParticleEmitter.field_n};
         }
         return (QuickChatParameterType[]) null;
     }
@@ -88,7 +88,7 @@ final class QuickChatParameterType {
         int stackIn_24_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_30_0 = 0;
-        sm stackIn_38_0 = null;
+        LogoMeshMaterial stackIn_38_0 = null;
         int stackIn_43_0 = 0;
         int stackIn_47_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -105,7 +105,7 @@ final class QuickChatParameterType {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        sm var21 = null;
+        LogoMeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -147,7 +147,7 @@ final class QuickChatParameterType {
           if (null != var45.field_y &&
             1 < var45.field_w) {
             var61 = var45.field_y;
-            DualLinkNode.a(0, var61, true, 0, hk.field_b);
+            DualLinkNode.groupMeshFacesByPriority(0, var61, true, 0, hk.field_b);
           } else {
             OverheadDungeonViewport.d(3);
           }
@@ -241,7 +241,7 @@ final class QuickChatParameterType {
               var32 = var30 & 65280;
               var33 = var31 * var28 >>> 8 & -352386817 | (var32 * var28 & 16711692) >>> 8;
               var33 = var33 + 65793 * var29;
-              kd.a(var24, var22, var26, var23, 29108, 8355711 & var33 >> 1, var27, var25);
+              kd.drawHalfBlendedTriangle(var24, var22, var26, var23, 29108, 8355711 & var33 >> 1, var27, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

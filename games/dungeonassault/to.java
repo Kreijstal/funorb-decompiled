@@ -10,7 +10,7 @@ final class to {
     static String field_g;
     static int[] field_c;
 
-    final static double a(int param0, int param1, double param2, int param3) {
+    final static double interpolateLinearly(int param0, int param1, double param2, int param3) {
         double var5 = 1.0 - param2;
         int var7 = -109 % ((param3 - 22) / 51);
         return (double)param0 * var5 + param2 * (double)param1;
@@ -37,7 +37,7 @@ final class to {
         field_d = (byte[][]) null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -76,19 +76,19 @@ final class to {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4, int param5) {
+    final static void loadRaiderActionAnimationSet(int param0, int param1, int param2, int param3, String param4, int param5) {
         try {
           ByteArrayPoolSupport.a(param2, param4 + "_defeat", param5, param3, 124, param0, param4 + "_special", param4 + "_reveal");
           if (param1 >= -72) {
             String var7 = (String) null;
-            to.a(116, 65, -88, 52, (String) null, -97);
+            to.loadRaiderActionAnimationSet(116, 65, -88, 52, (String) null, -97);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "to.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 
-    final static DungeonWidget a(int param0, int param1, IntrusiveDeque param2, int param3) {
+    final static DungeonWidget findTopLevelWidgetAt(int param0, int param1, IntrusiveDeque param2, int param3) {
         DungeonWidget dupTemp$1 = null;
         DungeonWidget var5 = null;
         int var6 = 0;

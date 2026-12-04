@@ -11,10 +11,10 @@ abstract class IndexedSpriteState {
     int field_g;
     static long field_f;
 
-    final static sm[] a(CipherPacketBuffer param0, byte param1) {
+    final static LogoMeshMaterial[] decodeStartupLogoMaterials(CipherPacketBuffer param0, byte param1) {
         int var5 = 0;
         Object stackIn_3_0 = null;
-        sm[] stackIn_14_0 = null;
+        LogoMeshMaterial[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -22,8 +22,8 @@ abstract class IndexedSpriteState {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        sm[] var4 = null;
-        sm var6 = null;
+        LogoMeshMaterial[] var4 = null;
+        LogoMeshMaterial var6 = null;
         int var6_int = 0;
         int var7 = 0;
         MusicTrack var8 = null;
@@ -32,17 +32,17 @@ abstract class IndexedSpriteState {
           var2_int = param0.readBits(76, 8);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (sm[]) (stackIn_3_0);
+            return (LogoMeshMaterial[]) (stackIn_3_0);
           }
           var3 = param0.readBits(-80, 12);
-          var4 = new sm[var3];
+          var4 = new LogoMeshMaterial[var3];
           if (param1 >= -109) {
             var8 = (MusicTrack) null;
-            IndexedSpriteState.a(-66, true, (MusicTrack) null, -109, 2);
+            IndexedSpriteState.transitionToMusicTrack(-66, true, (MusicTrack) null, -109, 2);
           }
           for (var5 = 0; var3 > var5; var5++) {
             if (jl.a(param0, -125)) {
-              var6 = new sm();
+              var6 = new LogoMeshMaterial();
               param0.readBits(74, 24);
               param0.readBits(110, 24);
               var6.field_d = param0.readBits(-66, 24);
@@ -74,7 +74,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
+    final static void drawHalfBlendedGouraudSpan(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
         int[] var10 = null;
         RuntimeException var10_ref = null;
         int var11 = 0;
@@ -98,7 +98,7 @@ abstract class IndexedSpriteState {
                 return;
               }
               var17 = (int[]) null;
-              IndexedSpriteState.a(-38, 98, 90, 94, -49, -128, (int[]) null, -44, -86, 68);
+              IndexedSpriteState.drawHalfBlendedGouraudSpan(-38, 98, 90, 94, -49, -128, (int[]) null, -44, -86, 68);
               return;
             }
             var18 = param6;
@@ -133,7 +133,7 @@ abstract class IndexedSpriteState {
         field_c = (byte[][][]) null;
     }
 
-    final static void a(int param0, boolean param1, MusicTrack param2, int param3, int param4) {
+    final static void transitionToMusicTrack(int param0, boolean param1, MusicTrack param2, int param3, int param4) {
         RuntimeException var5 = null;
         CipherPacketBuffer var6 = null;
         CrossfadingMidiPcmStream stackIn_2_0;
@@ -160,7 +160,7 @@ abstract class IndexedSpriteState {
             return;
           }
           var6 = (CipherPacketBuffer) null;
-          IndexedSpriteState.a((CipherPacketBuffer) null, (byte) 71);
+          IndexedSpriteState.decodeStartupLogoMaterials((CipherPacketBuffer) null, (byte) 71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

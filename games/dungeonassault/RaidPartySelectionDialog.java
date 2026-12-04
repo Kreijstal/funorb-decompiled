@@ -7,7 +7,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
     private RgbSprite field_n;
     private pp field_p;
     private int field_t;
-    static tb field_v;
+    static DualLinkHashTable field_v;
     static String field_s;
     private int field_q;
     private pp field_o;
@@ -99,14 +99,14 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
 
     final static void a(byte param0, wh param1) {
         if (param1 == null) {
-          IndexedSpriteState.a(param0 ^ 13, true, (MusicTrack) null, 64, 0);
+          IndexedSpriteState.transitionToMusicTrack(param0 ^ 13, true, (MusicTrack) null, 64, 0);
           return;
         }
         try {
           if (param0 != 121) {
             field_s = (String) null;
           }
-          IndexedSpriteState.a(85, true, param1.field_b, 64, param1.field_f);
+          IndexedSpriteState.transitionToMusicTrack(85, true, param1.field_b, 64, param1.field_f);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fk.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -450,8 +450,8 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
 
     RaidPartySelectionDialog(String param0, int param1) {
         super(40, 40, 560, 380);
-        rh discarded$0 = null;
-        rh discarded$1 = null;
+        FlickeringFlameEffect discarded$0 = null;
+        FlickeringFlameEffect discarded$1 = null;
         try {
           this.field_t = param1;
           this.field_w = param0;
@@ -466,8 +466,8 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           qd.field_c = new boolean[8];
           this.field_o.field_w = false;
           AlphaWidgetContainer.field_J = 0;
-          discarded$0 = new rh(58, 394, 80, 160, 16711680, 768, 249);
-          discarded$1 = new rh(580, 394, 80, 160, 16711680, 768, 249);
+          discarded$0 = new FlickeringFlameEffect(58, 394, 80, 160, 16711680, 768, 249);
+          discarded$1 = new FlickeringFlameEffect(580, 394, 80, 160, 16711680, 768, 249);
           TriangleMesh.a(-13716, this.field_o, 24);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

@@ -199,7 +199,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, ri.a((byte) 56));
+        super(param1, ri.getDefaultLabelRenderer((byte) 56));
         try {
           this.field_Z = param1;
           this.field_T = param0;
@@ -280,11 +280,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_V != null &&
             var11 <= this.field_V.field_y &&
             var12 <= this.field_V.field_v) {
-            UiWidget.a(this.field_V, (byte) 38);
+            UiWidget.pushSpriteRasterTarget(this.field_V, (byte) 38);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_V = new RgbSprite(var11, var12);
-            UiWidget.a(this.field_V, (byte) -79);
+            UiWidget.pushSpriteRasterTarget(this.field_V, (byte) -79);
           }
           var14.drawRotatedAboutBilinear(112, 144, var14.field_E << 4, var14.field_G << 4, -this.field_X << 10, 4096);
           CachedArchiveSource.c(true);
@@ -346,7 +346,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           RichTextLayout.field_g = new int[dk.field_d];
           var17.position = -7 + (param1.length - dk.field_d * 8);
           FindDragonDialog.field_x = var17.readUnsignedShort(0);
-          tb.field_i = var17.readUnsignedShort(0);
+          DualLinkHashTable.field_i = var17.readUnsignedShort(0);
           var3 = 1 + (255 & var17.readUnsignedByte(true));
           for (var4 = 0; dk.field_d > var4; var4++) {
             MusicPatchPcmStream.field_t[var4] = var16.readUnsignedShort(0);

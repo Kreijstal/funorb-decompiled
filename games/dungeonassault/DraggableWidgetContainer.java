@@ -243,7 +243,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void f(byte param0) {
-        oh.field_s = 10;
+        InsetIconLabelRenderer.field_s = 10;
         jn.field_c = false;
         ke.field_b = vd.field_a;
         if (param0 != 100) {

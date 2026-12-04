@@ -224,7 +224,7 @@ final class ClientException extends RuntimeException {
           if (ld.field_g) {
             var6 = var6 | 1;
           }
-          if (fa.field_j) {
+          if (SoundEffectHandle.field_j) {
             var6 = var6 | 4;
           }
           if (param1) {

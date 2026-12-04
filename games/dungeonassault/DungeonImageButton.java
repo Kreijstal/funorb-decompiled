@@ -191,7 +191,7 @@ class DungeonImageButton extends DungeonWidget {
     }
 
     final static DungeonSoundEffectPlayback playDungeonSoundEffect(int param0, cf param1) {
-        fa var2 = null;
+        SoundEffectHandle var2 = null;
         RuntimeException var2_ref = null;
         cf var3 = null;
         DungeonSoundEffectPlayback stackIn_3_0 = null;
@@ -228,7 +228,7 @@ class DungeonImageButton extends DungeonWidget {
         }
         DungeonImageButton.playDungeonSoundEffect(64, MouseInput.field_f);
         ProceduralTextureGenerator.initializeNoiseLattice();
-        DiskArchiveRequest.field_G = new vj(0, param1, 640, 480, 64);
+        DiskArchiveRequest.field_G = new ScreenWipeTransition(0, param1, 640, 480, 64);
         mn.field_b = param2;
         Bzip2State.field_z = param2;
         RoomDetailsTooltip.field_f = 0;

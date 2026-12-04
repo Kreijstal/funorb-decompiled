@@ -35,7 +35,7 @@ final class pe extends IntrusiveNode {
         RgbSprite dupTemp$1 = null;
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = ArchiveLoadStep.a(false, param0, param4);
+        RgbSprite dupTemp$0 = ArchiveLoadStep.createSolidSquareSprite(false, param0, param4);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
@@ -43,24 +43,24 @@ final class pe extends IntrusiveNode {
         var5[0] = dupTemp$0;
         if (param2 <= 3) {
           field_l = (BufferedSocket) null;
-          dupTemp$1 = ArchiveLoadStep.a(false, param3, param4);
+          dupTemp$1 = ArchiveLoadStep.createSolidSquareSprite(false, param3, param4);
           var6[8] = dupTemp$1;
           var5[7] = dupTemp$1;
           var5[5] = dupTemp$1;
           if (param1 != 0) {
-            var6[4] = ArchiveLoadStep.a(false, param1, 64);
+            var6[4] = ArchiveLoadStep.createSolidSquareSprite(false, param1, 64);
             return var5;
           }
           return var5;
         }
-        RgbSprite dupTemp$2 = ArchiveLoadStep.a(false, param3, param4);
+        RgbSprite dupTemp$2 = ArchiveLoadStep.createSolidSquareSprite(false, param3, param4);
         var6[8] = dupTemp$2;
         var5[7] = dupTemp$2;
         var5[5] = dupTemp$2;
         if (param1 == 0) {
           return var5;
         }
-        var6[4] = ArchiveLoadStep.a(false, param1, 64);
+        var6[4] = ArchiveLoadStep.createSolidSquareSprite(false, param1, 64);
         return var5;
     }
 
@@ -73,7 +73,7 @@ final class pe extends IntrusiveNode {
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!il.a(true, param1)) {
+          if (!CachedSpriteReference.a(true, param1)) {
             return false;
           }
           if (param0 == null) {

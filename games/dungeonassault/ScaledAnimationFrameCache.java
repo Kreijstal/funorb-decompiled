@@ -7,7 +7,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
     static RgbSprite field_j;
     static String field_o;
     static String field_n;
-    il[] field_k;
+    CachedSpriteReference[] field_k;
     static RgbSprite field_i;
     static int[] field_m;
     int field_p;
@@ -118,7 +118,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
     }
 
     ScaledAnimationFrameCache(int param0, int param1, int param2) {
-        this.field_k = new il[param2];
+        this.field_k = new CachedSpriteReference[param2];
         this.field_p = param1;
         this.field_q = param0;
     }

@@ -31,7 +31,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           !(DungeonWidgetContainer.field_F.field_v >= this.field_s)) {
           DungeonWidgetContainer.field_F = new RgbSprite(this.field_x, this.field_s);
         }
-        UiWidget.a(DungeonWidgetContainer.field_F, (byte) -102);
+        UiWidget.pushSpriteRasterTarget(DungeonWidgetContainer.field_F, (byte) -102);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, false);
         super.drawWidget(param0, -param1 - this.field_q, param2, -this.field_v - param3);
@@ -98,10 +98,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
         IndexedSprite var1 = var4;
         var4.field_i[1] = 65793;
         for (var2 = 0; var2 < 6; var2++) {
-          KeyboardInput.a(var2 * 2 + 1, (byte) -75, 10 - var2, var1, 5 - var2, (byte) 1);
+          KeyboardInput.drawIndexedVerticalSpan(var2 * 2 + 1, (byte) -75, 10 - var2, var1, 5 - var2, (byte) 1);
         }
         for (var2Lifetime1 = 6; var2Lifetime1 < 11; var2Lifetime1++) {
-          KeyboardInput.a(3, (byte) -78, -var2Lifetime1 + 10, var1, 4, (byte) 1);
+          KeyboardInput.drawIndexedVerticalSpan(3, (byte) -78, -var2Lifetime1 + 10, var1, 4, (byte) 1);
         }
         return var1;
     }

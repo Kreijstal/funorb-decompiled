@@ -97,7 +97,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               if (d.field_g.field_b == var4) {
                 var5 = AgeValidator.field_p;
               } else {
-                var5 = sm.field_c;
+                var5 = LogoMeshMaterial.field_c;
               }
             }
             var6 = DungeonRaidScreen.field_A[var3];
@@ -137,7 +137,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             if (var4 == -2) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = KeyboardInput.a(!(var4 < 0), var6, -30633);
+            var7Lifetime1 = KeyboardInput.measureMenuTextWidth(!(var4 < 0), var6, -30633);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + PasswordValidator.field_r;
             if (var4 >= 0) {
               if (d.field_g.field_b == var4) {
@@ -148,7 +148,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               var9 = stackIn_46_0;
               var1_int = var1_int + field_j;
               if (var9 != null) {
-                var9.a(var1_int, (RaiderDefinition.field_q << 1) + mj.field_g, (oh.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - oh.field_t);
+                var9.a(var1_int, (RaiderDefinition.field_q << 1) + mj.field_g, (InsetIconLabelRenderer.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - InsetIconLabelRenderer.field_t);
               }
               var1_int = var1_int + RaiderDefinition.field_q;
             }

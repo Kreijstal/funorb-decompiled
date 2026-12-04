@@ -141,7 +141,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var2 = var1.readUnsignedByte(true);
           if (var2 == 0) {
             if (null == ClientWidgetTheme.field_p) {
-              ClientWidgetTheme.field_p = new tb(128);
+              ClientWidgetTheme.field_p = new DualLinkHashTable(128);
               kp.field_e = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(true) != 1) ? 0 : 1;
@@ -150,21 +150,21 @@ final class SaveChangesDialog extends DungeonModalDialog {
             if (var3_int != 0) {
               var1.readString(-103);
             }
-            var5 = vj.a(var4_ref_String, 49);
+            var5 = ScreenWipeTransition.findSocialContactByName(var4_ref_String, 49);
             var6 = var1.readString(-99);
             var7 = jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
             if (var5 == null) {
-              var5 = vj.a(var6, 116);
+              var5 = ScreenWipeTransition.findSocialContactByName(var6, 116);
               if (var5 != null) {
-                ClientWidgetTheme.field_p.a(var5, (long)var7.hashCode(), -106);
+                ClientWidgetTheme.field_p.put(var5, (long)var7.hashCode(), -106);
               }
             }
             if (var5 == null) {
               var5 = new bo();
-              ClientWidgetTheme.field_p.a(var5, (long)var7.hashCode(), param0 ^ -59);
+              ClientWidgetTheme.field_p.put(var5, (long)var7.hashCode(), param0 ^ -59);
               fieldTemp$0 = kp.field_e;
               kp.field_e = kp.field_e + 1;
               var5.field_Ib = fieldTemp$0;
@@ -190,7 +190,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
               return;
             }
             if (4 != var2) {
-              sm.a((Throwable) null, 1, "F1: " + ResizableModalDialog.l(param0 + 69));
+              LogoMeshMaterial.a((Throwable) null, 1, "F1: " + ResizableModalDialog.l(param0 + 69));
               AsyncUrlDownload.a(param0 ^ -61);
               return;
             }
@@ -202,7 +202,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             return;
           }
           if (RaidPartySelectionDialog.field_v == null) {
-            RaidPartySelectionDialog.field_v = new tb(128);
+            RaidPartySelectionDialog.field_v = new DualLinkHashTable(128);
             DungeonSoundEffectPlayback.field_m = 0;
           }
           var3Lifetime1 = var1.readString(-127);
@@ -211,16 +211,16 @@ final class SaveChangesDialog extends DungeonModalDialog {
           }
           var4_ref_StringLifetime1 = var1.readString(param0 - 230);
           var5_ref = var1.readString(-117);
-          var6_ref = DualLinkNode.a(var4_ref_StringLifetime1, (byte) -47);
+          var6_ref = DualLinkNode.findFriendByName(var4_ref_StringLifetime1, (byte) -47);
           if (null == var6_ref) {
-            var6_ref = DualLinkNode.a(var5_ref, (byte) -47);
+            var6_ref = DualLinkNode.findFriendByName(var5_ref, (byte) -47);
             if (null != var6_ref) {
-              RaidPartySelectionDialog.field_v.a(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
+              RaidPartySelectionDialog.field_v.put(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
             }
           }
           if (null == var6_ref) {
             var6_ref = new bo();
-            RaidPartySelectionDialog.field_v.a(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
+            RaidPartySelectionDialog.field_v.put(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
             fieldTemp$1 = DungeonSoundEffectPlayback.field_m;
             DungeonSoundEffectPlayback.field_m = DungeonSoundEffectPlayback.field_m + 1;
             var6_ref.field_Ib = fieldTemp$1;

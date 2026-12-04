@@ -88,10 +88,10 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException var2_ref = null;
         var4 = DungeonAssault.field_K;
         try {
-          var5 = (ak) (oh.field_j.beginBackward(-24172));
+          var5 = (ak) (InsetIconLabelRenderer.field_j.beginBackward(-24172));
           while (var5 != null) {
             g.a(param1, var5, (byte) 50);
-            var5 = (ak) (oh.field_j.nextBackward(4));
+            var5 = (ak) (InsetIconLabelRenderer.field_j.nextBackward(4));
           }
           var3 = 97 % ((param0 - 67) / 59);
           var2 = OverheadDungeonViewport.field_c.beginBackward(-24172);

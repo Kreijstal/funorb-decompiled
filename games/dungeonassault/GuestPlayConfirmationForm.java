@@ -37,7 +37,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_V.field_n = (WidgetEventListener) (this);
         this.field_T.field_n = (WidgetEventListener) (this);
         this.field_V.field_i = RaiderSelectionWidget.field_U;
-        this.field_T.field_i = oh.field_n;
+        this.field_T.field_i = InsetIconLabelRenderer.field_n;
         this.addChild((byte) -69, this.field_Z);
         this.addChild((byte) -75, this.field_V);
         this.addChild((byte) -120, this.field_T);
@@ -91,7 +91,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super.drawWidget(param0, param1, param2, param3);
     }
 
-    final static RgbSprite a(String param0, int param1, String param2, int param3, int param4, String param5, ResourceArchive param6) {
+    final static RgbSprite loadAnimationFrameSprite(String param0, int param1, String param2, int param3, int param4, String param5, ResourceArchive param6) {
         int var9 = 0;
         byte[] var7 = null;
         RuntimeException var7_ref = null;
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_R = null;
     }
 
-    final static String a(int param0, BitmapFont param1, String param2, int param3) {
+    final static String truncateTextWithEllipsis(int param0, BitmapFont param1, String param2, int param3) {
         String var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;

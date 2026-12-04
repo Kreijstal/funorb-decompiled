@@ -34,7 +34,7 @@ class InteractiveWidget extends UiWidget {
             }
           }
           if (param3 > -76) {
-            InteractiveWidget.e((byte) 58);
+            InteractiveWidget.initializeLogoSpecularLookup((byte) 58);
           }
           stackIn_10_0 = (StringBuilder) (param2);
           return stackIn_10_0;
@@ -80,7 +80,7 @@ class InteractiveWidget extends UiWidget {
         }
         if (param0 <= 1) {
           String var3 = (String) null;
-          InteractiveWidget.a((String) null, 62, (String) null);
+          InteractiveWidget.submitLoginFields((String) null, 62, (String) null);
         }
     }
 
@@ -224,7 +224,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void e(byte param0) {
+    final static void initializeLogoSpecularLookup(byte param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -280,7 +280,7 @@ class InteractiveWidget extends UiWidget {
         return this.field_F;
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void submitLoginFields(String param0, int param1, String param2) {
         try {
           if (param1 != 11) {
             field_D = (String) null;

@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DungeonOverviewScreen extends DungeonAssaultScreen {
-    private rh field_r;
+    private FlickeringFlameEffect field_r;
     static String field_u;
     private MenuSelectionInput field_w;
     private TexturedTitleSprite[] field_s;
-    private rh field_t;
+    private FlickeringFlameEffect field_t;
     static BinaryBitmapFont field_v;
 
     private final void b(int param0) {
@@ -86,10 +86,10 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                       if (var8_intLifetime1 == 1) {
                         var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, MatchingFieldValidator.field_m, 30496);
                         if (var10 != 0) {
-                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, vj.field_i, 30496);
+                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, ScreenWipeTransition.field_i, 30496);
                         }
                       } else {
-                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, vj.field_i, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, ScreenWipeTransition.field_i, 30496);
                       }
                     }
                     if (var10 != 0) {
@@ -175,7 +175,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var6 = IntrusiveNode.field_c.stringWidth(var5);
         var7 = RichTextWidget.b(param1, 3, false);
         var8 = qd.a(param1, 380, 3);
-        var9 = DungeonSoundEffectPlayback.a(3, (byte) 101, param1);
+        var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
         if (!ke.a(97, var4)) {
           var9 += 4;
@@ -368,7 +368,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (param0 < 60) {
           this.processOverviewPointerInput((byte) -57);
         }
-        var6 = DungeonSoundEffectPlayback.a(3, (byte) 110, param1);
+        var6 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 110, param1);
         var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
         if (ke.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
@@ -763,7 +763,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             }
             var4 = var13;
             SoftwareRasterizer.fillRectangleAlpha(var3 - 3, var4 - 16, 186, 20 + MusicPatch.field_l.field_H * 6, 16777215, var6);
-            field_v.drawString(oh.field_o, var3, var4, 0, -1);
+            field_v.drawString(InsetIconLabelRenderer.field_o, var3, var4, 0, -1);
             var4 += 16;
             stackIn_21_0 = 0;
             break;
@@ -840,8 +840,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             return;
           }
         }
-        this.field_r = new rh(58, 394, 80, 160, 255, 197376, 240);
-        this.field_t = new rh(580, 394, 80, 160, 255, 197376, 240);
+        this.field_r = new FlickeringFlameEffect(58, 394, 80, 160, 255, 197376, 240);
+        this.field_t = new FlickeringFlameEffect(580, 394, 80, 160, 255, 197376, 240);
         MouseInput.b(-1);
         return;
     }
@@ -961,8 +961,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         oe.field_m.draw(24, 383);
         oe.field_m.drawFlippedHorizontal(560, 383);
         DungeonOverviewScreen.applyScreenLighting();
-        this.field_r.d();
-        this.field_t.d();
+        this.field_r.advanceTorchFlame();
+        this.field_t.advanceTorchFlame();
         var6 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(this.field_w.field_i > var6)))) {
@@ -1020,7 +1020,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var9 = DungeonAssault.field_K;
         var2 = 461;
         if (!param0) {
-          this.field_t = (rh) null;
+          this.field_t = (FlickeringFlameEffect) null;
         }
         var3 = 170;
         if (null != MidiNoteMask.field_j.field_l) {
@@ -1120,7 +1120,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (TextLineMetrics.field_f[3].length <= var4) {
             return -1;
           }
-          var5 = DungeonSoundEffectPlayback.a(3, (byte) 95, var4);
+          var5 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 95, var4);
           stackIn_7_0 = sg.a(3, 3, var4);
           if (var6 != 0) {
             return stackIn_7_0 ? 1 : 0;

@@ -34,7 +34,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         int var4 = DungeonAssault.field_K;
         try {
           var1 = new RgbSprite(540, 140);
-          UiWidget.a(var1, (byte) 70);
+          UiWidget.pushSpriteRasterTarget(var1, (byte) 70);
           RasterProjectionViewport.syncRasterClip();
           if (param0 != -117) {
             field_t = -63;
@@ -47,7 +47,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ie.field_l.bindAsRenderTarget();
+          ButtonGroupLink.field_l.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           CachedArchiveSource.c(true);
         } catch (RuntimeException runtimeException) {

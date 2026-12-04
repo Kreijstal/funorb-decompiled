@@ -19,7 +19,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
     private PackedBitSet field_i;
     private int field_l;
     private RgbSprite field_c;
-    private rh[][] field_v;
+    private FlickeringFlameEffect[][] field_v;
     private RgbSprite field_b;
     static int field_r;
     private int[] field_a;
@@ -123,16 +123,16 @@ final class IsometricDungeonViewport implements DungeonViewport {
         boolean stackOut_6_0;
         int var2_int = 0;
         RuntimeException var2 = null;
-        rh[] var3 = null;
+        FlickeringFlameEffect[] var3 = null;
         int var3_int = 0;
         int var4 = 0;
-        rh var5 = null;
+        FlickeringFlameEffect var5 = null;
         int[] var5_array = null;
         int[] var6 = null;
         int var7 = 0;
-        rh[] var8 = null;
+        FlickeringFlameEffect[] var8 = null;
         int var9 = 0;
-        rh var10 = null;
+        FlickeringFlameEffect var10 = null;
         int var11 = 0;
         var11 = DungeonAssault.field_K;
         try {
@@ -279,7 +279,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           if (0 < param2 ||
             param0) {
             if (param2 % 30 >= 15) {
-              PacketBuffer.a(this.field_l, this.field_q - 224, (byte) -72, this.field_f, 16711680, 256);
+              PacketBuffer.drawClippedTintedMask(this.field_l, this.field_q - 224, (byte) -72, this.field_f, 16711680, 256);
               if (DungeonAssault.field_K != 0) {
                 this.field_f.drawAdditive(-224 + this.field_q, this.field_l, 256);
               }
@@ -902,10 +902,10 @@ final class IsometricDungeonViewport implements DungeonViewport {
         int var7_int = 0;
         RgbSprite var7_ref = null;
         int[] var7_array = null;
-        rh[] var7_array2 = null;
+        FlickeringFlameEffect[] var7_array2 = null;
         int var8 = 0;
         int var9_int = 0;
-        rh var9 = null;
+        FlickeringFlameEffect var9 = null;
         int var10 = 0;
         RgbSprite var7_refLifetime1;
         int var7_intLifetime1;
@@ -942,21 +942,21 @@ final class IsometricDungeonViewport implements DungeonViewport {
               var7_int = param2 - 7;
               if (this.field_h.field_p.isBitSet(var7_int, (byte) 110) &&
                 this.field_i.isBitSet(var7_int + 42, (byte) 78)) {
-                PacketBuffer.a(18 + param1, param0, (byte) -80, mf.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.getFlickeringRoomLightIntensity((byte) -11, var7_int) >> 2);
+                PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -80, mf.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.getFlickeringRoomLightIntensity((byte) -11, var7_int) >> 2);
               }
             }
             if (param2 % 7 != 6) {
               var7_intLifetime2 = 1 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime2, (byte) 93) &&
                 this.field_i.isBitSet(param2 - param2 / 7, (byte) 121)) {
-                PacketBuffer.a(param1 + 18, param0, (byte) -90, mf.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.getFlickeringRoomLightIntensity((byte) -8, var7_intLifetime2) >> 2);
+                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -90, mf.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.getFlickeringRoomLightIntensity((byte) -8, var7_intLifetime2) >> 2);
               }
             }
             if (param2 < 42) {
               var7_intLifetime3 = 7 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime3, (byte) 104) &&
                 this.field_i.isBitSet(param2 + 42, (byte) 97)) {
-                PacketBuffer.a(param1 + 18, param0, (byte) -128, mf.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -67, var7_intLifetime3) >> 2);
+                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -128, mf.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -67, var7_intLifetime3) >> 2);
               }
             }
             if (0 == param2 % 7) {
@@ -965,7 +965,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             var7_intLifetime4 = -1 + param2;
             if (this.field_h.field_p.isBitSet(var7_intLifetime4, (byte) 114) &&
               this.field_i.isBitSet(var7_intLifetime4 - var7_intLifetime4 / 7, (byte) 101)) {
-              PacketBuffer.a(18 + param1, param0, (byte) -105, mf.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -36, var7_intLifetime4) >> 2);
+              PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -105, mf.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -36, var7_intLifetime4) >> 2);
             }
             if (var10 == 0) {
               return;
@@ -1032,7 +1032,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                     var8Lifetime1Lifetime1 = 0;
                     while (var7_array2.length > var8Lifetime1Lifetime1) {
                       var9 = var7_array2[var8Lifetime1Lifetime1];
-                      var9.e();
+                      var9.advanceRoomFlame();
                       var8Lifetime1Lifetime1++;
                       if (var10 != 0) {
                         decompiledFrameCompleted0 = false;
@@ -1048,28 +1048,28 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 var7_intLifetime1Lifetime1 = -7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 106) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 + 42, (byte) 86)) {
-                  PacketBuffer.a(18 + param1, param0, (byte) -111, mf.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.getFlickeringRoomLightIntensity((byte) -39, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -111, mf.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.getFlickeringRoomLightIntensity((byte) -39, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 6) {
                 var7_intLifetime1Lifetime1 = param2 + 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 110) &&
                   this.field_i.isBitSet(-(param2 / 7) + param2, (byte) 92)) {
-                  PacketBuffer.a(param1 + 18, param0, (byte) -82, mf.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -57, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -82, mf.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -57, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 < 42) {
                 var7_intLifetime1Lifetime1 = 7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 93) &&
                   this.field_i.isBitSet(param2 + 42, (byte) 92)) {
-                  PacketBuffer.a(param1 + 18, param0, (byte) -111, mf.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.getFlickeringRoomLightIntensity((byte) -56, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -111, mf.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.getFlickeringRoomLightIntensity((byte) -56, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 0) {
                 var7_intLifetime1Lifetime1 = param2 - 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 69) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 - var7_intLifetime1Lifetime1 / 7, (byte) 67)) {
-                  PacketBuffer.a(18 + param1, param0, (byte) -104, mf.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.getFlickeringRoomLightIntensity((byte) -52, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -104, mf.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.getFlickeringRoomLightIntensity((byte) -52, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
             }
@@ -1111,7 +1111,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           this.field_a = new int[49];
           this.field_n = new int[49];
           this.field_w = new int[49][];
-          this.field_v = new rh[49][];
+          this.field_v = new FlickeringFlameEffect[49][];
           this.field_k = new PackedBitSet(84);
           this.field_s = -1;
           this.prepareTileEffectSprites(15122, 0);
@@ -1155,7 +1155,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           int var8 = -118 / ((param2 - 32) / 44);
           var7 = -21 + FullscreenNoticeType.field_b[param4] + (168 + 24 * (-(param1 % 7) + param1 / 7)) + this.field_l;
           this.field_a[param1] = param3;
-          this.field_v[param1][param0] = new rh(var6_int, var7, 20, 40, ArchiveSourceManager.field_d[param3], AccountRegistrationPanel.field_P[param3], 256);
+          this.field_v[param1][param0] = new FlickeringFlameEffect(var6_int, var7, 20, 40, ArchiveSourceManager.field_d[param3], AccountRegistrationPanel.field_P[param3], 256);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lj.O(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -1429,7 +1429,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
     }
 
     public final void prepareTileEffectSprites(int param0, int param1) {
-        rh[] array$0 = null;
+        FlickeringFlameEffect[] array$0 = null;
         int[] array$1 = null;
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;
@@ -1483,13 +1483,13 @@ final class IsometricDungeonViewport implements DungeonViewport {
           }
           var5 = stackIn_15_0;
           if (var4 <= 0) {
-            this.field_v[param1] = new rh[]{};
+            this.field_v[param1] = new FlickeringFlameEffect[]{};
             this.field_w[param1] = new int[]{};
             if (var10 == 0) {
               return;
             }
           }
-          array$0 = new rh[var4];
+          array$0 = new FlickeringFlameEffect[var4];
           this.field_v[param1] = array$0;
           array$1 = new int[var4];
           this.field_w[param1] = array$1;

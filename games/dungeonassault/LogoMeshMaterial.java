@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sm {
+final class LogoMeshMaterial {
     static String field_f;
     static String field_e;
     static RgbSprite field_g;
@@ -129,7 +129,7 @@ final class sm {
           field_f = null;
           return;
         }
-        sm.clearStaticReferences((byte) 34);
+        LogoMeshMaterial.clearStaticReferences((byte) 34);
         field_b = null;
         field_g = null;
         field_f = null;
@@ -158,7 +158,7 @@ final class sm {
               var5Lifetime3 = var4;
               if (param1 != 31500) {
                 String var6 = (String) null;
-                sm.a((Throwable) null, 45, (String) null);
+                LogoMeshMaterial.a((Throwable) null, 45, (String) null);
               }
               var8 = var7 + "session=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var8;
@@ -170,7 +170,7 @@ final class sm {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", (byte) -46, param0);
             } catch (Throwable throwable) {
             }
-            UiWidget.a((byte) -106, param0);
+            UiWidget.updateBrowserNavigationLinks((byte) -106, param0);
           } catch (RuntimeException runtimeException) {
             throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sm.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

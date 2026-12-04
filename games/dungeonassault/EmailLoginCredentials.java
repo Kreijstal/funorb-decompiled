@@ -51,7 +51,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int var3 = DungeonAssault.field_K;
         IndexedSprite[] var1 = new IndexedSprite[dk.field_d];
         for (var2 = 0; dk.field_d > var2; var2++) {
-          var1[var2] = new IndexedSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], ub.field_q[var2], uo.field_b);
+          var1[var2] = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], ub.field_q[var2], uo.field_b);
         }
         if (param0 <= -62) {
           sb.a(500);

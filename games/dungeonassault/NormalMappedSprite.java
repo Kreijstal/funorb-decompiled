@@ -103,10 +103,10 @@ final class NormalMappedSprite {
 
     final static NormalMappedSprite loadNormalMappedSprite(ResourceArchive param0, String param1, String param2) {
         RgbSprite var4 = null;
-        RgbSprite var3 = oh.loadRgbSpriteByName(param0, param1, 11091, param2);
+        RgbSprite var3 = InsetIconLabelRenderer.loadRgbSpriteByName(param0, param1, 11091, param2);
         param2 = param2 + field_z;
         if (param0.hasFileName(param2, param1, (byte) -82)) {
-          var4 = oh.loadRgbSpriteByName(param0, param1, 11091, param2);
+          var4 = InsetIconLabelRenderer.loadRgbSpriteByName(param0, param1, 11091, param2);
           return new NormalMappedSprite(var3, var4);
         }
         return new NormalMappedSprite(var3, NormalMappedSprite.generateNormalsFromSilhouette(var3));

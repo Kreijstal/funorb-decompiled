@@ -128,7 +128,7 @@ final class mf {
             }
             var2 = 1;
           }
-          d.field_g.updatePointerSelection(-7734, EmailValidationError.a(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), EmailValidationError.a(-776726687, RaiderSelectionWidget.field_S, SpriteAnimation.field_h));
+          d.field_g.updatePointerSelection(-7734, EmailValidationError.findMenuActionAt(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), EmailValidationError.findMenuActionAt(-776726687, RaiderSelectionWidget.field_S, SpriteAnimation.field_h));
           if (d.field_g.isActivationRequested(77)) {
             var1_int = 1;
           }

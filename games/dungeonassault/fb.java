@@ -10,7 +10,7 @@ final class fb {
     static String field_g;
     static String field_a;
 
-    final static PcmStreamMixer b(byte param0) {
+    final static PcmStreamMixer getGlobalAudioMixer(byte param0) {
         if (param0 <= 119) {
           field_a = (String) null;
           return IntrusiveNodeHashTable.field_j;
@@ -22,7 +22,7 @@ final class fb {
         Boolean var1 = fj.field_e;
         fj.field_e = null;
         if (param0 != 92) {
-          fb.b((byte) 42);
+          fb.getGlobalAudioMixer((byte) 42);
           return var1;
         }
         return var1;

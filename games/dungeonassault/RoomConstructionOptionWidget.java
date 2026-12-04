@@ -133,15 +133,15 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           var15Lifetime1 = -40 + (var7 - 5);
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 16744448);
-          al.a(52, var14, false, this.field_S, 16744448);
+          al.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 16744448);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var13.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 12690143);
-          al.a(52, var14, false, this.field_S, 10449103);
+          al.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 10449103);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var11.bindAsRenderTarget();
-          al.a(52, var14, false, this.field_S, 12632256);
+          al.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 12632256);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           var16 = rb.a(16, var12, 255, (byte) -95);
@@ -194,7 +194,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
             if (!ResizableModalDialog.a((CharSequence) ((Object) var6), 10)) {
               wo.field_g = 2;
             } else {
-              wo.field_g = ri.a((byte) 87, (CharSequence) ((Object) var6));
+              wo.field_g = ri.parseSignedDecimalInt((byte) 87, (CharSequence) ((Object) var6));
             }
           }
           uj.field_d = param5;

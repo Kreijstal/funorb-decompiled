@@ -233,7 +233,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (n.a((byte) 118) ||
           !(this.field_O.field_w.length() <= 0) &&
           !(this.field_R.field_w.length() <= 0)) {
-          InteractiveWidget.a(this.field_R.field_w, 11, this.field_O.field_w);
+          InteractiveWidget.submitLoginFields(this.field_R.field_w, 11, this.field_O.field_w);
         }
     }
 
@@ -332,7 +332,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_X) {
             if (this.field_M) {
-              this.field_K.field_i = oh.field_n;
+              this.field_K.field_i = InsetIconLabelRenderer.field_n;
               this.field_K.field_o = (WidgetRenderer) ((Object) new oa());
             } else {
               this.field_K.field_o = (WidgetRenderer) ((Object) new oa());

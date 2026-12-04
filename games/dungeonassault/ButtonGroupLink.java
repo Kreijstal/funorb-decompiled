@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie extends IntrusiveNode {
+final class ButtonGroupLink extends IntrusiveNode {
     DungeonImageButton field_m;
     static int[] field_k;
     static RgbSprite field_l;
@@ -9,7 +9,7 @@ final class ie extends IntrusiveNode {
     static String field_n;
     static String[] field_j;
 
-    ie(DungeonImageButton param0) {
+    ButtonGroupLink(DungeonImageButton param0) {
         try {
           this.field_m = param0;
         } catch (RuntimeException runtimeException) {
@@ -45,7 +45,7 @@ final class ie extends IntrusiveNode {
         field_k = null;
         field_l = null;
         if (param0 >= -33) {
-          ie.a(54);
+          ButtonGroupLink.a(54);
         }
     }
 

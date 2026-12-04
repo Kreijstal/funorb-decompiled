@@ -40,7 +40,7 @@ final class mp {
             mp.a((Random) null, (int[]) null, -15, 56, 15);
           }
           for (var5_int = 0; 8 > var5_int; var5_int++) {
-            oh.a(param4, 7);
+            InsetIconLabelRenderer.a(param4, 7);
             if (!al.field_o.isBitSet(param3, (byte) 104)) {
               return;
             }
@@ -85,7 +85,7 @@ final class mp {
             var5 = (int[]) null;
             mp.a((Random) null, (int[]) null, -57, -11, 117);
           }
-          stackIn_3_0 = BufferedRandomAccessFile.a(false, param3, param1 + "_" + param0);
+          stackIn_3_0 = BufferedRandomAccessFile.loadNamedSoundEffect(false, param3, param1 + "_" + param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

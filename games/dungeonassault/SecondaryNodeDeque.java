@@ -68,7 +68,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static void b(int param0) {
+    final static void advanceStartupLogoFrame(int param0) {
         if (0 - DefaultTextWidgetRenderer.field_b == MouseWheelInput.field_d) {
           MouseWheelInput.field_d = MouseWheelInput.field_d + 1;
           if (param0 <= -123) {

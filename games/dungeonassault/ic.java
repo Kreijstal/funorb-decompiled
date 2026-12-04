@@ -18,7 +18,7 @@ final class ic extends mc {
         if (0 >= StrongCacheEntry.field_G) {
           if (ScrollableWidgetContainer.c(true)) {
             var2 = 0;
-            if (il.field_c == null &&
+            if (CachedSpriteReference.field_c == null &&
               wo.field_c) {
               MenuSelectionInput.openMenuDialog(param0, var2, -1);
               return;
@@ -26,7 +26,7 @@ final class ic extends mc {
             return;
           }
           var2Lifetime2 = 1;
-          if (il.field_c != null) {
+          if (CachedSpriteReference.field_c != null) {
             return;
           }
           if (!wo.field_c) {
@@ -35,7 +35,7 @@ final class ic extends mc {
           MenuSelectionInput.openMenuDialog(param0, var2Lifetime2, -1);
           return;
         }
-        if (null == il.field_c) {
+        if (null == CachedSpriteReference.field_c) {
           RegistrationAgreementPane.field_R = gh.createFullscreenCanvas(0, -115, 0, 480, i.field_A, 640);
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;
@@ -44,7 +44,7 @@ final class ic extends mc {
             var2Lifetime1 = 2;
           }
         } else {
-          RegistrationAgreementPane.field_R = il.field_c.enterFullscreen(92);
+          RegistrationAgreementPane.field_R = CachedSpriteReference.field_c.enterFullscreen(92);
           DisplayNameSelectionPanel.notifyBrowserOfResize(2, (byte) 4);
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;
@@ -53,7 +53,7 @@ final class ic extends mc {
             var2Lifetime1 = 2;
           }
         }
-        if (il.field_c == null &&
+        if (CachedSpriteReference.field_c == null &&
           wo.field_c) {
           MenuSelectionInput.openMenuDialog(param0, var2Lifetime1, -1);
           return;
@@ -82,7 +82,7 @@ final class ic extends mc {
           return;
         }
         try {
-          var3.field_d = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle", param2, param1 ^ -28249);
+          var3.field_d = SocketArchiveNetworkClient.loadSpriteAnimationConfig(ImageProducerRasterBuffer.field_p, "idle", param2, param1 ^ -28249);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ic.EA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

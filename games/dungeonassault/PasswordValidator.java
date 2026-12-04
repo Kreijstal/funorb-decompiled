@@ -75,7 +75,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_4_0);
           }
           var5 = var4;
-          if (sm.a(1, var5)) {
+          if (LogoMeshMaterial.a(1, var5)) {
             stackIn_7_0 = TextTemplateVariables.field_j;
             return stackIn_7_0;
           }

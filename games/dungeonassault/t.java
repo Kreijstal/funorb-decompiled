@@ -10,14 +10,14 @@ final class t {
     final static void a(int param0, wh param1, boolean param2, boolean param3) {
         if (param1 == null) {
           MusicTrack var5 = (MusicTrack) null;
-          IndexedSpriteState.a(86, param2, (MusicTrack) null, param0, 0);
+          IndexedSpriteState.transitionToMusicTrack(86, param2, (MusicTrack) null, param0, 0);
           return;
         }
         if (!param3) {
           return;
         }
         try {
-          IndexedSpriteState.a(86, param2, param1.field_b, param0, param1.field_f);
+          IndexedSpriteState.transitionToMusicTrack(86, param2, param1.field_b, param0, param1.field_f);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "t.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

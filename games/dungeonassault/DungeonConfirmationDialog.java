@@ -80,7 +80,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             return;
           }
           if (1 == var2) {
-            var12 = (ak) (oh.field_j.beginBackward(-24172));
+            var12 = (ak) (InsetIconLabelRenderer.field_j.beginBackward(-24172));
             if (var12 != null) {
               var12.unlink(false);
               return;
@@ -89,7 +89,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             return;
           }
           if (var2 != 2) {
-            sm.a((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
+            LogoMeshMaterial.a((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
             AsyncUrlDownload.a(-16);
             return;
           }

@@ -25,7 +25,7 @@ class UiWidget extends IntrusiveNode {
     static RgbSprite field_z;
     String field_i;
 
-    final static void b(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           IOException iOException = null;
           IOException var3_ref = null;
@@ -92,7 +92,7 @@ class UiWidget extends IntrusiveNode {
         this.field_q = param3;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(byte param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -108,7 +108,7 @@ class UiWidget extends IntrusiveNode {
               var3 = RadialSelectorWidget.a((byte) 116, var4, param1).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", param1, param0 ^ -15735, new Object[]{"home", var3 + "home.ws"});
               if (param0 != -106) {
-                UiWidget.a(true, (String) null, 27L, (java.applet.Applet) null, (String) null);
+                UiWidget.writeBrowserCookie(true, (String) null, 27L, (java.applet.Applet) null, (String) null);
               }
               JavaScriptBridge.callWithArguments("updatelinks", param1, 15647, new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments("updatelinks", param1, 15647, new Object[]{"serverlist", var3 + "toserverlist.ws"});
@@ -174,7 +174,7 @@ class UiWidget extends IntrusiveNode {
         try {
           var3_int = 0;
           if (param1 != -113) {
-            UiWidget.a(true, (String) null, -94L, (java.applet.Applet) null, (String) null);
+            UiWidget.writeBrowserCookie(true, (String) null, -94L, (java.applet.Applet) null, (String) null);
           }
           while (ib.field_k > var3_int) {
             if (var4 != 0) {
@@ -265,7 +265,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, String param1, long param2, java.applet.Applet param3, String param4) {
+    final static void writeBrowserCookie(boolean param0, String param1, long param2, java.applet.Applet param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -420,7 +420,7 @@ class UiWidget extends IntrusiveNode {
 
     void drawWidget(int param0, int param1, int param2, int param3) {
         if (param2 != 0) {
-          UiWidget.a((RgbSprite) null, (byte) 98);
+          UiWidget.pushSpriteRasterTarget((RgbSprite) null, (byte) 98);
           if (param0 != 0) {
             return;
           }
@@ -648,9 +648,9 @@ class UiWidget extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(RgbSprite param0, byte param1) {
+    final static void pushSpriteRasterTarget(RgbSprite param0, byte param1) {
         try {
-          ie.a(116);
+          ButtonGroupLink.a(116);
           SoftwareRasterizer.setRasterBuffer(param0.field_B, param0.field_E, param0.field_G);
           int var2_int = -127 / ((param1 + 38) / 37);
         } catch (RuntimeException runtimeException) {

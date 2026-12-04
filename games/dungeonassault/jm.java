@@ -212,7 +212,7 @@ final class jm {
           }
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
-            if (il.a(true, (char) var7)) {
+            if (CachedSpriteReference.a(true, (char) var7)) {
               var8 = AsyncUrlDownload.normalizeAccountNameCharacter((byte) -69, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
@@ -247,13 +247,13 @@ final class jm {
         if (!jn.field_c) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -80, 70);
           DungeonRoomType.field_B.writeMedium((byte) -106, ke.field_b);
-          DungeonRoomType.field_B.writeByte(6, oh.field_s);
+          DungeonRoomType.field_B.writeByte(6, InsetIconLabelRenderer.field_s);
         } else {
           DungeonRoomType.field_B.writeCipheredByte((byte) -113, 71);
           DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
           var1 = DungeonRoomType.field_B.position;
           DungeonRoomType.field_B.writePrefixedString(2, TextFieldValidator.field_j);
-          DungeonRoomType.field_B.writeByte(6, oh.field_s);
+          DungeonRoomType.field_B.writeByte(6, InsetIconLabelRenderer.field_s);
           DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var1, -1);
         }
         if (param0 != -17573) {

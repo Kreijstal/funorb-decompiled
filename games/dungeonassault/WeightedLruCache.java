@@ -315,7 +315,7 @@ final class WeightedLruCache {
             var5 = (IntrusiveDeque) null;
             WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           }
-          var6 = to.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, param0, 0);
+          var6 = to.findTopLevelWidgetAt(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, param0, 0);
           var2 = var6;
           if (ProgressDialog.field_ob != var6) {
             if (null != ProgressDialog.field_ob) {
@@ -367,7 +367,7 @@ final class WeightedLruCache {
             SocketConnector.field_h = 0;
             kp.field_c = SoundCache.field_c;
             rn.field_a = AchievementIconEntry.field_k;
-            pa.field_c = to.a(SoundCache.field_c, AchievementIconEntry.field_k, param0, 0);
+            pa.field_c = to.findTopLevelWidgetAt(SoundCache.field_c, AchievementIconEntry.field_k, param0, 0);
           }
           if (CombatState.field_r != 0 &&
             null != ProgressDialog.field_ob) {

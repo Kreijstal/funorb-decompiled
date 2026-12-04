@@ -3,7 +3,7 @@
  */
 class UsernameLoginCredentials extends LoginCredentials {
     private long field_m;
-    static sm[] field_n;
+    static LogoMeshMaterial[] field_n;
     static String field_l;
     private String field_o;
 

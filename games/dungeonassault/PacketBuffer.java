@@ -13,7 +13,7 @@ class PacketBuffer extends IntrusiveNode {
     byte[] payload;
     static ResourceArchive field_k;
 
-    final static void a(int param0, int param1, byte param2, RgbSprite param3, int param4, int param5) {
+    final static void drawClippedTintedMask(int param0, int param1, byte param2, RgbSprite param3, int param4, int param5) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -532,7 +532,7 @@ class PacketBuffer extends IntrusiveNode {
         IndexedSprite var1 = null;
         RuntimeException var1_ref = null;
         try {
-          var1 = new IndexedSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
+          var1 = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
           sb.a(500);
           stackIn_1_0 = var1;
           return stackIn_1_0;
@@ -1259,35 +1259,35 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("instructions_subtitles_text,0", false);
                 if (null != var2) {
-                  ie.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,1", false);
                 if (null != var2) {
-                  ie.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,2", false);
                 if (var2 != null) {
-                  ie.field_j[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  ButtonGroupLink.field_j[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_subtitles_text,3", param1);
                 if (null != var2) {
-                  ie.field_j[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,4", false);
                 if (var2 != null) {
-                  ie.field_j[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,5", false);
                 if (var2 != null) {
-                  ie.field_j[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,6", param1);
                 if (null != var2) {
-                  ie.field_j[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,7", false);
                 if (var2 != null) {
-                  ie.field_j[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ButtonGroupLink.field_j[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_welcome1,0", false);
                 if (var2 != null) {
@@ -1713,7 +1713,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("unknown", false);
                 if (var2 != null) {
-                  ie.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  ButtonGroupLink.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("hoard", false);
                 if (null != var2) {
@@ -1737,7 +1737,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("hidden_pit", false);
                 if (null != var2) {
-                  oh.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  InsetIconLabelRenderer.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("teleport", param1);
                 if (var2 != null) {
@@ -1757,7 +1757,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("hidden_darts", false);
                 if (var2 != null) {
-                  sm.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LogoMeshMaterial.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("whirling_blades", false);
                 if (null != var2) {
@@ -1897,7 +1897,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_orc_blademaster", param1);
                 if (var2 != null) {
-                  tb.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DualLinkHashTable.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_goblin_scout", false);
                 if (null != var2) {
@@ -1905,7 +1905,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_necromancer", false);
                 if (var2 != null) {
-                  lg.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  IndexedParticleEmitter.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_ogre_thug", false);
                 if (null != var2) {
@@ -2029,7 +2029,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_bottomless_pit", param1);
                 if (var2 != null) {
-                  fa.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  SoundEffectHandle.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_crusher", false);
                 if (var2 != null) {
@@ -2049,7 +2049,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_giant_rats", false);
                 if (null != var2) {
-                  il.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  CachedSpriteReference.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_rot_worms", false);
                 if (null != var2) {
@@ -2121,7 +2121,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_hell_beast", false);
                 if (null != var2) {
-                  sm.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LogoMeshMaterial.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_demon_lord", param1);
                 if (null != var2) {
@@ -2185,7 +2185,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tip_rabid_wolf", false);
                 if (var2 != null) {
-                  lg.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  IndexedParticleEmitter.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_vampire_bats", false);
                 if (var2 != null) {
@@ -2265,11 +2265,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_sacrifice_green,0", false);
                 if (var2 != null) {
-                  lg.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  IndexedParticleEmitter.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_sacrifice_green,1", false);
                 if (null != var2) {
-                  lg.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  IndexedParticleEmitter.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_thief,0", param1);
                 if (null != var2) {
@@ -2619,7 +2619,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("fatal_brief", false);
                 if (null != var2) {
-                  lg.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  IndexedParticleEmitter.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_preservation", false);
                 if (null != var2) {
@@ -3227,7 +3227,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider_recruitment", false);
                 if (var2 != null) {
-                  lg.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  IndexedParticleEmitter.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_selection", param1);
                 if (null != var2) {
@@ -3395,7 +3395,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_woke_dragon", false);
                 if (var2 != null) {
-                  sm.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LogoMeshMaterial.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders_died_none", false);
                 if (null != var2) {
@@ -3829,7 +3829,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_title_requirements_age_x", false);
                 if (null != var2) {
-                  vj.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ScreenWipeTransition.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_age_one", param1);
                 if (var2 != null) {
@@ -3865,7 +3865,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_recently_raided_by", false);
                 if (null != var2) {
-                  oh.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  InsetIconLabelRenderer.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_redistribute", false);
                 if (null != var2) {
@@ -4039,7 +4039,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var7 = null;
         boolean stackIn_16_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -4487,7 +4487,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static int[] h(int param0, int param1) {
+    final static int[] findDungeonRoomDistances(int param0, int param1) {
         int[] stackIn_28_0 = null;
         RuntimeException decompiledCaughtException = null;
         int[] var2 = null;

@@ -155,7 +155,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
             ModalDialog.field_O.b(false, 84);
             (ModalDialog.field_O.field_hb ? WidgetTreeNode.field_Y : ub.field_i).drawAt(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - WidgetTreeNode.field_Y.field_i / 2);
           } else {
-            GuestPlayConfirmationForm.field_K.a(-101);
+            GuestPlayConfirmationForm.field_K.drawSlideshowAtTick(-101);
             ModalDialog.field_O.b(false, 125);
             (!ModalDialog.field_O.field_hb ? ub.field_i : WidgetTreeNode.field_Y).drawAt(ModalDialog.field_O.field_D, 32, -(WidgetTreeNode.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
           }
@@ -188,7 +188,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
             this.buildIntroSequence(true);
           }
         }
-        GuestPlayConfirmationForm.field_K.a(true);
+        GuestPlayConfirmationForm.field_K.advanceSlideshowTick(true);
         if (GuestPlayConfirmationForm.field_K.field_w < GuestPlayConfirmationForm.field_K.field_g) {
           for (var2 = 0; var2 < ResizableModalDialog.field_db.length; var2++) {
             if (ResizableModalDialog.field_db[var2] == GuestPlayConfirmationForm.field_K.field_w &&

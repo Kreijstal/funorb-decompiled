@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb {
+final class DualLinkHashTable {
     private DualLinkNode field_e;
     static IndexedSprite field_a;
     static RgbSprite field_c;
@@ -12,7 +12,7 @@ final class tb {
     static String field_h;
     private long field_b;
 
-    final DualLinkNode a(byte param0, long param1) {
+    final DualLinkNode findByKey(byte param0, long param1) {
         DualLinkNode var6 = null;
         int var7 = DungeonAssault.field_K;
         this.field_b = param1;
@@ -33,14 +33,14 @@ final class tb {
 
     final static void a(byte param0) {
         int var1 = -104 / ((-17 - param0) / 53);
-        vj.field_c = null;
+        ScreenWipeTransition.field_c = null;
         no.field_a = 0;
         CachedArchiveSource.field_f = false;
         ScaledAnimationFrameCache.field_l = -1;
         IntrusiveNodeHashTable.field_c = -1;
     }
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         if (param0.field_l != null) {
           param0.unlinkSecondary((byte) -2);
         }
@@ -59,7 +59,7 @@ final class tb {
         }
     }
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode nextEntryWithMatchingKey(byte param0) {
         DualLinkNode var3 = null;
         int var4 = DungeonAssault.field_K;
         if (null == this.field_e) {
@@ -93,12 +93,12 @@ final class tb {
           ik.field_e.renderScreen(param0);
         }
         if (param1 != 1) {
-          tb.a((byte) 113);
+          DualLinkHashTable.a((byte) 113);
           return;
         }
     }
 
-    tb(int param0) {
+    DualLinkHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

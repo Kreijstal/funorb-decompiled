@@ -96,17 +96,17 @@ final class ui {
               return;
             }
             var6 = var4_ref.field_l;
-            lg.field_x[0].field_d = null;
-            lg.field_x[0].field_e = false;
-            lg.field_x[0].field_a = CrossfadingMidiPcmStream.field_u;
+            IndexedParticleEmitter.field_x[0].field_d = null;
+            IndexedParticleEmitter.field_x[0].field_e = false;
+            IndexedParticleEmitter.field_x[0].field_a = CrossfadingMidiPcmStream.field_u;
             var7 = var4_ref.field_p;
             for (var8_int = 1; var5 > var8_int; var8_int++) {
-              lg.field_x[var8_int].field_a = var27.readString(-122);
-              lg.field_x[var8_int].field_e = false;
+              IndexedParticleEmitter.field_x[var8_int].field_a = var27.readString(-122);
+              IndexedParticleEmitter.field_x[var8_int].field_e = false;
               if (var27.readUnsignedByte(true) != 1) {
-                lg.field_x[var8_int].field_d = null;
+                IndexedParticleEmitter.field_x[var8_int].field_d = null;
               } else {
-                lg.field_x[var8_int].field_d = var27.readString(-125);
+                IndexedParticleEmitter.field_x[var8_int].field_d = var27.readString(-125);
               }
             }
             var8 = new String[3][var6];
@@ -126,12 +126,12 @@ final class ui {
             }
             for (var19 = 0; var18 > var19; var19++) {
               var20 = var27.readUnsignedByte(true);
-              var21 = lg.field_x[var20].field_a;
+              var21 = IndexedParticleEmitter.field_x[var20].field_a;
               var22 = var27.readLong((byte) 89);
               var24 = var27.position;
               if (var19 < var6) {
                 var8[0][var12] = var21;
-                var9[0][var12] = lg.field_x[var20].field_d;
+                var9[0][var12] = IndexedParticleEmitter.field_x[var20].field_d;
                 var34[0][var12] = var22;
                 var12++;
                 for (var25 = 0; var7 > var25; var25++) {
@@ -154,10 +154,10 @@ final class ui {
                 }
               }
               if (var14 < var6 &&
-                !lg.field_x[var20].field_e) {
-                lg.field_x[var20].field_e = true;
+                !IndexedParticleEmitter.field_x[var20].field_e) {
+                IndexedParticleEmitter.field_x[var20].field_e = true;
                 var8[2][var14] = var21;
-                var9[2][var14] = lg.field_x[var20].field_d;
+                var9[2][var14] = IndexedParticleEmitter.field_x[var20].field_d;
                 var34[2][var14] = var22;
                 var27.position = var24;
                 var14++;
@@ -189,7 +189,7 @@ final class ui {
             AsyncUrlDownload.a(-96);
             return;
           }
-          sm.a((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.a((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
           AsyncUrlDownload.a(-33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

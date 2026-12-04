@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa extends IntrusiveNode {
+final class SoundEffectHandle extends IntrusiveNode {
     static String field_k;
     static boolean field_j;
     int field_l;
@@ -107,17 +107,17 @@ final class fa extends IntrusiveNode {
         field_k = null;
         field_m = null;
         if (param0 != -28822) {
-          fa.a((byte) -16, -26, 56);
+          SoundEffectHandle.a((byte) -16, -26, 56);
         }
     }
 
-    final void a(int param0, int param1) {
+    final void setEffectVolume(int param0, int param1) {
         int var3 = -119 / ((param1 + 68) / 41);
         this.field_l = param0;
         this.field_n.setVolume(128 + oo.field_d * param0 >> 8);
     }
 
-    fa(PcmSampleStream param0, IntrusiveNode param1) {
+    SoundEffectHandle(PcmSampleStream param0, IntrusiveNode param1) {
         try {
           this.field_n = param0;
           this.field_l = param0.getTargetVolume();

@@ -371,7 +371,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                       DungeonBuilderScreen.field_G[var15].drawWithOpacity(var2_int + var7, var8 + var2_int, 64);
                     }
                     if (var14 != 0) {
-                      sm.field_g.drawWithOpacity((-sm.field_g.field_y + 32 >> 1) + (var2_int + var7), (32 - sm.field_g.field_v >> 1) + (var8 + var2_int), 128);
+                      LogoMeshMaterial.field_g.drawWithOpacity((-LogoMeshMaterial.field_g.field_y + 32 >> 1) + (var2_int + var7), (32 - LogoMeshMaterial.field_g.field_v >> 1) + (var8 + var2_int), 128);
                     }
                   }
                 } else if (0 == var6) {
@@ -769,17 +769,17 @@ final class OverheadDungeonViewport implements DungeonViewport {
 
     final static void d(int param0, int param1) {
         RuntimeException runtimeException = null;
-        fa var2 = null;
+        SoundEffectHandle var2 = null;
         int var3 = 0;
         int var4 = 0;
         boolean stackIn_19_0 = false;
         RuntimeException decompiledCaughtException = null;
-        fa var2Lifetime1;
+        SoundEffectHandle var2Lifetime1;
         boolean stackIn_19_0Lifetime1;
         var4 = DungeonAssault.field_K;
         try {
           oo.field_d = param1;
-          var2 = (fa) (IntroSequenceScreen.field_v.beginBackward(-24172));
+          var2 = (SoundEffectHandle) (IntroSequenceScreen.field_v.beginBackward(-24172));
           var3 = -72 / ((param0 + 32) / 61);
           while (var2 != null) {
             stackIn_19_0 = var2.field_o.isLinked(-71);
@@ -789,7 +789,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                   var2.unlink(false);
                 }
                 var2.field_n.setVolume(128 + oo.field_d * var2.field_l >> 8);
-                var2 = (fa) (DraggableWidgetContainer.field_F.nextBackward(4));
+                var2 = (SoundEffectHandle) (DraggableWidgetContainer.field_F.nextBackward(4));
                 return;
               }
             }
@@ -800,14 +800,14 @@ final class OverheadDungeonViewport implements DungeonViewport {
               var4 != 0) {
               var2.field_n.setVolume(oo.field_d * var2.field_l + 128 >> 8);
             }
-            var2 = (fa) (IntroSequenceScreen.field_v.nextBackward(4));
+            var2 = (SoundEffectHandle) (IntroSequenceScreen.field_v.nextBackward(4));
             if (var4 == 0) {
               continue;
             }
             break;
           }
           if (DraggableWidgetContainer.field_F != null) {
-            var2Lifetime1 = (fa) (DraggableWidgetContainer.field_F.beginBackward(-24172));
+            var2Lifetime1 = (SoundEffectHandle) (DraggableWidgetContainer.field_F.beginBackward(-24172));
             while (var2Lifetime1 != null) {
               if (var4 != 0) {
                 return;
@@ -818,7 +818,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
               } else {
                 var2Lifetime1.field_n.setVolume(128 + oo.field_d * var2Lifetime1.field_l >> 8);
               }
-              var2Lifetime1 = (fa) (DraggableWidgetContainer.field_F.nextBackward(4));
+              var2Lifetime1 = (SoundEffectHandle) (DraggableWidgetContainer.field_F.nextBackward(4));
             }
           }
           return;

@@ -259,7 +259,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_Zb] = ob.field_Rb;
           var1[ob.field_Jb] = oa.field_g;
           var1[ob.field_Sb] = vc.field_d;
-          var1[ob.field_Ib] = lg.field_d;
+          var1[ob.field_Ib] = IndexedParticleEmitter.field_d;
           var1[ob.field_Gb] = HuffmanDecoder.field_d;
           var1[ob.field_pc] = RaiderSelectionWidget.field_P;
           var1[ob.field_gc] = ModalDialog.field_N;
@@ -362,7 +362,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[9].field_F = var3_ref_StringLifetime8;
           }
           var3_ref_StringLifetime9 = Bzip2State.field_H;
-          var4Lifetime9 = tb.field_h;
+          var4Lifetime9 = DualLinkHashTable.field_h;
           if (hp.field_b[10] != null) {
             hp.field_b[10].field_F = var3_ref_StringLifetime9;
             hp.field_b[10].field_G = var4Lifetime9;
@@ -374,7 +374,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[11].field_F = var3_ref_StringLifetime10;
           }
           var3_ref_StringLifetime11 = df.field_g;
-          var4Lifetime11 = lg.field_r;
+          var4Lifetime11 = IndexedParticleEmitter.field_r;
           if (hp.field_b[12] != null) {
             hp.field_b[12].field_G = var4Lifetime11;
             hp.field_b[12].field_F = var3_ref_StringLifetime11;
@@ -519,7 +519,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[0].field_z = var3_ref_StringLifetime34;
             gh.field_i[0].field_t = var4Lifetime34;
           }
-          var3_ref_StringLifetime35 = ie.field_n;
+          var3_ref_StringLifetime35 = ButtonGroupLink.field_n;
           var4Lifetime35 = s.field_c;
           var5Lifetime1 = (String) null;
           if (null != gh.field_i[1]) {
@@ -567,7 +567,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[6].field_z = var3_ref_StringLifetime40;
             gh.field_i[6].field_o = var5Lifetime6;
           }
-          var3_ref_StringLifetime41 = oh.field_q;
+          var3_ref_StringLifetime41 = InsetIconLabelRenderer.field_q;
           var4Lifetime41 = RichTextWidget.field_L;
           var5Lifetime7 = (String) null;
           if (null != gh.field_i[7]) {
@@ -595,7 +595,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[9].field_o = var5Lifetime9;
           }
           var3_ref_StringLifetime44 = HorizontalScrollbar.field_z;
-          var4Lifetime44 = fa.field_k;
+          var4Lifetime44 = SoundEffectHandle.field_k;
           var5Lifetime10 = QuickChatPhraseDefinition.field_w;
           if (gh.field_i[10] != null) {
             gh.field_i[10].field_z = var3_ref_StringLifetime44;
@@ -610,7 +610,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[11].field_o = var5Lifetime11;
             gh.field_i[11].field_t = var4Lifetime45;
           }
-          var3_ref_StringLifetime46 = sm.field_a;
+          var3_ref_StringLifetime46 = LogoMeshMaterial.field_a;
           var4Lifetime46 = PlainTextTooltip.field_i;
           var5Lifetime12 = fb.field_e;
           if (null != gh.field_i[12]) {
@@ -635,7 +635,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[14].field_z = var3_ref_StringLifetime48;
           }
           var3_ref_StringLifetime49 = RoomConstructionOptionWidget.field_O;
-          var4Lifetime49 = il.field_b;
+          var4Lifetime49 = CachedSpriteReference.field_b;
           var5Lifetime15 = (String) null;
           if (null != gh.field_i[15]) {
             gh.field_i[15].field_z = var3_ref_StringLifetime49;
@@ -700,7 +700,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime57 = g.field_Kb;
           var4Lifetime57 = f.field_e;
-          var5Lifetime23 = lg.field_e;
+          var5Lifetime23 = IndexedParticleEmitter.field_e;
           if (null != gh.field_i[23]) {
             gh.field_i[23].field_t = var4Lifetime57;
             gh.field_i[23].field_z = var3_ref_StringLifetime57;
@@ -779,7 +779,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[32].field_z = var3_ref_StringLifetime66;
           }
           var3_ref_StringLifetime67 = ImageProducerRasterBuffer.field_q;
-          var4Lifetime67 = sm.field_b;
+          var4Lifetime67 = LogoMeshMaterial.field_b;
           var5Lifetime33 = (String) null;
           if (null != gh.field_i[33]) {
             gh.field_i[33].field_t = var4Lifetime67;
@@ -900,7 +900,7 @@ final class AgeValidator extends TextFieldValidator {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, RgbSprite[] param7, int param8, int param9, RgbSprite[] param10, BitmapFont param11, BitmapFont param12, int param13, boolean param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
-          MusicPatchNode.a(param2, param8, param0, 87, param4, param10, om.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, sm.field_c, param9);
+          MusicPatchNode.a(param2, param8, param0, 87, param4, param10, om.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, LogoMeshMaterial.field_c, param9);
           ic.a(param14, -31425);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "he.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ',' + (param11 != null ? "{...}" : "null") + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');
@@ -927,7 +927,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var6 = (CharSequence) ((Object) param0);
-          var4 = ri.a((byte) 47, var6);
+          var4 = ri.parseSignedDecimalInt((byte) 47, var6);
           if (var4 > 0 &&
             var4 <= 130) {
             return AwtRasterBuffer.field_d;
@@ -966,7 +966,7 @@ final class AgeValidator extends TextFieldValidator {
           if (this.getValidationStatus(param1, 86) != VerticalScrollbar.field_J) {
             return null;
           }
-          stackIn_5_0 = sm.field_f;
+          stackIn_5_0 = LogoMeshMaterial.field_f;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1036,13 +1036,13 @@ final class AgeValidator extends TextFieldValidator {
             null != ContentTransitionDialog.field_pb &&
             ContentTransitionDialog.field_pb.ensureIndexLoaded(-14354) &&
             ContentTransitionDialog.field_pb.tryLoadGroupByName(false, "benefits")) {
-            GuestPlayConfirmationForm.field_Q = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
-            gn.field_c = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
-            AsyncUrlDownload.field_i = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
-            DirectByteStorage.field_g = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
-            lg.field_u = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
-            MouseWheelInput.field_g = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
-            DelegatingCanvas.field_c = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
+            GuestPlayConfirmationForm.field_Q = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
+            gn.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
+            AsyncUrlDownload.field_i = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
+            DirectByteStorage.field_g = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
+            IndexedParticleEmitter.field_u = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
+            MouseWheelInput.field_g = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
+            DelegatingCanvas.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
             Bzip2State.field_e = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
             TextLineMetrics.field_l = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
             var27 = SoftwareRasterizer.field_b;
@@ -1153,15 +1153,15 @@ final class AgeValidator extends TextFieldValidator {
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(rp.field_e);
           }
-          if (lg.field_m != null &&
+          if (IndexedParticleEmitter.field_m != null &&
             null != TextLineMetrics.field_l) {
             var29 = SoftwareRasterizer.field_b;
             var2Lifetime2 = SoftwareRasterizer.field_i;
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(rp.field_e);
             var16 = new RgbSprite(412, 43);
-            var5_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{lg.field_m}, ArchiveSourceManager.field_a, 30496);
-            lg.field_m = null;
+            var5_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{IndexedParticleEmitter.field_m}, ArchiveSourceManager.field_a, 30496);
+            IndexedParticleEmitter.field_m = null;
             var16.bindAsRenderTarget();
             TextLineMetrics.field_l.drawParagraph(var5_ref_String, 3, 3, var16.field_y - 6, var16.field_v - 6, 16777215, -1, 0, 1, TextLineMetrics.field_l.field_H + TextLineMetrics.field_l.field_E);
             StripedProgressWidget.a(1, 3, var16.field_y, var16, 0, var16.field_v, 0, false);
@@ -1234,7 +1234,7 @@ final class AgeValidator extends TextFieldValidator {
           if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
             AsyncUrlDownload.field_i.draw(434, 390);
-            lg.field_u.draw(0, 0);
+            IndexedParticleEmitter.field_u.draw(0, 0);
             if (1 == DungeonSoundEffectPlayback.field_i.field_b) {
               jj.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }

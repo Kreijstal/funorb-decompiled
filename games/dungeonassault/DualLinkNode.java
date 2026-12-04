@@ -18,7 +18,7 @@ class DualLinkNode extends IntrusiveNode {
     static RgbSprite field_q;
     static String[] field_t;
 
-    final static void a(int param0, byte[] param1, boolean param2, int param3, int[] param4) {
+    final static void groupMeshFacesByPriority(int param0, byte[] param1, boolean param2, int param3, int[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -82,7 +82,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeTutorialMessagePages(int param0) {
         ModalDialog.field_K = new TextTemplateVariables(InteractiveWidget.field_H);
         le.field_b = new gn[25][];
         le.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
@@ -152,14 +152,14 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         String var2 = (String) null;
-        DualLinkNode.a((String) null, (byte) 100);
+        DualLinkNode.findFriendByName((String) null, (byte) 100);
         field_u = null;
         field_q = null;
         field_s = null;
         field_m = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawBeveledFrame(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -242,7 +242,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static bo a(String param0, byte param1) {
+    final static bo findFriendByName(String param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         bo var3 = null;
@@ -272,7 +272,7 @@ class DualLinkNode extends IntrusiveNode {
           if (var2 == null) {
             return null;
           }
-          var3 = (bo) (RaidPartySelectionDialog.field_v.a((byte) 125, (long)var2.hashCode()));
+          var3 = (bo) (RaidPartySelectionDialog.field_v.findByKey((byte) 125, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Hb);
             var4 = jm.normalizeDisplayName((byte) 59, var7);
@@ -280,7 +280,7 @@ class DualLinkNode extends IntrusiveNode {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (bo) (RaidPartySelectionDialog.field_v.c((byte) 5));
+            var3 = (bo) (RaidPartySelectionDialog.field_v.nextEntryWithMatchingKey((byte) 5));
           }
           if (param1 == -47) {
             return null;

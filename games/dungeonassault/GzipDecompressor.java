@@ -93,7 +93,7 @@ final class GzipDecompressor {
             var3 == 3) {
             bo.field_Jb.setBit(66, -70);
           }
-          var4 = PacketBuffer.h(24, 5);
+          var4 = PacketBuffer.findDungeonRoomDistances(24, 5);
           for (var5 = 0; var5 < 4; var5++) {
             if (var5 == 0) {
               stackIn_54_0 = 0;
@@ -109,7 +109,7 @@ final class GzipDecompressor {
               }
             }
             var6 = stackIn_54_0;
-            var16 = PacketBuffer.h(var6, param0 ^ 5);
+            var16 = PacketBuffer.findDungeonRoomDistances(var6, param0 ^ 5);
             var8 = 0;
             var9 = -1;
             for (var10 = 1; ib.field_l > var10; var10++) {
@@ -151,7 +151,7 @@ final class GzipDecompressor {
               return stackIn_103_0;
             }
             bo.field_Jb.setBit(var6Lifetime1, -88);
-            var4 = PacketBuffer.h(24, 5);
+            var4 = PacketBuffer.findDungeonRoomDistances(24, 5);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

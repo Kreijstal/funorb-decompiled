@@ -102,7 +102,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 == gl.field_Gb) {
-            var3 = oh.field_a;
+            var3 = InsetIconLabelRenderer.field_a;
           } else {
             if (param1 == MusicPatchEnvelope.field_g) {
               var3 = jg.field_b;

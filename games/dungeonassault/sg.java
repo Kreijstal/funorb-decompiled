@@ -220,7 +220,7 @@ final class sg {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         RasterProjectionViewport.field_b > var37) {
-                        IndexedSpriteState.a(var38, var37 + var36Lifetime2, 0, var25, 0, var21, param0, 0, var29, 0);
+                        IndexedSpriteState.drawHalfBlendedGouraudSpan(var38, var37 + var36Lifetime2, 0, var25, 0, var21, param0, 0, var29, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -230,9 +230,9 @@ final class sg {
                         var38 = -1 + (RasterProjectionViewport.field_b - var37);
                       }
                       if (var37 < 0) {
-                        IndexedSpriteState.a(var37 + var38, var36Lifetime2, var41, var25 - var40 * var37, 0, var21 - var39 * var37, param0, var39, var29 - var37 * var41, var40);
+                        IndexedSpriteState.drawHalfBlendedGouraudSpan(var37 + var38, var36Lifetime2, var41, var25 - var40 * var37, 0, var21 - var39 * var37, param0, var39, var29 - var37 * var41, var40);
                       } else {
-                        IndexedSpriteState.a(var38, var36Lifetime2 + var37, var41, var25, 0, var21, param0, var39, var29, var40);
+                        IndexedSpriteState.drawHalfBlendedGouraudSpan(var38, var36Lifetime2 + var37, var41, var25, 0, var21, param0, var39, var29, var40);
                       }
                     }
                   }
@@ -312,14 +312,14 @@ final class sg {
                     var37Lifetime1 = -1 + (-var36Lifetime1 + RasterProjectionViewport.field_b);
                   }
                   if (0 <= var36Lifetime1) {
-                    IndexedSpriteState.a(var37Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, var25, 0, var21, param0, var38Lifetime1, var29, var39Lifetime1);
+                    IndexedSpriteState.drawHalfBlendedGouraudSpan(var37Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, var25, 0, var21, param0, var38Lifetime1, var29, var39Lifetime1);
                   } else {
-                    IndexedSpriteState.a(var37Lifetime1 + var36Lifetime1, var35Lifetime1, var40Lifetime1, var25 - var39Lifetime1 * var36Lifetime1, 0, -(var36Lifetime1 * var38Lifetime1) + var21, param0, var38Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, var39Lifetime1);
+                    IndexedSpriteState.drawHalfBlendedGouraudSpan(var37Lifetime1 + var36Lifetime1, var35Lifetime1, var40Lifetime1, var25 - var39Lifetime1 * var36Lifetime1, 0, -(var36Lifetime1 * var38Lifetime1) + var21, param0, var38Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, var39Lifetime1);
                   }
                 } else {
                   if (0 <= var36Lifetime1 &&
                     var36Lifetime1 < RasterProjectionViewport.field_b) {
-                    IndexedSpriteState.a(var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25, 0, var21, param0, 0, var29, 0);
+                    IndexedSpriteState.drawHalfBlendedGouraudSpan(var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25, 0, var21, param0, 0, var29, 0);
                   }
                 }
               }

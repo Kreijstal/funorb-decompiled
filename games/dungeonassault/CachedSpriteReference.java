@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class CachedSpriteReference {
     static int[] field_d;
     static String field_b;
     static ViewportSizingController field_c;
     static int field_a;
     private Object field_e;
 
-    final RgbSprite a(int param0) {
+    final RgbSprite getSprite(int param0) {
         try {
           RgbSprite stackIn_6_0 = null;
           Throwable decompiledCaughtException = null;
@@ -89,7 +89,7 @@ final class il {
         }
     }
 
-    il(RgbSprite param0) {
+    CachedSpriteReference(RgbSprite param0) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

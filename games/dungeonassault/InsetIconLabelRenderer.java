@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh implements WidgetRenderer {
+final class InsetIconLabelRenderer implements WidgetRenderer {
     static String field_a;
     static IntrusiveDeque field_j;
     private BitmapFont field_m;
@@ -170,7 +170,7 @@ final class oh implements WidgetRenderer {
           }
           SoftwareRasterizer.fillRectangle(param1.field_q + param2, param1.field_v + param3, param1.field_x, param1.field_s, this.field_g);
           if (param0 != 34) {
-            oh.isSupportedCp1252KeyCharacter(32, '￴');
+            InsetIconLabelRenderer.isSupportedCp1252KeyCharacter(32, '￴');
           }
           var8 = param2 + param1.field_q + this.field_d;
           var9 = param3 + (param1.field_v + this.field_h);
@@ -216,7 +216,7 @@ final class oh implements WidgetRenderer {
         try {
           if (param2 != 11091) {
             var6 = (String) null;
-            oh.createDisplayNameAvailabilityCheck((String) null, -24);
+            InsetIconLabelRenderer.createDisplayNameAvailabilityCheck((String) null, -24);
           }
           var4_int = param0.getGroupIdByName(param1, 1000);
           var5 = param0.getFileIdByName(0, param3, var4_int);
@@ -285,7 +285,7 @@ final class oh implements WidgetRenderer {
         }
     }
 
-    oh(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    InsetIconLabelRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_c = 1;
         this.field_r = 1;
         try {

@@ -170,7 +170,7 @@ final class GrowableIntArray {
 
     final static void a(RgbSprite param0, byte param1, String param2) {
         try {
-          lg.field_m = param2;
+          IndexedParticleEmitter.field_m = param2;
           ModalDialog.field_Q = param0;
           if (param1 != 51) {
             field_h = (String) null;

@@ -43,7 +43,7 @@ final class li {
         field_l = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         RgbSprite[] stackIn_5_0 = null;

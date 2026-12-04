@@ -140,7 +140,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                   }
                 }
                 if (param5) {
-                  ie.field_k[var23Lifetime2] = var27Lifetime1 >> ClientWidgetTheme.field_t;
+                  ButtonGroupLink.field_k[var23Lifetime2] = var27Lifetime1 >> ClientWidgetTheme.field_t;
                   ChatMessage.field_l[var23Lifetime2] = var28Lifetime1 >> ClientWidgetTheme.field_t;
                   TextFieldValidator.field_l[var23Lifetime2] = var29Lifetime1;
                 }
@@ -175,7 +175,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                   var25Lifetime1 = param4.field_K[var23Lifetime2];
                   var26Lifetime1 = param4.field_l[var23Lifetime2];
                   i.field_l[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16);
-                  vj.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16) + var10;
+                  ScreenWipeTransition.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16) + var10;
                   TextTemplateVariables.field_h[var23Lifetime2] = (var14 * var24Lifetime1 + var17 * var25Lifetime1 + var26Lifetime1 * var20 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
