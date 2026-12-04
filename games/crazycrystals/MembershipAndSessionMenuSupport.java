@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm {
+final class MembershipAndSessionMenuSupport {
     static QuickChatParameterType field_a;
     static String[] field_b;
     static String field_c;
@@ -10,7 +10,7 @@ final class cm {
         field_b = null;
         field_a = null;
         if (param0 > -113) {
-          cm.clearStaticReferences(40);
+          MembershipAndSessionMenuSupport.clearStaticReferences(40);
           field_c = null;
           return;
         }
@@ -18,12 +18,12 @@ final class cm {
     }
 
     final static void resetActiveSessionMenu(int param0) {
-        if (!fj.isSessionMenuActive(136)) {
+        if (!ByteStorageAndMenuSupport.isSessionMenuActive(136)) {
           return;
         }
         MouseInputHandler.a(112, 4, false);
         if (param0 != -15544) {
-          cm.clearStaticReferences(44);
+          MembershipAndSessionMenuSupport.clearStaticReferences(44);
         }
     }
 

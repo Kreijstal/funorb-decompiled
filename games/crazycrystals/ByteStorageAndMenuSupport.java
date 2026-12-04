@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fj {
+final class ByteStorageAndMenuSupport {
     static String[] field_b;
     static BufferedRandomAccessFile field_c;
     static String field_a;

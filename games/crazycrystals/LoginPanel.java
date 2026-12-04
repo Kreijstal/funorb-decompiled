@@ -50,7 +50,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (MatchingFieldValidator.b(param0) ||
           !(0 >= this.field_J.field_o.length()) &&
           !(this.field_z.field_o.length() <= 0)) {
-          TextMenuButton.a((byte) 1, this.field_J.field_o, this.field_z.field_o);
+          TextMenuButton.submitLoginFormCredentials((byte) 1, this.field_J.field_o, this.field_z.field_o);
         }
     }
 
@@ -112,7 +112,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void openLoginForm(int param0, boolean param1, boolean param2) {
         if (param0 != -40) {
           field_N = (SpatialSoundEffect) null;
         }
@@ -146,15 +146,15 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 118);
         StandardContentDialog.field_db.stopPlayback((byte) -107);
         field_N.stopPlayback((byte) 64);
-        fp.field_c.stopPlayback((byte) 111);
+        SaveResultsAndMembershipSupport.field_c.stopPlayback((byte) 111);
         QuickChatAndSoundState.field_a.stopPlayback((byte) -126);
-        oe.field_a = null;
+        PlayerAndAccountResultSupport.field_a = null;
         PlayerResultState.field_a = null;
         if (ModalDialog.field_D != null) {
           ModalDialog.field_D.disposeResultScene(-1);
           ModalDialog.field_D = null;
         }
-        cn.field_d = null;
+        ReflectionCheckAndCameraState.field_d = null;
         ConfirmedEmailAvailabilityValidator.field_l = null;
         PlayerLevelStatistics.field_a = false;
         IntrusiveDequeIterator.field_d = (PuzzleTile[][]) null;
@@ -195,7 +195,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$1);
           }
         }
-        if (rc.isOfflinePlayActive(-116) &&
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-116) &&
           PlayerExplosionAnimation.field_o > 0 &&
           PlayerExplosionAnimation.field_o <= FrameTimer.field_b[CrystalTile.field_o]) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) new ResumeLoginMenu((HighscoreCategoryMenu) (var3), var2));
@@ -209,7 +209,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
         }
-        rc.field_a = null;
+        CampaignAndOfflineSupport.field_a = null;
     }
 
     LoginPanel(String param0, String param1, boolean param2, boolean param3, boolean param4) {
@@ -304,7 +304,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = CachedArchiveSource.field_q;
           var9 = RememberedLoginMethod.readRememberedLoginMethod(-11662, FirstTryBonus.getActiveApplet((byte) -20));
-          if (var9 != gg.field_d) {
+          if (var9 != AccountFlowAndDeathAnimationSupport.field_d) {
             if (var9 == ClientErrorReporter.field_c) {
               var8 = LoadingScreenState.field_e;
             }

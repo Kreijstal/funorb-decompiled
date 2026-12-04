@@ -197,7 +197,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_19_0;
           }
           if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(var5, -65, var7)) {
-            stackIn_23_0 = rg.field_c;
+            stackIn_23_0 = LoginResultAndFriendLookup.field_c;
             return stackIn_23_0;
           }
           if (!LoginPacketSupport.containsNameOrReverseIgnoringUnderscores(81, var5, var7)) {

@@ -8,19 +8,19 @@ final class DelayedGamePhase extends ResultScenePhase {
     private ResultScenePhase field_g;
 
     final static void initializePunctuationKeyMappings(int param0) {
-        rg.field_a[93] = 43;
-        rg.field_a[192] = 28;
+        LoginResultAndFriendLookup.field_a[93] = 43;
+        LoginResultAndFriendLookup.field_a[192] = 28;
         if (param0 == -25281) {
-          rg.field_a[520] = 59;
-          rg.field_a[222] = 58;
-          rg.field_a[44] = 71;
-          rg.field_a[46] = 72;
-          rg.field_a[92] = 74;
-          rg.field_a[47] = 73;
-          rg.field_a[59] = 57;
-          rg.field_a[45] = 26;
-          rg.field_a[91] = 42;
-          rg.field_a[61] = 27;
+          LoginResultAndFriendLookup.field_a[520] = 59;
+          LoginResultAndFriendLookup.field_a[222] = 58;
+          LoginResultAndFriendLookup.field_a[44] = 71;
+          LoginResultAndFriendLookup.field_a[46] = 72;
+          LoginResultAndFriendLookup.field_a[92] = 74;
+          LoginResultAndFriendLookup.field_a[47] = 73;
+          LoginResultAndFriendLookup.field_a[59] = 57;
+          LoginResultAndFriendLookup.field_a[45] = 26;
+          LoginResultAndFriendLookup.field_a[91] = 42;
+          LoginResultAndFriendLookup.field_a[61] = 27;
           return;
         }
     }

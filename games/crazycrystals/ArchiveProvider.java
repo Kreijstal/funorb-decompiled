@@ -41,7 +41,7 @@ abstract class ArchiveProvider {
           var3 = var10.readUnsignedByte(255);
           var10.beginBitAccess((byte) 50);
           ContentTransitionDialog.field_S = SpiderTallyStep.decodeLogoMaterialTable(var10, -95);
-          je.field_d = new int[var3][];
+          SessionMenuAndScoreState.field_d = new int[var3][];
           SpiderRevealStep.field_o = new ModelMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
             SpiderRevealStep.field_o[var4] = NameSuggestionsPanel.decodePackedLogoMesh(-31741, var8);
@@ -54,7 +54,7 @@ abstract class ArchiveProvider {
             var5.scaleVertices(-30866, 6, 6, 1, 6);
             var5.computeMeshBounds(32767);
             var6 = new int[]{var5.field_j + var5.field_x >> 1, var5.field_C + var5.field_E >> 1, var5.field_p + var5.field_e >> 1};
-            je.field_d[var9] = var6;
+            SessionMenuAndScoreState.field_d[var9] = var6;
             var5.translateVertices(-var6[0], -var6[2], -var6[1], 0);
             var9++;
           }

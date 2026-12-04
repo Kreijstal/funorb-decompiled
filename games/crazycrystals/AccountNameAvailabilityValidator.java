@@ -82,7 +82,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           LevelCompleteScene.updateSpecialTileNeighbors(param0, param3, param2, false, 1);
           if (param1 != -8383) {
-            AccountNameAvailabilityValidator.e((byte) -125);
+            AccountNameAvailabilityValidator.exitFullscreenAndRestoreFocus((byte) -125);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "no.F(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -145,15 +145,15 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(byte param0) {
+    final static void exitFullscreenAndRestoreFocus(byte param0) {
         if (RegistrationAgreementPane.field_E == null) {
           return;
         }
         PlayerTileEntity.detachCanvasInputListeners(-32, RegistrationAgreementPane.field_E);
         RegistrationAgreementPane.field_E.exitFullscreen(ResultScene.field_a, (byte) -92);
         RegistrationAgreementPane.field_E = null;
-        if (ne.field_f != null) {
-          ne.field_f.restoreWindowedSize((byte) 96);
+        if (NameCheckAndPixelEffects.field_f != null) {
+          NameCheckAndPixelEffects.field_f.restoreWindowedSize((byte) 96);
           if (param0 != -23) {
             field_i = (String) null;
             DialogMessagePane.field_D.requestFocus();

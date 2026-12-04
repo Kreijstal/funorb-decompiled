@@ -94,9 +94,9 @@ final class MembershipBenefitsScreen {
             var6 = var12.field_l / 2;
             var12.bindAsRenderTarget();
             HuffmanDecoder.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, SpiderAttackPlayerAnimation.field_i, 3), var6, 40, 16777215, -1);
-            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
-            HuffmanDecoder.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
-            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
+            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, ByteStorageAndMenuSupport.field_a, 3), var6, 60, 16777215, -1);
+            HuffmanDecoder.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{SaveResultsAndMembershipSupport.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
+            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{SaveResultsAndMembershipSupport.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
             HuffmanDecoder.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             RankingTableRequest.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
@@ -110,14 +110,14 @@ final class MembershipBenefitsScreen {
             LevelMusicCatalog.field_c = null;
             FloorTile.field_n = EditableTextField.field_E.copy();
             FloorTile.field_n.bindAsRenderTarget();
-            ne.a(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
+            NameCheckAndPixelEffects.a(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
             CampaignLevel.field_a = (SecondCrystalCountStep.field_h.field_u - CheckboxRenderer.field_a.field_u) / 2 + 390;
             RadialSelectorWidget.field_F = 231 + (SecondCrystalCountStep.field_h.field_l - CheckboxRenderer.field_a.field_l) / 2;
             CipherPacketBuffer.field_q = 434 + (-CheckboxRenderer.field_a.field_l + SecondCrystalCountStep.field_h.field_l) / 2;
-            gf.field_a = (-CheckboxRenderer.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
+            ClientServicesAndAudioState.field_a = (-CheckboxRenderer.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
           }
           if (ArchiveRequest.field_o == null) {
             return;
@@ -211,12 +211,12 @@ final class MembershipBenefitsScreen {
             var2Lifetime3 = SoftwareRasterizer.field_l;
             var3Lifetime3 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-            var4 = 6 + SpiderRevealStep.field_k.maxLineWidth(fp.field_d, 640);
+            var4 = 6 + SpiderRevealStep.field_k.maxLineWidth(SaveResultsAndMembershipSupport.field_d, 640);
             var5Lifetime1 = var4 + (LoginMethodToken.field_b.field_n + 20);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
             var7Lifetime2 = 20 + (var6Lifetime2 + LoginMethodToken.field_b.field_n);
             ArchiveRequest.field_o.bindAsRenderTarget();
-            SpiderRevealStep.field_k.drawString(fp.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u, 16777215, -1);
+            SpiderRevealStep.field_k.drawString(SaveResultsAndMembershipSupport.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u, 16777215, -1);
             RankingTableRequest.a(3, 50, 155 - ArchiveRequest.field_o.field_t, var4, ArchiveRequest.field_o, -91, 1, -ArchiveRequest.field_o.field_v + var7Lifetime2 - 4);
             var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-SpiderRevealStep.field_k.field_o + (LoginMethodToken.field_b.field_o - 3 - SpiderRevealStep.field_k.field_u)) / 2;
             LoginMethodToken.field_b.draw(var6Lifetime2 - ArchiveRequest.field_o.field_v, var8Lifetime1);
@@ -278,9 +278,9 @@ final class MembershipBenefitsScreen {
             SecondCrystalCountStep.field_h.draw(434, 390);
             SingleSequencePlayerAnimation.field_g.draw(0, 0);
             if (1 == AwtRasterBuffer.field_f.field_c) {
-              ne.a(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
+              NameCheckAndPixelEffects.a(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
             }
-            stackIn_65_0 = gf.field_a;
+            stackIn_65_0 = ClientServicesAndAudioState.field_a;
             stackIn_65_1 = -1;
             stackIn_66_2 = (AwtRasterBuffer.field_f.field_c == 1);
             FallingTileEntity.drawMembershipButtonBackdrop(stackIn_65_0, stackIn_65_1, stackIn_66_2, CipherPacketBuffer.field_q);

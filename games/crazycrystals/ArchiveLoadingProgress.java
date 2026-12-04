@@ -105,10 +105,10 @@ final class ArchiveLoadingProgress {
 
     final static LoginMethodToken[] getLoginMethodTokens(byte param0) {
         if (param0 > 51) {
-          return new LoginMethodToken[]{gg.field_d, ClientErrorReporter.field_c, je.field_b};
+          return new LoginMethodToken[]{AccountFlowAndDeathAnimationSupport.field_d, ClientErrorReporter.field_c, SessionMenuAndScoreState.field_b};
         }
         ArchiveLoadingProgress.clearArchiveProgressSharedReferences((byte) -80);
-        return new LoginMethodToken[]{gg.field_d, ClientErrorReporter.field_c, je.field_b};
+        return new LoginMethodToken[]{AccountFlowAndDeathAnimationSupport.field_d, ClientErrorReporter.field_c, SessionMenuAndScoreState.field_b};
     }
 
     private final void updateDisplayedLoadProgress(ArchiveLoadTask param0, int param1, int param2) {

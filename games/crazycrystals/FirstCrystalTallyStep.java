@@ -22,7 +22,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         var3 = CrazyCrystals.field_B;
         try {
           var1 = HighScoreNameEntry.field_f;
-          while (cn.isNextReflectionCheckReady(114)) {
+          while (ReflectionCheckAndCameraState.isNextReflectionCheckReady(114)) {
             var1.writeCipheredByte(param0 ^ 8, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -100,7 +100,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         int var3 = 0;
         InteractiveWidget.field_y = 0;
         ClientClockSupport.field_b = null;
-        rc.field_a = ModalDialogHost.field_z[param1];
+        CampaignAndOfflineSupport.field_a = ModalDialogHost.field_z[param1];
         CrystalTile.field_o = param1;
         if (param1 == 0) {
           PlayerLevelStatistics.field_a = true;
@@ -112,10 +112,10 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         ScrollArrowButton.field_j = 60;
         BallClearingBonus.field_j = 8;
         if (param0 == 26) {
-          je.field_j = DisplayNameSelectionPanel.field_F;
+          SessionMenuAndScoreState.field_j = DisplayNameSelectionPanel.field_F;
           LevelProgressUpdate.field_h = AdvanceLevelAfterTallyPhase.field_f;
           WeightedLruCache.field_a = MusicPatchPcmStream.field_n;
-          fp.field_a = LabeledWidgetContainer.field_F;
+          SaveResultsAndMembershipSupport.field_a = LabeledWidgetContainer.field_F;
           var3 = param2;
           LoginMethodToken.field_g = LoginMethodToken.field_g + var3;
           AccountCreationResultPanel.n(-26);

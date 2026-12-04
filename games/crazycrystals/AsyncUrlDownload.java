@@ -196,7 +196,7 @@ final class AsyncUrlDownload implements Runnable {
         return (1 << param1 & IntHashTable.field_c) != 0 ? true : false;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean matchesLocalDisplayName(byte param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         CharSequence var4 = null;
@@ -208,7 +208,7 @@ final class AsyncUrlDownload implements Runnable {
         try {
           if (param0 != 82) {
             var3 = (String) null;
-            AsyncUrlDownload.a((byte) -21, (String) null);
+            AsyncUrlDownload.matchesLocalDisplayName((byte) -21, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
           stackIn_3_0 = ArchiveProvider.field_b.equals(LevelLostExitPhase.normalizeDisplayName(60136, var4));
@@ -299,7 +299,7 @@ final class AsyncUrlDownload implements Runnable {
                 var11_ref_String = "";
               }
               HighScoreNameEntry.field_f.writeString(var11_ref_String, (byte) -23);
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -105, ArchiveLoadTask.field_j);
+              StartupRasterAndLoginSupport.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -105, ArchiveLoadTask.field_j);
               HighScoreNameEntry.field_f.backpatchShortLength(977272835, -var10 + HighScoreNameEntry.field_f.position);
             } else {
               SectorCacheStore.field_c.position = 0;
@@ -322,7 +322,7 @@ final class AsyncUrlDownload implements Runnable {
               HighScoreNameEntry.field_f.writeByte(true, 16);
               HighScoreNameEntry.field_f.position = HighScoreNameEntry.field_f.position + 1;
               var9 = HighScoreNameEntry.field_f.position;
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
+              StartupRasterAndLoginSupport.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
               HighScoreNameEntry.field_f.backpatchByteLength((byte) 46, HighScoreNameEntry.field_f.position - var9);
             }
             HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);

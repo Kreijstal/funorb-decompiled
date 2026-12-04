@@ -22,7 +22,7 @@ final class ClientClockSupport {
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!SafeTile.isAsciiLetter((char) var3, (byte) -14) &&
-              !ag.isAsciiDigit((char) var3, 48)) {
+              !SpiderSpritesAndMenuText.isAsciiDigit((char) var3, 48)) {
               return true;
             }
           }
@@ -62,10 +62,10 @@ final class ClientClockSupport {
           try {
             var6 = new byte[param0];
             var2 = var6;
-            if (fp.field_e != null) {
+            if (SaveResultsAndMembershipSupport.field_e != null) {
               try {
-                fp.field_e.seek(0L, -1);
-                fp.field_e.readFully(var6, -88);
+                SaveResultsAndMembershipSupport.field_e.seek(0L, -1);
+                SaveResultsAndMembershipSupport.field_e.readFully(var6, -88);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var6[var3_int] == 0) {
                     continue;

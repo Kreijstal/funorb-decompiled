@@ -94,7 +94,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0, HighScoreSubmission param1, byte param2) {
+    final static void writeHighScoreSubmissionPacket(int param0, HighScoreSubmission param1, byte param2) {
         CipherPacketBuffer var8 = null;
         CipherPacketBuffer var9 = null;
         int var4 = 0;
@@ -103,7 +103,7 @@ abstract class TextLayout {
         try {
           if (param2 > -122) {
             String var7 = (String) null;
-            TextLayout.a(114, true, 91, -82, (String) null);
+            TextLayout.drawOutlinedSmallText(114, true, 91, -82, (String) null);
           }
           var8 = HighScoreNameEntry.field_f;
           var9 = var8;
@@ -156,7 +156,7 @@ abstract class TextLayout {
         return -8;
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, String param4) {
+    final static void drawOutlinedSmallText(int param0, boolean param1, int param2, int param3, String param4) {
         try {
           if (param1) {
             TextLayout.a(false);
@@ -177,7 +177,7 @@ abstract class TextLayout {
         int var5 = CrazyCrystals.field_B;
         if (param1 != 62) {
           HighScoreSubmission var6 = (HighScoreSubmission) null;
-          TextLayout.a(-55, (HighScoreSubmission) null, (byte) 111);
+          TextLayout.writeHighScoreSubmissionPacket(-55, (HighScoreSubmission) null, (byte) 111);
         }
         for (var3 = 0; var3 < this.field_h.length; var3++) {
           var4 = this.field_h[var3];
@@ -309,12 +309,12 @@ abstract class TextLayout {
             var3 = ClientTextEncoding.field_a[DefaultTextWidgetRenderer.field_l.field_c];
             if (var3 == 2 ||
               var3 == 5) {
-              FullscreenStatusDialog.f(false);
+              FullscreenStatusDialog.resetSessionMenu(false);
             }
           } else {
             if (var2 != 0 &&
               SpatialSoundEffect.field_g != 2) {
-              FullscreenStatusDialog.f(false);
+              FullscreenStatusDialog.resetSessionMenu(false);
             }
           }
           if (0 == var3 &&

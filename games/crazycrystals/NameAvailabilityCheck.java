@@ -22,7 +22,7 @@ final class NameAvailabilityCheck {
     }
 
     final static void initializePlayerDeathSoundPlayers(byte param0) {
-        vl.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierTallyStep.field_e, 100, 0));
+        ArchiveProgressDisplay.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierTallyStep.field_e, 100, 0));
         SecondaryNodeDeque.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountFormValue.field_g, 100, 0));
         if (param0 >= -95) {
           field_a = (String) null;
@@ -91,9 +91,9 @@ final class NameAvailabilityCheck {
           PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
           ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
           KeyboardFrameStateSupport.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
-          BombClearingBonus.field_i = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo12", 17153));
-          AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14", 17153));
-          DelayedIncomingPacket.field_m = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14bold", 17153));
+          BombClearingBonus.field_i = (BitmapFont) ((Object) FontAndLevelProgressSupport.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo12", 17153));
+          AsyncUrlDownload.field_h = (BitmapFont) ((Object) FontAndLevelProgressSupport.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14", 17153));
+          DelayedIncomingPacket.field_m = (BitmapFont) ((Object) FontAndLevelProgressSupport.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.loadNamedIndexedSprite(param2, "commonui", (byte) -92, "dropdown");
           var5 = SafeTile.loadNamedIndexedSprites(param2, "screen_options", "commonui", false);

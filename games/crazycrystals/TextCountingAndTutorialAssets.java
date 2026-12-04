@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lp {
+final class TextCountingAndTutorialAssets {
     static byte[][][] field_a;
     static PcmSample field_b;
     static String field_c;
@@ -11,7 +11,7 @@ final class lp {
         field_a = (byte[][][]) null;
         if (param0 != 0) {
           CharSequence var2 = (CharSequence) null;
-          lp.countCharacterOccurrences((CharSequence) null, (byte) 7, 'D');
+          TextCountingAndTutorialAssets.countCharacterOccurrences((CharSequence) null, (byte) 7, 'D');
         }
         field_c = null;
     }

@@ -154,9 +154,9 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           }
           BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-          fp.field_a = fp.field_a + 32;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 32;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 32;
-          je.field_j = je.field_j + 16;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 16;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 16;
           BallClearingBonus.field_j = BallClearingBonus.field_j + 16;
           LoginMethodToken.field_g = LoginMethodToken.field_g + 16;
@@ -216,8 +216,8 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             this.field_x = param1;
             this.field_u = param6;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
-            fp.field_a = fp.field_a + 40;
-            je.field_j = je.field_j + 20;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
             this.field_t = true;
             this.field_v = param2;
@@ -439,7 +439,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         try {
           var4_int = -1;
           for (var5 = param0; param2 > var5; var5++) {
-            var4_int = oe.field_b[(var4_int ^ param1[var5]) & 255] ^ var4_int >>> 8;
+            var4_int = PlayerAndAccountResultSupport.field_b[(var4_int ^ param1[var5]) & 255] ^ var4_int >>> 8;
           }
           var4_int = var4_int ^ param3;
           stackIn_5_0 = var4_int;
@@ -632,8 +632,8 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           if (this.field_r) {
             BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-            fp.field_a = fp.field_a + 2;
-            je.field_j = je.field_j + 1;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 2;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 1;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
             param0[param1][param3 - 1].receiveSpiderWebPropagation(120, this.field_p, 0, param0, this.field_w, param1, 1, param3 - 1);

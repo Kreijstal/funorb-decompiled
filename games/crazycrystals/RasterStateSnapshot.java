@@ -73,7 +73,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             return;
           }
           if (var4 != 0) {
-            AlphaWidgetContainer.field_A[0] = je.field_g;
+            AlphaWidgetContainer.field_A[0] = SessionMenuAndScoreState.field_g;
             var5 = var3.field_j;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               AlphaWidgetContainer.field_A[var6_int] = var14.readString(param0 + 128);
@@ -100,7 +100,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               var18[0][1 + var10 * 4] = MusicPatch.field_l[var11];
               var18[0][2 + var10 * 4] = BufferedSocket.field_i[var11];
               var18[0][3 + var10 * 4] = StickyBall.field_u[var11];
-              if (AsyncUrlDownload.a((byte) 82, AlphaWidgetContainer.field_A[var11]) &&
+              if (AsyncUrlDownload.matchesLocalDisplayName((byte) 82, AlphaWidgetContainer.field_A[var11]) &&
                 0 == BufferedSocket.field_i[var11] + MusicPatch.field_l[var11] + StickyBall.field_u[var11]) {
                 var6[0][var10] = null;
                 var10--;
@@ -118,7 +118,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               var18[1][var13 * 4 + 1] = MusicPatch.field_l[var11Lifetime1];
               var18[1][var13 * 4 + 2] = BufferedSocket.field_i[var11Lifetime1];
               var18[1][4 * var13 + 3] = StickyBall.field_u[var11Lifetime1];
-              if (AsyncUrlDownload.a((byte) 82, AlphaWidgetContainer.field_A[var11Lifetime1]) &&
+              if (AsyncUrlDownload.matchesLocalDisplayName((byte) 82, AlphaWidgetContainer.field_A[var11Lifetime1]) &&
                 BufferedSocket.field_i[var11Lifetime1] + (MusicPatch.field_l[var11Lifetime1] + StickyBall.field_u[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;

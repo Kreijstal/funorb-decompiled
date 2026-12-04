@@ -47,7 +47,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
         RuntimeException var2_ref = null;
         var5 = CrazyCrystals.field_B;
         try {
-          if (vl.field_d == null) {
+          if (ArchiveProgressDisplay.field_d == null) {
             stackIn_3_0 = null;
             return (ContactListEntry) (stackIn_3_0);
           }
@@ -56,7 +56,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ContactListEntry) (vl.field_d.findFirstByKey((long)var2.hashCode(), param0));
+          var3 = (ContactListEntry) (ArchiveProgressDisplay.field_d.findFirstByKey((long)var2.hashCode(), param0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_fb);
             var4 = LevelLostExitPhase.normalizeDisplayName(60136, var7);
@@ -67,7 +67,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (ContactListEntry) (vl.field_d.findNextByKey(50));
+            var3 = (ContactListEntry) (ArchiveProgressDisplay.field_d.findNextByKey(50));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

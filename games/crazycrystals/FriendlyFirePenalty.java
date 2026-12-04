@@ -90,7 +90,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
     }
 
     final static void b(int param0) {
-        ne.field_b = false;
+        NameCheckAndPixelEffects.field_b = false;
         ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(param0 ^ 287);
         if (param0 != 480) {
           field_l = (BinaryBitmapFont) null;

@@ -23,7 +23,7 @@ final class RememberedLoginMethod {
         try {
           var2 = WhirlpoolHasher.getCookieValue(true, param1, "jagex-last-login-method");
           if (var2 == null) {
-            stackIn_3_0 = je.field_b;
+            stackIn_3_0 = SessionMenuAndScoreState.field_b;
             return stackIn_3_0;
           }
           if (param0 != -11662) {
@@ -34,7 +34,7 @@ final class RememberedLoginMethod {
           var4 = 0;
           while (true) {
             if (var4 >= var3.length) {
-              stackIn_14_0 = je.field_b;
+              stackIn_14_0 = SessionMenuAndScoreState.field_b;
               return stackIn_14_0;
             }
             var5 = var3[var4];

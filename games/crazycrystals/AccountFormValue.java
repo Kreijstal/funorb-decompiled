@@ -67,7 +67,7 @@ final class AccountFormValue {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (null == PlayerFallIntoHoleAnimation.field_f) {
             if (null != SpiderRevealStep.field_k) {
-              SpiderRevealStep.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              SpiderRevealStep.field_k.drawParagraph(ArchiveProgressDisplay.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -77,7 +77,7 @@ final class AccountFormValue {
             var6.draw(245, 199);
           } else {
             if (null != SpiderRevealStep.field_k) {
-              SpiderRevealStep.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              SpiderRevealStep.field_k.drawParagraph(ArchiveProgressDisplay.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           if (param0) {

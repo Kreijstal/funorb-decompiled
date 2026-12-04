@@ -27,7 +27,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           if (param1 != 0) {
             OffsetSparkBurstOverlay.createFirstRgbSprite(false);
           }
-          var2 = new BinaryBitmapFont(param0, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, DecodedSpritePixels.field_c);
+          var2 = new BinaryBitmapFont(param0, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, SessionMenuAndScoreState.field_c, DecodedSpritePixels.field_c);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -290,7 +290,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
         int var4_int = 0;
         RgbSprite var4 = null;
         int var5 = CrazyCrystals.field_B;
-        int var1 = je.field_c[0] * PlayerExplosionAnimation.field_l[0];
+        int var1 = SessionMenuAndScoreState.field_c[0] * PlayerExplosionAnimation.field_l[0];
         byte[] var7 = DecodedSpritePixels.field_c[0];
         int[] var3 = new int[var1];
         RgbSprite var4Lifetime1;
@@ -299,7 +299,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_int])];
           }
-          var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
+          var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], SessionMenuAndScoreState.field_c[0], var3);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           return var4;
         }
@@ -307,7 +307,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
           var3[var4_intLifetime1] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_intLifetime1])];
         }
-        var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
+        var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], SessionMenuAndScoreState.field_c[0], var3);
         TextLinkRenderer.clearDecodedSpriteData(2188450);
         return var4Lifetime1;
     }

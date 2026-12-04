@@ -247,7 +247,7 @@ final class LaserBeamTile extends TileOverlay {
               var6 = var4.field_h;
               var7 = var4.field_j;
               ClientContextException.field_d[0].field_j = false;
-              ClientContextException.field_d[0].field_g = je.field_g;
+              ClientContextException.field_d[0].field_g = SessionMenuAndScoreState.field_g;
               ClientContextException.field_d[0].field_a = null;
               for (var8_int = 1; var5 > var8_int; var8_int++) {
                 ClientContextException.field_d[var8_int].field_g = var27.readString(123);
@@ -293,8 +293,8 @@ final class LaserBeamTile extends TileOverlay {
                     }
                   }
                   if (var21 != null &&
-                    AsyncUrlDownload.a((byte) 82, var21)) {
-                    var8[1][var13] = je.field_g;
+                    AsyncUrlDownload.matchesLocalDisplayName((byte) 82, var21)) {
+                    var8[1][var13] = SessionMenuAndScoreState.field_g;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var27.position = var24;
@@ -373,7 +373,7 @@ final class LaserBeamTile extends TileOverlay {
             return stackIn_4_0;
           }
           var4 = (LaserBeamTile) null;
-          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new LaserBeamTile(BallRevealStep.field_j, new FloorTile(-1), (LaserBeamTile) null), (byte) -83, gg.field_e);
+          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new LaserBeamTile(BallRevealStep.field_j, new FloorTile(-1), (LaserBeamTile) null), (byte) -83, AccountFlowAndDeathAnimationSupport.field_e);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class AccountFlowAndDeathAnimationSupport {
     static String field_e;
     static LoginMethodToken field_d;
     static int field_c;
@@ -12,7 +12,7 @@ final class gg {
         Boolean var1 = null;
         Boolean var1Lifetime1;
         if (param0 != -23387) {
-          gg.takeAccountLookupResult(73);
+          AccountFlowAndDeathAnimationSupport.takeAccountLookupResult(73);
           var1 = LevelCompleteScene.field_f;
           LevelCompleteScene.field_f = null;
           return var1;
@@ -45,7 +45,7 @@ final class gg {
             return stackIn_2_0;
           }
           if (param2 instanceof FallingTileEntity) {
-            vl.field_f.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
+            ArchiveProgressDisplay.field_f.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
             stackIn_20_0 = new SingleSequencePlayerAnimation(param0, 20);
             return (PlayerTileAnimation) ((Object) stackIn_20_0);
           }
@@ -153,7 +153,7 @@ final class gg {
         field_e = null;
         field_d = null;
         if (param0 > -104) {
-          gg.createPlayerDeathAnimation((PlayerTileEntity) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
+          AccountFlowAndDeathAnimationSupport.createPlayerDeathAnimation((PlayerTileEntity) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
         }
     }
 

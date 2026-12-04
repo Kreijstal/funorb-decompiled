@@ -82,7 +82,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           }
           this.field_f = false;
           this.field_o = false;
-          if (!rc.isOfflinePlayActive(-98)) {
+          if (!CampaignAndOfflineSupport.isOfflinePlayActive(-98)) {
             this.d(136);
           }
         }
@@ -98,7 +98,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
             this.updateHoveredMenuControl((byte) 118);
             return;
           }
-          if (!rc.isOfflinePlayActive(-93)) {
+          if (!CampaignAndOfflineSupport.isOfflinePlayActive(-93)) {
             if (WallTile.field_q == 96) {
               DisplayMode.field_c = (DisplayMode.field_c + 3 - 1) % 3;
               this.field_b.field_c = DisplayMode.field_c;
@@ -186,7 +186,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         }
         if (this.field_b.field_c == 3 &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.isOfflinePlayActive(-59)) {
+          CampaignAndOfflineSupport.isOfflinePlayActive(-59)) {
           this.field_f = true;
           return true;
         }
@@ -216,7 +216,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -72) {
-            stackIn_6_0 = (null != rg.findFriendByName(param1, (byte) 120));
+            stackIn_6_0 = (null != LoginResultAndFriendLookup.findFriendByName(param1, (byte) 120));
             return stackIn_6_0;
           }
           return true;
@@ -266,7 +266,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         int var6Lifetime1;
         var14 = CrazyCrystals.field_B;
         if (this.field_k == null &&
-          !rc.isOfflinePlayActive(-56)) {
+          !CampaignAndOfflineSupport.isOfflinePlayActive(-56)) {
           this.field_k = EmailValidationError.getOrRequestHighScoreTable(this.field_i, 125, 3, 10, 1);
         }
         this.field_g.drawMenuBackground(75);
@@ -295,7 +295,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, ClientClockSupport.field_b);
         FriendlyFirePenalty.field_l.drawString(GuestPlayConfirmationForm.field_G, 100, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(GuestAccountMenu.field_m, 340, 136, 16760896, -1);
-        FriendlyFirePenalty.field_l.drawRightAligned(tg.field_a, 440, 136, 16760896, -1);
+        FriendlyFirePenalty.field_l.drawRightAligned(StartupRasterAndLoginSupport.field_a, 440, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(AnimatedResultScene.field_d, 560, 136, 16760896, -1);
         for (var6 = 0; var6 < 10; var6++) {
           var7 = 8438015;
@@ -340,7 +340,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
             if (var5 < 0 &&
               null != ClientClockSupport.field_b &&
               ClientClockSupport.field_b.field_k == this.field_k.field_g) {
-              FriendlyFirePenalty.field_l.drawString(je.field_g, 100, 366, 16777215, -1);
+              FriendlyFirePenalty.field_l.drawString(SessionMenuAndScoreState.field_g, 100, 366, 16777215, -1);
               FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(MusicPatch.field_q + 1), 340, 366, 16777215, -1);
               stackIn_46_0 = FriendlyFirePenalty.field_l;
               if (this.field_t - 1 == NineSliceRenderer.field_b) {
@@ -397,7 +397,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         if (param0 != 136) {
           HighscoreCategoryMenu.clearStaticReferences((byte) -42);
         }
-        if (!rc.isOfflinePlayActive(param0 ^ -163)) {
+        if (!CampaignAndOfflineSupport.isOfflinePlayActive(param0 ^ -163)) {
           this.field_r = PlayerFallIntoHoleAnimation.field_g;
           var2 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[0]);
           var3 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[1]);
@@ -413,7 +413,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           this.field_r = SingleSequencePlayerAnimation.field_f;
           this.field_d[3] = (MenuControl) ((Object) new TextMenuButton(200, 417, 240, AccountServiceResult.field_a, 2));
         }
-        this.field_d[4] = (MenuControl) ((Object) new TextMenuButton(200, 450, 240, ag.field_a, 2));
+        this.field_d[4] = (MenuControl) ((Object) new TextMenuButton(200, 450, 240, SpiderSpritesAndMenuText.field_a, 2));
     }
 
     static {

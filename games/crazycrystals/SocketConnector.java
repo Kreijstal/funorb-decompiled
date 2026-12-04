@@ -342,7 +342,7 @@ abstract class SocketConnector {
           }
           var2Lifetime6 = LevelProgressUpdate.loadRootArchiveFile("keycode_p1down", 1);
           if (var2Lifetime6 != null) {
-            tg.field_b = 255 & var2Lifetime6[0];
+            StartupRasterAndLoginSupport.field_b = 255 & var2Lifetime6[0];
           }
           var2Lifetime7 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2left", 1);
           if (null != var2Lifetime7) {
@@ -1125,7 +1125,7 @@ abstract class SocketConnector {
           }
           var2Lifetime201 = LevelProgressUpdate.loadRootArchiveFile("laserbeam_information", 1);
           if (null != var2Lifetime201) {
-            gg.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -83, var2Lifetime201);
+            AccountFlowAndDeathAnimationSupport.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -83, var2Lifetime201);
           }
           var2Lifetime202 = LevelProgressUpdate.loadRootArchiveFile("log_name", 1);
           if (null != var2Lifetime202) {
@@ -1253,7 +1253,7 @@ abstract class SocketConnector {
           }
           var2Lifetime233 = LevelProgressUpdate.loadRootArchiveFile("bonus_mostcrystals", 1);
           if (var2Lifetime233 != null) {
-            me.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -71, var2Lifetime233);
+            AccountErrorAndReportState.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -71, var2Lifetime233);
           }
           var2Lifetime234 = LevelProgressUpdate.loadRootArchiveFile("bonus_lastcrystal", 1);
           if (null != var2Lifetime234) {
@@ -1273,7 +1273,7 @@ abstract class SocketConnector {
           }
           var2Lifetime238 = LevelProgressUpdate.loadRootArchiveFile("bonus_lastball", 1);
           if (var2Lifetime238 != null) {
-            je.field_h = EncodedNameLoginCredentials.decodeCp1252Text((byte) -85, var2Lifetime238);
+            SessionMenuAndScoreState.field_h = EncodedNameLoginCredentials.decodeCp1252Text((byte) -85, var2Lifetime238);
           }
           var2Lifetime239 = LevelProgressUpdate.loadRootArchiveFile("bonus_allspiders", 1);
           if (var2Lifetime239 != null) {
@@ -1305,7 +1305,7 @@ abstract class SocketConnector {
           }
           var2Lifetime246 = LevelProgressUpdate.loadRootArchiveFile("tutorial_1_14", 1);
           if (null != var2Lifetime246) {
-            cm.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -65, var2Lifetime246);
+            MembershipAndSessionMenuSupport.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -65, var2Lifetime246);
           }
           var2Lifetime247 = LevelProgressUpdate.loadRootArchiveFile("tutorial_2_1", 1);
           if (var2Lifetime247 != null) {
@@ -1337,7 +1337,7 @@ abstract class SocketConnector {
           }
           var2Lifetime254 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_19", 1);
           if (var2Lifetime254 != null) {
-            fp.field_f = EncodedNameLoginCredentials.decodeCp1252Text((byte) -72, var2Lifetime254);
+            SaveResultsAndMembershipSupport.field_f = EncodedNameLoginCredentials.decodeCp1252Text((byte) -72, var2Lifetime254);
           }
           var2Lifetime255 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_24", 1);
           if (var2Lifetime255 != null) {
@@ -1349,7 +1349,7 @@ abstract class SocketConnector {
           }
           var2Lifetime257 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_5", 1);
           if (var2Lifetime257 != null) {
-            lp.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime257);
+            TextCountingAndTutorialAssets.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime257);
           }
           var2Lifetime258 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_10", 1);
           if (null != var2Lifetime258) {
@@ -1369,7 +1369,7 @@ abstract class SocketConnector {
           }
           var2Lifetime262 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_6", 1);
           if (var2Lifetime262 != null) {
-            hc.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -97, var2Lifetime262);
+            LevelRestartAndClientServices.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -97, var2Lifetime262);
           }
           var2Lifetime263 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_9", 1);
           if (null != var2Lifetime263) {

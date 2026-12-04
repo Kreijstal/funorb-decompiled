@@ -18,11 +18,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void f(boolean param0) {
+    final static void resetSessionMenu(boolean param0) {
         ClientSessionPacketSupport.field_a = null;
         OffsetEntityTile.field_r = null;
         SpiderTallyStep.field_h = param0 ? true : false;
-        ne.field_a = null;
+        NameCheckAndPixelEffects.field_a = null;
         ClientClockSupport.field_c = null;
     }
 

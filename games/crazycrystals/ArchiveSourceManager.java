@@ -157,7 +157,7 @@ final class ArchiveSourceManager {
           var9 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var9.readUnsignedByte(255);
           if (var2 == 0) {
-            var8 = (ServicePayloadRequest) (je.field_a.beginForward(32073));
+            var8 = (ServicePayloadRequest) (SessionMenuAndScoreState.field_a.beginForward(32073));
             if (var8 == null) {
               GameLoginHandshake.closeGameSocket(4);
               return;

@@ -14,10 +14,10 @@ final class ClientSessionPacketSupport {
         if (param0 != 100) {
           return false;
         }
-        if (null == ne.field_f) {
+        if (null == NameCheckAndPixelEffects.field_f) {
           return false;
         }
-        if (!ne.field_f.canUseAdaptiveSize(true)) {
+        if (!NameCheckAndPixelEffects.field_f.canUseAdaptiveSize(true)) {
           return false;
         }
         return true;
@@ -129,10 +129,10 @@ final class ClientSessionPacketSupport {
           Exception var1 = null;
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;
-          if (fp.field_e != null) {
+          if (SaveResultsAndMembershipSupport.field_e != null) {
             try {
-              fp.field_e.seek(0L, -1);
-              fp.field_e.write(126, ConfirmedEmailAvailabilityValidator.field_n.payload, ConfirmedEmailAvailabilityValidator.field_n.position, 24);
+              SaveResultsAndMembershipSupport.field_e.seek(0L, -1);
+              SaveResultsAndMembershipSupport.field_e.write(126, ConfirmedEmailAvailabilityValidator.field_n.payload, ConfirmedEmailAvailabilityValidator.field_n.position, 24);
               decompiledRegionSelector0 = 0;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

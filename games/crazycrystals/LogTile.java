@@ -104,13 +104,13 @@ final class LogTile extends TileOverlay implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 24;
-          fp.field_a = fp.field_a + 24;
-          je.field_j = je.field_j + 12;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 24;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 12;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 12;
           if (param5 != -87) {
             field_m = -6L;
           }
-          cn.field_e.accumulateSpatialSound(64, 12 * param2, 12 * param1, 0, (byte) -111);
+          ReflectionCheckAndCameraState.field_e.accumulateSpatialSound(64, 12 * param2, 12 * param1, 0, (byte) -111);
           stackIn_3_0 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

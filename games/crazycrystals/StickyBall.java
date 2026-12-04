@@ -74,8 +74,8 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               }
               ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
               LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
-              fp.field_a = fp.field_a + 256;
-              je.field_j = je.field_j + 128;
+              SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 256;
+              SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 128;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 256;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 128;
               RememberedLoginMethod.field_a.accumulateSpatialSound(256, param1 * 12, 12 * param0, 0, (byte) -111);
@@ -571,12 +571,12 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                   LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
                   ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
-                  je.field_j = je.field_j - 1;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 1;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
-                  fp.field_a = fp.field_a - 2;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
-                  je.field_j = je.field_j + 20;
-                  fp.field_a = fp.field_a + 40;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
                   if (BoundedRandomAccessFile.field_e == 0) {
                     ProxyAuthenticationRequiredException.field_d = ProxyAuthenticationRequiredException.field_d | 1 << var7;

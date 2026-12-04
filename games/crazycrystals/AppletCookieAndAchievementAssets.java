@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class AppletCookieAndAchievementAssets {
     static PcmSample[] field_b;
     static int[] field_a;
     static RgbSprite[] field_c;
@@ -56,7 +56,7 @@ final class d {
         field_a = null;
         if (param0 != -8130) {
           String var2 = (String) null;
-          d.writeAppletSessionCookie((java.applet.Applet) null, (byte) -76, (String) null);
+          AppletCookieAndAchievementAssets.writeAppletSessionCookie((java.applet.Applet) null, (byte) -76, (String) null);
         }
     }
 

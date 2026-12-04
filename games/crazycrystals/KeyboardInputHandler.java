@@ -53,8 +53,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             RasterClipManager.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              rg.field_a.length > var2_int) {
-              var2_int = rg.field_a[var2_int] & -129;
+              LoginResultAndFriendLookup.field_a.length > var2_int) {
+              var2_int = LoginResultAndFriendLookup.field_a[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -114,8 +114,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           RasterClipManager.field_a = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
-            rg.field_a.length > var2_int) {
-            var2_int = rg.field_a[var2_int];
+            LoginResultAndFriendLookup.field_a.length > var2_int) {
+            var2_int = LoginResultAndFriendLookup.field_a[var2_int];
             if ((var2_int & 128) != 0) {
               var2_int = -1;
             }

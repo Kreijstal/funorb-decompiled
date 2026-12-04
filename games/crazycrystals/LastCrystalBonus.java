@@ -174,24 +174,24 @@ final class LastCrystalBonus extends ScoreModifier {
             ConfirmedEmailAvailabilityValidator.field_n = new CipherPacketBuffer(param6);
             HighScoreNameEntry.field_f = new CipherPacketBuffer(param4);
             ScoreTallyRevealPhase.field_l = param13;
-            gf.field_b = param3;
+            ClientServicesAndAudioState.field_b = param3;
             ProgressDialog.field_T = param8;
             GuestAccountMenu.field_f = param9;
             if (param0 > -70) {
               return;
             }
             LevelLostExitPhase.field_j = param2;
-            ag.field_b = param1;
+            SpiderSpritesAndMenuText.field_b = param1;
             ContactSortAndLevelState.field_a = param10;
             LogTile.field_m = param7;
-            fj.field_d = param11;
+            ByteStorageAndMenuSupport.field_d = param11;
             SpriteGeometry.field_r = param5;
             TextLayout.field_g = param12;
-            if (null == gf.field_b.field_s) {
+            if (null == ClientServicesAndAudioState.field_b.field_s) {
               return;
             }
             try {
-              fp.field_e = new BufferedRandomAccessFile(gf.field_b.field_s, 64, 0);
+              SaveResultsAndMembershipSupport.field_e = new BufferedRandomAccessFile(ClientServicesAndAudioState.field_b.field_s, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

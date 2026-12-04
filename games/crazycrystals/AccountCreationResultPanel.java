@@ -32,7 +32,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           InteractiveWidget var3 = (InteractiveWidget) null;
           this.onWidgetActivated((byte) -11, -96, 75, -54, (InteractiveWidget) null);
         }
-        this.showAccountCreationResult(-1, true, me.createAccountErrorResult(StartupLogoAndAccountSupport.field_c, 20, 248));
+        this.showAccountCreationResult(-1, true, AccountErrorAndReportState.createAccountErrorResult(StartupLogoAndAccountSupport.field_c, 20, 248));
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -69,13 +69,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           LoginPanel.field_N = new SpatialSoundEffect(var5);
           var6 = RawPcmStream.createForPlaybackRate(RasterStateSnapshot.field_h, 100, 0);
           var6.setLoopCount(-1);
-          fp.field_c = new SpatialSoundEffect(var6);
+          SaveResultsAndMembershipSupport.field_c = new SpatialSoundEffect(var6);
           var7 = RawPcmStream.createForPlaybackRate(TileInspectionEntry.field_c, 100, 0);
           var7.setLoopCount(-1);
           QuickChatAndSoundState.field_a = new SpatialSoundEffect(var7);
-          NameSuggestionsPanel.field_F = je.field_j;
+          NameSuggestionsPanel.field_F = SessionMenuAndScoreState.field_j;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
-          CheckboxRenderer.field_g = fp.field_a;
+          CheckboxRenderer.field_g = SaveResultsAndMembershipSupport.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
           LevelBoardSetup.resetAndStartCurrentLevel(-84, true, true);
@@ -175,7 +175,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(byte param0, int param1, int param2, int param3, InteractiveWidget param4) {
         if (this.field_ob) {
-          LoginPanel.a(-40, true, false);
+          LoginPanel.openLoginForm(-40, true, false);
           return;
         }
         try {

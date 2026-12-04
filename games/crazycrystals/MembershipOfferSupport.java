@@ -35,9 +35,9 @@ final class MembershipOfferSupport {
           if (ScoreTallyStep.field_b == null) {
             ScoreTallyStep.field_b = "0";
           }
-          fp.field_b = param1.getParameter("overxachievements");
-          if (null == fp.field_b) {
-            fp.field_b = "0";
+          SaveResultsAndMembershipSupport.field_b = param1.getParameter("overxachievements");
+          if (null == SaveResultsAndMembershipSupport.field_b) {
+            SaveResultsAndMembershipSupport.field_b = "0";
           }
           var6 = param1.getParameter("currency");
           if (var6 != null &&

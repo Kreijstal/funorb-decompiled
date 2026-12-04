@@ -102,7 +102,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           while (true) {
             var1 = (LevelProgressUpdate) (SurvivalBonus.field_l.removeFirst(0));
             if (var1 != null) {
-              lj.queueLevelProgressUpdate(5, var1, param0 ^ 120);
+              FontAndLevelProgressSupport.queueLevelProgressUpdate(5, var1, param0 ^ 120);
               continue;
             }
             break;

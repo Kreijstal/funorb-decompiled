@@ -132,11 +132,11 @@ final class GameLoginHandshake {
                 stackIn_45_0 = ((4 & var7) != 0);
                 BufferedRandomAccessFile.field_j = stackIn_45_0;
                 stackIn_48_0 = ((8 & var7) != 0);
-                ne.field_b = stackIn_48_0;
-                if (!ne.field_b) {
+                NameCheckAndPixelEffects.field_b = stackIn_48_0;
+                if (!NameCheckAndPixelEffects.field_b) {
                 }
               }
-              if (ag.field_b) {
+              if (SpiderSpritesAndMenuText.field_b) {
                 ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
                 ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
                 ConfirmedEmailAvailabilityValidator.field_n.readInt((byte) -29);
@@ -146,13 +146,13 @@ final class GameLoginHandshake {
                   SecondaryIntrusiveDeque.field_f[var8] = ConfirmedEmailAvailabilityValidator.field_n.readByte((byte) 113);
                 }
               }
-              je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
-              var11 = (CharSequence) ((Object) je.field_g);
+              SessionMenuAndScoreState.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
+              var11 = (CharSequence) ((Object) SessionMenuAndScoreState.field_g);
               ArchiveProvider.field_b = LevelLostExitPhase.normalizeDisplayName(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
               if (GameConnectionStage.field_c.getLoginRequestType(0) == CheckboxWidget.field_C) {
-                gg.field_d.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
+                AccountFlowAndDeathAnimationSupport.field_d.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
               } else {
                 if (GameConnectionStage.field_c.getLoginRequestType(0) == PlayerExplosionAnimation.field_n) {
                   ClientErrorReporter.field_c.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
@@ -179,7 +179,7 @@ final class GameLoginHandshake {
                 }
               }
               if (DelayedIncomingPacket.field_l > 0) {
-                fj.field_d = true;
+                ByteStorageAndMenuSupport.field_d = true;
               }
               HighScoreNameEntry.field_f.setCipherSeed(WallTile.field_r, true);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {

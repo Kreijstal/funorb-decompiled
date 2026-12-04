@@ -77,10 +77,10 @@ final class LoginPacketSupport {
           HighScoreNameEntry.field_f.writeInt(TextLayout.field_g, -16384);
           HighScoreNameEntry.field_f.writeLong(LogTile.field_m, (byte) 13);
           var6 = 0;
-          if (fj.field_d) {
+          if (ByteStorageAndMenuSupport.field_d) {
             var6 = var6 | 1;
           }
-          if (ag.field_b) {
+          if (SpiderSpritesAndMenuText.field_b) {
             var6 = var6 | 4;
           }
           if (param4) {
@@ -101,7 +101,7 @@ final class LoginPacketSupport {
           if (null != NetworkArchiveRequest.field_r) {
             HighScoreNameEntry.field_f.writePrefixedString(NetworkArchiveRequest.field_r, (byte) -117);
           }
-          tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
+          StartupRasterAndLoginSupport.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
           HighScoreNameEntry.field_f.backpatchShortLength(977272835, -var5_int + HighScoreNameEntry.field_f.position);
           HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
           return;

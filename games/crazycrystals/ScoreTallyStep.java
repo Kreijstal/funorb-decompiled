@@ -56,8 +56,8 @@ abstract class ScoreTallyStep {
             field_b = (String) null;
           }
           FieldValidationState.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          hc.field_a = new DiskCacheWorker(param1);
-          GrowableIntArray.field_d = new ArchiveSourceManager(FieldValidationState.field_d, hc.field_a);
+          LevelRestartAndClientServices.field_a = new DiskCacheWorker(param1);
+          GrowableIntArray.field_d = new ArchiveSourceManager(FieldValidationState.field_d, LevelRestartAndClientServices.field_a);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pb.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

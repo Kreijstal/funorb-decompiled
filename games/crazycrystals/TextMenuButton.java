@@ -24,7 +24,7 @@ final class TextMenuButton extends MenuControl {
         ScoreTallyRevealPhase.field_m.drawString(this.field_i, this.field_k + this.field_a, 17 + this.field_d, var4, -1);
     }
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void submitLoginFormCredentials(byte param0, String param1, String param2) {
         try {
           if (param0 != 1) {
             TextMenuButton.resetStaticState(-13);
@@ -44,7 +44,7 @@ final class TextMenuButton extends MenuControl {
         field_l = null;
     }
 
-    final static short[] a(byte param0, CipherPacketBuffer param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(byte param0, CipherPacketBuffer param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -179,7 +179,7 @@ final class TextMenuButton extends MenuControl {
     final static void a(int param0, int param1, int param2) {
         if (param1 != -20) {
           short[] var4 = (short[]) null;
-          TextMenuButton.a((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
+          TextMenuButton.readPackedShortArray((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
         }
         ViewportSizingController.field_b = param0;
         SpiderRevealStep.field_n = param2;

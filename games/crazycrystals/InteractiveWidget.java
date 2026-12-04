@@ -72,11 +72,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer(param0, 69, param2, param3);
           int var5_int = -17 % ((-50 - param1) / 59);
           if (this.field_s != 0) {
-            if (this.field_s == gg.field_c) {
+            if (this.field_s == AccountFlowAndDeathAnimationSupport.field_c) {
               return;
             }
             if (this.containsPointer(IsaacRandom.field_h, param3, false, param2, ScoreModifierCountStep.field_i) &&
-              gg.field_c == 0) {
+              AccountFlowAndDeathAnimationSupport.field_c == 0) {
               this.activateFromInput(IsaacRandom.field_h - param2, ScoreModifierCountStep.field_i - param3, -100, this.field_s);
             }
             this.pointerReleased(IsaacRandom.field_h, param2, param3, ScoreModifierCountStep.field_i, param0, 0);

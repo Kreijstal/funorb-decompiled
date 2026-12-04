@@ -137,7 +137,7 @@ abstract class PuzzleTile {
           AccountNameCheckStatus.field_b = ValidationStatusWidget.field_P;
           if (param3 == 255) {
             stackIn_9_0 = !(MirrorTile.field_n >= 13);
-            AccountNameCheckResultState.field_a = oe.createAccountSuccessResult(stackIn_9_0, (byte) 119);
+            AccountNameCheckResultState.field_a = PlayerAndAccountResultSupport.createAccountSuccessResult(stackIn_9_0, (byte) 119);
             var6 = (String[]) null;
             AccountDialogActions.publishAccountNameSuggestions((String[]) null, 3928);
           } else {
@@ -147,7 +147,7 @@ abstract class PuzzleTile {
               AccountDialogActions.publishAccountNameSuggestions(var4, 3928);
               AccountNameCheckResultState.field_a = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
             } else {
-              AccountNameCheckResultState.field_a = me.createAccountErrorResult(param2, 20, param3);
+              AccountNameCheckResultState.field_a = AccountErrorAndReportState.createAccountErrorResult(param2, 20, param3);
             }
           }
           if (param0 <= 119) {

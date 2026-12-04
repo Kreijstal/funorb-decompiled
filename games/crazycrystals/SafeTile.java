@@ -177,9 +177,9 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             0 == this.field_i) {
             LoginMethodToken.field_g = LoginMethodToken.field_g - 128;
             BallClearingBonus.field_j = BallClearingBonus.field_j - 128;
-            fp.field_a = fp.field_a + 2;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 2;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
-            je.field_j = je.field_j + 1;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 1;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;

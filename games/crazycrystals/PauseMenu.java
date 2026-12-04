@@ -97,7 +97,7 @@ final class PauseMenu extends MenuOverlay {
                       }
                     }
                   } else {
-                    ScoreTallyRevealPhase.field_m.drawCentred(vl.field_e, 240, param1 + 17, var9, -1);
+                    ScoreTallyRevealPhase.field_m.drawCentred(ArchiveProgressDisplay.field_e, 240, param1 + 17, var9, -1);
                   }
                 }
               } else {
@@ -137,7 +137,7 @@ final class PauseMenu extends MenuOverlay {
           }
           if (this.field_e.field_c == 1 &&
             this.field_e.isClickOrConfirmRequested(true)) {
-            hc.restartCurrentLevel(true, false);
+            LevelRestartAndClientServices.restartCurrentLevel(true, false);
             AlternateUsernameLoginCredentials.field_p = null;
             return true;
           }

@@ -65,7 +65,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus((byte) 45) == GzipDecompressor.field_b &&
                 !param0.equals(this.field_j.field_o)) {
-                stackIn_7_0 = lj.field_a;
+                stackIn_7_0 = FontAndLevelProgressSupport.field_a;
                 return stackIn_7_0;
               }
               stackIn_9_0 = var3.getValidationMessage(-16774);
@@ -76,7 +76,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_j.field_o)) {
             return null;
           }
-          stackIn_13_0 = lj.field_a;
+          stackIn_13_0 = FontAndLevelProgressSupport.field_a;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,9 +104,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
     final static boolean b(boolean param0) {
         if (param0) {
           MatchingFieldValidator.getCommonUiLoadProgress((byte) 86);
-          return ne.field_d;
+          return NameCheckAndPixelEffects.field_d;
         }
-        return ne.field_d;
+        return NameCheckAndPixelEffects.field_d;
     }
 
     final static String formatCompactExceptionTrace(byte param0, Throwable param1) throws IOException {

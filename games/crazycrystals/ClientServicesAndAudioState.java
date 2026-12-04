@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf {
+final class ClientServicesAndAudioState {
     static PlatformTaskDispatcher field_b;
     static AudioOutput field_c;
     static String field_d;

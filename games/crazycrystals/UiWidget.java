@@ -362,7 +362,7 @@ class UiWidget extends IntrusiveNode {
             if (CheckboxWidget.field_H != 0) {
               if (var5 == 0) {
                 if (WallTile.field_v == 0) {
-                  if (gg.field_c == 0 &&
+                  if (AccountFlowAndDeathAnimationSupport.field_c == 0 &&
                     DisplayNameSelectionPanel.field_D != 0) {
                     this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                     var8 = TextLinkRenderer.field_e;
@@ -383,7 +383,7 @@ class UiWidget extends IntrusiveNode {
                   if (this.pointerPressed(param3, ProfileDataRequest.field_h, this, false, param0, WallTile.field_v, LoadingScreenState.field_a)) {
                     param2 = false;
                     if (var7 == 0) {
-                      if (gg.field_c == 0 &&
+                      if (AccountFlowAndDeathAnimationSupport.field_c == 0 &&
                         DisplayNameSelectionPanel.field_D != 0) {
                         this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                         var9 = TextLinkRenderer.field_e;
@@ -403,7 +403,7 @@ class UiWidget extends IntrusiveNode {
                       break regionExit1;
                     }
                   }
-                  if (((gg.field_c == 0)) &&
+                  if (((AccountFlowAndDeathAnimationSupport.field_c == 0)) &&
                     ((DisplayNameSelectionPanel.field_D != 0))) {
                     this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                     var11 = TextLinkRenderer.field_e;
@@ -430,7 +430,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 if (var5 != 0) {
                   this.blur((byte) -118);
-                  if (gg.field_c == 0) {
+                  if (AccountFlowAndDeathAnimationSupport.field_c == 0) {
                     if (DisplayNameSelectionPanel.field_D == 0) {
                       break regionExit1;
                     }
@@ -453,7 +453,7 @@ class UiWidget extends IntrusiveNode {
                 }
               }
             }
-            if ((gg.field_c == 0) &&
+            if ((AccountFlowAndDeathAnimationSupport.field_c == 0) &&
               (DisplayNameSelectionPanel.field_D != 0)) {
               this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
               var13 = TextLinkRenderer.field_e;
@@ -476,7 +476,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         }
-        DisplayNameSelectionPanel.field_D = gg.field_c;
+        DisplayNameSelectionPanel.field_D = AccountFlowAndDeathAnimationSupport.field_c;
         if (param1) {
           return true;
         }

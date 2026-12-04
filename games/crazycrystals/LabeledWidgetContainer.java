@@ -29,8 +29,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void a(int param0, int param1, boolean param2) {
-        if (rc.field_b == null) {
-          rc.field_b = new int[2 * param0];
+        if (CampaignAndOfflineSupport.field_b == null) {
+          CampaignAndOfflineSupport.field_b = new int[2 * param0];
           if (param2) {
             field_E = -34;
           }
@@ -91,7 +91,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
           }
         } else {
-          if (param0 <= rc.field_b.length) {
+          if (param0 <= CampaignAndOfflineSupport.field_b.length) {
             if (param2) {
               field_E = -34;
             }
@@ -152,7 +152,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           } else {
-            rc.field_b = new int[2 * param0];
+            CampaignAndOfflineSupport.field_b = new int[2 * param0];
             if (param2) {
               field_E = -34;
             }

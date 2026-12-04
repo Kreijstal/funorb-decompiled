@@ -1174,8 +1174,8 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           }
           WeightedLruCache.field_a = WeightedLruCache.field_a - 3;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 6;
-          je.field_j = je.field_j - 3;
-          fp.field_a = fp.field_a - 6;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 3;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 6;
           stackIn_2_0 = this.g(param0, param1, param2, -1);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1213,8 +1213,8 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           this.copyTileAttribution((byte) 63, param2);
           WeightedLruCache.field_a = WeightedLruCache.field_a - 4;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 8;
-          fp.field_a = fp.field_a - 8;
-          je.field_j = je.field_j - 4;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 8;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 4;
           BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           return true;
@@ -1259,8 +1259,8 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
-          fp.field_a = fp.field_a + 20;
-          je.field_j = je.field_j + 10;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 20;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 10;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
           if (param2 > 0) {
             field_x = (PcmSample) null;

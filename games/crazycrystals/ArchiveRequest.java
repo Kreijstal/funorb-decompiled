@@ -154,7 +154,7 @@ abstract class ArchiveRequest extends DualLinkNode {
                 var26 = param1.field_y[var23];
                 HighScoreSubmission.field_q[var23] = (var18 * var26 + var25 * var15 + var24 * var12 >> 16) + var9;
                 KeyboardInputHandler.field_e[var23] = var10 + (var25 * var16 + (var13 * var24 + var19 * var26) >> 16);
-                d.field_a[var23] = (var25 * var17 + var24 * var14 + var26 * var20 >> 16) + var11;
+                AppletCookieAndAchievementAssets.field_a[var23] = (var25 * var17 + var24 * var14 + var26 * var20 >> 16) + var11;
                 var23++;
                 if (var30 != 0) {
                   decompiledFrameCompleted0 = false;

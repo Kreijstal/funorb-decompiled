@@ -67,9 +67,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             LoginMethodToken.field_g = LoginMethodToken.field_g + 1;
             ((MirrorTile) (var8)).field_o = this;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
-            je.field_j = je.field_j + 20;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
-            fp.field_a = fp.field_a + 40;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
           }
           stackIn_14_0 = var7;
           return stackIn_14_0;
@@ -130,15 +130,15 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                 if ((1 << var7 & var6_int) != 0) {
                   PlayerResultState.field_a[var7].appendResultFlag(false, (byte) -128);
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
-                  je.field_j = je.field_j - 1;
-                  fp.field_a = fp.field_a - 2;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 1;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
                   BallClearingBonus.field_j = BallClearingBonus.field_j - 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 6;
-                  fp.field_a = fp.field_a + 6;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 6;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 3;
-                  je.field_j = je.field_j + 3;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 3;
                   LoginMethodToken.field_g = LoginMethodToken.field_g + ScrollArrowButton.field_j;
                   ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
                   if (BoundedRandomAccessFile.field_e == 0) {
@@ -167,9 +167,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             ((MirrorTile) (var6)).field_p = null;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
-            fp.field_a = fp.field_a + 40;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
-            je.field_j = je.field_j + 20;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
           }
           stackIn_23_0 = this.field_l;
           return stackIn_23_0;
@@ -556,10 +556,10 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             field_B = -26;
           }
           AccountCreationAndBoardSupport.field_d = param3;
-          var4 = gf.field_c;
+          var4 = ClientServicesAndAudioState.field_c;
           synchronized (var4) {
             PlayerTileEntity.field_x.d(62);
-            gf.field_c.flushAndMarkDrainCheck();
+            ClientServicesAndAudioState.field_c.flushAndMarkDrainCheck();
           }
           SingleChildWidgetContainer.field_x = null;
           if (param0 != null) {
@@ -860,8 +860,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           BallClearingBonus.field_h = null;
           FullscreenFocusCanvas.field_c.applySpatialMix((byte) -17);
           FullscreenFocusCanvas.field_c = null;
-          cn.field_e.applySpatialMix((byte) -64);
-          cn.field_e = null;
+          ReflectionCheckAndCameraState.field_e.applySpatialMix((byte) -64);
+          ReflectionCheckAndCameraState.field_e = null;
           GameLoginHandshake.field_c.applySpatialMix((byte) -30);
           GameLoginHandshake.field_c = null;
           HighscoreCategoryMenu.field_n.applySpatialMix((byte) -32);
@@ -878,7 +878,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           LaserHubTile.field_q = null;
           StandardContentDialog.field_db.applySpatialMix((byte) -86);
           LoginPanel.field_N.applySpatialMix((byte) -16);
-          fp.field_c.applySpatialMix((byte) -84);
+          SaveResultsAndMembershipSupport.field_c.applySpatialMix((byte) -84);
           QuickChatAndSoundState.field_a.applySpatialMix((byte) -94);
           KeyCountStep.b(false);
         } catch (RuntimeException runtimeException) {

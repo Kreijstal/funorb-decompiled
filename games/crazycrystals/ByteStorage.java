@@ -154,7 +154,7 @@ abstract class ByteStorage {
                   FriendlyFirePenalty.field_l.drawParagraph(EncodedNameLoginCredentials.field_i, 484, -FriendlyFirePenalty.field_l.field_o + 15 + 4 + var3_int, 152, 1000, 16760896, -1, 1, 0, 20);
                   if (ScoreModifierCountStep.field_o.isEmpty() &&
                     ResizableModalDialog.field_O == 0 &&
-                    cn.field_d == null) {
+                    ReflectionCheckAndCameraState.field_d == null) {
                     var4_intLifetime1 = 16760896;
                     var5_int = FriendlyFirePenalty.field_l.lineCount(PuzzleTile.field_e, 152);
                     var6 = -(10 * var5_int) + 100;
@@ -179,7 +179,7 @@ abstract class ByteStorage {
               BombTallyStep.a(160, 54, var1_int - 54, LoginCredentials.field_b, 480, 160, param0 ^ 482);
               if ((ScoreModifierCountStep.field_o.isEmpty()) &&
                 (ResizableModalDialog.field_O == 0) &&
-                (cn.field_d == null) &&
+                (ReflectionCheckAndCameraState.field_d == null) &&
                 (!(ModalDialog.field_D instanceof LevelCompleteScene)) &&
                 (!FriendlyFirePenalty.field_i)) {
                 SoftwareRasterizer.setClip(484, 58, 636, var1_int - 4);
@@ -229,7 +229,7 @@ abstract class ByteStorage {
                 } else {
                   stackIn_146_2 = 16777215;
                 }
-                TextLayout.a(stackIn_145_0, stackIn_145_1, stackIn_146_2, 488, BombRevealStep.field_l);
+                TextLayout.drawOutlinedSmallText(stackIn_145_0, stackIn_145_1, stackIn_146_2, 488, BombRevealStep.field_l);
                 var4 = AlternateUsernameLoginCredentials.field_o;
                 var5 = DebouncedFieldValidator.field_a;
                 scanLoop1: while (true) {
@@ -282,7 +282,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_188_2 = 16760896;
                   }
-                  TextLayout.a(stackIn_187_0, stackIn_187_1, stackIn_188_2, 488, SparkBurstTileOverlay.field_u);
+                  TextLayout.drawOutlinedSmallText(stackIn_187_0, stackIn_187_1, stackIn_188_2, 488, SparkBurstTileOverlay.field_u);
                   stackIn_191_0 = AccountNameCheckResultState.field_b;
                   stackIn_191_1 = var2;
                   if (var3_intLifetime1Lifetime1 != 0) {
@@ -317,7 +317,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_216_2 = 16760896;
                   }
-                  TextLayout.a(stackIn_215_0, stackIn_215_1, stackIn_216_2, 488, SparkBurstTileOverlay.field_u);
+                  TextLayout.drawOutlinedSmallText(stackIn_215_0, stackIn_215_1, stackIn_216_2, 488, SparkBurstTileOverlay.field_u);
                   stackIn_219_0 = ResizableModalDialog.field_I;
                   stackIn_219_1 = var2;
                   if (var3_intLifetime1Lifetime2 == 0) {
@@ -350,7 +350,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_241_2 = 16760896;
                   }
-                  TextLayout.a(stackIn_240_0, stackIn_240_1, stackIn_241_2, 488, BoundedRandomAccessFile.field_f);
+                  TextLayout.drawOutlinedSmallText(stackIn_240_0, stackIn_240_1, stackIn_241_2, 488, BoundedRandomAccessFile.field_f);
                   stackIn_244_0 = DialogMessagePane.field_J;
                   stackIn_244_1 = var2;
                   if (var3_intLifetime1Lifetime3 == 0) {
@@ -365,7 +365,7 @@ abstract class ByteStorage {
             SoftwareRasterizer.setClip(0, 0, 640, 54);
             MarkedValueWidgetRenderer.a(224, ByteArrayPoolSupport.field_d, 162, 56, 2, 480, 0);
             SoftwareRasterizer.resetClip();
-            var2 = rc.field_a.size();
+            var2 = CampaignAndOfflineSupport.field_a.size();
             stackIn_247_0 = 1;
             stackIn_247_1 = CrystalTile.field_o;
           }
@@ -381,7 +381,7 @@ abstract class ByteStorage {
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 21, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 23, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 22, 16760896, -1);
-          var4Lifetime1 = ((CampaignLevel) (rc.field_a.elementAt(PlayerExplosionAnimation.field_o))).field_e;
+          var4Lifetime1 = ((CampaignLevel) (CampaignAndOfflineSupport.field_a.elementAt(PlayerExplosionAnimation.field_o))).field_e;
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 559, 42, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 561, 42, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 560, 41, 0, -1);
@@ -417,7 +417,7 @@ abstract class ByteStorage {
                 }
                 if (PlayerResultState.field_a[var7Lifetime1].field_b) {
                   boolean decompiledFrameRemainder2 = true;
-                  if (null == oe.field_a[var7Lifetime1]) {
+                  if (null == PlayerAndAccountResultSupport.field_a[var7Lifetime1]) {
                     var8 = ScoreModifierCountStep.field_o.size();
                     var9 = 0;
                     scanLoop2: while (true) {
@@ -1151,7 +1151,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("loading", 5236);
                 if (null != var2) {
-                  vl.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -125, var2);
+                  ArchiveProgressDisplay.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -125, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("offline", 5236);
                 if (null != var2) {
@@ -1593,7 +1593,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("connectionlost_reconnecting", 5236);
                 if (null != var2) {
-                  gg.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -80, var2);
+                  AccountFlowAndDeathAnimationSupport.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -80, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("connectionlost_withreason", 5236);
                 if (var2 != null) {
@@ -1989,7 +1989,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("login_no_displayname", 5236);
                 if (var2 != null) {
-                  gg.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -75, var2);
+                  AccountFlowAndDeathAnimationSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -75, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_username_tooltip", 5236);
                 if (null != var2) {
@@ -2105,7 +2105,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_passcontainsname_partial", 5236);
                 if (var2 != null) {
-                  rg.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -90, var2);
+                  LoginResultAndFriendLookup.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_checkname", 5236);
                 if (var2 != null) {
@@ -2133,7 +2133,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_mismatch", 5236);
                 if (null != var2) {
-                  lj.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -83, var2);
+                  FontAndLevelProgressSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -83, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_passwordvalid", 5236);
                 if (null != var2) {
@@ -2269,7 +2269,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_extradata", 5236);
                 if (null != var2) {
-                  gf.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -127, var2);
+                  ClientServicesAndAudioState.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -127, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_languages", 5236);
                 if (var2 != null) {
@@ -2381,7 +2381,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("fullscreen", 5236);
                 if (null != var2) {
-                  vl.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -77, var2);
+                  ArchiveProgressDisplay.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -77, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("screensize", 5236);
                 if (null != var2) {
@@ -2427,7 +2427,7 @@ abstract class ByteStorage {
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  ag.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2);
+                  SpiderSpritesAndMenuText.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("returntopausemenu", 5236);
                 if (var2 != null) {
@@ -2703,7 +2703,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unreachedlevel_createtip_line1", 5236);
                 if (null != var2) {
-                  me.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -113, var2);
+                  AccountErrorAndReportState.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -113, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unreachedlevel_createtip_line2", 5236);
                 if (null != var2) {
@@ -2715,7 +2715,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("memberslevel_logintip", 5236);
                 if (var2 != null) {
-                  vl.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -103, var2);
+                  ArchiveProgressDisplay.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -103, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("displayname_none", 5236);
                 if (null != var2) {
@@ -2791,7 +2791,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("hs_tolevel", 5236);
                 if (var2 != null) {
-                  tg.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2);
+                  StartupRasterAndLoginSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("hs_score", 5236);
                 if (null != var2) {
@@ -3043,15 +3043,15 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("members_expansion_benefits,0", 5236);
                 if (null != var2) {
-                  cm.field_b[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -71, var2);
+                  MembershipAndSessionMenuSupport.field_b[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -71, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("members_expansion_benefits,1", 5236);
                 if (var2 != null) {
-                  cm.field_b[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -65, var2);
+                  MembershipAndSessionMenuSupport.field_b[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -65, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("members_expansion_benefits,2", 5236);
                 if (null != var2) {
-                  cm.field_b[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
+                  MembershipAndSessionMenuSupport.field_b[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("members_expansion_price_top", 5236);
                 if (null != var2) {
@@ -3147,7 +3147,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("fs_accept_countdown_sing", 5236);
                 if (var2 != null) {
-                  rg.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
+                  LoginResultAndFriendLookup.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("fs_accept_countdown_pl", 5236);
                 if (null != var2) {
@@ -3198,7 +3198,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("mb_caption_title", 5236);
                 if (null != var2) {
-                  fp.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -86, var2);
+                  SaveResultsAndMembershipSupport.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -86, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("mb_including_gamename", 5236);
                 if (null != var2) {
@@ -3210,7 +3210,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("mb_full_access_2", 5236);
                 if (var2 != null) {
-                  fj.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -114, var2);
+                  ByteStorageAndMenuSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -114, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("mb_achievement_count_1", 5236);
                 if (var2 != null) {
@@ -3254,11 +3254,11 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("rating_mode_name,0", 5236);
                 if (null != var2) {
-                  fj.field_b[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -104, var2);
+                  ByteStorageAndMenuSupport.field_b[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -104, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("rating_mode_name,1", 5236);
                 if (var2 != null) {
-                  fj.field_b[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -69, var2);
+                  ByteStorageAndMenuSupport.field_b[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -69, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("rating_mode_long_name,0", 5236);
                 if (null != var2) {

@@ -28,7 +28,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(BombClearingBonus.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(gg.field_a, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(AccountFlowAndDeathAnimationSupport.field_a, var1, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(RankingTableRequest.field_i, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(GameAppletShell.field_k, (WidgetEventListener) null);
         this.field_G.field_t = BallRevealStep.field_k;
@@ -100,13 +100,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           try {
             var6 = null;
             if (MembershipOfferSupport.field_a.field_p != null) {
-              fj.field_c = new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_p, 5200, 0);
+              ByteStorageAndMenuSupport.field_c = new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_p, 5200, 0);
               MembershipOfferSupport.field_a.field_p = null;
-              var6 = new SectorCacheStore(255, fj.field_c, new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_g, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, ByteStorageAndMenuSupport.field_c, new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_g, 12000, 0), 2097152);
             }
             var7 = null;
             var8 = -47 % ((-23 - param1) / 46);
-            if (null != fj.field_c) {
+            if (null != ByteStorageAndMenuSupport.field_c) {
               if (null == DebouncedFieldValidator.field_d) {
                 DebouncedFieldValidator.field_d = new BufferedRandomAccessFile[MembershipOfferSupport.field_a.field_n.length];
               }
@@ -114,7 +114,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 DebouncedFieldValidator.field_d[param0] = new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_n[param0], 12000, 0);
                 MembershipOfferSupport.field_a.field_n[param0] = null;
               }
-              var7 = new SectorCacheStore(param0, fj.field_c, DebouncedFieldValidator.field_d[param0], 2097152);
+              var7 = new SectorCacheStore(param0, ByteStorageAndMenuSupport.field_c, DebouncedFieldValidator.field_d[param0], 2097152);
             }
             var9 = GrowableIntArray.field_d.getOrCreateArchiveSource(64, (SectorCacheStore) (var6), param4, param0, (SectorCacheStore) (var7));
             if (param2) {
@@ -309,7 +309,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             for (var6 = 0; var6 < var5; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (param3.field_i == param2.field_k[param0][var6] &&
-                AsyncUrlDownload.a((byte) 82, param2.field_i[param0][var6])) {
+                AsyncUrlDownload.matchesLocalDisplayName((byte) 82, param2.field_i[param0][var6])) {
                 for (var7 = 0; var4_int > var7; var7++) {
                   if (param3.field_p[var7] != param2.field_l[param0][var6 * var4_int + var7]) {
                     decompiledFrameCompleted0 = false;

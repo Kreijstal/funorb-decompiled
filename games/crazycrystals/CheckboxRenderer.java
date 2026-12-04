@@ -81,11 +81,11 @@ final class CheckboxRenderer implements WidgetRenderer {
 
     final static void a(boolean param0, int param1) {
         if (param1 == 1) {
-          LoginPanel.a(param1 ^ -39, false, param0);
+          LoginPanel.openLoginForm(param1 ^ -39, false, param0);
           return;
         }
         field_f = (String) null;
-        LoginPanel.a(param1 ^ -39, false, param0);
+        LoginPanel.openLoginForm(param1 ^ -39, false, param0);
     }
 
     final static String formatArchiveLoadingStatus(int param0, String param1, ResourceArchive param2, String param3) {

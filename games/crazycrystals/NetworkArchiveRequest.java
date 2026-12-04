@@ -39,7 +39,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           return (char)var2;
         }
         if (var2 < 160) {
-          var3 = tg.field_d[-128 + var2];
+          var3 = StartupRasterAndLoginSupport.field_d[-128 + var2];
           if (var3 == 0) {
             var3 = 63;
           }
@@ -65,14 +65,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final static void g(int param0) {
         CharSequence var3 = null;
-        je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(111);
+        SessionMenuAndScoreState.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(111);
         if (param0 == -1266) {
-          var3 = (CharSequence) ((Object) je.field_g);
+          var3 = (CharSequence) ((Object) SessionMenuAndScoreState.field_g);
           ArchiveProvider.field_b = LevelLostExitPhase.normalizeDisplayName(60136, var3);
           return;
         }
         field_r = (String) null;
-        CharSequence var2 = (CharSequence) ((Object) je.field_g);
+        CharSequence var2 = (CharSequence) ((Object) SessionMenuAndScoreState.field_g);
         ArchiveProvider.field_b = LevelLostExitPhase.normalizeDisplayName(60136, var2);
     }
 

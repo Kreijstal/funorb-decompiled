@@ -184,12 +184,12 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (!param2) {
           SoftwareRasterizer.clearRaster();
           var3 = -33 % ((param1 - 49) / 52);
-          d.a((byte) 90, param2);
+          AppletCookieAndAchievementAssets.a((byte) 90, param2);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 192);
         var3Lifetime1 = -33 % ((param1 - 49) / 52);
-        d.a((byte) 90, param2);
+        AppletCookieAndAchievementAssets.a((byte) 90, param2);
     }
 
     private final boolean submitRegistration(int param0) {
@@ -328,7 +328,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static MusicTrack a(boolean param0, String param1, byte param2) {
+    final static MusicTrack getOrLoadNamedMusicTrack(boolean param0, String param1, byte param2) {
         long var3_long = 0L;
         RuntimeException var3 = null;
         MusicTrack var5 = null;

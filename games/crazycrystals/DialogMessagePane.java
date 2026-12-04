@@ -82,7 +82,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             this.field_B.closeDialog((byte) -62);
             return;
           }
-          rc.setPendingAccountMenuAction(-25537, this.field_E[var7]);
+          CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, this.field_E[var7]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

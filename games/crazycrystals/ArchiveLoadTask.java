@@ -19,7 +19,7 @@ final class ArchiveLoadTask {
         Object var1 = null;
         var1 = IntrusiveDequeIterator.field_b;
         synchronized (var1) {
-          gg.field_c = MenuOverlay.field_b;
+          AccountFlowAndDeathAnimationSupport.field_c = MenuOverlay.field_b;
           PasswordFieldRenderer.field_s = PasswordFieldRenderer.field_s + 1;
           ScoreModifierCountStep.field_i = PlayerTileEntity.field_C;
           IsaacRandom.field_h = OffsetSparkBurstOverlay.field_s;

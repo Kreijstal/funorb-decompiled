@@ -43,11 +43,11 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(long param0, int param1);
 
-    final static void a(String param0, boolean param1, int param2) {
+    final static void showAccountProgressDialog(String param0, boolean param1, int param2) {
         try {
           ContentTransitionDialog.field_U = param1;
           InheritableUiStyle.field_t = true;
-          SectorCacheStore.field_a = new ProgressMessageDialog(LastCrystalBonus.field_g, DelayedIncomingPacket.field_m, param0, ne.field_d, ContentTransitionDialog.field_U);
+          SectorCacheStore.field_a = new ProgressMessageDialog(LastCrystalBonus.field_g, DelayedIncomingPacket.field_m, param0, NameCheckAndPixelEffects.field_d, ContentTransitionDialog.field_U);
           if (param2 != -13) {
             field_a = (String) null;
           }
@@ -130,7 +130,7 @@ abstract class FrameTimer {
           var23 = null;
           var12 = CrazyCrystals.field_B;
           try {
-            var13 = (ReflectionCheckRequest) (hc.field_b.beginForward(param1 + 41202));
+            var13 = (ReflectionCheckRequest) (LevelRestartAndClientServices.field_b.beginForward(param1 + 41202));
             var17 = var13;
             if (var17 == null) {
               return;

@@ -94,7 +94,7 @@ final class AchievementSubmission extends IntrusiveNode {
         int stackIn_45_0 = 0;
         int var6;
         int var7;
-        rc.field_b[SecondaryNodeDeque.field_c] = param3;
+        CampaignAndOfflineSupport.field_b[SecondaryNodeDeque.field_c] = param3;
         ClientErrorReporter.field_d[SecondaryNodeDeque.field_c] = SecondaryNodeDeque.field_c;
         TextMenuButton.field_l[SecondaryNodeDeque.field_c] = param2;
         if (param2 >= GuestPlayConfirmationForm.field_F) {

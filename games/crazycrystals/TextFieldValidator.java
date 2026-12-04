@@ -6,7 +6,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static String field_g;
     private EditableTextField field_h;
 
-    final static void a(byte param0, boolean param1, int param2) {
+    final static void showFullscreenStatusDialog(byte param0, boolean param1, int param2) {
         EncodedNameLoginCredentials.configureMenuThemeFromSprites(ScoreTallyRevealPhase.field_m, FriendlyFirePenalty.field_l, true, param1, LevelLostScene.field_m ? 280 : 480, 5, 20, 15, 26, 240, ByteArrayPoolSupport.field_d, DirectByteStorage.field_c, 0, param2, LevelLostScene.field_m ? 240 : 320, 20, 17);
         int var3 = -117 / ((param0 + 6) / 42);
     }
@@ -32,14 +32,14 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_h.field_o, (byte) -122);
     }
 
-    final static int a(int param0, byte param1) {
+    final static int recordArchiveConnectionFailure(int param0, byte param1) {
         int var3 = CrazyCrystals.field_B;
         AgeValidator.field_k = null;
         MenuSelectionInput.field_e = 0;
         WhirlpoolLookupTables.field_c = null;
         int var2 = TeleportTile.field_m;
         if (param1 > -99) {
-          TextFieldValidator.a(-41, (byte) -4);
+          TextFieldValidator.recordArchiveConnectionFailure(-41, (byte) -4);
           TeleportTile.field_m = CrazyCrystals.field_D;
           FieldValidationState.field_d.field_j = FieldValidationState.field_d.field_j + 1;
           CrazyCrystals.field_D = var2;

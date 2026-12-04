@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je {
+final class SessionMenuAndScoreState {
     static IntrusiveDeque field_a;
     static String field_h;
     static int field_j;

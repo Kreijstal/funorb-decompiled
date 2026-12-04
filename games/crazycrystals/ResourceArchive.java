@@ -509,7 +509,7 @@ final class ResourceArchive {
               if (0 != this.field_d) {
                 var7[var18Lifetime2] = var39[var17Lifetime3];
               } else {
-                var7[var18Lifetime2] = fj.storeBytes(false, true, var39[var17Lifetime3]);
+                var7[var18Lifetime2] = ByteStorageAndMenuSupport.storeBytes(false, true, var39[var17Lifetime3]);
               }
             }
           } else {
@@ -519,7 +519,7 @@ final class ResourceArchive {
               var11 = 0;
             }
             if (this.field_d == 0) {
-              var7[var11] = fj.storeBytes(false, true, var43);
+              var7[var11] = ByteStorageAndMenuSupport.storeBytes(false, true, var43);
             } else {
               var7[var11] = var36;
             }
@@ -543,7 +543,7 @@ final class ResourceArchive {
         if (this.field_c) {
           this.field_h[param0] = this.field_g.takeGroupData(param0, false);
         } else {
-          this.field_h[param0] = fj.storeBytes(false, true, this.field_g.takeGroupData(param0, false));
+          this.field_h[param0] = ByteStorageAndMenuSupport.storeBytes(false, true, this.field_g.takeGroupData(param0, false));
         }
         if (param1 != 24634) {
           field_a = (IndexedSprite[]) (this.field_h[2]);

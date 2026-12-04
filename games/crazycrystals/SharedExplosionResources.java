@@ -10,7 +10,7 @@ class SharedExplosionResources extends DualLinkNode {
         int var2;
         int var3;
         PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o + 1;
-        var2 = rc.field_a.size();
+        var2 = CampaignAndOfflineSupport.field_a.size();
         if (CrystalTile.field_o == 1) {
           if (DelayedIncomingPacket.field_l == 0) {
             var2 = 15;
@@ -18,10 +18,10 @@ class SharedExplosionResources extends DualLinkNode {
             var3 = FrameTimer.field_b[CrystalTile.field_o] + 1;
             if (var2 <= var3) {
               if (var2 > PlayerExplosionAnimation.field_o) {
-                CheckboxRenderer.field_g = fp.field_a;
+                CheckboxRenderer.field_g = SaveResultsAndMembershipSupport.field_a;
                 ValidationStatusIcon.field_F = WeightedLruCache.field_a;
                 AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
-                NameSuggestionsPanel.field_F = je.field_j;
+                NameSuggestionsPanel.field_F = SessionMenuAndScoreState.field_j;
                 LevelBoardSetup.resetAndStartCurrentLevel(-105, true, param1);
                 FrontendMenu.field_c = true;
                 return;
@@ -38,10 +38,10 @@ class SharedExplosionResources extends DualLinkNode {
           }
         }
         if (var2 > PlayerExplosionAnimation.field_o) {
-          CheckboxRenderer.field_g = fp.field_a;
+          CheckboxRenderer.field_g = SaveResultsAndMembershipSupport.field_a;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
-          NameSuggestionsPanel.field_F = je.field_j;
+          NameSuggestionsPanel.field_F = SessionMenuAndScoreState.field_j;
           LevelBoardSetup.resetAndStartCurrentLevel(-105, true, param1);
           FrontendMenu.field_c = true;
           return;

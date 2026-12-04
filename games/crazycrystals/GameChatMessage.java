@@ -68,7 +68,7 @@ final class GameChatMessage {
         this.field_j = SingleChildWidgetContainer.field_u;
         this.field_h = PlayerTileAnimation.field_b;
         this.field_d = ProgressMessageDialog.field_kb;
-        this.field_f = lj.field_b;
+        this.field_f = FontAndLevelProgressSupport.field_b;
         this.field_b = CipherPacketBuffer.field_s;
         this.field_g = KeyboardInputHandler.field_d;
     }

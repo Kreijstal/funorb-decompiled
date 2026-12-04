@@ -19,7 +19,7 @@ final class CampaignKeyRequest extends IntrusiveNode {
     final static int pollArchiveStartupStatus(byte param0) {
         GrowableIntArray.field_d.pollArchiveSources(true);
         if (!FieldValidationState.field_d.pollNetwork((byte) 94)) {
-          return StripedProgressWidget.i(1);
+          return StripedProgressWidget.pollArchiveConnectionHandshake(1);
         }
         if (param0 > -56) {
           return 98;

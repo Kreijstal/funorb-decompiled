@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fp {
+final class SaveResultsAndMembershipSupport {
     static BufferedRandomAccessFile field_e;
     static String field_d;
     static String field_b;
@@ -18,7 +18,7 @@ final class fp {
           field_e = null;
           return;
         }
-        fp.getSaveResultsAlternativePrompt(true, false, false, (byte) 3);
+        SaveResultsAndMembershipSupport.getSaveResultsAlternativePrompt(true, false, false, (byte) 3);
         field_b = null;
         field_e = null;
     }
@@ -33,7 +33,7 @@ final class fp {
           var4 += 4;
         }
         if (param3 != -69) {
-          fp.clearStaticReferences((byte) -43);
+          SaveResultsAndMembershipSupport.clearStaticReferences((byte) -43);
           if (param1) {
             var4 += 2;
             if (param2) {

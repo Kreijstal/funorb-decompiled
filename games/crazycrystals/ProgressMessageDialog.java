@@ -12,7 +12,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private boolean field_hb;
     private StripedProgressWidget field_cb;
 
-    final static int a(NetworkGameClient param0, boolean param1, int param2) {
+    final static int pollAccountMenuActions(NetworkGameClient param0, boolean param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -130,13 +130,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.replaceContent((UiWidget) (var2Lifetime1), (byte) -50);
     }
 
-    final static void a(int param0, boolean param1, PuzzleTile[][] param2, int param3, int param4) {
+    final static void emitLaserInFourDirections(int param0, boolean param1, PuzzleTile[][] param2, int param3, int param4) {
         try {
           SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, -1, 0), param1, param2, (byte) 102);
           SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 1, 0), param1, param2, (byte) 48);
           SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 0, -1), param1, param2, (byte) 92);
           if (param4 != 77) {
-            ProgressMessageDialog.a(-116, false, (PuzzleTile[][]) null, -41, 3);
+            ProgressMessageDialog.emitLaserInFourDirections(-116, false, (PuzzleTile[][]) null, -41, 3);
           }
           SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
         } catch (RuntimeException runtimeException) {
@@ -157,7 +157,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             AppletNavigation.openAppletRelativePage(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
             return;
           }
-          rc.setPendingAccountMenuAction(-25537, 3);
+          CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, 3);
           this.closeDialog((byte) -65);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -246,7 +246,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         var3 = (NetworkGameClient) null;
-        ProgressMessageDialog.a((NetworkGameClient) null, false, 44);
+        ProgressMessageDialog.pollAccountMenuActions((NetworkGameClient) null, false, 44);
     }
 
     static {

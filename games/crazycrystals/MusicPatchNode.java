@@ -93,8 +93,8 @@ final class MusicPatchNode extends IntrusiveNode {
 
     final static void e(int param0) {
         InheritableUiStyle.field_t = false;
-        ne.field_d = false;
-        rc.setPendingAccountMenuAction(-25537, -1);
+        NameCheckAndPixelEffects.field_d = false;
+        CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, -1);
         AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
         AccountNameCheckStatus.field_b = SocketConnector.field_e;
         if (param0 >= -116) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lj {
+final class FontAndLevelProgressSupport {
     static int field_b;
     static String field_a;
 
@@ -24,7 +24,7 @@ final class lj {
         try {
           if (param4 != 17153) {
             var7 = (LevelProgressUpdate) null;
-            lj.queueLevelProgressUpdate(96, (LevelProgressUpdate) null, -65);
+            FontAndLevelProgressSupport.queueLevelProgressUpdate(96, (LevelProgressUpdate) null, -65);
           }
           var5_int = param0.getGroupIdByName(param1, param4 ^ -17154);
           var6 = param0.getFileIdByName(-2862, param3, var5_int);
@@ -78,7 +78,7 @@ final class lj {
         field_a = null;
         if (param0 != 30447) {
           LevelProgressUpdate var2 = (LevelProgressUpdate) null;
-          lj.queueLevelProgressUpdate(45, (LevelProgressUpdate) null, 63);
+          FontAndLevelProgressSupport.queueLevelProgressUpdate(45, (LevelProgressUpdate) null, 63);
         }
     }
 

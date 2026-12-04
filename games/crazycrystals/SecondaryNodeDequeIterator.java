@@ -36,7 +36,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           DialogMessagePane.field_G = param0;
           ExplosionTileOverlay.field_p = param2;
-          FrameTimer.a(AccountNameAvailabilityValidator.field_i, param1, -13);
+          FrameTimer.showAccountProgressDialog(AccountNameAvailabilityValidator.field_i, param1, -13);
           if (param3) {
             String var5 = (String) null;
             SecondaryNodeDequeIterator.a((String) null, true, (String) null, true);

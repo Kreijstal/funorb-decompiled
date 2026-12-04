@@ -192,7 +192,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
           return PasswordValidator.field_k + " - " + TextLinkRenderer.field_c.getGroupLoadPercentByName("commonui", -60) + "%";
         }
         if (!FullscreenFocusCanvas.field_a.ensureIndexLoaded((byte) 102)) {
-          return gf.field_d;
+          return ClientServicesAndAudioState.field_d;
         }
         if (!FullscreenFocusCanvas.field_a.tryLoadAllGroups(false)) {
           return ResultScenePhase.field_a + " - " + FullscreenFocusCanvas.field_a.getArchiveLoadPercent(3492) + "%";

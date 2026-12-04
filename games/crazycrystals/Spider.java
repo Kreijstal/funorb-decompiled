@@ -11,7 +11,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
     private boolean field_B;
     int field_E;
     transient int field_t;
-    static fp field_D;
+    static SaveResultsAndMembershipSupport field_D;
     static int field_v;
     static RgbSprite[] field_x;
 
@@ -201,9 +201,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          je.field_j = je.field_j + 20;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
-          fp.field_a = fp.field_a + 40;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
           this.field_t = param6;
           if (param4 != 17512) {
@@ -335,7 +335,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               this.field_y = DisplayMode.field_h;
             } else {
               if (0 < param5) {
-                this.field_y = ag.field_c;
+                this.field_y = SpiderSpritesAndMenuText.field_c;
               } else {
                 this.field_y = AccountCreationResultPanel.field_qb;
               }
@@ -513,9 +513,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
 
     final static void updateBoardCameraTransitionDuration(int param0) {
         double var7 = 0.0;
-        double var1 = StartupProgressState.field_c[0] / StartupProgressState.field_c[2] - cn.field_d[0] / cn.field_d[2];
-        double var3 = -(cn.field_d[1] / cn.field_d[2]) + StartupProgressState.field_c[1] / StartupProgressState.field_c[2];
-        double var5 = Math.log(StartupProgressState.field_c[2] / cn.field_d[2]) * 24.0;
+        double var1 = StartupProgressState.field_c[0] / StartupProgressState.field_c[2] - ReflectionCheckAndCameraState.field_d[0] / ReflectionCheckAndCameraState.field_d[2];
+        double var3 = -(ReflectionCheckAndCameraState.field_d[1] / ReflectionCheckAndCameraState.field_d[2]) + StartupProgressState.field_c[1] / StartupProgressState.field_c[2];
+        double var5 = Math.log(StartupProgressState.field_c[2] / ReflectionCheckAndCameraState.field_d[2]) * 24.0;
         double var7Lifetime1;
         if (param0 == 22075) {
           var7 = Math.sqrt(var5 * var5 + (var3 * var3 + var1 * var1));
@@ -582,13 +582,13 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                 if ((var6_int & 1 << var7_int) != 0) {
                   dupTemp$0 = PlayerResultState.field_a[var7_int];
                   dupTemp$0.field_d = dupTemp$0.field_d + 1;
-                  fp.field_a = fp.field_a + 5;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 5;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
-                  je.field_j = je.field_j + 2;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 4;
-                  fp.field_a = fp.field_a + 4;
-                  je.field_j = je.field_j + 2;
+                  SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 4;
+                  SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 2;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 400;
                   BallClearingBonus.field_j = BallClearingBonus.field_j + 500;
@@ -738,8 +738,8 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             this.updateRestingEntity(78, -21, (PuzzleTile[][]) null, 71);
           }
           WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
-          fp.field_a = fp.field_a + 2;
-          je.field_j = je.field_j + 1;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 2;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
           stackIn_7_0 = this.a(param4, param1, param6, 13, param2);
           return stackIn_7_0;
@@ -764,7 +764,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
     }
 
     static {
-        field_D = new fp();
+        field_D = new SaveResultsAndMembershipSupport();
         field_v = 20;
     }
 }

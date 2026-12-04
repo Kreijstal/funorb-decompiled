@@ -44,7 +44,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         var3 = ArchivedSpriteDecoder.a(stackIn_3_0, stackIn_6_1, true, 12184);
         stackIn_9_0 = (InteractiveWidget.field_y != 0);
         stackIn_12_1 = (null == this.field_i) ? false : true;
-        var4 = fp.getSaveResultsAlternativePrompt(stackIn_9_0, stackIn_12_1, true, (byte) -69);
+        var4 = SaveResultsAndMembershipSupport.getSaveResultsAlternativePrompt(stackIn_9_0, stackIn_12_1, true, (byte) -69);
         stackIn_15_0 = (InteractiveWidget.field_y != 0);
         stackIn_17_1 = 0;
         stackIn_17_2 = true;
@@ -134,7 +134,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         } else {
           this.field_e = false;
           this.field_h = false;
-          if (rc.isOfflinePlayActive(-56)) {
+          if (CampaignAndOfflineSupport.isOfflinePlayActive(-56)) {
             if (this.field_j < 20) {
               this.field_j = this.field_j + 1;
             }

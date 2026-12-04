@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me {
+final class AccountErrorAndReportState {
     static int field_e;
     static String field_d;
     static int field_b;

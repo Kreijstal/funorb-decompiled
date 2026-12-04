@@ -25,13 +25,13 @@ final class MeshMaterial {
         ReflectionCheckRequest.field_j = FirstCrystalTallyStep.getDefaultAccountWidgetStyle(-9918);
         if (param0 == -3121) {
           LastCrystalBonus.field_g = new ModalDialogHost();
-          LoginPanel.a(param0 ^ 3095, true, true);
+          LoginPanel.openLoginForm(param0 ^ 3095, true, true);
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
         MeshMaterial.readBooleanByte((PacketBuffer) null, -93);
         LastCrystalBonus.field_g = new ModalDialogHost();
-        LoginPanel.a(param0 ^ 3095, true, true);
+        LoginPanel.openLoginForm(param0 ^ 3095, true, true);
     }
 
     final static int divideRoundingDown(int param0, int param1, int param2) {

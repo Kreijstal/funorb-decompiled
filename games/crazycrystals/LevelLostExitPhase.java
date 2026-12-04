@@ -43,7 +43,7 @@ final class LevelLostExitPhase extends ResultScenePhase {
           GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);
           if (!(this.field_f.field_n > GameLoginHandshake.field_b)) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-            hc.restartCurrentLevel(true, false);
+            LevelRestartAndClientServices.restartCurrentLevel(true, false);
             return null;
           }
         }
@@ -133,7 +133,7 @@ final class LevelLostExitPhase extends ResultScenePhase {
 
     final ResultScenePhase fastForwardPhase(byte param0) {
         FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-        hc.restartCurrentLevel(true, false);
+        LevelRestartAndClientServices.restartCurrentLevel(true, false);
         if (param0 == -90) {
           return null;
         }
@@ -167,12 +167,12 @@ final class LevelLostExitPhase extends ResultScenePhase {
           WhirlpoolLookupTables.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
           BallClearingBonus.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RadialSelectorRenderer.field_j, 100, 0));
           FullscreenFocusCanvas.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
-          cn.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
+          ReflectionCheckAndCameraState.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
           GameLoginHandshake.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LevelMenuRow.field_s, 100, 0));
           HighscoreCategoryMenu.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierRevealStep.field_m, 100, 0));
           MouseInputHandler.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ModalDialog.field_z, 100, 0));
           MembershipBenefitsMenu.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
-          ScoreModifier.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
+          ScoreModifier.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StartupRasterAndLoginSupport.field_c, 100, 0));
           DraggableWidgetContainer.field_E = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
           LaserHubTile.field_q = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
           NameAvailabilityCheck.initializePlayerDeathSoundPlayers((byte) -122);

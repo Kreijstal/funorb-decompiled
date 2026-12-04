@@ -352,8 +352,8 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 28;
-            fp.field_a = fp.field_a + 28;
-            je.field_j = je.field_j + 14;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 28;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 14;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 14;
             this.detachFromAnimationSpider((byte) 76);
             if (ModalDialog.field_D == null &&
@@ -367,14 +367,14 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 }
               }
             }
-            oe.field_a[this.field_u] = null;
+            PlayerAndAccountResultSupport.field_a[this.field_u] = null;
             if (null == ModalDialog.field_D) {
               PlayerResultState.field_a[this.field_u].field_h = true;
             }
             ScoreModifierCountStep.field_o.addElement(this);
             var6_intLifetime1 = 1;
             for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
-              if (oe.field_a[var7Lifetime1] == null) {
+              if (PlayerAndAccountResultSupport.field_a[var7Lifetime1] == null) {
                 continue;
               }
               var6_intLifetime1 = 0;
@@ -384,7 +384,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               var9 = (String) null;
               SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 124);
             }
-            this.field_I = gg.createPlayerDeathAnimation(this, (byte) 119, param2, param0);
+            this.field_I = AccountFlowAndDeathAnimationSupport.createPlayerDeathAnimation(this, (byte) 119, param2, param0);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -850,7 +850,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         try {
           Bzip2State.field_z = param1;
           int var2_int = -64 / ((-73 - param0) / 44);
-          rc.setPendingAccountMenuAction(-25537, 12);
+          CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, 12);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fq.PC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -882,7 +882,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         if (!param0) {
           return;
         }
-        oe.field_a[this.field_u] = this;
+        PlayerAndAccountResultSupport.field_a[this.field_u] = this;
         PlayerResultState.field_a[this.field_u].field_b = true;
     }
 
@@ -935,8 +935,8 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         try {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
           var6_int = 78 % ((param4 - 73) / 42);
-          je.field_j = je.field_j + 10;
-          fp.field_a = fp.field_a + 20;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 10;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 20;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
           LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
           BallClearingBonus.field_j = BallClearingBonus.field_j - 10;

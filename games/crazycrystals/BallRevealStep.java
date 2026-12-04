@@ -122,7 +122,7 @@ final class BallRevealStep extends BallTallyStep {
     }
 
     final void playQueuedTallySounds(byte param0) {
-        TextLayout.field_d.playSampleWithPan(lp.field_b, 100, this.field_h * 48 * KeyTile.field_m, this.field_i / this.field_h);
+        TextLayout.field_d.playSampleWithPan(TextCountingAndTutorialAssets.field_b, 100, this.field_h * 48 * KeyTile.field_m, this.field_i / this.field_h);
         this.field_i = 0;
         this.field_h = 0;
         int var2 = -33 % ((29 - param0) / 42);

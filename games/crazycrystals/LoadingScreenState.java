@@ -14,7 +14,7 @@ final class LoadingScreenState {
           if (11 == HighScoreSubmission.field_s) {
             KeyRevealStep.c((byte) 95);
           }
-          tg.drawStartupProgressDialog(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
+          StartupRasterAndLoginSupport.drawStartupProgressDialog(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
           EmailLoginCredentials.drawRasterToCanvas(param1, param0, 0, 4);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "to.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

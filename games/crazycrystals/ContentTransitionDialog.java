@@ -12,7 +12,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static MeshMaterial[] field_S;
     private UiWidget field_X;
     private int field_R;
-    private fp field_Q;
+    private SaveResultsAndMembershipSupport field_Q;
     private int field_Y;
 
     private final void installContent(int param0, UiWidget param1) {
@@ -41,7 +41,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.finishResize(-1);
           return super.snapDialogAnimation((byte) 79);
         }
-        this.field_Q = (fp) null;
+        this.field_Q = (SaveResultsAndMembershipSupport) null;
         this.finishResize(-1);
         return super.snapDialogAnimation((byte) 79);
     }

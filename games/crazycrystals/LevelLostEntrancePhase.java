@@ -37,7 +37,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", 16));
-              var4 = MenuControl.a(var3, (byte) -76, ';');
+              var4 = MenuControl.splitOnCharacter(var3, (byte) -76, ';');
               if (param1 > -39) {
                 LevelLostEntrancePhase.decodeGameChatMessage(-13, true);
               }
@@ -103,12 +103,12 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         var9 = ConfirmedEmailAvailabilityValidator.field_n;
         var2 = var9;
         var3 = var9.readUnsignedByte(255);
-        lj.field_b = var3 & 127;
+        FontAndLevelProgressSupport.field_b = var3 & 127;
         stackIn_3_0 = ((128 & var3) != 0);
         SingleChildWidgetContainer.field_u = stackIn_3_0;
         FullscreenFocusCanvas.field_b = var9.readUnsignedByte(255);
         KeyboardInputHandler.field_d = var9.readLong(true);
-        if (lj.field_b == 2) {
+        if (FontAndLevelProgressSupport.field_b == 2) {
           ProgressMessageDialog.field_kb = var9.readUnsignedShort((byte) -7);
           AchievementSubmission.field_m = var9.readUnsignedMedium(false);
         } else {
@@ -127,11 +127,11 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           var8 = (java.applet.Applet) null;
           LevelLostEntrancePhase.hasStatsButtonMarker((java.applet.Applet) null, 102);
         }
-        if (lj.field_b == 1) {
+        if (FontAndLevelProgressSupport.field_b == 1) {
           var9.readUnsignedShort((byte) -7);
           var9.readString(111);
         } else {
-          if (lj.field_b == 4) {
+          if (FontAndLevelProgressSupport.field_b == 4) {
             var9.readUnsignedShort((byte) -7);
             var9.readString(111);
           }
@@ -144,7 +144,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           try {
             var10 = SoundCache.field_g.a(127, var5);
             PlayerTileAnimation.field_b = var10.formatPhrasePreview(60);
-            if (CipherPacketBuffer.field_s.equals(je.field_g)) {
+            if (CipherPacketBuffer.field_s.equals(SessionMenuAndScoreState.field_g)) {
               stackIn_24_0 = null;
             } else {
               stackIn_24_0 = var10.field_o;

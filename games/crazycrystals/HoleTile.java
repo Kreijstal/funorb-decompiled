@@ -164,10 +164,10 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           EarthTile.field_p = new RgbSprite(var3, var4 * 3 / 4);
           EarthTile.field_p.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ne.field_e = new RgbSprite(var3, var4 - EarthTile.field_p.field_u);
-          ne.field_e.bindAsRenderTarget();
+          NameCheckAndPixelEffects.field_e = new RgbSprite(var3, var4 - EarthTile.field_p.field_u);
+          NameCheckAndPixelEffects.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -EarthTile.field_p.field_u);
-          ne.field_e.field_t = EarthTile.field_p.field_u;
+          NameCheckAndPixelEffects.field_e.field_t = EarthTile.field_p.field_u;
           QuickChatPhraseRepository.popRasterState(1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "de.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

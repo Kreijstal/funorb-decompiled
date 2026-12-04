@@ -37,10 +37,10 @@ final class SecondaryNodeDeque implements Iterable {
           }
           var3_int = 0;
           var4 = SpiderWebTile.field_n;
-          while (je.field_i.length > var3_int) {
+          while (SessionMenuAndScoreState.field_i.length > var3_int) {
             var5 = ClientContextException.field_b[var3_int];
             if (var5 >= 0) {
-              var6 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(96, true, je.field_i[var3_int]);
+              var6 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(96, true, SessionMenuAndScoreState.field_i[var3_int]);
               var4 = var4 + MouseInputHandler.field_a;
               var7 = -(var6 >> 1) + ViewportSizingController.field_b;
               if (CheckboxIconRenderer.containsPoint(var6 + (LoadingScreenState.field_d << 1), param1, param2, var7 - LoadingScreenState.field_d, (byte) -30, BouncyBall.field_w + (SoundCache.field_c << 1), var4)) {

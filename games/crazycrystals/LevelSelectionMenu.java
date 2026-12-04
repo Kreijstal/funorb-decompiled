@@ -319,7 +319,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                 var3_ref = MirrorTile.field_t;
               }
               var5 = 16760896;
-              var4_ref_String = vl.field_c;
+              var4_ref_String = ArchiveProgressDisplay.field_c;
             } else {
               var5 = 8438015;
               if (this.getCollapsedLevelRangeEnd(118, this.field_e) != this.field_e) {
@@ -327,11 +327,11 @@ final class LevelSelectionMenu extends FrontendMenu {
               } else {
                 var3_ref = FriendlyFirePenalty.field_k;
               }
-              var4_ref_String = me.field_d + "<br>" + AppletNavigation.field_a + "<br>" + TextLineMetrics.field_a;
+              var4_ref_String = AccountErrorAndReportState.field_d + "<br>" + AppletNavigation.field_a + "<br>" + TextLineMetrics.field_a;
               var3_ref = var4_ref_String;
               var3_ref = var4_ref_String;
             }
-            if (rc.isOfflinePlayActive(-106)) {
+            if (CampaignAndOfflineSupport.isOfflinePlayActive(-106)) {
               var3_ref = var3_ref + "<br><br>" + var4_ref_String;
             }
             FriendlyFirePenalty.field_l.drawParagraph(var3_ref, 39, 130, 304, 320, var5, -1, 1, 1, 20);
@@ -435,7 +435,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         if (this.field_m + 1 == this.field_b.field_c &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.isOfflinePlayActive(-123)) {
+          CampaignAndOfflineSupport.isOfflinePlayActive(-123)) {
           this.field_l = true;
           return true;
         }
@@ -752,7 +752,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           this.field_q = false;
           this.field_l = false;
-          if (!rc.isOfflinePlayActive(-71)) {
+          if (!CampaignAndOfflineSupport.isOfflinePlayActive(-71)) {
             this.rebuildLevelList(false);
           }
         }
@@ -770,7 +770,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                 if (0 <= this.field_e &&
                   this.canStartLevel(this.field_e, 32)) {
                   this.field_b.field_c = this.field_m;
-                } else if (rc.isOfflinePlayActive(-69)) {
+                } else if (CampaignAndOfflineSupport.isOfflinePlayActive(-69)) {
                   this.field_b.field_c = 1 + this.field_m;
                 } else {
                   this.field_b.field_c = 2 + this.field_m;
@@ -818,7 +818,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_m + 1 == this.field_b.field_c &&
-                  !rc.isOfflinePlayActive(-123)) {
+                  !CampaignAndOfflineSupport.isOfflinePlayActive(-123)) {
                   continue;
                 }
                 break;
@@ -847,7 +847,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_m + 1 == this.field_b.field_c &&
-                  !rc.isOfflinePlayActive(-115)) {
+                  !CampaignAndOfflineSupport.isOfflinePlayActive(-115)) {
                   continue;
                 }
                 break;
@@ -889,7 +889,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_b.field_c == this.field_m + 1 &&
-                  !rc.isOfflinePlayActive(-93)) {
+                  !CampaignAndOfflineSupport.isOfflinePlayActive(-93)) {
                   continue;
                 }
                 if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
@@ -929,7 +929,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_b.field_c == 1 + this.field_m &&
-                  !rc.isOfflinePlayActive(-46)) {
+                  !CampaignAndOfflineSupport.isOfflinePlayActive(-46)) {
                   continue;
                 }
                 if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
@@ -982,7 +982,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               83 == WallTile.field_q) {
               this.field_b.field_i = false;
               if (this.field_m + 1 == this.field_b.field_c &&
-                rc.isOfflinePlayActive(-52)) {
+                CampaignAndOfflineSupport.isOfflinePlayActive(-52)) {
                 this.field_l = true;
                 return;
               }
@@ -1010,10 +1010,10 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (this.field_d[var4] != null && (var4 != this.field_m ||
             0 <= this.field_e &&
             this.canStartLevel(this.field_e, 46))) {
-            if (this.field_d[var4].b(0)) {
+            if (this.field_d[var4].containsCurrentPointer(0)) {
               var2 = var4;
             }
-            if (this.field_d[var4].a(-85)) {
+            if (this.field_d[var4].containsLastClickPosition(-85)) {
               var3 = var4;
             }
           }
@@ -1238,13 +1238,13 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           this.field_d[var3] = (MenuControl) ((Object) new LevelMenuRow(-FriendlyFirePenalty.field_l.stringWidth(var12) + 410, this.getLevelRowY(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
         }
-        if (rc.isOfflinePlayActive(-98)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-98)) {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 398, 240, TextMenuButton.field_m, 2));
           this.field_d[1 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, AccountServiceResult.field_a, 2));
         } else {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, TextMenuButton.field_m, 2));
         }
-        this.field_d[2 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 450, 240, ag.field_a, 2));
+        this.field_d[2 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 450, 240, SpiderSpritesAndMenuText.field_a, 2));
         this.field_d[this.field_m + 3] = (MenuControl) ((Object) new ScrollArrowButton(600, 200, 30, 30, param0));
         this.field_d[4 + this.field_m] = (MenuControl) ((Object) new ScrollArrowButton(600, 250, 30, 30, true));
     }

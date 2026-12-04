@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne {
+final class NameCheckAndPixelEffects {
     private static int[] field_g;
     static boolean field_b;
     static String field_h;

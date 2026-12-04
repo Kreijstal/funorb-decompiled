@@ -12,7 +12,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static PcmSample[] field_i;
     TextHotspotBounds field_k;
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingScoreAndProgressPackets(int param0, byte param1) {
         int var3 = 0;
         HighScoreSubmission var4 = null;
         HighScoreTableRequest var5 = null;
@@ -22,7 +22,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         try {
           var4 = (HighScoreSubmission) (HighScoreAndQuickChatSupport.field_c.beginForward(32073));
           while (var4 != null) {
-            TextLayout.a(param0, var4, (byte) -125);
+            TextLayout.writeHighScoreSubmissionPacket(param0, var4, (byte) -125);
             var4 = (HighScoreSubmission) (HighScoreAndQuickChatSupport.field_c.nextForward(false));
           }
           var5 = (HighScoreTableRequest) (RasterStateSupport.field_d.beginForward(32073));
@@ -45,7 +45,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_i = null;
         field_g = null;
         if (param0 != -56) {
-          TextHotspotBounds.a(-54, (byte) 61);
+          TextHotspotBounds.resendPendingScoreAndProgressPackets(-54, (byte) 61);
         }
         field_m = null;
     }
@@ -199,7 +199,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void updateMusicTrackLoading(int param0) {
         int var1_int = 0;
         MusicTrack var1 = null;
         int var4 = 0;
@@ -209,21 +209,21 @@ final class TextHotspotBounds extends IntrusiveNode {
         var4 = CrazyCrystals.field_B;
         try {
           if (null != SingleChildWidgetContainer.field_x) {
-            var1 = AccountRegistrationPanel.a(true, SingleChildWidgetContainer.field_x, (byte) 51);
+            var1 = AccountRegistrationPanel.getOrLoadNamedMusicTrack(true, SingleChildWidgetContainer.field_x, (byte) 51);
             if (var1 != null) {
-              var2 = gf.field_c;
+              var2 = ClientServicesAndAudioState.field_c;
               synchronized (var2) {
-                gf.field_c.flushAndMarkDrainCheck();
+                ClientServicesAndAudioState.field_c.flushAndMarkDrainCheck();
                 PlayerTileEntity.field_x.playTrack(88, var1, true);
               }
               SingleChildWidgetContainer.field_x = null;
             }
           }
-          if (null == AccountRegistrationPanel.a(false, "menu", (byte) 19)) {
+          if (null == AccountRegistrationPanel.getOrLoadNamedMusicTrack(false, "menu", (byte) 19)) {
             return;
           }
           for (var1_int = param0; LevelMusicCatalog.field_b.length > var1_int; var1_int++) {
-            if (AccountRegistrationPanel.a(false, LevelMusicCatalog.field_b[var1_int], (byte) -110) == null) {
+            if (AccountRegistrationPanel.getOrLoadNamedMusicTrack(false, LevelMusicCatalog.field_b[var1_int], (byte) -110) == null) {
               return;
             }
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class PlayerAndAccountResultSupport {
     static int[] field_b;
     static String[] field_d;
     static int[] field_c;
@@ -22,7 +22,7 @@ final class oe {
         field_a = null;
         field_c = null;
         if (param0 >= -97) {
-          oe.clearStaticReferences(50);
+          PlayerAndAccountResultSupport.clearStaticReferences(50);
         }
     }
 

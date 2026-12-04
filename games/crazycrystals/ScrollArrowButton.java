@@ -13,7 +13,7 @@ final class ScrollArrowButton extends MenuControl {
         if (param0 > -74) {
           field_h = (String) null;
         }
-        if (!rc.isOfflinePlayActive(-53)) {
+        if (!CampaignAndOfflineSupport.isOfflinePlayActive(-53)) {
           BombClearingBonus.queueAndWriteScoreSubmission(3, 51, ClientClockSupport.field_b);
         }
         MusicPatch.field_q = param3;

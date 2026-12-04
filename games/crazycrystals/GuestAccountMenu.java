@@ -89,7 +89,7 @@ final class GuestAccountMenu extends FrontendMenu {
         }
         var5 = this.field_o;
         var6 = StyledWidgetRenderer.field_s;
-        var7 = this.c((byte) -55);
+        var7 = this.countAvailableGuestMenuEntries((byte) -55);
         var8 = 304 - 20 * (-1 + var7 / 2);
         if (this.field_n) {
           var6 = InteractiveWidget.field_y;
@@ -97,7 +97,7 @@ final class GuestAccountMenu extends FrontendMenu {
         }
         var9 = this.field_q;
         for (var10 = 0; 17 > var10; var10++) {
-          if (this.a(var10, (byte) -92) && (!this.field_n ||
+          if (this.isGuestMenuEntryAvailable(var10, (byte) -92) && (!this.field_n ||
             0 != (var6 & 1 << var10))) {
             regionExit1: {
               if (this.field_o != var10 && (!(var8 <= ScoreModifierCountStep.field_i) ||
@@ -110,7 +110,7 @@ final class GuestAccountMenu extends FrontendMenu {
                   var11 = PauseMenu.field_k;
                 }
                 if ((1 << var10 & var6) != 0) {
-                  var11 = cn.field_c[var10];
+                  var11 = ReflectionCheckAndCameraState.field_c[var10];
                 }
                 var11.draw(var8, var9);
                 break regionExit1;
@@ -121,7 +121,7 @@ final class GuestAccountMenu extends FrontendMenu {
                 var11Lifetime2 = WhirlpoolHasher.field_b;
               }
               if (0 != (var6 & 1 << var10)) {
-                var11Lifetime2 = d.field_c[var10];
+                var11Lifetime2 = AppletCookieAndAchievementAssets.field_c[var10];
               }
               if (this.field_o != var10) {
                 var11Lifetime2.drawDownscaledAreaAveraged(var8 - 2, -2 + var9, 36, 36);
@@ -156,7 +156,7 @@ final class GuestAccountMenu extends FrontendMenu {
             var11Lifetime1 = WhirlpoolHasher.field_b;
           }
           if (var10Lifetime1 != 0) {
-            var11Lifetime1 = d.field_c[var5];
+            var11Lifetime1 = AppletCookieAndAchievementAssets.field_c[var5];
           }
           var8Lifetime1 = 256;
           var9Lifetime1 = this.field_h;
@@ -201,7 +201,7 @@ final class GuestAccountMenu extends FrontendMenu {
           FriendlyFirePenalty.field_l.drawRightAligned(AccountCreationAndBoardSupport.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
           if (var12 == 0) {
             for (var15 = 0; var15 < FirstCrystalCountStep.field_l[var5]; var15++) {
-              ne.field_i.draw(5 * var15 + 510, this.field_h + 64);
+              NameCheckAndPixelEffects.field_i.draw(5 * var15 + 510, this.field_h + 64);
             }
           } else {
             FriendlyFirePenalty.field_l.drawString("?", 510, 15 + this.field_h + 64, 16760896, -1);
@@ -210,7 +210,7 @@ final class GuestAccountMenu extends FrontendMenu {
         if ((var6 & 4096) != 0) {
           LevelMenuRow.field_q.drawCentred(CampaignProgressRequest.field_i, 320, this.field_j, 8438015, -1);
         }
-        if (rc.isOfflinePlayActive(param0 - 110)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(param0 - 110)) {
           FriendlyFirePenalty.field_l.drawCentred(SingleSequencePlayerAnimation.field_f, 320, this.field_e, 16760896, -1);
         }
         for (var10Lifetime2 = 0; var10Lifetime2 < this.field_d.length; var10Lifetime2++) {
@@ -239,7 +239,7 @@ final class GuestAccountMenu extends FrontendMenu {
     final boolean handleMenuAction(int param0) {
         if (this.field_b.field_c == 0 &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.isOfflinePlayActive(-70)) {
+          CampaignAndOfflineSupport.isOfflinePlayActive(-70)) {
           this.field_s = true;
           return true;
         }
@@ -268,7 +268,7 @@ final class GuestAccountMenu extends FrontendMenu {
         return true;
     }
 
-    private final int c(byte param0) {
+    private final int countAvailableGuestMenuEntries(byte param0) {
         int var3 = 0;
         int var2;
         int var4;
@@ -278,14 +278,14 @@ final class GuestAccountMenu extends FrontendMenu {
           this.handleMenuAction(10);
         }
         for (var3 = 0; var3 < 17; var3++) {
-          if (this.a(var3, (byte) -92)) {
+          if (this.isGuestMenuEntryAvailable(var3, (byte) -92)) {
             var2++;
           }
         }
         return var2;
     }
 
-    private final void b(boolean param0) {
+    private final void layoutGuestMenu(boolean param0) {
         int var2;
         int var3;
         int var4;
@@ -302,7 +302,7 @@ final class GuestAccountMenu extends FrontendMenu {
         var2 += 65;
         this.field_h = var2;
         var2 += 145;
-        if (rc.isOfflinePlayActive(-77)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-77)) {
           this.field_e = var2;
           var2 += 25;
         }
@@ -317,7 +317,7 @@ final class GuestAccountMenu extends FrontendMenu {
         this.field_l = -3 + var2;
         var2 += 10;
         var4 = var2;
-        if (rc.isOfflinePlayActive(-121)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-121)) {
           var2 += 35;
         }
         var5 = var2;
@@ -348,13 +348,13 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_q = this.field_q - var8;
         }
         this.field_d = new MenuControl[3];
-        if (rc.isOfflinePlayActive(-29)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-29)) {
           this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(200, var4, 240, AccountServiceResult.field_a, 2));
         }
         if (null != this.field_t) {
           this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(200, var5, 240, ArchivedSpriteDecoder.field_b, 2));
         }
-        this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(200, var6, 240, ag.field_a, 2));
+        this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(200, var6, 240, SpiderSpritesAndMenuText.field_a, 2));
         return;
     }
 
@@ -401,8 +401,8 @@ final class GuestAccountMenu extends FrontendMenu {
             }
             this.field_k = false;
             this.field_s = false;
-            if (!rc.isOfflinePlayActive(-46)) {
-              this.b(false);
+            if (!CampaignAndOfflineSupport.isOfflinePlayActive(-46)) {
+              this.layoutGuestMenu(false);
               if (this.field_t != null) {
                 this.field_t.d(136);
               }
@@ -420,7 +420,7 @@ final class GuestAccountMenu extends FrontendMenu {
               this.updateHoveredMenuControl((byte) 95);
               if (0 != WallTile.field_v) {
                 var2 = StyledWidgetRenderer.field_s;
-                var3 = this.c((byte) -117);
+                var3 = this.countAvailableGuestMenuEntries((byte) -117);
                 var4 = 304 - var3 / 2 * 20 + 20;
                 if (this.field_n) {
                   var2 = InteractiveWidget.field_y;
@@ -428,7 +428,7 @@ final class GuestAccountMenu extends FrontendMenu {
                 }
                 var5 = this.field_q;
                 for (var6 = 0; var6 < 17; var6++) {
-                  if (this.a(var6, (byte) -92) && (!this.field_n ||
+                  if (this.isGuestMenuEntryAvailable(var6, (byte) -92) && (!this.field_n ||
                     (1 << var6 & var2) != 0)) {
                     if (LoadingScreenState.field_a >= var4 &&
                       LoadingScreenState.field_a < var4 + 32 &&
@@ -532,7 +532,7 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_n = param2 ? true : false;
           this.field_t = param0;
           this.field_b.field_c = -1;
-          this.b(false);
+          this.layoutGuestMenu(false);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -578,10 +578,10 @@ final class GuestAccountMenu extends FrontendMenu {
         }
     }
 
-    private final boolean a(int param0, byte param1) {
+    private final boolean isGuestMenuEntryAvailable(int param0, byte param1) {
         int discarded$0 = 0;
         if (param1 != -92) {
-          discarded$0 = this.c((byte) 0);
+          discarded$0 = this.countAvailableGuestMenuEntries((byte) 0);
         }
         if ((StyledWidgetRenderer.field_s & 1 << param0) != 0) {
           return true;

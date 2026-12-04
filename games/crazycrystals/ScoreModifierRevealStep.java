@@ -27,7 +27,7 @@ final class ScoreModifierRevealStep extends ScoreModifierTallyStep {
           var2 = 63 / ((29 - param0) / 42);
           return;
         }
-        TextLayout.field_d.playSampleWithPan(d.field_b[this.field_k], 100, 128 * KeyTile.field_m, this.field_l / this.field_h);
+        TextLayout.field_d.playSampleWithPan(AppletCookieAndAchievementAssets.field_b[this.field_k], 100, 128 * KeyTile.field_m, this.field_l / this.field_h);
         this.field_k = this.field_k + 1;
         this.field_l = 0;
         this.field_h = 0;

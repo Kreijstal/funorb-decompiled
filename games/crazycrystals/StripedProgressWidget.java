@@ -62,7 +62,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static int i(int param0) {
+    final static int pollArchiveConnectionHandshake(int param0) {
         try {
           int stackIn_16_0 = 0;
           int stackIn_26_0 = 0;
@@ -91,7 +91,7 @@ final class StripedProgressWidget extends UiWidget {
             }
             if (MenuSelectionInput.field_e == 1) {
               if (AgeValidator.field_k.status == 2) {
-                stackIn_16_0 = TextFieldValidator.a(-1, (byte) -114);
+                stackIn_16_0 = TextFieldValidator.recordArchiveConnectionFailure(-1, (byte) -114);
                 return stackIn_16_0;
               }
               if (AgeValidator.field_k.status == 1) {
@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
             if (2 == MenuSelectionInput.field_e) {
               WhirlpoolLookupTables.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), MembershipOfferSupport.field_a);
               var2 = new PacketBuffer(13);
-              EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, StyledWidgetRenderer.field_v);
+              EmailFormatValidator.writeConnectionHandshakeHeader(EarthTile.field_q, WallTile.field_x, 12, var2, StyledWidgetRenderer.field_v);
               var2.writeByte(true, 15);
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
               WhirlpoolLookupTables.field_c.queueWrite(0, 114, var2.payload, 13);
@@ -112,13 +112,13 @@ final class StripedProgressWidget extends UiWidget {
               if (WhirlpoolLookupTables.field_c.availableBytes(0) > 0) {
                 var1_int = WhirlpoolLookupTables.field_c.readSingleByte(param0 + 4);
                 if (var1_int != 0) {
-                  stackIn_30_0 = TextFieldValidator.a(var1_int, (byte) -105);
+                  stackIn_30_0 = TextFieldValidator.recordArchiveConnectionFailure(var1_int, (byte) -105);
                   return stackIn_30_0;
                 }
                 MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               } else {
                 if (ClientClockSupport.correctedCurrentTimeMillis((byte) -49) > TextFieldValidator.field_f) {
-                  stackIn_26_0 = TextFieldValidator.a(-2, (byte) -103);
+                  stackIn_26_0 = TextFieldValidator.recordArchiveConnectionFailure(-2, (byte) -103);
                   return stackIn_26_0;
                 }
               }
@@ -135,7 +135,7 @@ final class StripedProgressWidget extends UiWidget {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return TextFieldValidator.a(-3, (byte) -100);
+            return TextFieldValidator.recordArchiveConnectionFailure(-3, (byte) -100);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -294,7 +294,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 > -50) {
           field_G = (String[]) null;
         }
-        var6 = oe.field_a[2];
+        var6 = PlayerAndAccountResultSupport.field_a[2];
         var2 = 48 * var6.field_m / var6.field_p;
         var3 = var6.field_s * var2 + 24 + 48 * var6.field_t;
         var4 = -var3 + 264;
@@ -307,13 +307,13 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             if (PlayerExplosionAnimation.field_o != 2) {
               if (PlayerExplosionAnimation.field_o == 3) {
-                WhirlpoolHasher.a(lp.field_c, var4, 5, (byte) 102, 5);
+                WhirlpoolHasher.a(TextCountingAndTutorialAssets.field_c, var4, 5, (byte) 102, 5);
                 WhirlpoolHasher.a(ScoreModifierRevealStep.field_i, var4, 10, (byte) -67, 10);
                 WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
                 WhirlpoolHasher.a(MeshMaterial.field_a, var4, 19, (byte) -57, 19);
               } else {
                 WhirlpoolHasher.a(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
-                WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
+                WhirlpoolHasher.a(LevelRestartAndClientServices.field_c, var4, 3, (byte) -71, 6);
                 TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
                 TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
                 TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
@@ -323,7 +323,7 @@ final class StripedProgressWidget extends UiWidget {
               WhirlpoolHasher.a(SecondaryIntrusiveHashTable.field_g, var4, 2, (byte) -94, 1);
               WhirlpoolHasher.a(MembershipBenefitsMenu.field_i, var4, 2, (byte) -67, 5);
               WhirlpoolHasher.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
-              WhirlpoolHasher.a(fp.field_f, var4, 19, (byte) -38, 19);
+              WhirlpoolHasher.a(SaveResultsAndMembershipSupport.field_f, var4, 19, (byte) -38, 19);
               WhirlpoolHasher.a(TeleportTile.field_q, var4, 24, (byte) 122, 24);
               WhirlpoolHasher.a(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
             }
@@ -332,7 +332,7 @@ final class StripedProgressWidget extends UiWidget {
           WhirlpoolHasher.a(KeyboardFrameStateSupport.field_d, var4, 3, (byte) -115, 3);
           WhirlpoolHasher.a(HighscoreCategoryMenu.field_m, var4, 6, (byte) -38, 6);
           WhirlpoolHasher.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
-          WhirlpoolHasher.a(cm.field_c, var4, 14, (byte) 86, 14);
+          WhirlpoolHasher.a(MembershipAndSessionMenuSupport.field_c, var4, 14, (byte) 86, 14);
         }
     }
 

@@ -15,7 +15,7 @@ final class RasterClipSnapshot {
         int var3 = CrazyCrystals.field_B;
         IndexedSprite[] var1 = new IndexedSprite[LoginCredentials.field_a];
         for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
-          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], DecodedSpritePixels.field_c[var2], BouncyBall.field_z);
+          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], SessionMenuAndScoreState.field_c[var2], DecodedSpritePixels.field_c[var2], BouncyBall.field_z);
         }
         if (param0 >= -44) {
           RasterClipSnapshot.clearStaticReferences(97);
@@ -25,7 +25,7 @@ final class RasterClipSnapshot {
     }
 
     final static void showLoginFormInAccountDialog(byte param0) {
-        if (!ne.field_d) {
+        if (!NameCheckAndPixelEffects.field_d) {
           throw new IllegalStateException();
         }
         if (null != SectorCacheStore.field_a) {

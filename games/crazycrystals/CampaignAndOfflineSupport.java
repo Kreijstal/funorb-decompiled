@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class rc {
+final class CampaignAndOfflineSupport {
     static int[] field_b;
     static Vector field_a;
 
@@ -19,7 +19,7 @@ final class rc {
           return;
         }
         AchievementSubmission var7 = new AchievementSubmission(param5, param3, param1, param2, param4, param6);
-        if (!rc.isOfflinePlayActive(-126)) {
+        if (!CampaignAndOfflineSupport.isOfflinePlayActive(-126)) {
           LoginMethodToken.submitAchievement(var7, 4, 0);
         } else {
           WhirlpoolLookupTables.field_h.addLast(0, var7);
@@ -74,7 +74,7 @@ final class rc {
           }
         }
         if (param7 != 2958) {
-          rc.createShadedNineSliceFrame(-44, -87, 63, -114, -113, -87, 75, -11, 77);
+          CampaignAndOfflineSupport.createShadedNineSliceFrame(-44, -87, 63, -114, -113, -87, 75, -11, 77);
         }
         for (var11Lifetime1 = 0; var11Lifetime1 < param1; var11Lifetime1++) {
           for (var12Lifetime2 = 0; var9 > var12Lifetime2; var12Lifetime2++) {

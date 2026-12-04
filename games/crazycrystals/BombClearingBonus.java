@@ -82,7 +82,7 @@ final class BombClearingBonus extends ScoreModifier {
     final static void startLoginWithDisplayName(byte param0, String param1) {
         try {
           PacketBuffer.setLoginDisplayName(param1, 21815);
-          FrameTimer.a(AccountNameAvailabilityValidator.field_i, false, -13);
+          FrameTimer.showAccountProgressDialog(AccountNameAvailabilityValidator.field_i, false, -13);
           int var2_int = 119 % ((param0 - 6) / 49);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -126,7 +126,7 @@ final class BombClearingBonus extends ScoreModifier {
             field_h = (java.awt.Image) null;
           }
           HighScoreAndQuickChatSupport.field_c.addLast(0, param2);
-          TextLayout.a(param0, param2, (byte) -123);
+          TextLayout.writeHighScoreSubmissionPacket(param0, param2, (byte) -123);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

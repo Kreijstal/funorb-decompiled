@@ -55,7 +55,7 @@ final class ClientErrorReporter {
             stackIn_11_2 = null;
             stackIn_11_3 = null;
             stackIn_11_4 = WallTile.field_w.getCodeBase();
-            stackIn_11_5 = new StringBuilder().append("clienterror.ws?c=").append(me.field_e).append("&u=");
+            stackIn_11_5 = new StringBuilder().append("clienterror.ws?c=").append(AccountErrorAndReportState.field_e).append("&u=");
             if (SoundCache.field_f != null) {
               stackIn_12_2 = null;
               stackIn_12_3 = null;
@@ -125,7 +125,7 @@ final class ClientErrorReporter {
           if (param0 > -41) {
             return;
           }
-          for (var3 = 0; je.field_i.length > var3; var3++) {
+          for (var3 = 0; SessionMenuAndScoreState.field_i.length > var3; var3++) {
             var4 = ClientContextException.field_b[var3];
             if (0 > var4) {
               var5 = KeyboardFrameStateSupport.field_e;
@@ -136,7 +136,7 @@ final class ClientErrorReporter {
                 var5 = SpriteGeometry.field_s;
               }
             }
-            var6 = je.field_i[var3];
+            var6 = SessionMenuAndScoreState.field_i[var3];
             if (SpatialSoundEffect.field_g == 2 &&
               var2 == 1) {
               if (OffsetEntityTile.field_r.length <= ClientSessionPacketSupport.field_a.length) {
@@ -145,10 +145,10 @@ final class ClientErrorReporter {
                 stackIn_18_0 = OffsetEntityTile.field_r.length;
               }
               var7 = stackIn_18_0;
-              if (ClientClockSupport.field_c.length >= ne.field_a.length) {
+              if (ClientClockSupport.field_c.length >= NameCheckAndPixelEffects.field_a.length) {
                 stackIn_21_0 = ClientClockSupport.field_c.length;
               } else {
-                stackIn_21_0 = ne.field_a.length;
+                stackIn_21_0 = NameCheckAndPixelEffects.field_a.length;
               }
               var8 = stackIn_21_0;
               if (var3 >= 6 &&

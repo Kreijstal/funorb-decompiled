@@ -105,35 +105,35 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           var4 = BallClearingBonus.readBooleanBit(param0 ^ -31742, param1) ? 1 : 0;
           var5 = new ModelMesh();
           var5.field_n = (short)param1.readBits((byte) -87, 16);
-          var5.field_L = TextMenuButton.a((byte) -2, param1, 16, var5.field_L);
+          var5.field_L = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_L);
           if (param0 != -31741) {
             field_z = (String) null;
           }
-          var5.field_G = TextMenuButton.a((byte) -2, param1, 16, var5.field_G);
-          var5.field_b = TextMenuButton.a((byte) -2, param1, 16, var5.field_b);
+          var5.field_G = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_G);
+          var5.field_b = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_b);
           var5.field_I = (short)param1.readBits((byte) -56, 16);
-          var5.field_K = TextMenuButton.a((byte) -2, param1, 16, var5.field_K);
-          var5.field_g = TextMenuButton.a((byte) -2, param1, 16, var5.field_g);
-          var5.field_c = TextMenuButton.a((byte) -2, param1, 16, var5.field_c);
+          var5.field_K = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_K);
+          var5.field_g = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_g);
+          var5.field_c = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_c);
           if (var3 != 0) {
             var5.field_D = (short)param1.readBits((byte) -73, 16);
-            var5.field_a = TextMenuButton.a((byte) -2, param1, 16, var5.field_a);
-            var5.field_N = TextMenuButton.a((byte) -2, param1, 16, var5.field_N);
-            var5.field_u = TextMenuButton.a((byte) -2, param1, 16, var5.field_u);
-            var5.field_A = TextMenuButton.a((byte) -2, param1, 16, var5.field_A);
-            var5.field_v = TextMenuButton.a((byte) -2, param1, 16, var5.field_v);
-            var5.field_R = TextMenuButton.a((byte) -2, param1, 16, var5.field_R);
+            var5.field_a = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_a);
+            var5.field_N = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_N);
+            var5.field_u = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_u);
+            var5.field_A = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_A);
+            var5.field_v = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_v);
+            var5.field_R = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_R);
           }
           if (var4 != 0) {
             param1.readBits((byte) -94, 16);
-            var5.field_l = TextMenuButton.a((byte) -2, param1, 16, var5.field_l);
-            var5.field_r = TextMenuButton.a((byte) -2, param1, 16, var5.field_r);
-            var5.field_J = TextMenuButton.a((byte) -2, param1, 16, var5.field_J);
-            var5.field_k = TextMenuButton.a((byte) -2, param1, 16, var5.field_k);
-            var5.field_w = TextMenuButton.a((byte) -2, param1, 16, var5.field_w);
+            var5.field_l = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_l);
+            var5.field_r = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_r);
+            var5.field_J = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_J);
+            var5.field_k = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_k);
+            var5.field_w = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_w);
           }
           if (BallClearingBonus.readBooleanBit(1, param1)) {
-            var5.field_B = TextMenuButton.a((byte) -2, param1, 16, var5.field_B);
+            var5.field_B = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_B);
           }
           if (BallClearingBonus.readBooleanBit(param0 ^ -31742, param1)) {
             var5.field_o = Bomb.a(16, 2048, param1, var5.field_o);

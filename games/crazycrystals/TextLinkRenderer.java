@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class TextLinkRenderer implements WidgetRenderer {
-    static fp field_b;
+    static SaveResultsAndMembershipSupport field_b;
     private int field_d;
     static String field_i;
     private int field_f;
@@ -20,7 +20,7 @@ final class TextLinkRenderer implements WidgetRenderer {
         }
         try {
           PlayerExplosionAnimation.field_l = null;
-          je.field_c = null;
+          SessionMenuAndScoreState.field_c = null;
           BouncyBall.field_z = null;
           PlayerExplosionAnimation.field_k = null;
         } catch (RuntimeException runtimeException) {
@@ -297,7 +297,7 @@ final class TextLinkRenderer implements WidgetRenderer {
 
     static {
         field_i = "Create";
-        field_b = new fp();
+        field_b = new SaveResultsAndMembershipSupport();
         field_a = new IntrusiveDeque();
     }
 }

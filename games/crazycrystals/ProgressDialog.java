@@ -40,7 +40,7 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final static void a(byte param0, java.applet.Applet param1) {
         try {
-          d.writeAppletSessionCookie(param1, (byte) 125, "");
+          AppletCookieAndAchievementAssets.writeAppletSessionCookie(param1, (byte) 125, "");
           if (param0 != -1) {
             ProgressDialog.resetStaticState((byte) -111);
           }

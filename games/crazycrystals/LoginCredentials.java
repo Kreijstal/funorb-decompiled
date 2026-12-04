@@ -59,7 +59,7 @@ abstract class LoginCredentials {
           }
           for (var2_int = 0; var2_int < 4; var2_int++) {
             if (null == FirstTryBonus.field_g[var2_int]) {
-              FirstTryBonus.field_g[var2_int] = FullscreenNoticeType.loadNamedRgbSprites(-1, oe.field_d[var2_int], "", param1);
+              FirstTryBonus.field_g[var2_int] = FullscreenNoticeType.loadNamedRgbSprites(-1, PlayerAndAccountResultSupport.field_d[var2_int], "", param1);
             }
           }
           return;

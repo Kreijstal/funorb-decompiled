@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg {
+final class StartupRasterAndLoginSupport {
     static int field_b;
     static char[] field_d;
     static PcmSample field_c;
@@ -19,7 +19,7 @@ final class tg {
           }
           StartupProgressState.field_b.setProgress(8405024, param3, param0, param1);
           SoftwareRasterizer.clearRaster();
-          d.a((byte) -75, true);
+          AppletCookieAndAchievementAssets.a((byte) -75, true);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -233,7 +233,7 @@ final class tg {
         field_c = null;
         if (param0 != -100) {
           ModelMesh var2 = (ModelMesh) null;
-          tg.rasterizeLitModelFaces(-124, 27, 6, 79, -72, -110, (ModelMesh) null, 54);
+          StartupRasterAndLoginSupport.rasterizeLitModelFaces(-124, 27, 6, 79, -72, -110, (ModelMesh) null, 54);
         }
         field_e = (byte[][]) null;
         field_d = null;

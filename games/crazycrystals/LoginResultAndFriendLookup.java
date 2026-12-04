@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rg {
+final class LoginResultAndFriendLookup {
     static String field_b;
     static String field_c;
     static int[] field_a;
@@ -23,7 +23,7 @@ final class rg {
         RuntimeException var2_ref = null;
         var6 = CrazyCrystals.field_B;
         try {
-          if (me.field_f == null) {
+          if (AccountErrorAndReportState.field_f == null) {
             return null;
           }
           if (param0 == null) {
@@ -38,7 +38,7 @@ final class rg {
           if (var2 == null) {
             return null;
           }
-          var3 = (ContactListEntry) (me.field_f.findFirstByKey((long)var2.hashCode(), true));
+          var3 = (ContactListEntry) (AccountErrorAndReportState.field_f.findFirstByKey((long)var2.hashCode(), true));
           var4 = -77 % ((-63 - param1) / 52);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_fb);
@@ -47,7 +47,7 @@ final class rg {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ContactListEntry) (me.field_f.findNextByKey(50));
+            var3 = (ContactListEntry) (AccountErrorAndReportState.field_f.findNextByKey(50));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -86,7 +86,7 @@ final class rg {
             if (param1 != 8) {
             } else {
               param1 = 2;
-              if (ne.field_d) {
+              if (NameCheckAndPixelEffects.field_d) {
                 param0 = TeleportTile.field_r;
               } else {
                 param0 = DisplayMode.field_d;
@@ -109,7 +109,7 @@ final class rg {
             }
             if (param1 != 256 &&
               param1 != 10) {
-              if (ne.field_d) {
+              if (NameCheckAndPixelEffects.field_d) {
                 return;
               }
               GameConnectionStage.field_b.clearCredentials((byte) 86);

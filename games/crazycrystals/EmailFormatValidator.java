@@ -6,7 +6,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void a(int param0, int param1, int param2, PacketBuffer param3, int param4) {
+    final static void writeConnectionHandshakeHeader(int param0, int param1, int param2, PacketBuffer param3, int param4) {
         try {
           param3.writeByte(true, param2);
           param3.writeShort(-161478600, 17);

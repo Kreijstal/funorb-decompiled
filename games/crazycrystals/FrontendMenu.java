@@ -71,7 +71,7 @@ abstract class FrontendMenu {
 
     final static void shutdownClientServices(byte param0) {
         int var1 = -92 / ((param0 + 58) / 41);
-        AccountNameAvailabilityValidator.e((byte) -23);
+        AccountNameAvailabilityValidator.exitFullscreenAndRestoreFocus((byte) -23);
         if (null != DialogMessagePane.field_D) {
           PlayerTileEntity.detachCanvasInputListeners(-65, DialogMessagePane.field_D);
         }
@@ -96,7 +96,7 @@ abstract class FrontendMenu {
         }
         for (var4 = 0; this.field_d.length > var4; var4++) {
           if (null != this.field_d[var4] &&
-            this.field_d[var4].b(0)) {
+            this.field_d[var4].containsCurrentPointer(0)) {
             var3 = var4;
           }
         }
@@ -121,10 +121,10 @@ abstract class FrontendMenu {
         var4 = 55 / ((param0 + 10) / 48);
         for (var5 = 0; var5 < this.field_d.length; var5++) {
           if (null != this.field_d[var5]) {
-            if (this.field_d[var5].b(0)) {
+            if (this.field_d[var5].containsCurrentPointer(0)) {
               var2 = var5;
             }
-            if (this.field_d[var5].a(-94)) {
+            if (this.field_d[var5].containsLastClickPosition(-94)) {
               var3 = var5;
             }
           }

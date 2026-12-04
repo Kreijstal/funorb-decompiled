@@ -117,9 +117,9 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             param2[1 + param1][param3] = param2[param1 + 1][param3].onFallingObjectImpact(1 + param1, param3, param2, (PuzzleTile) (this), (byte) 12);
             this.copyTileAttribution((byte) 122, param2[1 + param1][param3]);
             this.field_l.copyTileAttribution((byte) 121, param2[1 + param1][param3]);
-            je.field_j = je.field_j - 1;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 1;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 2;
-            fp.field_a = fp.field_a - 2;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 2;
             WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
@@ -372,8 +372,8 @@ abstract class FallingTileEntity extends PositionedTileEntity {
           LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           WeightedLruCache.field_a = WeightedLruCache.field_a - 2;
-          je.field_j = je.field_j - 2;
-          fp.field_a = fp.field_a - 4;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 2;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 4;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 4;
           stackIn_3_1 = (param2);
           this.field_v = stackIn_3_1;
@@ -525,10 +525,10 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             FallingTileEntity.clearDeclaredStaticReferences((byte) 15);
           }
           if (0 == (this.field_o | this.field_s)) {
-            fp.field_a = fp.field_a + 10;
+            SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 10;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 10;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
-            je.field_j = je.field_j + 5;
+            SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 5;
             LoginMethodToken.field_g = LoginMethodToken.field_g + 12;
             BallClearingBonus.field_j = BallClearingBonus.field_j + 12;
             if (!(this instanceof Bomb)) {

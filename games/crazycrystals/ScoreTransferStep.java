@@ -97,7 +97,7 @@ final class ScoreTransferStep extends ResultScenePhase {
           }
           var6Lifetime1 = var3 / var4;
           if (this.field_g == null) {
-            this.field_g = RawPcmStream.createForPlaybackRateWithPan(je.field_f, 150, var5_intLifetime1, var6Lifetime1);
+            this.field_g = RawPcmStream.createForPlaybackRateWithPan(SessionMenuAndScoreState.field_f, 150, var5_intLifetime1, var6Lifetime1);
             this.field_g.setLoopCount(-1);
             TextLayout.field_d.addChildStream(this.field_g);
           }
@@ -135,16 +135,16 @@ final class ScoreTransferStep extends ResultScenePhase {
           !(CrystalTile.field_o < 1)) {
           var3 = PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_i;
           if (1000 <= var3) {
-            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
+            CampaignAndOfflineSupport.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
           }
           if (5000 <= var3) {
-            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 246, ScrollArrowButton.field_j, 9, ArchiveNetworkClient.field_l);
+            CampaignAndOfflineSupport.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 246, ScrollArrowButton.field_j, 9, ArchiveNetworkClient.field_l);
           }
           if (var3 >= 20000) {
-            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 245, ScrollArrowButton.field_j, 10, ArchiveNetworkClient.field_l);
+            CampaignAndOfflineSupport.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 245, ScrollArrowButton.field_j, 10, ArchiveNetworkClient.field_l);
           }
           if (50000 <= var3) {
-            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 244, ScrollArrowButton.field_j, 11, ArchiveNetworkClient.field_l);
+            CampaignAndOfflineSupport.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 244, ScrollArrowButton.field_j, 11, ArchiveNetworkClient.field_l);
           }
           BouncyBall.queueAchievementNotices(-10935);
         }

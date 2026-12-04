@@ -97,10 +97,10 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
             return false;
           }
           if (!CampaignProgressLoadState.field_b) {
-            return rc.isOfflinePlayActive(-82) ? true : false;
+            return CampaignAndOfflineSupport.isOfflinePlayActive(-82) ? true : false;
           }
           if (!BouncyBall.field_y) {
-            return rc.isOfflinePlayActive(-82) ? true : false;
+            return CampaignAndOfflineSupport.isOfflinePlayActive(-82) ? true : false;
           }
           return true;
         }
@@ -111,9 +111,9 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
           if (BouncyBall.field_y) {
             return true;
           }
-          return rc.isOfflinePlayActive(-82) ? true : false;
+          return CampaignAndOfflineSupport.isOfflinePlayActive(-82) ? true : false;
         }
-        if (rc.isOfflinePlayActive(-82)) {
+        if (CampaignAndOfflineSupport.isOfflinePlayActive(-82)) {
           return true;
         }
         return false;

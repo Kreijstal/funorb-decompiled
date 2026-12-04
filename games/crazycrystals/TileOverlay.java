@@ -57,7 +57,7 @@ abstract class TileOverlay extends PuzzleTile {
             return true;
           }
           if (param1 != 0) {
-            var6 = tg.field_d;
+            var6 = StartupRasterAndLoginSupport.field_d;
             var2 = var6;
             var3 = 0;
             while (var6.length > var3) {

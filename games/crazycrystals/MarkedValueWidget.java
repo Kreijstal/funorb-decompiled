@@ -16,37 +16,37 @@ final class MarkedValueWidget extends InteractiveWidget {
         if (param0 != -32056) {
           MarkedValueWidget.a(-128, true);
           if (DelayedIncomingPacket.field_l <= 0) {
-            if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
-              TextFieldValidator.a((byte) -64, param1, 1);
+            if (!CampaignAndOfflineSupport.isOfflinePlayActive(param0 ^ 32034)) {
+              TextFieldValidator.showFullscreenStatusDialog((byte) -64, param1, 1);
               return;
             }
-            TextFieldValidator.a((byte) -63, param1, 0);
+            TextFieldValidator.showFullscreenStatusDialog((byte) -63, param1, 0);
             return;
           }
           RegistrationAgreementPane.field_E = ValidationStatusWidget.createFullscreenCanvas(640, 0, param0 ^ -1038173815, ResultScene.field_a, 480, 0);
           if (null != RegistrationAgreementPane.field_E) {
             SpriteAndCanvasSupport.detachCanvasInputListeners(RegistrationAgreementPane.field_E, true);
-            TextFieldValidator.a((byte) -80, param1, 2);
+            TextFieldValidator.showFullscreenStatusDialog((byte) -80, param1, 2);
             return;
           }
-          TextFieldValidator.a((byte) -108, param1, 3);
+          TextFieldValidator.showFullscreenStatusDialog((byte) -108, param1, 3);
           return;
         }
         if (DelayedIncomingPacket.field_l <= 0) {
-          if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
-            TextFieldValidator.a((byte) -64, param1, 1);
+          if (!CampaignAndOfflineSupport.isOfflinePlayActive(param0 ^ 32034)) {
+            TextFieldValidator.showFullscreenStatusDialog((byte) -64, param1, 1);
             return;
           }
-          TextFieldValidator.a((byte) -63, param1, 0);
+          TextFieldValidator.showFullscreenStatusDialog((byte) -63, param1, 0);
           return;
         }
         RegistrationAgreementPane.field_E = ValidationStatusWidget.createFullscreenCanvas(640, 0, param0 ^ -1038173815, ResultScene.field_a, 480, 0);
         if (null != RegistrationAgreementPane.field_E) {
           SpriteAndCanvasSupport.detachCanvasInputListeners(RegistrationAgreementPane.field_E, true);
-          TextFieldValidator.a((byte) -80, param1, 2);
+          TextFieldValidator.showFullscreenStatusDialog((byte) -80, param1, 2);
           return;
         }
-        TextFieldValidator.a((byte) -108, param1, 3);
+        TextFieldValidator.showFullscreenStatusDialog((byte) -108, param1, 3);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -147,7 +147,7 @@ final class MarkedValueWidget extends InteractiveWidget {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, BouncyBall.field_z, DecodedSpritePixels.field_c);
+          var2 = new CoverageBitmapFont(param1, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, SessionMenuAndScoreState.field_c, BouncyBall.field_z, DecodedSpritePixels.field_c);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           if (param0 != -18289) {
             MarkedValueWidget.clearStaticReferences((byte) -96);

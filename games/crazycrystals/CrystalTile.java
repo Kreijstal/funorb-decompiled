@@ -175,8 +175,8 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           if (param4 > -87) {
             CrystalTile.clearStaticReferences(-96);
           }
-          fp.field_a = fp.field_a - 16;
-          je.field_j = je.field_j - 8;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 16;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 8;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           CampaignKeyRequest.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);

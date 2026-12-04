@@ -33,7 +33,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!CipherPacketBuffer.hasOpenDialog(-81)) {
             if (RegistrationAgreementPane.field_E != null &&
               RegistrationAgreementPane.field_E.focusLost) {
-              AccountNameAvailabilityValidator.e((byte) -23);
+              AccountNameAvailabilityValidator.exitFullscreenAndRestoreFocus((byte) -23);
               StartupUiState.field_h.showDialog(-3264, new FullscreenStatusDialog(StartupUiState.field_h, ModalDialog.field_A));
             }
             return;
@@ -41,7 +41,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param0 != 3) {
             return;
           }
-          StartupUiState.field_h.processPointerInput(NetworkGameClient.field_l, false, true, vl.field_a);
+          StartupUiState.field_h.processPointerInput(NetworkGameClient.field_l, false, true, ArchiveProgressDisplay.field_a);
           StartupUiState.field_h.advanceDialogs(false);
           while (QueuedKeyboardEvents.pollKeyboardEvent(-65)) {
             StartupUiState.field_h.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);

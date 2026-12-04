@@ -35,7 +35,7 @@ final class ContactListEntry extends InheritableUiStyle {
           }
         } else {
           for (var3 = 0; var3 < 3; var3++) {
-            var16 = oe.field_a[var3];
+            var16 = PlayerAndAccountResultSupport.field_a[var3];
             if (var16 != null) {
               var1++;
               NodeHashTableIterator.a(var2, var16, (byte) 118);

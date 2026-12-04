@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class SpiderSpritesAndMenuText {
     static String field_a;
     static boolean field_b;
     static RgbSprite[] field_c;

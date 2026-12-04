@@ -9,7 +9,7 @@ final class MenuSelectionInput {
     boolean field_i;
     int field_b;
     private int field_j;
-    static fp field_f;
+    static SaveResultsAndMembershipSupport field_f;
     static int field_e;
     private int field_a;
     private int field_g;
@@ -267,7 +267,7 @@ final class MenuSelectionInput {
         this.field_j = 0;
         if (WallTile.field_v != 0) {
           this.field_c = param1;
-          this.field_h = me.field_c;
+          this.field_h = AccountErrorAndReportState.field_c;
           this.field_g = WallTile.field_v;
           this.field_a = WallTile.field_v;
           this.field_i = true;
@@ -275,7 +275,7 @@ final class MenuSelectionInput {
         }
         if (this.field_k == 0) {
           if (WallTile.field_v == param0 &&
-            gg.field_c == 0) {
+            AccountFlowAndDeathAnimationSupport.field_c == 0) {
             this.field_k = 0;
             if (this.field_k == 0) {
               if (!this.field_i &&
@@ -330,9 +330,9 @@ final class MenuSelectionInput {
           }
           return;
         }
-        if (0 == gg.field_c) {
+        if (0 == AccountFlowAndDeathAnimationSupport.field_c) {
           if (WallTile.field_v == param0 &&
-            gg.field_c == 0) {
+            AccountFlowAndDeathAnimationSupport.field_c == 0) {
             this.field_k = 0;
             if (this.field_k == 0) {
               if (!this.field_i &&
@@ -381,7 +381,7 @@ final class MenuSelectionInput {
           }
           this.field_h = this.field_h - 1;
           if (WallTile.field_v == param0 &&
-            gg.field_c == 0) {
+            AccountFlowAndDeathAnimationSupport.field_c == 0) {
             this.field_k = 0;
             if (this.field_k != 0) {
               return;
@@ -428,7 +428,7 @@ final class MenuSelectionInput {
 
     final int findOptionAt(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param0 != -24) {
-          field_f = (fp) null;
+          field_f = (SaveResultsAndMembershipSupport) null;
           if (param2 < param5) {
             return -1;
           }
@@ -559,6 +559,6 @@ final class MenuSelectionInput {
 
     static {
         field_d = "This is a teleport.<br>Step on to this square<br>and you will be whisked<br>away to another part of<br>the level, provided<br>there is room at the<br>destination.<br><br>Teleports do not just<br>transport people. They<br>are happy with anything<br>that ends up sitting on<br>them.<br><br>Some teleports can only<br>be used once, others a few<br>times, before they die.";
-        field_f = new fp();
+        field_f = new SaveResultsAndMembershipSupport();
     }
 }

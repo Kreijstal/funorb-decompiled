@@ -10,7 +10,7 @@ abstract class MenuControl {
     int field_d;
     static String field_f;
 
-    final static String[] a(String param0, byte param1, char param2) {
+    final static String[] splitOnCharacter(String param0, byte param1, char param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -30,7 +30,7 @@ abstract class MenuControl {
         var9 = CrazyCrystals.field_B;
         try {
           var11 = (CharSequence) ((Object) param0);
-          var3_int = lp.countCharacterOccurrences(var11, (byte) -40, param2);
+          var3_int = TextCountingAndTutorialAssets.countCharacterOccurrences(var11, (byte) -40, param2);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;
@@ -44,7 +44,7 @@ abstract class MenuControl {
           }
           if (param1 != -76) {
             var10 = (String) null;
-            MenuControl.a((String) null, (byte) 127, 'ﾸ');
+            MenuControl.splitOnCharacter((String) null, (byte) 127, 'ﾸ');
           }
           var4[var3_int] = param0.substring(var6);
           stackIn_10_0 = var4;
@@ -63,7 +63,7 @@ abstract class MenuControl {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean containsCurrentPointer(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           return false;
@@ -72,7 +72,7 @@ abstract class MenuControl {
         return stackIn_8_0;
     }
 
-    final boolean a(int param0) {
+    final boolean containsLastClickPosition(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 >= -59) {
           this.drawMenuControl(false, -29, -81);

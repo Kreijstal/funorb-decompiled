@@ -211,7 +211,7 @@ final class WhirlpoolHasher {
                 var19.field_n[var6] = -5;
               }
             }
-            hc.field_b.addLast(0, var19);
+            LevelRestartAndClientServices.field_b.addLast(0, var19);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -371,7 +371,7 @@ final class WhirlpoolHasher {
                 var8 = (java.applet.Applet) null;
                 WhirlpoolHasher.writeAppletSettingsCookie(33, (String) null, (java.applet.Applet) null);
               }
-              var4 = MenuControl.a(var3, (byte) -76, ';');
+              var4 = MenuControl.splitOnCharacter(var3, (byte) -76, ';');
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&

@@ -45,11 +45,11 @@ final class CheckboxWidget extends InteractiveWidget {
           MainMenu.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
           GameLoginHandshake.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
           TeleportTile.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();
-          lp.field_b = VorbisSample.loadByName(param2, "initialset", "ball-appear").decodeAllToPcm();
+          TextCountingAndTutorialAssets.field_b = VorbisSample.loadByName(param2, "initialset", "ball-appear").decodeAllToPcm();
           SpiderCountStep.field_m = VorbisSample.loadByName(param2, "initialset", "key-appear").decodeAllToPcm();
           SecondCrystalCountStep.field_k = VorbisSample.loadByName(param2, "initialset", "spider-appear").decodeAllToPcm();
           for (var3_int = 0; var3_int < 7; var3_int++) {
-            d.field_b[var3_int] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_int + "-appear").decodeAllToPcm();
+            AppletCookieAndAchievementAssets.field_b[var3_int] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_int + "-appear").decodeAllToPcm();
           }
           Bomb.field_x = VorbisSample.loadByName(param2, "initialset", "penalty-appear").decodeAllToPcm();
           ServiceAcknowledgment.field_i = VorbisSample.loadByName(param2, "initialset", "crystal1-disappear").decodeAllToPcm();
@@ -64,7 +64,7 @@ final class CheckboxWidget extends InteractiveWidget {
             DraggableWidgetContainer.field_L[var3_intLifetime1] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_intLifetime1 + "-disappear").decodeAllToPcm();
           }
           TallyAnimationData.field_a = VorbisSample.loadByName(param2, "initialset", "penalty-disappear").decodeAllToPcm();
-          je.field_f = SynthesizedSoundEffect.loadByName(param0, "initialset", "score-count").toPcmSample();
+          SessionMenuAndScoreState.field_f = SynthesizedSoundEffect.loadByName(param0, "initialset", "score-count").toPcmSample();
           ClientExceptionSupport.field_e = VorbisSample.loadByName(param2, "initialset", "score-end").decodeAllToPcm();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

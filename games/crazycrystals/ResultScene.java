@@ -12,7 +12,7 @@ abstract class ResultScene {
           Throwable decompiledCaughtException = null;
           try {
             if (PlayerAnimationSprites.field_b == null) {
-              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(LevelLostExitPhase.field_j, false, ContactSortAndLevelState.field_a);
+              PlayerAnimationSprites.field_b = ClientServicesAndAudioState.field_b.requestDirectSocket(LevelLostExitPhase.field_j, false, ContactSortAndLevelState.field_a);
             }
             if (PlayerAnimationSprites.field_b.status == 0) {
               return false;
@@ -25,7 +25,7 @@ abstract class ResultScene {
             MidiPcmStream.field_y = dupTemp$1;
             if (PlayerAnimationSprites.field_b.status == 1) {
               try {
-                FieldValidationState.field_c = new BufferedSocket((java.net.Socket) (PlayerAnimationSprites.field_b.result), gf.field_b);
+                FieldValidationState.field_c = new BufferedSocket((java.net.Socket) (PlayerAnimationSprites.field_b.result), ClientServicesAndAudioState.field_b);
                 HighScoreNameEntry.field_f.position = 0;
                 CipherPacketBuffer var2 = ConfirmedEmailAvailabilityValidator.field_n;
                 var2.position = 0;
@@ -34,7 +34,7 @@ abstract class ResultScene {
                 PositionedTileEntity.field_n = stackIn_14_0;
                 Bzip2State.field_u = stackIn_14_0;
                 ScoreTallyRevealPhase.field_k = HighScoreAndQuickChatSupport.field_a;
-                EmailFormatValidator.a(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) HighScoreNameEntry.field_f), ProgressDialog.field_T);
+                EmailFormatValidator.writeConnectionHandshakeHeader(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) HighScoreNameEntry.field_f), ProgressDialog.field_T);
                 HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
                 decompiledRegionSelector0 = false;
               } catch (java.io.IOException decompiledCaughtParameter0) {

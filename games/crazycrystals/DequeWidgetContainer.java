@@ -195,8 +195,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 != 0) {
           DequeWidgetContainer.clearDeclaredStaticReferences(124);
         }
-        if (CipherPacketBuffer.field_q <= param2 && CipherPacketBuffer.field_q + CheckboxRenderer.field_a.field_l > param2 && param1 >= gf.field_a &&
-          !(gf.field_a + CheckboxRenderer.field_a.field_u <= param1)) {
+        if (CipherPacketBuffer.field_q <= param2 && CipherPacketBuffer.field_q + CheckboxRenderer.field_a.field_l > param2 && param1 >= ClientServicesAndAudioState.field_a &&
+          !(ClientServicesAndAudioState.field_a + CheckboxRenderer.field_a.field_u <= param1)) {
           return 1;
         }
         return -1;

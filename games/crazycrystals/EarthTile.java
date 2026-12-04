@@ -171,11 +171,11 @@ final class EarthTile extends CloneableTileOverlay implements Cloneable {
           if (param5 != -87) {
             this.field_r = 127;
           }
-          je.field_j = je.field_j + 64;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 64;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 64;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 128;
-          fp.field_a = fp.field_a + 128;
-          cn.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 128;
+          ReflectionCheckAndCameraState.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 108, param0);
           stackIn_3_0 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);

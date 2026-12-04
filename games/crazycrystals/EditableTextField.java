@@ -514,14 +514,14 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var2 = CrazyCrystals.field_B;
         try {
-          LastCrystalBonus.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, cn.field_a);
+          LastCrystalBonus.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, ReflectionCheckAndCameraState.field_a);
           LastCrystalBonus.field_g.advanceDialogs(false);
           while (QueuedKeyboardEvents.pollKeyboardEvent(-31)) {
             LastCrystalBonus.field_g.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
           }
           if (MusicPatchNode.field_g != -1) {
             var1_int = MusicPatchNode.field_g;
-            rc.setPendingAccountMenuAction(-25537, -1);
+            CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

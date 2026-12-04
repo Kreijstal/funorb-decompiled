@@ -33,7 +33,7 @@ final class TallyExplosionOverlay extends ExplosionTileOverlay {
           if (param0 != 32293) {
             return;
           }
-          var9 = oe.field_a[2].field_s * oe.field_a[2].field_m + (oe.field_a[2].field_t - param4) * 12;
+          var9 = PlayerAndAccountResultSupport.field_a[2].field_s * PlayerAndAccountResultSupport.field_a[2].field_m + (PlayerAndAccountResultSupport.field_a[2].field_t - param4) * 12;
           if (var9 < 0) {
             var9 = -var9;
           }
@@ -98,12 +98,12 @@ final class TallyExplosionOverlay extends ExplosionTileOverlay {
             return null;
           }
           if (AccountNameCheckStatus.field_b == ValidationStatusWidget.field_P &&
-            param1.equals(ne.field_h)) {
+            param1.equals(NameCheckAndPixelEffects.field_h)) {
             AccountNameCheckStatus.field_b = SocketConnector.field_e;
             stackIn_6_0 = AccountNameCheckResultState.field_a;
             return stackIn_6_0;
           }
-          ne.field_h = param1;
+          NameCheckAndPixelEffects.field_h = param1;
           AccountNameCheckResultState.field_a = null;
           AccountNameCheckStatus.field_b = ResultScenePhase.field_b;
           stackIn_8_0 = null;

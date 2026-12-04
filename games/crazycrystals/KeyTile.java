@@ -248,8 +248,8 @@ final class KeyTile extends TileOverlay implements Cloneable {
               BallClearingBonus.field_j = BallClearingBonus.field_j + 350;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
-              je.field_j = je.field_j + 10;
-              fp.field_a = fp.field_a + 20;
+              SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 10;
+              SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 20;
               LoginMethodToken.field_g = LoginMethodToken.field_g + 10;
               BallClearingBonus.field_j = BallClearingBonus.field_j + 10;
             } else {
@@ -262,9 +262,9 @@ final class KeyTile extends TileOverlay implements Cloneable {
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
               BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
-              fp.field_a = fp.field_a + 40;
+              SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 40;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
-              je.field_j = je.field_j + 20;
+              SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 20;
             }
           }
           this.field_l.recordTileAttribution(1 << var15.field_u, true, IntrusiveDequeIterator.field_e);

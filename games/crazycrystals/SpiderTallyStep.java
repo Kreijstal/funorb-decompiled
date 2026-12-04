@@ -48,7 +48,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
             stackIn_8_0 = ScoreModifierTallyStep.field_d;
             return stackIn_8_0;
           }
-          var3 = MenuControl.a(param1, (byte) -76, '.');
+          var3 = MenuControl.splitOnCharacter(param1, (byte) -76, '.');
           if (var3.length < 2) {
             stackIn_12_0 = LaserBeamTile.field_m;
             return stackIn_12_0;

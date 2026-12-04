@@ -227,9 +227,9 @@ final class ServiceAcknowledgment extends IntrusiveNode {
         MusicPatchNode.e(-119);
         StrongCacheEntry.field_q = true;
         int var1 = 91 % ((-59 - param0) / 58);
-        ne.field_d = true;
+        NameCheckAndPixelEffects.field_d = true;
         LastCrystalBonus.field_g.closeAllDialogs((byte) -122);
-        FrameTimer.a(gg.field_b, false, -13);
+        FrameTimer.showAccountProgressDialog(AccountFlowAndDeathAnimationSupport.field_b, false, -13);
     }
 
     static {

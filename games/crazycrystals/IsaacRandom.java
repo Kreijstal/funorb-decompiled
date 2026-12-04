@@ -17,10 +17,10 @@ final class IsaacRandom {
         if (param0 <= 88) {
           return (String) null;
         }
-        if (null == je.field_g) {
+        if (null == SessionMenuAndScoreState.field_g) {
           return "";
         }
-        return je.field_g;
+        return SessionMenuAndScoreState.field_g;
     }
 
     final static void a(int param0, RgbSprite[] param1) {

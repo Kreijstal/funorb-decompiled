@@ -72,7 +72,7 @@ abstract class AwtRasterBuffer {
                 if (var6 < 20) {
                   var7 = 256 * var6 / 20;
                 }
-                ne.field_e.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7 >> 8);
+                NameCheckAndPixelEffects.field_e.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7 >> 8);
               }
               return;
             }
@@ -94,7 +94,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime4 < 20) {
               var7Lifetime8 = 256 * var6Lifetime4 / 20;
             }
-            ne.field_e.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7Lifetime8 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7Lifetime8 >> 8);
           }
           return;
         }
@@ -141,7 +141,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime1Lifetime1 < 20) {
               var7Lifetime1Lifetime1 = 256 * var6Lifetime1Lifetime1 / 20;
             }
-            ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime1Lifetime1 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime1Lifetime1 >> 8);
           }
           return;
         }
@@ -154,7 +154,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime2 < 20) {
               var7Lifetime2 = 256 * var6Lifetime2 / 20;
             }
-            ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime2 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime2 >> 8);
           }
           return;
         }
@@ -165,7 +165,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime2 < 20) {
               var7Lifetime3 = 256 * var6Lifetime2 / 20;
             }
-            ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime3 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime3 >> 8);
           }
           return;
         }
@@ -178,7 +178,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime2 < 20) {
               var7Lifetime4Lifetime1 = 256 * var6Lifetime2 / 20;
             }
-            ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime4Lifetime1 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime4Lifetime1 >> 8);
           }
           return;
         }
@@ -190,7 +190,7 @@ abstract class AwtRasterBuffer {
             if (var6Lifetime2 < 20) {
               var7Lifetime5 = 256 * var6Lifetime2 / 20;
             }
-            ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime5 >> 8);
+            NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime5 >> 8);
           }
           return;
         }
@@ -202,7 +202,7 @@ abstract class AwtRasterBuffer {
           if (var6Lifetime3 < 20) {
             var7Lifetime7 = 256 * var6Lifetime3 / 20;
           }
-          ne.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime7 >> 8);
+          NameCheckAndPixelEffects.field_e.drawWithOpacity(var3Lifetime1 + 15, var4Lifetime1 + 10, var5Lifetime1 * var7Lifetime7 >> 8);
         }
         return;
     }

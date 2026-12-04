@@ -88,12 +88,12 @@ final class LevelBoardSetup {
                 DebouncedFieldValidator.field_a = null;
               }
             }
-            var10 = (CampaignLevel) (rc.field_a.elementAt(PlayerExplosionAnimation.field_o));
+            var10 = (CampaignLevel) (CampaignAndOfflineSupport.field_a.elementAt(PlayerExplosionAnimation.field_o));
             ArchiveIndex.field_q = 0;
             ProxyAuthenticationRequiredException.field_d = 0;
             MouseWheelInput.field_b = 0;
             var4 = var10.field_b;
-            oe.field_a = new PlayerTileEntity[3];
+            PlayerAndAccountResultSupport.field_a = new PlayerTileEntity[3];
             ModalDialogHost.field_B = 0;
             FirstCrystalTallyStep.field_h = 0;
             ScoreModifierCountStep.field_o = new Vector();
@@ -121,14 +121,14 @@ final class LevelBoardSetup {
             ResizableModalDialog.field_O = 0;
             ConfirmedEmailAvailabilityValidator.field_l = TileInspectionEntry.calculateBoardOverviewCamera(45, var8, var7);
             if (!param1) {
-              cn.field_d = null;
+              ReflectionCheckAndCameraState.field_d = null;
               StartupProgressState.field_c = null;
               EmailLoginCredentials.field_i = ContactListEntry.computePlayerCameraTarget((byte) -126);
               if (EmailLoginCredentials.field_i == null) {
                 EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               }
             } else {
-              cn.field_d = ConfirmedEmailAvailabilityValidator.field_l;
+              ReflectionCheckAndCameraState.field_d = ConfirmedEmailAvailabilityValidator.field_l;
               EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               StartupProgressState.field_c = ContactListEntry.computePlayerCameraTarget((byte) -125);
               if (null != StartupProgressState.field_c) {

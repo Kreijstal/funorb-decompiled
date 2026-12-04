@@ -8,7 +8,7 @@ final class LevelMusicCatalog {
 
     final static void a(int param0) {
         RichTextWidget.showConnectionProgressDialog(param0 ^ 7);
-        rc.setPendingAccountMenuAction(param0 - 25541, param0);
+        CampaignAndOfflineSupport.setPendingAccountMenuAction(param0 - 25541, param0);
     }
 
     public static void clearStaticReferences(int param0) {

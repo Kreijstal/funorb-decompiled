@@ -179,8 +179,8 @@ final class FloorTile extends PuzzleTile implements Cloneable {
           }
           WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 2;
-          fp.field_a = fp.field_a - 2;
-          je.field_j = je.field_j - 1;
+          SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 2;
+          SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 1;
           if (param4 == null) {
             return (PuzzleTile) (this);
           }

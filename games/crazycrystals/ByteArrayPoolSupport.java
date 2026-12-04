@@ -53,7 +53,7 @@ final class ByteArrayPoolSupport {
           PlayerExplosionAnimation.field_k = new int[LoginCredentials.field_a];
           PacketBuffer.field_g = new byte[LoginCredentials.field_a][];
           AccountFormValue.field_a = new boolean[LoginCredentials.field_a];
-          je.field_c = new int[LoginCredentials.field_a];
+          SessionMenuAndScoreState.field_c = new int[LoginCredentials.field_a];
           DecodedSpritePixels.field_c = new byte[LoginCredentials.field_a][];
           PlayerExplosionAnimation.field_l = new int[LoginCredentials.field_a];
           var17.position = param0.length - (7 + LoginCredentials.field_a * 8);
@@ -73,7 +73,7 @@ final class ByteArrayPoolSupport {
             PlayerExplosionAnimation.field_l[var4Lifetime2] = var17.readUnsignedShort((byte) -7);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < LoginCredentials.field_a; var4Lifetime3++) {
-            je.field_c[var4Lifetime3] = var17.readUnsignedShort((byte) -7);
+            SessionMenuAndScoreState.field_c[var4Lifetime3] = var17.readUnsignedShort((byte) -7);
           }
           var17.position = -(LoginCredentials.field_a * 8) - 7 + (param0.length - var3 * 3 + 3);
           BouncyBall.field_z = new int[var3];
@@ -86,7 +86,7 @@ final class ByteArrayPoolSupport {
           var17.position = 0;
           for (var4Lifetime5 = 0; LoginCredentials.field_a > var4Lifetime5; var4Lifetime5++) {
             var5 = PlayerExplosionAnimation.field_l[var4Lifetime5];
-            var6 = je.field_c[var4Lifetime5];
+            var6 = SessionMenuAndScoreState.field_c[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;
@@ -184,12 +184,12 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&
-          je.field_e > 0) {
-          fieldTemp$1 = tg.field_e;
-          fieldTemp$2 = je.field_e - 1;
-          je.field_e = je.field_e - 1;
+          SessionMenuAndScoreState.field_e > 0) {
+          fieldTemp$1 = StartupRasterAndLoginSupport.field_e;
+          fieldTemp$2 = SessionMenuAndScoreState.field_e - 1;
+          SessionMenuAndScoreState.field_e = SessionMenuAndScoreState.field_e - 1;
           var2_ref_byte__Lifetime1 = fieldTemp$1[fieldTemp$2];
-          tg.field_e[je.field_e] = null;
+          StartupRasterAndLoginSupport.field_e[SessionMenuAndScoreState.field_e] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 != 26) {
@@ -203,15 +203,15 @@ final class ByteArrayPoolSupport {
           NineSliceRenderer.field_a[DropTargetWidgetContainer.field_z] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (null != lp.field_a) {
+        if (null != TextCountingAndTutorialAssets.field_a) {
           for (var2 = 0; FloatingScoreLabel.field_e.length > var2; var2++) {
             if (FloatingScoreLabel.field_e[var2] == param1 &&
               DialogMessagePane.field_K[var2] > 0) {
               dupTemp$4 = DialogMessagePane.field_K[var2] - 1;
-              arrayValue$5 = lp.field_a[var2];
+              arrayValue$5 = TextCountingAndTutorialAssets.field_a[var2];
               DialogMessagePane.field_K[var2] = dupTemp$4;
               var3 = arrayValue$5[dupTemp$4];
-              lp.field_a[var2][DialogMessagePane.field_K[var2]] = null;
+              TextCountingAndTutorialAssets.field_a[var2][DialogMessagePane.field_K[var2]] = null;
               return var3;
             }
           }

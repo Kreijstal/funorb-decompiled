@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cn {
+final class ReflectionCheckAndCameraState {
     static QuickChatParameterType field_b;
     static int field_a;
     static RgbSprite[] field_c;
@@ -18,7 +18,7 @@ final class cn {
         RuntimeException decompiledCaughtException = null;
         var4 = CrazyCrystals.field_B;
         try {
-          var5 = (ReflectionCheckRequest) (hc.field_b.beginForward(32073));
+          var5 = (ReflectionCheckRequest) (LevelRestartAndClientServices.field_b.beginForward(32073));
           var1 = var5;
           if (var1 == null) {
             return false;

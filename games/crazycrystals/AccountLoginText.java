@@ -34,10 +34,10 @@ final class AccountLoginText {
             return SparkBurstTileOverlay.field_x;
           }
           if (ResultScenePhase.field_b == AccountNameCheckStatus.field_b) {
-            return ne.field_h;
+            return NameCheckAndPixelEffects.field_h;
           }
           if (!RadialSelectorRenderer.field_e.isComplete(-82)) {
-            return ne.field_h;
+            return NameCheckAndPixelEffects.field_h;
           }
           return DialogMessagePane.field_G;
         }
@@ -45,10 +45,10 @@ final class AccountLoginText {
           return SparkBurstTileOverlay.field_x;
         }
         if (ResultScenePhase.field_b == AccountNameCheckStatus.field_b) {
-          return ne.field_h;
+          return NameCheckAndPixelEffects.field_h;
         }
         if (!RadialSelectorRenderer.field_e.isComplete(-82)) {
-          return ne.field_h;
+          return NameCheckAndPixelEffects.field_h;
         }
         return DialogMessagePane.field_G;
     }

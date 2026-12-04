@@ -155,7 +155,7 @@ final class SpatialSoundEffect {
         try {
           QueuedKeyboardEvents.field_d = ArchiveRequest.loadNamedRgbSprite("menuback", param0, 10, "");
           CachedArchiveSource.field_m = ArchiveRequest.loadNamedRgbSprite("menulogo", param0, 10, "");
-          me.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
+          AccountErrorAndReportState.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           StartupUiState.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           var3_int = -30 + CachedArchiveSource.field_m.field_o;
           var4 = CachedArchiveSource.field_m.field_o;
@@ -180,16 +180,16 @@ final class SpatialSoundEffect {
                 StartupUiState.field_c = var7;
                 break;
               }
-              for (var7 = -1 + CachedArchiveSource.field_m.field_l; var7 > me.field_b; var7--) {
+              for (var7 = -1 + CachedArchiveSource.field_m.field_l; var7 > AccountErrorAndReportState.field_b; var7--) {
                 if (0 != CachedArchiveSource.field_m.field_w[var7 + var6]) {
-                  me.field_b = var7;
+                  AccountErrorAndReportState.field_b = var7;
                   break;
                 }
               }
             }
           }
           StartupUiState.field_c = StartupUiState.field_c + CachedArchiveSource.field_m.field_v;
-          me.field_b = me.field_b + CachedArchiveSource.field_m.field_v;
+          AccountErrorAndReportState.field_b = AccountErrorAndReportState.field_b + CachedArchiveSource.field_m.field_v;
           var5 = new PacketBuffer(param1.getFile(0, 0, 0));
           Spider.field_A = new int[480];
           var6 = 0;
@@ -288,9 +288,9 @@ final class SpatialSoundEffect {
         if (TileInspectionEntry.field_k <= 0) {
           var6_int = 0;
           for (var7 = 0; var7 < 3; var7++) {
-            if (oe.field_a[var7] != null) {
-              var8 = 12 * oe.field_a[var7].field_A + oe.field_a[var7].field_o * oe.field_a[var7].field_m;
-              var9 = oe.field_a[var7].field_t * 12 + oe.field_a[var7].field_s * oe.field_a[var7].field_m;
+            if (PlayerAndAccountResultSupport.field_a[var7] != null) {
+              var8 = 12 * PlayerAndAccountResultSupport.field_a[var7].field_A + PlayerAndAccountResultSupport.field_a[var7].field_o * PlayerAndAccountResultSupport.field_a[var7].field_m;
+              var9 = PlayerAndAccountResultSupport.field_a[var7].field_t * 12 + PlayerAndAccountResultSupport.field_a[var7].field_s * PlayerAndAccountResultSupport.field_a[var7].field_m;
               this.accumulateListenerContribution(param3, param1, var8, param0, param2, -128, var9);
               var6_int = 1;
             }

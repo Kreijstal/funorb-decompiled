@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc {
+final class LevelRestartAndClientServices {
     static DiskCacheWorker field_a;
     static IntrusiveDeque field_b;
     static String field_c;
@@ -17,8 +17,8 @@ final class hc {
         LoginMethodToken.field_g = LoginPanel.field_I;
         LevelProgressUpdate.field_h = AdvanceLevelAfterTallyPhase.field_e;
         WeightedLruCache.field_a = ValidationStatusIcon.field_F;
-        fp.field_a = CheckboxRenderer.field_g;
-        je.field_j = NameSuggestionsPanel.field_F;
+        SaveResultsAndMembershipSupport.field_a = CheckboxRenderer.field_g;
+        SessionMenuAndScoreState.field_j = NameSuggestionsPanel.field_F;
         LevelBoardSetup.resetAndStartCurrentLevel(-94, param0, false);
         FrontendMenu.field_c = param1 ? true : false;
     }

@@ -24,12 +24,12 @@ final class IntrusiveNodeHashTable implements Iterable {
             if (null != FieldValidationState.field_d) {
               FieldValidationState.field_d.close((byte) 43);
             }
-            if (null != hc.field_a) {
-              hc.field_a.shutdown(-3);
+            if (null != LevelRestartAndClientServices.field_a) {
+              LevelRestartAndClientServices.field_a.shutdown(-3);
             }
-            if (null != fj.field_c) {
+            if (null != ByteStorageAndMenuSupport.field_c) {
               try {
-                fj.field_c.close(-200000001);
+                ByteStorageAndMenuSupport.field_c.close(-200000001);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

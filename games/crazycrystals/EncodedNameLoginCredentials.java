@@ -124,7 +124,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           }
           MusicPatchNode.e(-125);
           LastCrystalBonus.field_g.closeAllDialogs((byte) -100);
-          GameConnectionStage.field_b = new LoginPanel(DialogMessagePane.field_G, (String) null, ne.field_d, param1, param0);
+          GameConnectionStage.field_b = new LoginPanel(DialogMessagePane.field_G, (String) null, NameCheckAndPixelEffects.field_d, param1, param0);
           MouseWheelInput.field_d = new StandardContentDialog(LastCrystalBonus.field_g, GameConnectionStage.field_b);
           LastCrystalBonus.field_g.showDialog(-3264, MouseWheelInput.field_d);
         } catch (RuntimeException runtimeException) {

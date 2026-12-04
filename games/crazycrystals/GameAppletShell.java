@@ -76,7 +76,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_66_0 = ag.isAsciiDigit(var2.charAt(var3), 48);
+                      stackIn_66_0 = SpiderSpritesAndMenuText.isAsciiDigit(var2.charAt(var3), 48);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -278,14 +278,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         int var6_int = 0;
         try {
           var2_long = ClientClockSupport.correctedCurrentTimeMillis((byte) 125);
-          var4 = SpriteGeometry.field_p[ne.field_c];
-          SpriteGeometry.field_p[ne.field_c] = var2_long;
+          var4 = SpriteGeometry.field_p[NameCheckAndPixelEffects.field_c];
+          SpriteGeometry.field_p[NameCheckAndPixelEffects.field_c] = var2_long;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
             PauseMenu.field_j = (32000 + (var6_int >> 1)) / var6_int;
           }
-          ne.field_c = ne.field_c + 1 & 31;
+          NameCheckAndPixelEffects.field_c = NameCheckAndPixelEffects.field_c + 1 & 31;
           fieldTemp$1 = ProxySocketConnector.field_h;
           ProxySocketConnector.field_h = ProxySocketConnector.field_h + 1;
           if (fieldTemp$1 > 50) {
@@ -660,7 +660,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                 return;
               }
-              me.field_e = param4;
+              AccountErrorAndReportState.field_e = param4;
               RasterClipSnapshot.field_e = 0;
               DecodedSpritePixels.field_a = 0;
               BoundedRandomAccessFile.field_h = this;

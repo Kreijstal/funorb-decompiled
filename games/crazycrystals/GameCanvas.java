@@ -14,7 +14,7 @@ final class GameCanvas extends java.awt.Canvas {
         field_b = null;
         if (param0 > -104) {
           ResourceArchive var2 = (ResourceArchive) null;
-          GameCanvas.a((byte) 1, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
+          GameCanvas.initializeAccountInterface((byte) 1, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
         }
         field_e = null;
     }
@@ -52,11 +52,11 @@ final class GameCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(byte param0, ResourceArchive param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           if (param0 >= -96) {
             ResourceArchive var6 = (ResourceArchive) null;
-            GameCanvas.a((byte) 43, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
+            GameCanvas.initializeAccountInterface((byte) 43, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
           RadialSelectorRenderer.field_e = AccountCreationAndBoardSupport.createNameAvailabilityCheck("", (byte) 51);
           RadialSelectorRenderer.field_e.completeNameAvailabilityCheck(106, false);
@@ -69,7 +69,7 @@ final class GameCanvas extends java.awt.Canvas {
         }
     }
 
-    final static java.awt.Frame a(byte param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(byte param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         Object stackIn_3_0 = null;
         Object stackIn_7_0 = null;
         Object stackIn_33_0 = null;

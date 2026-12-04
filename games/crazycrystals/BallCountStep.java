@@ -92,7 +92,7 @@ final class BallCountStep extends BallTallyStep {
                   if (var1 == null) {
                     return;
                   }
-                  ModalDialogHost.field_z[1] = WeightedLruCache.readCampaignLevels(oe.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), MirrorTile.field_r);
+                  ModalDialogHost.field_z[1] = WeightedLruCache.readCampaignLevels(PlayerAndAccountResultSupport.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), MirrorTile.field_r);
                   ModalDialogHost.field_z[2] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle2p.ccl", ""))), GameCanvas.field_e);
                   ModalDialogHost.field_z[3] = WeightedLruCache.readCampaignLevels(param0 + 9762, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle3p.ccl", ""))), ArchiveIndex.field_c);
                   ModalDialogHost.field_z[4] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "arcade1p.ccl", ""))), FloatingScoreLabel.field_k);
@@ -113,7 +113,7 @@ final class BallCountStep extends BallTallyStep {
               throw new RuntimeException(var1_ref.getMessage());
             }
             if (!CampaignProgressLoadState.field_b &&
-              !rc.isOfflinePlayActive(-39)) {
+              !CampaignAndOfflineSupport.isOfflinePlayActive(-39)) {
               if (null == InteractiveWidget.field_u) {
                 InteractiveWidget.field_u = new CampaignProgressRequest[5];
                 for (var1_int = 0; var1_int < 5; var1_int++) {
@@ -143,7 +143,7 @@ final class BallCountStep extends BallTallyStep {
               }
             }
             if (!BouncyBall.field_y) {
-              if (rc.isOfflinePlayActive(-63)) {
+              if (CampaignAndOfflineSupport.isOfflinePlayActive(-63)) {
                 return;
               }
               if (null == NetworkGameClient.field_p) {

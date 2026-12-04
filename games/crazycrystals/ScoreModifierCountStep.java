@@ -62,7 +62,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
                 PlayerAnimationSprites.field_a[var4_int][var5] = ValidatedTextField.field_R[KeyboardInputHandler.field_a[var4_int] + var5];
               }
               while (TallyAnimationData.field_c[var4_int] > var5) {
-                PlayerAnimationSprites.field_a[var4_int][var5] = ValidatedTextField.field_R[var5 + (KeyboardInputHandler.field_a[var4_int] + oe.field_c[var4_int])];
+                PlayerAnimationSprites.field_a[var4_int][var5] = ValidatedTextField.field_R[var5 + (KeyboardInputHandler.field_a[var4_int] + PlayerAndAccountResultSupport.field_c[var4_int])];
                 var5++;
               }
             }

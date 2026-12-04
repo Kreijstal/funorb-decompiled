@@ -44,7 +44,7 @@ final class SpriteAndCanvasSupport {
         RgbSprite[] var1 = new RgbSprite[LoginCredentials.field_a];
         int var2Lifetime1;
         for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
-          var3 = PlayerExplosionAnimation.field_l[var2] * je.field_c[var2];
+          var3 = PlayerExplosionAnimation.field_l[var2] * SessionMenuAndScoreState.field_c[var2];
           var10 = DecodedSpritePixels.field_c[var2];
           var11 = new int[var3];
           var9 = var11;
@@ -52,7 +52,7 @@ final class SpriteAndCanvasSupport {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var10[var6], 255)];
           }
-          var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var11);
+          var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], SessionMenuAndScoreState.field_c[var2], var11);
         }
         TextLinkRenderer.clearDecodedSpriteData(2188450);
         var2Lifetime1 = -46 % ((-74 - param0) / 50);

@@ -104,10 +104,10 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var17 = SpiderRevealStep.field_o[var16];
             PlayerLevelStatistics.a(var16, 10718);
             for (var18 = 0; var18 < 3; var18++) {
-              StartupUiState.field_a[var18] = StartupUiState.field_a[var18] + je.field_d[var15][var18];
+              StartupUiState.field_a[var18] = StartupUiState.field_a[var18] + SessionMenuAndScoreState.field_d[var15][var18];
             }
             ArchiveRequest.a(AsyncUrlDownload.field_j, var17, 9, false, false, StartupUiState.field_a, true);
-            tg.rasterizeLitModelFaces(var9Lifetime1, var7Lifetime1, var12Lifetime1, -9206, var14, var8Lifetime1, var17, var13Lifetime1);
+            StartupRasterAndLoginSupport.rasterizeLitModelFaces(var9Lifetime1, var7Lifetime1, var12Lifetime1, -9206, var14, var8Lifetime1, var17, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -216,7 +216,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           for (var5_int = param0 + 1; var5_int < -1 - param0 + param1.length; var5_int++) {
             for (var6 = 1 + param2; var6 < -1 - param2 + param1[0].length; var6++) {
               if (param1[var5_int][var6] instanceof LaserHubTile) {
-                ProgressMessageDialog.a(var6, param3, param1, var5_int, param4 ^ 76);
+                ProgressMessageDialog.emitLaserInFourDirections(var6, param3, param1, var5_int, param4 ^ 76);
               }
             }
           }
@@ -401,7 +401,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (var2 != 1) {
           stackIn_21_3 = null;
           stackIn_21_4 = null;
-          stackIn_21_5 = je.field_h;
+          stackIn_21_5 = SessionMenuAndScoreState.field_h;
         } else {
           stackIn_21_3 = null;
           stackIn_21_4 = null;

@@ -268,8 +268,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var1 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var1.readUnsignedByte(255);
           if (0 == var2) {
-            if (null == vl.field_d) {
-              vl.field_d = new SecondaryIntrusiveHashTable(128);
+            if (null == ArchiveProgressDisplay.field_d) {
+              ArchiveProgressDisplay.field_d = new SecondaryIntrusiveHashTable(128);
               LevelLostEntrancePhase.field_h = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(255) != 1) ? 0 : 1;
@@ -288,12 +288,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             if (null == var5) {
               var5 = StyledWidgetRenderer.findContactByDisplayName(true, var6);
               if (var5 != null) {
-                vl.field_d.put(var5, (long)var7.hashCode(), (byte) 125);
+                ArchiveProgressDisplay.field_d.put(var5, (long)var7.hashCode(), (byte) 125);
               }
             }
             if (var5 == null) {
               var5 = new ContactListEntry();
-              vl.field_d.put(var5, (long)var7.hashCode(), (byte) 104);
+              ArchiveProgressDisplay.field_d.put(var5, (long)var7.hashCode(), (byte) 104);
               fieldTemp$0 = LevelLostEntrancePhase.field_h;
               LevelLostEntrancePhase.field_h = LevelLostEntrancePhase.field_h + 1;
               var5.field_db = fieldTemp$0;
@@ -327,8 +327,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             ArchiveRequest.a(7, var4);
             return;
           }
-          if (null == me.field_f) {
-            me.field_f = new SecondaryIntrusiveHashTable(128);
+          if (null == AccountErrorAndReportState.field_f) {
+            AccountErrorAndReportState.field_f = new SecondaryIntrusiveHashTable(128);
             ArchiveNetworkClient.field_g = 0;
           }
           var3Lifetime1 = var1.readString(118);
@@ -337,16 +337,16 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var4_ref_StringLifetime1 = var1.readString(119);
           var5_ref = var1.readString(123);
-          var6_ref = rg.findFriendByName(var4_ref_StringLifetime1, (byte) -3);
+          var6_ref = LoginResultAndFriendLookup.findFriendByName(var4_ref_StringLifetime1, (byte) -3);
           if (null == var6_ref) {
-            var6_ref = rg.findFriendByName(var5_ref, (byte) -1);
+            var6_ref = LoginResultAndFriendLookup.findFriendByName(var5_ref, (byte) -1);
             if (var6_ref != null) {
-              me.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
+              AccountErrorAndReportState.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
             }
           }
           if (var6_ref == null) {
             var6_ref = new ContactListEntry();
-            me.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
+            AccountErrorAndReportState.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
             fieldTemp$1 = ArchiveNetworkClient.field_g;
             ArchiveNetworkClient.field_g = ArchiveNetworkClient.field_g + 1;
             var6_ref.field_db = fieldTemp$1;
@@ -525,7 +525,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       if (this.field_d != 0) {
                         var7 = 0;
                         while (var6 > var7) {
-                          this.field_h.field_s.payload[var7 + this.field_h.field_s.position] = (byte)oe.bitwiseXor((int) this.field_h.field_s.payload[var7 + this.field_h.field_s.position], (int) this.field_d);
+                          this.field_h.field_s.payload[var7 + this.field_h.field_s.position] = (byte)PlayerAndAccountResultSupport.bitwiseXor((int) this.field_h.field_s.payload[var7 + this.field_h.field_s.position], (int) this.field_d);
                           var7++;
                           if (var16 != 0) {
                             decompiledFrameCompleted4 = false;
@@ -564,7 +564,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       if (this.field_d != 0) {
                         var6Lifetime1 = 0;
                         while (var5Lifetime1 > var6Lifetime1) {
-                          this.field_i.payload[this.field_i.position + var6Lifetime1] = (byte)oe.bitwiseXor((int) this.field_i.payload[this.field_i.position + var6Lifetime1], (int) this.field_d);
+                          this.field_i.payload[this.field_i.position + var6Lifetime1] = (byte)PlayerAndAccountResultSupport.bitwiseXor((int) this.field_i.payload[this.field_i.position + var6Lifetime1], (int) this.field_d);
                           var6Lifetime1++;
                           if (var16 != 0) {
                             decompiledFrameCompleted3 = false;

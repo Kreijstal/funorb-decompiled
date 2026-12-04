@@ -117,7 +117,7 @@ final class BombCountStep extends BombTallyStep {
             if (var7 != 0) {
               if (128 <= var7 &&
                 var7 < 160) {
-                var8 = tg.field_d[var7 - 128];
+                var8 = StartupRasterAndLoginSupport.field_d[var7 - 128];
                 if (0 == var8) {
                   var8 = 63;
                 }
