@@ -40,7 +40,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               var3 = LobbyConnectionState.field_a;
               this.height = this.height + 10;
-              if (TextureMaterialProperties.c(-101)) {
+              if (TextureMaterialProperties.isFullscreenModeAvailable(-101)) {
                 this.height = this.height + 20;
                 var3 = RasterBuffer.field_c;
               }

@@ -89,7 +89,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
+    final static void drawTranslucentSolidTriangle(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
         int var9;
         var9 = Vertigo2.field_L ? 1 : 0;
         if (param5 >= param6) {
@@ -114,7 +114,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           }
         }
         if (param4 < 80) {
-          NameSuggestionsPanel.a(-117, 112, 11, -72, (byte) 107, -108, 19, -31);
+          NameSuggestionsPanel.drawTranslucentSolidTriangle(-117, 112, 11, -72, (byte) 107, -108, 19, -31);
         }
     }
 

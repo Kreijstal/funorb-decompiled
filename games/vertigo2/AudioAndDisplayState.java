@@ -61,7 +61,7 @@ final class AudioAndDisplayState {
         int stackIn_48_10;
         boolean stackIn_50_11 = false;
         int var2;
-        ByteArrayPoolSupport.a((byte) -59);
+        ByteArrayPoolSupport.tickLobbyListEntryTimeouts((byte) -59);
         if (BezierTexturePrimitive.field_j == null) {
           var2 = 0;
           stackIn_3_0 = 109;

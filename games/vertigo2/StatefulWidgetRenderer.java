@@ -75,8 +75,8 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           var20 = var15 * (-1 + var7);
           if (LobbyStyleAndMessageResources.field_e <= param4 &&
             WidgetContainer.field_D >= param4) {
-            var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + param3, CanvasInputAndMusicPatchSupport.field_e);
-            var22 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param3 + param5, CanvasInputAndMusicPatchSupport.field_e);
+            var21 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param5 + param3, CanvasInputAndMusicPatchSupport.field_e);
+            var22 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -param3 + param5, CanvasInputAndMusicPatchSupport.field_e);
             RasterSpanAndClientResources.fillRasterSpan(-86, var22, HighscoreSummaryRow.field_e[param4], var21, param2);
           }
           while (true) {
@@ -112,8 +112,8 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             if (var21Lifetime1 > WidgetContainer.field_D) {
               continue;
             }
-            var23 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + var6_int, CanvasInputAndMusicPatchSupport.field_e);
-            var24 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 - var6_int, CanvasInputAndMusicPatchSupport.field_e);
+            var23 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param5 + var6_int, CanvasInputAndMusicPatchSupport.field_e);
+            var24 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param5 - var6_int, CanvasInputAndMusicPatchSupport.field_e);
             if (LobbyStyleAndMessageResources.field_e <= var21Lifetime1) {
               RasterSpanAndClientResources.fillRasterSpan(-85, var24, HighscoreSummaryRow.field_e[var21Lifetime1], var23, param2);
             }
@@ -245,7 +245,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             PacketBuffer var6 = (PacketBuffer) null;
             StatefulWidgetRenderer.a((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, 66, (PacketBuffer) null);
           }
-          AccountPacketAndNumericSupport.a(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
+          AccountPacketAndNumericSupport.writeEncryptedAccountPayload(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -417,7 +417,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           ViewportSizingController.setSceneViewportBounds(param13, (byte) 77, param14, param5, param18);
           ChatMessage.setMenuTextAnchor(param20, param8, 55);
           RoomPlayerListAndSpriteSupport.configureNoticeFrameStyles(param4, param9, 1516482162, param17, param12, param1);
-          GameplayScreen.a(param2, param0, param19, -25220);
+          GameplayScreen.checkGameplayNoticeThemeGuard(param2, param0, param19, -25220);
           MeshRasterAndLobbyResources.configureNoticeTextColors((byte) -26, param7, param16, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -17,7 +17,7 @@ final class FullscreenAndNameEntrySupport {
         if (0 >= PlayerNameAndMenuSupport.field_b) {
           return false;
         }
-        if (!DisplayNameSelectionPanel.j(0)) {
+        if (!DisplayNameSelectionPanel.passesStartupReadinessCheck(0)) {
           return true;
         }
         return false;

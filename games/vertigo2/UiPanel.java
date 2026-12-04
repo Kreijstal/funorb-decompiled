@@ -498,8 +498,8 @@ class UiPanel extends StatusMessageDialogSupport {
         }
         if (param3 >= CanvasInputAndMusicPatchSupport.field_e &&
           BitAndTextureDimensions.field_a >= param3) {
-          param0 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0, LobbyStyleAndMessageResources.field_e);
-          param1 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
+          param0 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param0, LobbyStyleAndMessageResources.field_e);
+          param1 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
           DisplayNameAndLobbySupport.fillRasterColumn(param3, (byte) -76, param0, param4, param1);
         }
     }

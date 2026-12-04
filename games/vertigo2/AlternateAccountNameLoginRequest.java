@@ -16,7 +16,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
         field_j = null;
     }
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void openChatMessageContextMenu(ChatMessage param0, int param1) {
         Object stackIn_2_0 = null;
         int stackIn_2_1 = 0;
         int stackIn_2_2 = 0;
@@ -46,7 +46,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           } else {
             stackIn_3_3 = param0.field_q;
           }
-          StrongCacheEntry.a((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
+          StrongCacheEntry.openClientContextMenu((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
           if (param0.field_s == 0 &&
             !LobbyTabAndPlayerListState.isChatComposerOpenForChannel(param1 ^ -32193) &&
             BezierTexturePrimitive.field_j == null &&

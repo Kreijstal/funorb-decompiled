@@ -204,7 +204,7 @@ final class TileTextureFilter extends TextureOperator {
         this.field_C = 4;
     }
 
-    final static void b(byte param0) {
+    final static void closeGameServiceSocket(byte param0) {
         int var1 = -81 % ((47 - param0) / 34);
         if (WeightedObjectCache.field_k != null) {
           WeightedObjectCache.field_k.close(0);

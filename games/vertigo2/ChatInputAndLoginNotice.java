@@ -4,7 +4,7 @@
 final class ChatInputAndLoginNotice {
     static String field_a;
 
-    final static void a(byte param0) {
+    final static void readCampaignProgressReply(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -43,7 +43,7 @@ final class ChatInputAndLoginNotice {
             }
             var14 = (SpriteSheetLoader) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
             if (var14 == null) {
-              TileTextureFilter.b((byte) 88);
+              TileTextureFilter.closeGameServiceSocket((byte) 88);
               return;
             }
             var14.field_o = true;
@@ -55,7 +55,7 @@ final class ChatInputAndLoginNotice {
           if (1 == var2) {
             var11 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
             if (var11 == null) {
-              TileTextureFilter.b((byte) 11);
+              TileTextureFilter.closeGameServiceSocket((byte) 11);
               return;
             }
             var11.unlink(2);
@@ -63,12 +63,12 @@ final class ChatInputAndLoginNotice {
           }
           if (var2 != 2) {
             HuffmanCodec.reportClientError((Throwable) null, "A1: " + RotationQuaternion.formatIncomingPacketDiagnostics(117), 0);
-            TileTextureFilter.b((byte) 89);
+            TileTextureFilter.closeGameServiceSocket((byte) 89);
             return;
           }
           var15 = (SpriteSheetLoader) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
           if (var15 == null) {
-            TileTextureFilter.b((byte) 100);
+            TileTextureFilter.closeGameServiceSocket((byte) 100);
             return;
           }
           var15.field_n = HighscoreAndChatSupport.allocateEightValueBuffer(8);
@@ -151,7 +151,7 @@ final class ChatInputAndLoginNotice {
         return true;
     }
 
-    final static void a(int param0) {
+    final static void showLoginLoadingPanel(int param0) {
         AccountServiceResult.field_e.closeAllDialogs(param0 ^ param0);
         if (null == SelectiveColorScaleTextureFilter.field_F) {
           SelectiveColorScaleTextureFilter.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);

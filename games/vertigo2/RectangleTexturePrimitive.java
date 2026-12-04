@@ -23,7 +23,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         this.field_p = param1;
     }
 
-    final static ChatMessage a(int param0, int param1, int param2, int param3) {
+    final static ChatMessage layoutChatTranscriptAndFindMessage(int param0, int param1, int param2, int param3) {
         Object stackIn_40_0 = null;
         UiPanel stackIn_40_1 = null;
         boolean stackIn_48_0 = false;
@@ -68,7 +68,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
               if (var8_ref_tn.field_e == null) {
                 ModelAnimationPlayer.field_g = ModelAnimationPlayer.field_g + 1;
               }
-              var10 = CrossPatternTextureFilter.a(var8_ref_tn, 106);
+              var10 = CrossPatternTextureFilter.formatChatMessagePrefix(var8_ref_tn, 106);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_tn.field_d);
               var12 = HighscoreAndChatSupport.getChatMessageColor(var8_ref_tn, 0);
               var8_ref_tn.field_e = new UiPanel(0L, QuickChatHelpPanel.field_Ib, var11);

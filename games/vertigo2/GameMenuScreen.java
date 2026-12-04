@@ -302,7 +302,7 @@ final class GameMenuScreen {
           this.drawMatchLeaderboardWithProgress((byte) 109);
         }
         String var2 = !QuickChatMenuBuilder.isGuestMode(49) ? GameplayScreen.field_O : BitmapFontAndDateSupport.field_b;
-        MusicPatchPcmStream.a(36, 32 + DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2), 425, -(DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2) / 2) - 16 + 320, 73, 100);
+        MusicPatchPcmStream.drawTranslucentDialogFrame(36, 32 + DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2), 425, -(DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2) / 2) - 16 + 320, 73, 100);
         DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var2, 16777215, -1, 320, 450, 2);
         if (param0 != 11059) {
           this.field_b = -90;
@@ -427,8 +427,8 @@ final class GameMenuScreen {
           var3 -= 20;
         }
         var6 = 0;
-        MusicPatchPcmStream.a(100, 600, 100, 20, 63, 150);
-        MusicPatchPcmStream.a(200, 600, 210, 20, 69, 150);
+        MusicPatchPcmStream.drawTranslucentDialogFrame(100, 600, 100, 20, 63, 150);
+        MusicPatchPcmStream.drawTranslucentDialogFrame(200, 600, 210, 20, 69, 150);
         for (var7 = 0; var7 < BlastDebrisModel.field_i.length; var7++) {
           regionExit1: {
             if (0 == (var5 & 1 << var7)) {
@@ -594,7 +594,7 @@ final class GameMenuScreen {
             DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, ChatMessage.field_g, -117));
             var6 += 20;
           }
-          MusicPatchPcmStream.a(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
+          MusicPatchPcmStream.drawTranslucentDialogFrame(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fo.BA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -889,7 +889,7 @@ final class GameMenuScreen {
         String var4Lifetime1;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (null == RegistrationAgreementPane.field_J) {
-          RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 71, 2);
+          RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.getOrRequestCampaignLeaderboard(1, 3, 10, (byte) 71, 2);
         }
         var2 = 2;
         var4 = MusicPatchEnvelope.formatElapsedGameTime(-120, false, true, 1500000);
@@ -1121,15 +1121,15 @@ final class GameMenuScreen {
         var3 = stackIn_3_0;
         if (var3 == 0) {
           if (PlayerContextMenuResources.field_e == null) {
-            PlayerContextMenuResources.field_e = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 109, 0);
+            PlayerContextMenuResources.field_e = LobbyThemeAndLeaderboardSupport.getOrRequestCampaignLeaderboard(1, 3, 10, (byte) 109, 0);
           }
           if (var3 != 0 &&
             null == RegistrationAgreementPane.field_J) {
-            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 120, 2);
+            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.getOrRequestCampaignLeaderboard(1, 3, 10, (byte) 120, 2);
           }
         } else {
           if (null == RegistrationAgreementPane.field_J) {
-            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 120, 2);
+            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.getOrRequestCampaignLeaderboard(1, 3, 10, (byte) 120, 2);
           }
         }
         if (var3 == 0) {
@@ -1349,7 +1349,7 @@ final class GameMenuScreen {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     if (QuickChatMenuBuilder.isGuestMode(49)) {
                       var8 = 0;
-                      MusicPatchPcmStream.a(true, (byte) 127, var8, param2, HuffmanCodec.field_g);
+                      MusicPatchPcmStream.openGameNoticeOverlay(true, (byte) 127, var8, param2, HuffmanCodec.field_g);
                     } else {
                       var8 = param2 ? 1 : 0;
                       MaskBlendTextureFilter.requestGameMenuTransition((byte) 70, var8 != 0, LevelRenderer.field_n, -4);
@@ -1423,12 +1423,12 @@ final class GameMenuScreen {
                         if (this.field_a.isHomePressed((byte) 45) &&
                           0 < DelegatingCanvas.field_e) {
                           var7 = 1;
-                          TextHotspotBounds.b(106, 0);
+                          TextHotspotBounds.setSoundEffectVolume(106, 0);
                         }
                         if (this.field_a.isEndPressed(0) &&
                           DelegatingCanvas.field_e < 256) {
                           var7 = 1;
-                          TextHotspotBounds.b(31, 256);
+                          TextHotspotBounds.setSoundEffectVolume(31, 256);
                         }
                         if (this.field_a.isPointerHeld((byte) 85)) {
                           var8 = this.getMenuOptionLeftEdge(param3, 26) - (-this.getMenuOptionRightEdge(param3, 127) - GameShell.field_x) - 120 >> 1;
@@ -1437,12 +1437,12 @@ final class GameMenuScreen {
                           var7 = 1;
                           if (var10Lifetime1 > 0) {
                             if (256 <= var10Lifetime1) {
-                              TextHotspotBounds.b(-79, 256);
+                              TextHotspotBounds.setSoundEffectVolume(-79, 256);
                             } else {
-                              TextHotspotBounds.b(-73, var10Lifetime1);
+                              TextHotspotBounds.setSoundEffectVolume(-73, var10Lifetime1);
                             }
                           } else {
-                            TextHotspotBounds.b(103, 0);
+                            TextHotspotBounds.setSoundEffectVolume(103, 0);
                           }
                         }
                         if (this.field_a.isLeftPressed(-101) &&
@@ -1453,7 +1453,7 @@ final class GameMenuScreen {
                         if (this.field_a.isRightPressed(-98) &&
                           DelegatingCanvas.field_e < 256) {
                           var7 = 1;
-                          MeshProjectionAndLobbyResources.b(10);
+                          MeshProjectionAndLobbyResources.increaseSoundEffectVolume(10);
                         }
                         if ((var7 != 0)) {
                           if (this.field_a.isPointerHeld((byte) 85) &&
@@ -1755,7 +1755,7 @@ final class GameMenuScreen {
           if (this.field_b == 0) {
             MeshMaterial.field_a.draw(-70, 480 - (MeshMaterial.field_a.field_t + 20));
             ClampTextureFilter.field_F.draw(50, 10);
-            MusicPatchPcmStream.a(this.getMenuOptionTopEdge(this.field_a.itemCount - 1, (byte) -80) + (this.getMenuOptionHeight(-1 + this.field_a.itemCount, (byte) -116) - (this.getMenuOptionTopEdge(0, (byte) -80) - 2 * IntrusiveNode.field_f)), this.getMenuOptionRightEdge(0, -99) + (-this.getMenuOptionLeftEdge(0, 24) + 2 * IntrusiveNode.field_f), this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, param0 ^ -17) - IntrusiveNode.field_f, -101, 150);
+            MusicPatchPcmStream.drawTranslucentDialogFrame(this.getMenuOptionTopEdge(this.field_a.itemCount - 1, (byte) -80) + (this.getMenuOptionHeight(-1 + this.field_a.itemCount, (byte) -116) - (this.getMenuOptionTopEdge(0, (byte) -80) - 2 * IntrusiveNode.field_f)), this.getMenuOptionRightEdge(0, -99) + (-this.getMenuOptionLeftEdge(0, 24) + 2 * IntrusiveNode.field_f), this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, param0 ^ -17) - IntrusiveNode.field_f, -101, 150);
           } else {
             if (this.field_b != 17 &&
               this.field_b != 18 &&
@@ -1772,7 +1772,7 @@ final class GameMenuScreen {
                     ChatPacketAndOverlaySupport.field_l.drawLevelSelectionPreview(0, param0 + 223, LobbyTabLayout.field_d);
                   }
                   TriangleRasterizer.centerProjection();
-                  MusicPatchPcmStream.a(320, 280, 100, 30, 86, 150);
+                  MusicPatchPcmStream.drawTranslucentDialogFrame(320, 280, 100, 30, 86, 150);
                   FullscreenFocusCanvas.field_d.drawLevelSelectionRows(param0 + 116);
                 } else {
                   if (19 == this.field_b) {
@@ -1782,9 +1782,9 @@ final class GameMenuScreen {
                       ChatPacketAndOverlaySupport.field_l.drawAlternateLevelPreview(false, 0, TextLineMetrics.field_b, (byte) 119);
                     }
                     TriangleRasterizer.centerProjection();
-                    MusicPatchPcmStream.a(320, 280, 100, 30, 75, 150);
+                    MusicPatchPcmStream.drawTranslucentDialogFrame(320, 280, 100, 30, 75, 150);
                     CanvasInputAndMusicPatchSupport.field_d.drawLevelSelectionRows(2);
-                    MusicPatchPcmStream.a(160, 148, 100, 330, 91, 150);
+                    MusicPatchPcmStream.drawTranslucentDialogFrame(160, 148, 100, 330, 91, 150);
                     if (SocketConnector.field_c != null) {
                       var2 = SocketConnector.field_c[CanvasInputAndMusicPatchSupport.field_d.field_t];
                       if (null != SocketConnector.field_c &&
@@ -1806,7 +1806,7 @@ final class GameMenuScreen {
                         this.drawHighscoresScreen(11059);
                       } else {
                         if (this.field_b == 7) {
-                          PlayerNameAndMenuSupport.a(-32163);
+                          PlayerNameAndMenuSupport.drawGameplayHelpPage(-32163);
                         } else {
                           if (this.field_b == 8) {
                             this.drawAchievementGrid(-1, false);
@@ -1843,7 +1843,7 @@ final class GameMenuScreen {
                       }
                     } else {
                       var2 = this.getMenuOptionTopEdge(0, (byte) -80) - 95;
-                      MusicPatchPcmStream.a(280, 490, var2, 75, param0 ^ -10, 150);
+                      MusicPatchPcmStream.drawTranslucentDialogFrame(280, 490, var2, 75, param0 ^ -10, 150);
                       var2 += 40;
                       DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IntrusiveNodeHashTable.field_f, 16777215, -1, 320, var2, 2);
                       var2 += 40;
@@ -1864,11 +1864,11 @@ final class GameMenuScreen {
                   }
                 }
               } else {
-                MusicPatchPcmStream.a(this.getMenuOptionTopEdge(-1 + this.field_a.itemCount, (byte) -80) + this.getMenuOptionHeight(this.field_a.itemCount - 1, (byte) -116) - this.getMenuOptionTopEdge(0, (byte) -80) + IntrusiveNode.field_f * 2, this.getMenuOptionRightEdge(0, 127) - this.getMenuOptionLeftEdge(0, 89) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 25) - IntrusiveNode.field_f, -72, 150);
+                MusicPatchPcmStream.drawTranslucentDialogFrame(this.getMenuOptionTopEdge(-1 + this.field_a.itemCount, (byte) -80) + this.getMenuOptionHeight(this.field_a.itemCount - 1, (byte) -116) - this.getMenuOptionTopEdge(0, (byte) -80) + IntrusiveNode.field_f * 2, this.getMenuOptionRightEdge(0, 127) - this.getMenuOptionLeftEdge(0, 89) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 25) - IntrusiveNode.field_f, -72, 150);
               }
               break regionExit1;
             }
-            MusicPatchPcmStream.a(this.getMenuOptionTopEdge(-2 + this.field_a.itemCount, (byte) -80) - (-this.getMenuOptionHeight(this.field_a.itemCount - 2, (byte) -116) + this.getMenuOptionTopEdge(0, (byte) -80)) + 2 * IntrusiveNode.field_f, this.getMenuOptionRightEdge(0, param0 + 239) - this.getMenuOptionLeftEdge(0, 119) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 17) - IntrusiveNode.field_f, param0 + 51, 150);
+            MusicPatchPcmStream.drawTranslucentDialogFrame(this.getMenuOptionTopEdge(-2 + this.field_a.itemCount, (byte) -80) - (-this.getMenuOptionHeight(this.field_a.itemCount - 2, (byte) -116) + this.getMenuOptionTopEdge(0, (byte) -80)) + 2 * IntrusiveNode.field_f, this.getMenuOptionRightEdge(0, param0 + 239) - this.getMenuOptionLeftEdge(0, 119) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 17) - IntrusiveNode.field_f, param0 + 51, 150);
           }
         }
         if (0 <= this.field_b &&

@@ -28,7 +28,7 @@ final class GameHelpAndAccountText {
     }
 
     final static void resetClientLoginWidgets(int param0) {
-        CampaignScoreSubmission.b((byte) -45);
+        CampaignScoreSubmission.resetLoginPanelAndAccountState((byte) -45);
         if (param0 != 468713154) {
           GameHelpAndAccountText.resetClientLoginWidgets(-53);
         }
@@ -60,7 +60,7 @@ final class GameHelpAndAccountText {
           if (var2 == 0) {
             var4 = (PendingIntegerArrayRequest) (AnimationSkeleton.field_v.beginBackward((byte) 100));
             if (var4 == null) {
-              TileTextureFilter.b((byte) -79);
+              TileTextureFilter.closeGameServiceSocket((byte) -79);
               return;
             }
             var5 = -var9.position + LobbyLayoutAndPacketState.field_b;
@@ -79,7 +79,7 @@ final class GameHelpAndAccountText {
           }
           if (var2 != 1) {
             HuffmanCodec.reportClientError((Throwable) null, "LR1: " + RotationQuaternion.formatIncomingPacketDiagnostics(119), 0);
-            TileTextureFilter.b((byte) -30);
+            TileTextureFilter.closeGameServiceSocket((byte) -30);
             return;
           }
           var4_int = var9.readSignedSmart(-3084);
@@ -93,7 +93,7 @@ final class GameHelpAndAccountText {
             break;
           }
           if (var5_ref_ub == null) {
-            TileTextureFilter.b((byte) 83);
+            TileTextureFilter.closeGameServiceSocket((byte) 83);
             return;
           }
           var5_ref_ub.unlink(2);

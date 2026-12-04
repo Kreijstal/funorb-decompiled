@@ -169,7 +169,7 @@ final class ContactListInput {
                 !var7.field_Ob.field_pb) {
                 if (var7.field_tb != 0) {
                   var16 = var7.field_Mb;
-                  StrongCacheEntry.a(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
+                  StrongCacheEntry.openClientContextMenu(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
                   if (var7.field_Lb != null &&
                     !DualLinkNodeDeque.isActivePrivateChatRecipient(76, ContactNamePrompt.field_Lb.field_k) &&
                     !MusicPatchNode.field_r) {
@@ -213,7 +213,7 @@ final class ContactListInput {
             } else {
               ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = ChatMessage.field_r;
             }
-            DelegatingCanvas.a(0, ExternalTextureFilter.field_D.field_Mb);
+            DelegatingCanvas.clearChildWidgetInputState(0, ExternalTextureFilter.field_D.field_Mb);
           }
           if (decompiledFrameCompleted0) {
             stackIn_101_0 = var5;

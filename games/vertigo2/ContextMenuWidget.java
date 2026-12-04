@@ -68,7 +68,7 @@ final class ContextMenuWidget extends UiPanel {
         }
         var6 = 0;
         for (var7 = 0; var7 < this.field_Tb; var7++) {
-          var8 = this.field_Wb[var7].b(this.field_Ob, this.field_Qb, param2 - 23472);
+          var8 = this.field_Wb[var7].measureIconLabelRowWidth(this.field_Ob, this.field_Qb, param2 - 23472);
           if (var8 > var6) {
             var6 = var8;
           }
@@ -82,7 +82,7 @@ final class ContextMenuWidget extends UiPanel {
           field_Kb = (ArgbSprite) null;
         }
         for (var10 = 0; var10 < this.field_Tb; var10++) {
-          this.field_Wb[var10].a(this.field_Yb + this.field_Hb * var10, var6 - 2 * this.field_Xb, this.field_Qb, this.field_Hb, this.field_Ob, 1, this.field_Xb);
+          this.field_Wb[var10].setIconLabelRowBounds(this.field_Yb + this.field_Hb * var10, var6 - 2 * this.field_Xb, this.field_Qb, this.field_Hb, this.field_Ob, 1, this.field_Xb);
         }
     }
 

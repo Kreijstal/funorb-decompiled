@@ -19,7 +19,7 @@ final class CanvasInputAndViewportState {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean routeLobbyChatShortcuts(int param0, int param1, int param2, int param3) {
         if (MusicPatchNode.field_r) {
           return TextLineMetrics.field_a.processKeyInput(-88, DebouncedFieldValidator.field_f, TextureOperator.field_r);
         }

@@ -190,7 +190,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static void a(int param0) {
+    final static void collapseChatPanelTransition(int param0) {
         if (param0 == -32739) {
           if (DisplayNameAndLobbySupport.field_b != TextLayout.field_g.field_d) {
             ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - DisplayNameAndLobbySupport.field_b);

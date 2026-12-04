@@ -62,7 +62,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           field_F = null;
           return;
         }
-        DisplayNameSelectionPanel.j(36);
+        DisplayNameSelectionPanel.passesStartupReadinessCheck(36);
         field_O = null;
         field_N = null;
         field_I = null;
@@ -146,7 +146,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == this.field_M) {
-            ModalDialogHost.f((byte) -1);
+            ModalDialogHost.openBlankLoginForm((byte) -1);
           } else {
             if (param1 == this.field_L) {
               this.submitDisplayName(-95);
@@ -334,7 +334,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean passesStartupReadinessCheck(int param0) {
         if (param0 != 0) {
           return true;
         }

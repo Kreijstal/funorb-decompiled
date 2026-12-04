@@ -42,7 +42,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           if (param0 != 116) {
             var4 = (EmailLocalPartValidation) null;
-            RichTextWidget.a(-65, (byte) 81, (EmailLocalPartValidation) null);
+            RichTextWidget.writeQueuedValuePairPacket(-65, (byte) 81, (EmailLocalPartValidation) null);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -248,7 +248,7 @@ class RichTextWidget extends InteractiveWidget {
         this.rebuildHotspotBounds((byte) -127);
     }
 
-    final static void a(int param0, byte param1, EmailLocalPartValidation param2) {
+    final static void writeQueuedValuePairPacket(int param0, byte param1, EmailLocalPartValidation param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LobbyRoom.field_Wb;

@@ -5,7 +5,7 @@ final class ByteArrayPoolSupport {
     static String field_a;
     static UiPanel field_b;
 
-    final static void a(int param0) {
+    final static void initializeDebugShortcutLabels(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -43,7 +43,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void c(int param0) {
+    final static void advanceStartupLogoAnimation(int param0) {
         if (BumpLightingTextureFilter.field_F != 0 - LobbyRosterAndAchievementLabels.field_e &&
           -LobbyRosterAndAchievementLabels.field_e + 250 == BumpLightingTextureFilter.field_F) {
         }
@@ -94,7 +94,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void a(byte param0) {
+    final static void tickLobbyListEntryTimeouts(byte param0) {
         RuntimeException decompiledCaughtException = null;
         LobbyPlayerRow var1 = null;
         LobbyRoom var1_ref = null;
@@ -209,7 +209,7 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8, int param9) {
+    final static void drawUnclippedCubicBezier(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8, int param9) {
         int var25 = 0;
         int var10_int = 0;
         int var11 = 0;

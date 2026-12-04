@@ -35,7 +35,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         return this.getTextureMaterialProperties(param1, -1).field_h;
     }
 
-    final static void a(int param0, int param1, CampaignScoreSubmission param2) {
+    final static void storeAndSubmitHighscore(int param0, int param1, CampaignScoreSubmission param2) {
         ClientWidgetTheme.field_i.addFirst(param2, false);
         if (param1 != -22754) {
           return;
@@ -143,7 +143,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         field_q = null;
         field_p = null;
         if (param0 <= 113) {
-          CachedMaterialTextureSource.a((byte) 16, -123, 67, -3);
+          CachedMaterialTextureSource.sendDateOfBirthVerification((byte) 16, -123, 67, -3);
         }
     }
 
@@ -213,7 +213,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         return this.getTextureMaterialProperties(param0, -1).field_f & 65535;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createColoredNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
         Sprite dupTemp$0 = PacketBuffer.createSolidSquareSprite(param3, param1, false);
@@ -251,7 +251,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3) {
+    final static void sendDateOfBirthVerification(byte param0, int param1, int param2, int param3) {
         int fieldTemp$0 = 0;
         int var4 = 0;
         int var4Lifetime1;
@@ -272,7 +272,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           LobbyRoom.field_Wb.patchByteLength((byte) -95, -var4 + LobbyRoom.field_Wb.position);
           return;
         }
-        CachedMaterialTextureSource.a(-111, -84, -8, -110, 72);
+        CachedMaterialTextureSource.createColoredNineSliceFrame(-111, -84, -8, -110, 72);
         UiWidget.field_x.writeByte(param2, 101);
         UiWidget.field_x.writeByte(param3, -67);
         UiWidget.field_x.writeShort(param1, param0 ^ -1670);

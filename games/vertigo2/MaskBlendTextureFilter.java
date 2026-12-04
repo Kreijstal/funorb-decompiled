@@ -628,7 +628,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
           IterableNodeHashTable.field_e.field_b.updateTabSelection(0);
           if (BezierTexturePrimitive.field_j != null) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
-              TiledSpriteTextureFilter.d(BezierTexturePrimitive.field_j.getLobbyRoomId((byte) -38), param1, 18964);
+              TiledSpriteTextureFilter.sendLobbyRoomCommand(BezierTexturePrimitive.field_j.getLobbyRoomId((byte) -38), param1, 18964);
             }
             if (OutgoingPlayerInputQueue.field_g.field_tb != 0) {
               AgeValidator.field_p = true;

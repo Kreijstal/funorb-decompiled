@@ -67,7 +67,7 @@ final class TextLineMetrics {
           return;
         }
         try {
-          DelegatingCanvas.a((byte) -110);
+          DelegatingCanvas.pushRasterState((byte) -110);
           SoftwareRasterizer.setRasterBuffer(param0.field_F, param0.field_x, param0.field_B);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lq.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

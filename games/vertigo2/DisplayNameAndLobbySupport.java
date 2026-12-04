@@ -98,7 +98,7 @@ final class DisplayNameAndLobbySupport {
               stackIn_13_0 = null;
               return (String) (stackIn_13_0);
             }
-            if (DiagonalWaveTextureFilter.a(param2.charAt(var4), (byte) 123)) {
+            if (DiagonalWaveTextureFilter.isAllowedDisplayNameCharacter(param2.charAt(var4), (byte) 123)) {
               var4++;
               continue;
             }

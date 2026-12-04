@@ -158,7 +158,7 @@ abstract class ByteStorage {
               AccountNameLoginRequest.pollGamePacketBytes(8, (byte) -104)) {
               CellularNoiseTextureFilter.field_F = SoundCache.field_f.readLong(-31016);
               SoundCache.field_f.position = 0;
-              LoginPacketAndMeshSupport.a(param5, param1, (byte) 101, param4, EmailLocalPartValidation.field_y);
+              LoginPacketAndMeshSupport.writeGameLoginRequest(param5, param1, (byte) 101, param4, EmailLocalPartValidation.field_y);
               ProxyAuthenticationRequiredException.field_d = PacketDelayAndLobbyResources.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -176,7 +176,7 @@ abstract class ByteStorage {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  TileTextureFilter.b((byte) -11);
+                  TileTextureFilter.closeGameServiceSocket((byte) -11);
                   LobbyAndLoginResources.field_d = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
@@ -271,7 +271,7 @@ abstract class ByteStorage {
             }
             if (ProxyAuthenticationRequiredException.field_d == AudioAndDisplayState.field_f &&
               AccountResponseAndPendingRequests.pollVariableLengthGamePacket((byte) 103)) {
-              TileTextureFilter.b((byte) 119);
+              TileTextureFilter.closeGameServiceSocket((byte) 119);
               if (7 == SpriteSheetDecoder.field_f &&
                 !LobbyAndLoginResources.field_d) {
                 LobbyAndLoginResources.field_d = true;

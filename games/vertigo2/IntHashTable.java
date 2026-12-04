@@ -429,7 +429,7 @@ final class IntHashTable {
         return PendingConnectionRequest.field_w == 11 ? true : false;
     }
 
-    final static void a(byte param0) {
+    final static void readChatPermissionUpdate(byte param0) {
         MusicPatchNode.field_r = false;
         if (param0 <= 92) {
           IntHashTable.scheduleLoginRetry(-21);

@@ -109,14 +109,14 @@ final class SpriteTextureMeshRenderer implements TextureProvider {
           this.field_h = EmailFormatValidator.sliceMeshTextureTiles(var5, true, param1);
           var4 = TriangleRasterizer.field_o;
           TriangleRasterizer.setTextureProvider((TextureProvider) (this));
-          this.field_g = (SoftwareModelMesh) (StartupProgressTracker.a(param0, var5, -27911));
+          this.field_g = (SoftwareModelMesh) (StartupProgressTracker.createTexturedSkyboxMesh(param0, var5, -27911));
           TriangleRasterizer.setTextureProvider(var4);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "rp.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(int[] param0, int param1) {
+    final void drawOriginCenteredTexturedMesh(int[] param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

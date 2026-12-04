@@ -29,7 +29,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         return RoomPlayerListAndSpriteSupport.field_d.field_Nb;
     }
 
-    final static int a(byte param0, int param1, int param2, int param3) {
+    final static int clampToRange(byte param0, int param1, int param2, int param3) {
         if (param0 == -14) {
           return param2 >= param3 ? param2 > param1 ? param1 : param2 : param3;
         }
@@ -37,7 +37,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         return param2 >= param3 ? param2 > param1 ? param1 : param2 : param3;
     }
 
-    final static int a(int param0) {
+    final static int updateLoginPanelAndPollAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -91,7 +91,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void setSoundEffectVolume(int param0, int param1) {
         int var2_int = 0;
         SamplePlaybackEntry var3 = null;
         int var4 = 0;

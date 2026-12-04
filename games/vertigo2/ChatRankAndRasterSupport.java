@@ -16,7 +16,7 @@ final class ChatRankAndRasterSupport {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = CampaignProgressUpdate.a(106, LobbyRoom.field_oc, HashNoiseTextureFilter.field_z);
+          var2_int = CampaignProgressUpdate.getChatRankIconTier(106, LobbyRoom.field_oc, HashNoiseTextureFilter.field_z);
           if (1 == var2_int) {
             param1 = "<img=0>" + param1;
           }

@@ -12,7 +12,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(LobbyRoom param0, boolean param1, PacketBuffer param2, boolean param3) {
+    final static void decodeLobbyRoomOptions(LobbyRoom param0, boolean param1, PacketBuffer param2, boolean param3) {
         int var8 = 0;
         LobbyRoom stackIn_8_0 = null;
         boolean stackIn_9_1 = false;

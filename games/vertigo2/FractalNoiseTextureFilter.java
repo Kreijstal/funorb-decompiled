@@ -54,7 +54,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         int var3 = var2 * (-ChatPanelAndBackButtonResources.field_b + DisplayNameAndLobbySupport.field_b) / var1 + ChatPanelAndBackButtonResources.field_b;
         DialWidgetStyle.field_c.setBoundsAndResetScroll(82, 640, 120, var3, TextFieldStyle.field_w);
         int var4 = 65 % ((param0 + 14) / 47);
-        ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, DisplayNameAndLobbySupport.field_b - 24, -4803, NetworkArchiveRequest.field_G, 5);
+        ProxyAuthenticationRequiredException.positionQuickChatMenu(640, Archive.field_j, 0, DisplayNameAndLobbySupport.field_b - 24, -4803, NetworkArchiveRequest.field_G, 5);
     }
 
     private final void generatePerlinNoiseScanline(int[] param0, int param1, int param2) {

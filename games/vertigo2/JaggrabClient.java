@@ -42,13 +42,13 @@ final class JaggrabClient implements Runnable {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, int param3) {
+    final static int pollLoginPanelAction(int param0, int param1, boolean param2, int param3) {
         if (param3 != 10000) {
           CharSequence var5 = (CharSequence) null;
           JaggrabClient.canParseDecimalInt((CharSequence) null, -15);
-          return TextHotspotBounds.a(1);
+          return TextHotspotBounds.updateLoginPanelAndPollAction(1);
         }
-        return TextHotspotBounds.a(1);
+        return TextHotspotBounds.updateLoginPanelAndPollAction(1);
     }
 
     protected final void finalize() {
@@ -181,7 +181,7 @@ final class JaggrabClient implements Runnable {
           field_f = null;
           return;
         }
-        JaggrabClient.a(73, 2, true, 112);
+        JaggrabClient.pollLoginPanelAction(73, 2, true, 112);
         field_d = null;
         field_f = null;
     }

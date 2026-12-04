@@ -83,11 +83,11 @@ final class NineSliceFrame {
           }
           if (TickMarkSliderStyle.field_b != 2) {
             if (var3 == 0) {
-              return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
+              return GuestPlayConfirmationForm.prepareQuickChatReply(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
             }
             return false;
           }
-          return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
+          return GuestPlayConfirmationForm.prepareQuickChatReply(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
         }
         if (DebouncedFieldValidator.field_f == 10) {
           if (var3 != 0) {

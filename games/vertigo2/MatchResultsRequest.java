@@ -26,7 +26,7 @@ final class MatchResultsRequest extends IntrusiveNode {
         field_x = null;
     }
 
-    final static void b(boolean param0, int param1) {
+    final static void processChatOverlayInput(boolean param0, int param1) {
         if (null != IntrusiveDeque.field_b) {
           if (!IntrusiveDeque.field_b.updateAndPollHelpDismissal((byte) -51, param0)) {
             if (param1 != 30834) {

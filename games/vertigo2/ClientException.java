@@ -52,7 +52,7 @@ final class ClientException extends RuntimeException {
             VerticalGradientTextureFilter.field_z != PlayerNameAndMenuSupport.field_a[0]) {
             VerticalGradientTextureFilter.field_z = PlayerNameAndMenuSupport.field_a[0];
           }
-          PasswordValidator.a(SecondaryNodeHashTable.field_c, VerticalGradientTextureFilter.field_z, param1, param0 - 101, true, 0);
+          PasswordValidator.sendCreateLobbyRoomRequest(SecondaryNodeHashTable.field_c, VerticalGradientTextureFilter.field_z, param1, param0 - 101, true, 0);
         }
         if (param0 != MenuProjectionAndPointerState.field_c.field_tb) {
           DisplayNameAndLobbySupport.field_c = false;
@@ -368,10 +368,10 @@ final class ClientException extends RuntimeException {
                 if (var13.field_Lb.field_tb != 0) {
                   PacketBuffer.writeLongPayloadPacket(var13.field_Pb, param4, (byte) -128);
                 } else {
-                  ConnectionPhase.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
+                  ConnectionPhase.openLobbyPlayerContextMenu(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
                 }
               } else {
-                TextureMaterialProperties.a(var13.field_Pb, param4, (byte) 99);
+                TextureMaterialProperties.sendLobbyPlayerIdAction(var13.field_Pb, param4, (byte) 99);
               }
             }
             var11 = var13;

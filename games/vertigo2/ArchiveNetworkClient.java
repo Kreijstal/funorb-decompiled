@@ -19,7 +19,7 @@ abstract class ArchiveNetworkClient {
     volatile int field_m;
     NetworkArchiveRequest field_h;
 
-    final static int c(int param0) {
+    final static int getSessionResponseLength(int param0) {
         if (param0 != 1) {
           field_e = false;
           return 1;

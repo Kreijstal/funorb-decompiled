@@ -21,7 +21,7 @@ final class IconLabelWidget extends UiPanel {
         field_Hb = null;
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void layoutIconAndLabelChildren(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -63,14 +63,14 @@ final class IconLabelWidget extends UiPanel {
         this.field_Jb.field_ab = this.field_ab;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void setIconLabelRowBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.setBoundsAndResetScroll(86, param1, param3, param0, param6);
         if (param5 == 1) {
-          this.a(param2, 29138, param4);
+          this.layoutIconAndLabelChildren(param2, 29138, param4);
           return;
         }
         IconLabelWidget.clearStaticReferences((byte) -127);
-        this.a(param2, 29138, param4);
+        this.layoutIconAndLabelChildren(param2, 29138, param4);
     }
 
     final static void configureLobbyInterfaceResources(int param0, String[][] param1, Archive param2, byte param3, int param4, byte[] param5, Sprite[][] param6, String[][] param7, String[] param8, byte[] param9, String[] param10, Sprite[][] param11, Archive param12, Archive param13, int[] param14, int param15, boolean param16, IndexedSprite[] param17, int[] param18) {
@@ -204,7 +204,7 @@ final class IconLabelWidget extends UiPanel {
         }
     }
 
-    final int b(int param0, int param1, int param2) {
+    final int measureIconLabelRowWidth(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var4Lifetime1;

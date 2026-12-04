@@ -7,7 +7,7 @@ final class PlayerNameAndMenuSupport {
     static int[] field_c;
     static int[] field_a;
 
-    final static void a(int param0) {
+    final static void drawGameplayHelpPage(int param0) {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -137,7 +137,7 @@ final class PlayerNameAndMenuSupport {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    final static void fillInBoundsEllipse(int param0, int param1, int param2, int param3, int param4, byte param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -173,7 +173,7 @@ final class PlayerNameAndMenuSupport {
           var14 = var9 - var11 * (-1 + var12);
           var15 = var8 << 2;
           if (param5 > -122) {
-            PlayerNameAndMenuSupport.a(-108, -22, 106, -75, 104, (byte) 87);
+            PlayerNameAndMenuSupport.fillInBoundsEllipse(-108, -22, 106, -75, 104, (byte) 87);
           }
           var16 = var9 << 2;
           var17 = var10 * ((var6_int << 1) + 3);

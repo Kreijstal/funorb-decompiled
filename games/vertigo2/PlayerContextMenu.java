@@ -310,7 +310,7 @@ final class PlayerContextMenu {
         if (param1 != 19) {
           return false;
         }
-        GuestPlayConfirmationForm.a(this.field_g, this.field_k, (byte) 114, this.field_c, this.field_o);
+        GuestPlayConfirmationForm.prepareQuickChatReply(this.field_g, this.field_k, (byte) 114, this.field_c, this.field_o);
         return true;
     }
 
@@ -556,7 +556,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (0 == param0) {
-          TextureMaterialProperties.a(this.field_o, param1, (byte) 103);
+          TextureMaterialProperties.sendLobbyPlayerIdAction(this.field_o, param1, (byte) 103);
           return true;
         }
         if (1 == param0) {
@@ -568,7 +568,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param0 == 3) {
-          TiledSpriteTextureFilter.d(this.field_j, param1, 18964);
+          TiledSpriteTextureFilter.sendLobbyRoomCommand(this.field_j, param1, 18964);
           return true;
         }
         if (param0 == 10) {

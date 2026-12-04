@@ -20,7 +20,7 @@ final class ViewportAndTextDrawing {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void updatePrivateChatPanel(int param0, int param1, int param2, boolean param3) {
         if (param2 < 119) {
           return;
         }

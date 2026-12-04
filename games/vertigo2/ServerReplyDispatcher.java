@@ -31,7 +31,7 @@ final class ServerReplyDispatcher {
           if (var2 == 0) {
             var3_ref_j = (IncomingGamePacketReader) (ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100));
             if (var3_ref_j == null) {
-              TileTextureFilter.b((byte) -61);
+              TileTextureFilter.closeGameServiceSocket((byte) -61);
               return;
             }
             var4_int = var8.readUnsignedByte(-11);
@@ -43,7 +43,7 @@ final class ServerReplyDispatcher {
             }
             var8.position = var8.position + 4;
             if (!var8.verifyTrailingCrc32(-4111)) {
-              TileTextureFilter.b((byte) 94);
+              TileTextureFilter.closeGameServiceSocket((byte) 94);
               return;
             }
             var3_ref_j.unlink(2);
@@ -51,7 +51,7 @@ final class ServerReplyDispatcher {
           }
           if (1 != var2) {
             HuffmanCodec.reportClientError((Throwable) null, "A1: " + RotationQuaternion.formatIncomingPacketDiagnostics(122), 0);
-            TileTextureFilter.b((byte) 117);
+            TileTextureFilter.closeGameServiceSocket((byte) 117);
             return;
           }
           var3 = var8.readInt(true);
@@ -67,7 +67,7 @@ final class ServerReplyDispatcher {
             var4.unlink(2);
             return;
           }
-          TileTextureFilter.b((byte) 87);
+          TileTextureFilter.closeGameServiceSocket((byte) 87);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

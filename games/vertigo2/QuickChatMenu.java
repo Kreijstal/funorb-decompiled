@@ -180,7 +180,7 @@ final class QuickChatMenu extends UiPanel {
           this.setExpansionTicks(0, this.field_Pb);
         }
         for (var8 = 0; var8 < this.field_Tb; var8++) {
-          this.field_Lb[var8].a(this.field_Lb[var8].field_N, this.field_Qb, param2, this.field_Mb, param3, 1, 0);
+          this.field_Lb[var8].setIconLabelRowBounds(this.field_Lb[var8].field_N, this.field_Qb, param2, this.field_Mb, param3, 1, 0);
         }
         if (this.field_Ub != -1 &&
           this.field_Wb[this.field_Ub] != null) {

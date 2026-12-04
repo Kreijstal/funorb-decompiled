@@ -19,7 +19,7 @@ final class ToggleOptionWidget extends UiPanel {
         return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
     }
 
-    private final void a(byte param0, int param1) {
+    private final void layoutToggleOptionChildren(byte param0, int param1) {
         int var3 = 0;
         int var3Lifetime1;
         this.field_Hb.setBoundsAndResetScroll(79, this.field_Hb.measurePreferredWidth(-21391), this.field_db, 0, 0);
@@ -52,7 +52,7 @@ final class ToggleOptionWidget extends UiPanel {
           return;
         }
         this.setBoundsAndResetScroll(119, param0, param2, param1, param5);
-        this.a((byte) -101, param4);
+        this.layoutToggleOptionChildren((byte) -101, param4);
     }
 
     ToggleOptionWidget(long param0, Sprite param1, Sprite param2, int param3, UiPanel param4, String param5) {

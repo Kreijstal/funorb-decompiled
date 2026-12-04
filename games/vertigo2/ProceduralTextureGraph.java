@@ -285,7 +285,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           var12 = new int[var2_int][];
           this.field_v = new TextureOperator[var2_int];
           for (var6 = 0; var2_int > var6; var6++) {
-            var13 = QuickChatParameterType.a((byte) -109, param0);
+            var13 = QuickChatParameterType.decodeTextureOperator((byte) -109, param0);
             var14 = var13;
             if (0 <= var14.getRequiredSpriteGroupId((byte) -117)) {
               var3++;

@@ -74,7 +74,7 @@ final class ConnectionPhase {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, ScrollableWidgetPane param2, LobbyPlayerRow param3, boolean param4, int param5, int param6) {
+    final static void openLobbyPlayerContextMenu(int param0, int param1, ScrollableWidgetPane param2, LobbyPlayerRow param3, boolean param4, int param5, int param6) {
         RuntimeException var7 = null;
         int var8 = 0;
         int var9 = 0;
@@ -89,7 +89,7 @@ final class ConnectionPhase {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          StrongCacheEntry.a(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
+          StrongCacheEntry.openClientContextMenu(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
           ContactNamePrompt.field_Lb.addPlayerRoomActions(0, true);
           ContactNamePrompt.field_Lb.addPlayerContactActions((int[]) null, 0, (byte) -79);
           ContactNamePrompt.field_Lb.addReportPlayerAction(-24634);
@@ -103,7 +103,7 @@ final class ConnectionPhase {
             return;
           }
           var12 = (LobbyPlayerRow) null;
-          ConnectionPhase.a(57, -125, (ScrollableWidgetPane) null, (LobbyPlayerRow) null, true, 20, -118);
+          ConnectionPhase.openLobbyPlayerContextMenu(57, -125, (ScrollableWidgetPane) null, (LobbyPlayerRow) null, true, 20, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoginPacketAndMeshSupport {
-    final static void a(boolean param0, boolean param1, byte param2, int param3, LoginCredentialRequest param4) {
+    final static void writeGameLoginRequest(boolean param0, boolean param1, byte param2, int param3, LoginCredentialRequest param4) {
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;

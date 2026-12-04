@@ -145,10 +145,10 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           if (param2 <= 88) {
             PlayerAvatarRenderer.clearStaticReferences(105);
           }
-          var6_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param4, LobbyStyleAndMessageResources.field_e);
-          var7 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
-          var8 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5, CanvasInputAndMusicPatchSupport.field_e);
-          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0, CanvasInputAndMusicPatchSupport.field_e);
+          var6_int = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param4, LobbyStyleAndMessageResources.field_e);
+          var7 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
+          var8 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param5, CanvasInputAndMusicPatchSupport.field_e);
+          var9 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param0, CanvasInputAndMusicPatchSupport.field_e);
           for (var10 = var6_int; var7 >= var10; var10++) {
             RasterSpanAndClientResources.fillRasterSpan(-112, var8, HighscoreSummaryRow.field_e[var10], var9, param3);
           }

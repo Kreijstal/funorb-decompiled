@@ -5,7 +5,7 @@ final class MeshProjectionAndLobbyResources {
     static String field_a;
     static QuickChatParameterType field_b;
 
-    final static void b(int param0) {
+    final static void increaseSoundEffectVolume(int param0) {
         int var1_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -15,12 +15,12 @@ final class MeshProjectionAndLobbyResources {
           }
           if (DelegatingCanvas.field_e < 224) {
             var1_int = DelegatingCanvas.field_e % 32;
-            TextHotspotBounds.b(param0 + 104, 32 + DelegatingCanvas.field_e - var1_int);
+            TextHotspotBounds.setSoundEffectVolume(param0 + 104, 32 + DelegatingCanvas.field_e - var1_int);
             if (!Vertigo2.field_L) {
               return;
             }
           }
-          TextHotspotBounds.b(param0 + 95, 256);
+          TextHotspotBounds.setSoundEffectVolume(param0 + 95, 256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -29,7 +29,7 @@ final class MeshProjectionAndLobbyResources {
         }
     }
 
-    final static void a(boolean param0, Archive param1, int param2, Archive param3) {
+    final static void initializeLobbyChatAssets(boolean param0, Archive param1, int param2, Archive param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -46,7 +46,7 @@ final class MeshProjectionAndLobbyResources {
             field_b = (QuickChatParameterType) null;
           }
           BirthDateValidationStatus.field_f[0] = WeightedObjectCache.field_g;
-          MusicPatchPcmStream.a(IntrusiveNode.field_e, param2 - 2, param3);
+          MusicPatchPcmStream.initializeQuickChatMenu(IntrusiveNode.field_e, param2 - 2, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -68,14 +68,14 @@ final class MeshProjectionAndLobbyResources {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getRecentAccountStatusMessage(byte param0) {
         RuntimeException var1 = null;
         String stackIn_13_0 = null;
         Object stackIn_15_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -33) {
-            MeshProjectionAndLobbyResources.a((byte) -39);
+            MeshProjectionAndLobbyResources.getRecentAccountStatusMessage((byte) -39);
           }
           if (!MusicPatchEnvelope.field_o &&
             TextureFilterFactory.field_b >= ProxySocketConnector.field_h &&
@@ -115,7 +115,7 @@ final class MeshProjectionAndLobbyResources {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean isCalendarLeapYear(int param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_7_0 = false;
         boolean stackIn_18_0 = false;

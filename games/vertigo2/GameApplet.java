@@ -302,7 +302,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static int a(CharSequence param0, byte param1) {
+    final static int hashArchiveName(CharSequence param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -492,7 +492,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void rasterizeClippedBorderedCircle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_73_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
@@ -545,10 +545,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param5 >= LobbyStyleAndMessageResources.field_e &&
             WidgetContainer.field_D >= param5) {
             var15_ref_int__ = HighscoreSummaryRow.field_e[param5];
-            var16 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
-            var17 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
-            var18 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var8, CanvasInputAndMusicPatchSupport.field_e);
-            var19 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var8, CanvasInputAndMusicPatchSupport.field_e);
+            var16 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
+            var17 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
+            var18 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 - var8, CanvasInputAndMusicPatchSupport.field_e);
+            var19 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 + var8, CanvasInputAndMusicPatchSupport.field_e);
             RasterSpanAndClientResources.fillRasterSpan(-99, var16, var15_ref_int__, var18, param0);
             RasterSpanAndClientResources.fillRasterSpan(param2 - 84, var18, var15_ref_int__, var19, param1);
             RasterSpanAndClientResources.fillRasterSpan(-125, var19, var15_ref_int__, var17, param0);
@@ -577,10 +577,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 var15 <= WidgetContainer.field_D) {
                 if (var8 > var9) {
                   var17Lifetime1 = TickMarkSliderStyle.field_h[var9];
-                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var7_int, CanvasInputAndMusicPatchSupport.field_e);
-                  var19Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var7_int, CanvasInputAndMusicPatchSupport.field_e);
-                  var20 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var17Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
-                  var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var17Lifetime1 + param3, CanvasInputAndMusicPatchSupport.field_e);
+                  var18Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 + var7_int, CanvasInputAndMusicPatchSupport.field_e);
+                  var19Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 - var7_int, CanvasInputAndMusicPatchSupport.field_e);
+                  var20 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 + var17Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                  var21 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -var17Lifetime1 + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (WidgetContainer.field_D >= var16Lifetime1) {
                     var22 = HighscoreSummaryRow.field_e[var16Lifetime1];
                     RasterSpanAndClientResources.fillRasterSpan(-102, var19Lifetime1, var22, var21, param0);
@@ -594,8 +594,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     RasterSpanAndClientResources.fillRasterSpan(-79, var20, var22Lifetime2, var18Lifetime1, param0);
                   }
                 } else {
-                  var17Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
-                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
+                  var17Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
+                  var18Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1 <= WidgetContainer.field_D) {
                     RasterSpanAndClientResources.fillRasterSpan(param2 ^ 87, var18Lifetime1, HighscoreSummaryRow.field_e[var16Lifetime1], var17Lifetime1, param0);
                   }
@@ -614,8 +614,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var18Lifetime1Lifetime1 = -var9 + param3;
               if (var17Lifetime1Lifetime1 >= CanvasInputAndMusicPatchSupport.field_e &&
                 var18Lifetime1Lifetime1 <= BitAndTextureDimensions.field_a) {
-                var17Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var17Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
-                var18Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var18Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                var17Lifetime1Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var17Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                var18Lifetime1Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var18Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                 if (var8 <= var7_int) {
                   if (WidgetContainer.field_D >= var16Lifetime1Lifetime1) {
                     RasterSpanAndClientResources.fillRasterSpan(-91, var18Lifetime1Lifetime1, HighscoreSummaryRow.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
@@ -632,8 +632,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     stackIn_73_0 = TickMarkSliderStyle.field_h[var7_int];
                   }
                   var19Lifetime1Lifetime1 = stackIn_73_0;
-                  var20Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
-                  var21Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                  var20Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 + var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                  var21Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param3 - var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1Lifetime1 <= WidgetContainer.field_D) {
                     var22Lifetime1 = HighscoreSummaryRow.field_e[var16Lifetime1Lifetime1];
                     RasterSpanAndClientResources.fillRasterSpan(-95, var18Lifetime1Lifetime1, var22Lifetime1, var21Lifetime1, param0);

@@ -115,8 +115,8 @@ final class DiagonalWaveTextureFilter extends TextureOperator {
             var10Lifetime2 = stackIn_29_0;
             stackIn_32_0 = var13;
             stackIn_32_1 = var5;
-            if (!this.a(var8Lifetime2, var7Lifetime2, false) &&
-              !this.a(var9Lifetime2, var10Lifetime2, (byte) 125)) {
+            if (!this.isInsideDifferenceDiagonalStripe(var8Lifetime2, var7Lifetime2, false) &&
+              !this.isInsideSumDiagonalStripe(var9Lifetime2, var10Lifetime2, (byte) 125)) {
               stackIn_33_2 = 0;
             } else {
               stackIn_33_2 = 4096;
@@ -131,7 +131,7 @@ final class DiagonalWaveTextureFilter extends TextureOperator {
         return var13;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, byte param1) {
         int var2;
         if (Character.isISOControl(param0)) {
           return false;
@@ -207,7 +207,7 @@ final class DiagonalWaveTextureFilter extends TextureOperator {
         }
     }
 
-    private final boolean a(int param0, int param1, byte param2) {
+    private final boolean isInsideSumDiagonalStripe(int param0, int param1, byte param2) {
         int var4;
         int var5;
         boolean stackIn_6_0 = false;
@@ -223,7 +223,7 @@ final class DiagonalWaveTextureFilter extends TextureOperator {
         return stackIn_6_0;
     }
 
-    private final boolean a(int param0, int param1, boolean param2) {
+    private final boolean isInsideDifferenceDiagonalStripe(int param0, int param1, boolean param2) {
         int var4;
         int var5;
         boolean stackIn_6_0 = false;

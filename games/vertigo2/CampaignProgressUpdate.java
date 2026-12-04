@@ -55,20 +55,20 @@ final class CampaignProgressUpdate extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6) {
+    final static void fillClippedBorderedCircle(int param0, int param1, byte param2, int param3, int param4, int param5, int param6) {
         if (-param5 + param3 < CanvasInputAndMusicPatchSupport.field_e) {
-          GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
+          GameApplet.rasterizeClippedBorderedCircle(param4, param1, -1, param3, param5, param6, param0);
         } else {
           if (BitAndTextureDimensions.field_a < param3 + param5) {
-            GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
+            GameApplet.rasterizeClippedBorderedCircle(param4, param1, -1, param3, param5, param6, param0);
           } else {
             if (LobbyStyleAndMessageResources.field_e > param6 - param5) {
-              GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
+              GameApplet.rasterizeClippedBorderedCircle(param4, param1, -1, param3, param5, param6, param0);
             } else {
               if (WidgetContainer.field_D >= param6 + param5) {
                 DisplayMode.fillCircleWithBorder(param1, param3, param4, param6, (byte) -40, param5, param0);
               } else {
-                GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
+                GameApplet.rasterizeClippedBorderedCircle(param4, param1, -1, param3, param5, param6, param0);
               }
             }
           }
@@ -87,7 +87,7 @@ final class CampaignProgressUpdate extends IntrusiveNode {
           field_q = null;
           return;
         }
-        CampaignProgressUpdate.a(-9, 105, (byte) -96, 28, 93, 4, 42);
+        CampaignProgressUpdate.fillClippedBorderedCircle(-9, 105, (byte) -96, 28, 93, 4, 42);
         field_o = null;
         field_q = null;
     }
@@ -131,7 +131,7 @@ final class CampaignProgressUpdate extends IntrusiveNode {
         return stackIn_5_0;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getChatRankIconTier(int param0, int param1, int param2) {
         if (param0 < 73) {
           CampaignProgressUpdate.clearInputAndCaptionTables((byte) -33);
           if (param2 >= 2) {

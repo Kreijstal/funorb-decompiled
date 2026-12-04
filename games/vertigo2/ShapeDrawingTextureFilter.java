@@ -85,7 +85,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
               var6 = var5;
               if (var6 != 0) {
                 if (var6 == 1) {
-                  this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) FrameTimer.a(param2, 46));
+                  this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) FrameTimer.decodeBezierTexturePrimitive(param2, 46));
                 } else {
                   if (var6 == 2) {
                     this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) DialWidgetStyle.decodeRectanglePrimitive(false, param2));

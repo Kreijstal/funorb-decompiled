@@ -14,7 +14,7 @@ final class PasswordFieldStyle extends TextFieldStyle {
         super(param0, param1);
     }
 
-    final static void a(String param0, byte param1) {
+    final static void handleCountryListDownloadResult(String param0, byte param1) {
         try {
           int var2_int = -48 / ((-83 - param1) / 39);
         } catch (RuntimeException runtimeException) {
@@ -92,7 +92,7 @@ final class PasswordFieldStyle extends TextFieldStyle {
     public static void clearSharedCaption(byte param0) {
         if (param0 < 76) {
           String var2 = (String) null;
-          PasswordFieldStyle.a((String) null, (byte) -77);
+          PasswordFieldStyle.handleCountryListDownloadResult((String) null, (byte) -77);
         }
         field_C = null;
     }

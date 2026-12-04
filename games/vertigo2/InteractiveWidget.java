@@ -318,7 +318,7 @@ class InteractiveWidget extends UiWidget {
             }
             if (var2 != 4) {
               HuffmanCodec.reportClientError((Throwable) null, "F1: " + RotationQuaternion.formatIncomingPacketDiagnostics(118), 0);
-              TileTextureFilter.b((byte) -57);
+              TileTextureFilter.closeGameServiceSocket((byte) -57);
               return;
             }
             BirthDateValidationStatus.field_d = 1;

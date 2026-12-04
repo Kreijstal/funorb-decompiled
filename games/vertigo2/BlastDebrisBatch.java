@@ -187,7 +187,7 @@ final class BlastDebrisBatch {
                   IterableNodeHashTable.field_h[var6].setBoundsAndResetScroll(param0 ^ 123, 103, var3, var5, 5);
                   var8 = 110;
                   if (param1) {
-                    LabeledWidgetContainer.field_S[var6][0].a(var5, 38, Archive.field_j, var3, 2, param0 + 1, var8);
+                    LabeledWidgetContainer.field_S[var6][0].setIconLabelRowBounds(var5, 38, Archive.field_j, var3, 2, param0 + 1, var8);
                     var8 += 40;
                   } else {
                     if (LabeledWidgetContainer.field_S[var6][0] != null) {
@@ -200,7 +200,7 @@ final class BlastDebrisBatch {
                   var10 = -1 + LabeledWidgetContainer.field_S[var6].length;
                   for (var11 = 0; var10 > var11; var11++) {
                     var12 = var11 * var9_int / var10;
-                    LabeledWidgetContainer.field_S[var6][1 + var11].a(var5, -var12 + ((var11 + 1) * var9_int / var10 - 2), Archive.field_j, var3, 2, param0 ^ 1, var12 + var8);
+                    LabeledWidgetContainer.field_S[var6][1 + var11].setIconLabelRowBounds(var5, -var12 + ((var11 + 1) * var9_int / var10 - 2), Archive.field_j, var3, 2, param0 ^ 1, var12 + var8);
                   }
                   var5 = var5 + (2 + var3);
                 }

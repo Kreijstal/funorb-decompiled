@@ -43,7 +43,7 @@ class LobbyAndChatMessages {
           }
           while (ArchiveRequest.field_A.length > var2) {
             var3 = ArchiveNetworkClient.field_c.stringWidth(ArchiveRequest.field_A[var2]);
-            FullscreenFocusCanvas.a(false, -var3 + 620, var3, var1_int);
+            FullscreenFocusCanvas.drawTiledHeaderStrip(false, -var3 + 620, var3, var1_int);
             ArchiveNetworkClient.field_c.drawString(ArchiveRequest.field_A[var2], -var3 + 620, -2 + var1_int + (ArchiveNetworkClient.field_c.field_D + 30) / 2, 16777215, -1);
             var1_int += 50;
             var2++;

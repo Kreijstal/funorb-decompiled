@@ -90,7 +90,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var5 = (CharSequence) ((Object) param1);
           ToggleOptionWidget.field_Kb = PlayerNameAndMenuSupport.normalizePlayerName(var5, 320);
           VerticalScrollbar.field_Nb = param2;
-          CrossPatternTextureFilter.h(-14829);
+          CrossPatternTextureFilter.refreshChatConversationMode(-14829);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

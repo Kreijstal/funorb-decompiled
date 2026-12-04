@@ -741,7 +741,7 @@ final class MenuSelectionCursor {
             return;
           }
           if (var6_int == 0) {
-            StrongCacheEntry.a(param1, param0, (byte) -84, param4, param5);
+            StrongCacheEntry.fillRasterRow(param1, param0, (byte) -84, param4, param5);
             return;
           }
           if (0 > var7) {

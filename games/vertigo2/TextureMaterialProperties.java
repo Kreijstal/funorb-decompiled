@@ -12,7 +12,7 @@ final class TextureMaterialProperties {
     static Model field_e;
     static int field_d;
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] createBeveledNineSliceSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_13_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_30_0 = 0;
@@ -162,13 +162,13 @@ final class TextureMaterialProperties {
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isFullscreenModeAvailable(int param0) {
         RuntimeException var1 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -100) {
-            TextureMaterialProperties.a(-32, -26, -60, -33, 84, -75, 106, 100, 13);
+            TextureMaterialProperties.createBeveledNineSliceSprites(-32, -26, -60, -33, 84, -75, 106, 100, 13);
           }
           stackIn_10_0 = (null != DiskCacheWorker.field_m) && (DiskCacheWorker.field_m.canUseAdaptiveSize(false));
           return stackIn_10_0;
@@ -191,7 +191,7 @@ final class TextureMaterialProperties {
         }
     }
 
-    final static void a(long param0, int param1, byte param2) {
+    final static void sendLobbyPlayerIdAction(long param0, int param1, byte param2) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var4 = null;
         int var5 = 0;
@@ -215,7 +215,7 @@ final class TextureMaterialProperties {
         }
     }
 
-    final static String b(int param0) {
+    final static String getActiveChatInputWarning(int param0) {
         String stackIn_59_0 = null;
         Object stackIn_105_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -295,7 +295,7 @@ final class TextureMaterialProperties {
                   var6 = 1;
                 }
               }
-              if (ArchiveTextureSource.a((byte) 118)) {
+              if (ArchiveTextureSource.isChatComposerLayoutInstalled((byte) 118)) {
                 stackIn_59_0 = ": ";
               } else {
                 stackIn_59_0 = "<img=3>: ";
@@ -316,7 +316,7 @@ final class TextureMaterialProperties {
                 var4 = "<col=999999>" + var4 + LocalizedGameText.field_k + "</col>";
               }
               var9 = GameKeyHandler.field_f.stringWidth(var4);
-              if (!ArchiveTextureSource.a((byte) 122)) {
+              if (!ArchiveTextureSource.isChatComposerLayoutInstalled((byte) 122)) {
                 if (SharedPanelAndClientSettingsResources.field_d.field_pb &&
                   var9 > (-SharedPanelAndClientSettingsResources.field_d.field_ob + PacketBuffer.field_n)) {
                   if (!MusicPatchNode.field_r) {

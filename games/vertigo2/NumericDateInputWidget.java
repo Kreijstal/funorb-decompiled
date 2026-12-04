@@ -178,14 +178,14 @@ final class NumericDateInputWidget extends DateInputWidget {
           if (GameOverlayResources.field_c.field_tb != 0) {
             WeaveTextureFilter.field_z = new AbuseReportDialog(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, FixedPointTrigAndRasterSupport.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, LobbyTabAndPlayerListState.field_e, (String) null, 0L);
           }
-          var9 = RectangleTexturePrimitive.a(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
+          var9 = RectangleTexturePrimitive.layoutChatTranscriptAndFindMessage(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
           if (var9 != null) {
-            AlternateAccountNameLoginRequest.a(var9, 32192);
+            AlternateAccountNameLoginRequest.openChatMessageContextMenu(var9, 32192);
           }
           if (!param3) {
             NumericDateInputWidget.clearDeclaredStaticReferences(true);
           }
-          var8 = TextureMaterialProperties.b(-485);
+          var8 = TextureMaterialProperties.getActiveChatInputWarning(-485);
           if (var8 == null) {
             return;
           }

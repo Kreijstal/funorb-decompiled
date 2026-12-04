@@ -102,7 +102,7 @@ final class NodeHashTableIterator implements Iterator {
         if (param0 != 1) {
           return QuickChatAndAccountResources.field_b[param0];
         }
-        if (MeshProjectionAndLobbyResources.a(param1, false)) {
+        if (MeshProjectionAndLobbyResources.isCalendarLeapYear(param1, false)) {
           return 29;
         }
         return QuickChatAndAccountResources.field_b[param0];

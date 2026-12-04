@@ -69,7 +69,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         }
     }
 
-    private final void d(int param0, int param1, int param2) {
+    private final void selectKaleidoscopeSourceCoordinate(int param0, int param1, int param2) {
         int var4;
         int var5;
         float var6;
@@ -178,7 +178,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         }
         if (this.field_x.field_i) {
           for (var4 = 0; var4 < StripedProgressWidget.field_M; var4++) {
-            this.d(2048, var4, param0);
+            this.selectKaleidoscopeSourceCoordinate(2048, var4, param0);
             var5 = this.getInputMonochromeRow(0, -1, LevelSimulation.field_c);
             var7[var4] = var5[ChatMessage.field_j];
           }
@@ -205,7 +205,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
           var5 = var13[1];
           var6 = var13[2];
           for (var7 = 0; var7 < StripedProgressWidget.field_M; var7++) {
-            this.d(param0 ^ -1732, var7, param1);
+            this.selectKaleidoscopeSourceCoordinate(param0 ^ -1732, var7, param1);
             var14 = this.getInputColorRow(0, param0 ^ -3777, LevelSimulation.field_c);
             var4[var7] = var14[0][ChatMessage.field_j];
             var5[var7] = var14[1][ChatMessage.field_j];

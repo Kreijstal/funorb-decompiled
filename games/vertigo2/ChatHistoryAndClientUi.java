@@ -73,13 +73,13 @@ final class ChatHistoryAndClientUi {
           BezierTexturePrimitive.field_j.field_Qb >= BezierTexturePrimitive.field_j.field_uc) {
           BufferedRandomAccessFile.field_j.field_lb = false;
           LobbyTabAndPlayerListState.field_f.field_Lb.field_S = ProgressDialog.field_db;
-          DelegatingCanvas.a(0, LobbyTabAndPlayerListState.field_f.field_Nb);
+          DelegatingCanvas.clearChildWidgetInputState(0, LobbyTabAndPlayerListState.field_f.field_Nb);
         } else {
           BufferedRandomAccessFile.field_j.field_lb = true;
           LobbyTabAndPlayerListState.field_f.field_Lb.field_S = null;
           ClientException.updateLobbyPlayerListRows((byte) -86, LobbyTabAndPlayerListState.field_f, param1, param6, param5);
         }
-        QuickChatCategoryArchive.a(param7, param2, param5, param1, param4, param6, 0);
+        QuickChatCategoryArchive.updateLobbyRoomListRows(param7, param2, param5, param1, param4, param6, 0);
         ClientException.updateLobbyPlayerListRows((byte) -121, RoomPlayerListAndSpriteSupport.field_d, param1, param6, param5);
         WeightedObjectCache.field_d = WeightedObjectCache.field_d + 1;
     }
@@ -215,7 +215,7 @@ final class ChatHistoryAndClientUi {
         try {
           var4 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
           while (var4 != null) {
-            RichTextWidget.a(param1, (byte) -4, var4);
+            RichTextWidget.writeQueuedValuePairPacket(param1, (byte) -4, var4);
             var4 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.nextBackward(42));
           }
           if (param0 >= -97) {

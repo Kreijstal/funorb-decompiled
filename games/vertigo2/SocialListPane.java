@@ -107,7 +107,7 @@ final class SocialListPane extends UiPanel {
               break;
             }
             if (var4 == null) {
-              TileTextureFilter.b((byte) 122);
+              TileTextureFilter.closeGameServiceSocket((byte) 122);
               return;
             }
             var5 = var27.readUnsignedByte(-11);
@@ -206,7 +206,7 @@ final class SocialListPane extends UiPanel {
               break;
             }
             if (var6_ref_vi == null) {
-              TileTextureFilter.b((byte) 107);
+              TileTextureFilter.closeGameServiceSocket((byte) 107);
               return;
             }
             var6_ref_vi.field_r = var4_long;
@@ -214,7 +214,7 @@ final class SocialListPane extends UiPanel {
             return;
           }
           HuffmanCodec.reportClientError((Throwable) null, "HS1: " + RotationQuaternion.formatIncomingPacketDiagnostics(param0 + 121), 0);
-          TileTextureFilter.b((byte) 5);
+          TileTextureFilter.closeGameServiceSocket((byte) 5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

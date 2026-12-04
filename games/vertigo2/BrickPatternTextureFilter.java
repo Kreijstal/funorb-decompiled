@@ -25,8 +25,8 @@ final class BrickPatternTextureFilter extends TextureOperator {
     static int field_A;
     private int field_F;
 
-    final static void a(int param0, boolean param1, int param2, int param3) {
-        MatchResultsRequest.b(param1, 30834);
+    final static void updateContextAndQuickChatMenus(int param0, boolean param1, int param2, int param3) {
+        MatchResultsRequest.processChatOverlayInput(param1, 30834);
         if (param3 <= 23) {
           field_B = 0;
         }
@@ -88,7 +88,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         if (param0 >= -98) {
           field_I = -9;
         }
-        this.g(-95);
+        this.generateBrickLayoutTables(-95);
     }
 
     public BrickPatternTextureFilter() {
@@ -103,7 +103,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         this.field_E = 0;
     }
 
-    private final void g(int param0) {
+    private final void generateBrickLayoutTables(int param0) {
         int var5 = 0;
         int var8 = 0;
         int var6 = 0;
@@ -295,7 +295,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static PendingIntegerArrayRequest a(int param0, int param1, int param2, int param3) {
+    final static PendingIntegerArrayRequest queueIntegerArrayRequest(int param0, int param1, int param2, int param3) {
         PendingIntegerArrayRequest var4 = new PendingIntegerArrayRequest();
         int var5 = 59 / ((param0 - 51) / 44);
         var4.field_o = new int[param3];
@@ -307,7 +307,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
 
     public static void clearWidgetAndTextResources(int param0) {
         if (param0 <= 126) {
-          BrickPatternTextureFilter.a(98, -118, 23, -57);
+          BrickPatternTextureFilter.queueIntegerArrayRequest(98, -118, 23, -57);
         }
         field_H = null;
         field_D = null;

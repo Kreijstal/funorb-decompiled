@@ -39,7 +39,7 @@ final class HashNoiseTextureFilter extends TextureOperator {
     }
 
     final static void updateLobbyInterface(byte param0, int param1, boolean param2, int param3, int param4, boolean param5, int param6, boolean param7, boolean param8, int param9, int param10, boolean param11) {
-        GamePanelPresentation.a(param6, param10, param1, param5, param11, param7, 16777215, 12423, param2, param3, param9, param8, param4, 16777215);
+        GamePanelPresentation.updateLobbyAndChatInterface(param6, param10, param1, param5, param11, param7, 16777215, 12423, param2, param3, param9, param8, param4, 16777215);
         if (param0 <= 84) {
           String var13 = (String) null;
           HashNoiseTextureFilter.createAccountErrorResult(113, true, (String) null);
@@ -142,7 +142,7 @@ final class HashNoiseTextureFilter extends TextureOperator {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void updateLobbyInterfaceWithIntGuard(int param0, int param1, boolean param2, int param3, int param4, boolean param5, int param6, boolean param7, boolean param8, int param9, int param10, boolean param11) {
-        GamePanelPresentation.a(param6, param10, param1, param5, param11, param7, 16777215, 12423, param2, param3, param9, param8, param4, 16777215);
+        GamePanelPresentation.updateLobbyAndChatInterface(param6, param10, param1, param5, param11, param7, 16777215, 12423, param2, param3, param9, param8, param4, 16777215);
         if (param0 <= 84) {
           String var13 = (String) null;
           HashNoiseTextureFilter.createAccountErrorResult(113, true, (String) null);

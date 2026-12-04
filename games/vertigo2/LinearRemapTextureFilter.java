@@ -30,7 +30,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
           BitAndTextureDimensions.field_a >= param5 + param4 &&
           LobbyStyleAndMessageResources.field_e <= param1 - param0 &&
           param1 + param0 <= WidgetContainer.field_D) {
-          PlayerNameAndMenuSupport.a(param4, param2, param0, param1, param5, (byte) -126);
+          PlayerNameAndMenuSupport.fillInBoundsEllipse(param4, param2, param0, param1, param5, (byte) -126);
         } else {
           StatefulWidgetRenderer.a(false, param0, param2, param4, param1, param5);
         }

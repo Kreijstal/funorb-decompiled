@@ -27,10 +27,10 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(ScrollableWidgetPane param0, int param1, int param2, int param3, String param4, int[] param5, UiPanel param6, long param7, String param8) {
+    final static void openClientContextMenu(ScrollableWidgetPane param0, int param1, int param2, int param3, String param4, int[] param5, UiPanel param6, long param7, String param8) {
         try {
           if (param2 != 4462) {
-            StrongCacheEntry.a(-92, 42, (byte) 11, 8, -120);
+            StrongCacheEntry.fillRasterRow(-92, 42, (byte) 11, 8, -120);
           }
           AlphaWidgetContainer.field_M = param0;
           ContactNamePrompt.field_Lb = new PlayerContextMenu(param6, param7, param8, param4, param3, param1, param5);
@@ -69,7 +69,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void fillRasterRow(int param0, int param1, byte param2, int param3, int param4) {
         if (param0 >= param1) {
           RasterSpanAndClientResources.fillRasterSpan(-82, param1, HighscoreSummaryRow.field_e[param3], param0, param4);
           if (param2 >= -40) {
@@ -120,7 +120,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         return this.field_J;
     }
 
-    final static void a(byte param0, String param1, int param2) {
+    final static void showLoginResponseNotice(byte param0, String param1, int param2) {
         int var3_int = 0;
         try {
           if (param0 != 102) {

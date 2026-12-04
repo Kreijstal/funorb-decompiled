@@ -52,7 +52,7 @@ class SpriteImageTextureFilter extends TextureOperator {
             this.field_E = param2.readUnsignedShort((byte) -11);
           }
           if (param0 != 110) {
-            this.g(-43);
+            this.loadTextureDefinitionIfReady(-43);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -98,7 +98,7 @@ class SpriteImageTextureFilter extends TextureOperator {
         var12 = var13;
         var3 = var12;
         if (this.field_v.field_c &&
-          this.g(param0 ^ -27930)) {
+          this.loadTextureDefinitionIfReady(param0 ^ -27930)) {
           var4 = var14[0];
           var5 = var14[1];
           var6 = var14[2];
@@ -149,7 +149,7 @@ class SpriteImageTextureFilter extends TextureOperator {
         this.field_E = -1;
     }
 
-    final boolean g(int param0) {
+    final boolean loadTextureDefinitionIfReady(int param0) {
         AlphaIndexedSprite var2 = null;
         if (null != this.field_y) {
           return true;

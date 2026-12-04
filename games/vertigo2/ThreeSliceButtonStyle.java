@@ -142,7 +142,7 @@ final class ThreeSliceButtonStyle extends DefaultTextWidgetRenderer {
         this.field_t = param0;
     }
 
-    final static void c(byte param0) {
+    final static void closeLoginProgressNotice(byte param0) {
         int var1;
         int var2;
         var2 = Vertigo2.field_L ? 1 : 0;
@@ -164,7 +164,7 @@ final class ThreeSliceButtonStyle extends DefaultTextWidgetRenderer {
             SocketArchiveNetworkClient.field_t = StrongCacheEntry.concatenateTextSegments(new CharSequence[]{(CharSequence) ((Object) SocketArchiveNetworkClient.field_t), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) WidgetAppearance.field_j)}, param0 - 31);
           }
           BirthDateValidator.field_l.closeDialog((byte) 63);
-          ChatInputAndLoginNotice.a(-33);
+          ChatInputAndLoginNotice.showLoginLoadingPanel(-33);
         }
     }
 

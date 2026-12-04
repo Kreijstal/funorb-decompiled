@@ -38,7 +38,7 @@ final class TiledSpriteTextureFilter extends SpriteImageTextureFilter {
           }
           return var3;
         }
-        if (!this.g(param0 ^ -27930)) {
+        if (!this.loadTextureDefinitionIfReady(param0 ^ -27930)) {
           if (param0 == -3780) {
             return var3;
           }
@@ -62,7 +62,7 @@ final class TiledSpriteTextureFilter extends SpriteImageTextureFilter {
         return var3;
     }
 
-    final static void d(int param0, int param1, int param2) {
+    final static void sendLobbyRoomCommand(int param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         BitPacketBuffer var3Lifetime1;
         if (param2 == 18964) {

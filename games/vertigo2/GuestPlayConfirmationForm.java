@@ -85,11 +85,11 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               ArchiveIndex.showRegistrationPanel((byte) -104);
             } else {
               if (param1 == this.field_H) {
-                AlphaWidgetContainer.i(0);
+                AlphaWidgetContainer.showConnectingAccountDialog(0);
               }
             }
           } else {
-            ModalDialogHost.f((byte) -1);
+            ModalDialogHost.openBlankLoginForm((byte) -1);
           }
           var6_int = 21 % ((param2 + 63) / 51);
           return;
@@ -107,14 +107,14 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int decodePlayerInputAction(int param0, byte param1) {
         if (param1 >= -104) {
           return 123;
         }
         return (60 & param0) >> 2;
     }
 
-    final static boolean a(int[] param0, String param1, byte param2, int param3, long param4) {
+    final static boolean prepareQuickChatReply(int[] param0, String param1, byte param2, int param3, long param4) {
         QuickChatMenu var6 = null;
         RuntimeException var6_ref = null;
         CharSequence var7 = null;

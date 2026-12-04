@@ -37,7 +37,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int finishServiceProbeConnection(byte param0, int param1) {
         int var3 = Vertigo2.field_L ? 1 : 0;
         MusicPatch.field_t = 0;
         IntHashTable.field_f = null;
@@ -187,7 +187,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
 
     final void drawScaledOutline(int param0, int param1, int param2) {
         if (param2 != 45) {
-          EllipseTexturePrimitive.a((byte) -97, -32);
+          EllipseTexturePrimitive.finishServiceProbeConnection((byte) -97, -32);
         }
     }
 

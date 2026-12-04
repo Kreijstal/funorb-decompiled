@@ -48,11 +48,11 @@ final class LobbyInitializationAndMath {
             var21 = (int[]) null;
             LobbyInitializationAndMath.buildEulerRotationTransform(-31, 4, 18, -94, (int[]) null, (byte) 4, 49);
           }
-          DiskCacheWorker.a(param1, param16, param19, param9, false);
+          DiskCacheWorker.loadLobbyInterfaceSprites(param1, param16, param19, param9, false);
           LobbyPlayerRow.initializeSocialListPanels(param9, -52);
           LoadingProgressBar.initializeLobbyGamePanels(param0, param6, param5, param12, param8, param7, param15, param18, param3, param17 + 23161, param10, param13, param4, param11, param9);
-          MeshProjectionAndLobbyResources.a(param14, param9, 4, param2);
-          LobbyRosterAndAchievementLabels.a((byte) 13);
+          MeshProjectionAndLobbyResources.initializeLobbyChatAssets(param14, param9, 4, param2);
+          LobbyRosterAndAchievementLabels.initializeLobbyActionCaptions((byte) 13);
           DisplayNameSelectionPanel.initializeGameViewPanels(false);
           MusicPatchEnvelope.initializeChatPanelLayout(26780);
           return;

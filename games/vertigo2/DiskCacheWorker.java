@@ -140,7 +140,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(byte param0) {
+    final static void pollCampaignProgressAndLevelUnlocks(byte param0) {
         int var1;
         Archive var2;
         if (ResizableModalDialog.field_V &&
@@ -151,7 +151,7 @@ final class DiskCacheWorker implements Runnable {
           AudioAndDisplayState.field_e = BumpLightingTextureFilter.a(4, true);
         }
         if (null == LobbyPlayerRow.field_Xb) {
-          LobbyPlayerRow.field_Xb = BrickPatternTextureFilter.a(106, 5, 0, 1);
+          LobbyPlayerRow.field_Xb = BrickPatternTextureFilter.queueIntegerArrayRequest(106, 5, 0, 1);
         }
         if (AudioAndDisplayState.field_e != null &&
           AudioAndDisplayState.field_e.field_o) {
@@ -171,7 +171,7 @@ final class DiskCacheWorker implements Runnable {
         }
         if (param0 != 44) {
           var2 = (Archive) null;
-          DiskCacheWorker.a((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
+          DiskCacheWorker.loadLobbyInterfaceSprites((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
         }
         if (ResizableModalDialog.field_V &&
           DisplayNameSuggestionSupport.field_h) {
@@ -205,7 +205,7 @@ final class DiskCacheWorker implements Runnable {
     final static void a(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 < 26) {
           Archive var6 = (Archive) null;
-          DiskCacheWorker.a((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
+          DiskCacheWorker.loadLobbyInterfaceSprites((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
         }
         SpriteSheetLoader.field_r = param2;
         ColorGradientTextureFilter.field_G = param3;
@@ -300,7 +300,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(IndexedSprite[] param0, int[] param1, Archive param2, Archive param3, boolean param4) {
+    final static void loadLobbyInterfaceSprites(IndexedSprite[] param0, int[] param1, Archive param2, Archive param3, boolean param4) {
         Sprite[] dupTemp$0 = null;
         Sprite[] dupTemp$1 = null;
         Sprite[] dupTemp$2 = null;

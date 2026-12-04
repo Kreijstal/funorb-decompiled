@@ -13,7 +13,7 @@ final class QuickChatCategoryArchive {
     static byte[][] field_f;
     static String field_j;
 
-    final static ClientWidgetTheme a(int param0) {
+    final static ClientWidgetTheme getLoginWidgetTheme(int param0) {
         if (null == CellularNoiseTextureFilter.field_P) {
           CellularNoiseTextureFilter.field_P = new ClientWidgetTheme();
           CellularNoiseTextureFilter.field_P.initializeDefaultWidgetTheme(WeightedCacheEntry.field_x, -2);
@@ -40,7 +40,7 @@ final class QuickChatCategoryArchive {
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, boolean param4, int param5, int param6) {
+    final static void updateLobbyRoomListRows(int param0, int param1, int param2, boolean param3, boolean param4, int param5, int param6) {
         int var18_int = 0;
         int var22_int = 0;
         UiPanel dupTemp$0 = null;
@@ -497,7 +497,7 @@ final class QuickChatCategoryArchive {
                 var31 = var31 + Archive.field_f;
               }
             }
-            var33 = ArchiveRequest.a((byte) -27, var32, var12.field_Lb);
+            var33 = ArchiveRequest.getLobbyRoomStatusMessage((byte) -27, var32, var12.field_Lb);
             if (var33 != null) {
               var34_intLifetime1 = var12.field_Rb.field_z.lineCount(var33, -NetworkArchiveRequest.field_G + var12.field_Fb - NetworkArchiveRequest.field_G);
               var12.field_Rb.field_U = 256 * var12.field_ic / ConstantMonochromeTextureFilter.field_D;
@@ -580,7 +580,7 @@ final class QuickChatCategoryArchive {
                   AccountNameAvailabilityValidator.a(param2, (byte) 60, var12.getLobbyRoomId((byte) -38));
                 }
               } else {
-                QuickChatParameterType.a((byte) 117, var12, var32, param4);
+                QuickChatParameterType.openLobbyRoomContextMenu((byte) 117, var12, var32, param4);
               }
             }
             var12 = (LobbyRoom) (var8.nextBackward(param6 ^ 61));

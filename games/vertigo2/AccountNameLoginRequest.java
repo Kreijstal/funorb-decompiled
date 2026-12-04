@@ -78,16 +78,16 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
               return true;
             }
             if (var2_int < 0) {
-              TileTextureFilter.b((byte) 94);
+              TileTextureFilter.closeGameServiceSocket((byte) 94);
             } else {
               if (DraggableWidgetContainer.getElapsedConnectionMillis(false) > 30000L) {
-                TileTextureFilter.b((byte) 94);
+                TileTextureFilter.closeGameServiceSocket((byte) 94);
               }
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            TileTextureFilter.b((byte) 114);
+            TileTextureFilter.closeGameServiceSocket((byte) 114);
           }
           if (param1 != -104) {
             AccountNameLoginRequest.updateStartupLogoPieceTransform(-128, -125);
@@ -294,7 +294,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             break;
           }
           if (var3 == null) {
-            TileTextureFilter.b((byte) -59);
+            TileTextureFilter.closeGameServiceSocket((byte) -59);
             return;
           }
           var4 = var15.readUnsignedByte(-11);
@@ -306,7 +306,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             }
             HighscoreSummaryRow.ensureRankingWorkspace(var5, var4, -26418);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              RoomPlayerListAndSpriteSupport.a(var15, 11591);
+              RoomPlayerListAndSpriteSupport.decodePlayerResultStatistics(var15, 11591);
               if (0 == var6_intLifetime1) {
                 var3.field_s = ValidatedTextField.field_U;
                 var3.field_y = EditableTextField.field_P;

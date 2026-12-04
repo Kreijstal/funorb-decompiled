@@ -11,7 +11,7 @@ final class LobbyRosterAndAchievementLabels {
     public static void clearSpriteFramesAndCaption(int param0) {
         field_d = null;
         if (param0 != 26371) {
-          LobbyRosterAndAchievementLabels.a((byte) 120);
+          LobbyRosterAndAchievementLabels.initializeLobbyActionCaptions((byte) 120);
           field_a = null;
           return;
         }
@@ -22,7 +22,7 @@ final class LobbyRosterAndAchievementLabels {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0) {
+    final static void initializeLobbyActionCaptions(byte param0) {
         AchievementLabelsAndKeyboardState.field_c = new String[ContextMenuWidget.field_Jb];
         AchievementLabelsAndKeyboardState.field_c[16] = FaceNormal.field_b;
         AchievementLabelsAndKeyboardState.field_c[21] = LabeledWidgetContainer.field_L;

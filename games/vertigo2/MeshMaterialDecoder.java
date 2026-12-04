@@ -89,7 +89,7 @@ final class MeshMaterialDecoder {
           param6 >= LobbyStyleAndMessageResources.field_e &&
           param2 <= WidgetContainer.field_D) {
           if (param4 != 1) {
-            CrossPatternTextureFilter.a(param6, param3, param0, (byte) -92, param4, param2, param1);
+            CrossPatternTextureFilter.drawInBoundsRectangleBorder(param6, param3, param0, (byte) -92, param4, param2, param1);
           } else {
             RangeMaskTextureFilter.fillRectangleBorderSpans(param3, param1, param0, param6, (byte) -8, param2);
           }

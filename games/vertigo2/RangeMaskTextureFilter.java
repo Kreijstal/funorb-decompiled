@@ -171,7 +171,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             }
             if (1 == MusicPatch.field_t) {
               if (IntHashTable.field_f.status == 2) {
-                stackIn_14_0 = EllipseTexturePrimitive.a((byte) 11, -1);
+                stackIn_14_0 = EllipseTexturePrimitive.finishServiceProbeConnection((byte) 11, -1);
                 return stackIn_14_0;
               }
               if (IntHashTable.field_f.status == 1) {
@@ -192,13 +192,13 @@ final class RangeMaskTextureFilter extends TextureOperator {
               if (HashNoiseTextureFilter.field_y.availableBytes(15166) > 0) {
                 var1_int = HashNoiseTextureFilter.field_y.readByteOrEof((byte) -113);
                 if (0 != var1_int) {
-                  stackIn_30_0 = EllipseTexturePrimitive.a((byte) 11, var1_int);
+                  stackIn_30_0 = EllipseTexturePrimitive.finishServiceProbeConnection((byte) 11, var1_int);
                   return stackIn_30_0;
                 }
                 MusicPatch.field_t = MusicPatch.field_t + 1;
               } else {
                 if (IntHashTable.field_e < SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 + 75)) {
-                  stackIn_26_0 = EllipseTexturePrimitive.a((byte) 11, -2);
+                  stackIn_26_0 = EllipseTexturePrimitive.finishServiceProbeConnection((byte) 11, -2);
                   return stackIn_26_0;
                 }
               }
@@ -215,7 +215,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return EllipseTexturePrimitive.a((byte) 11, -3);
+            return EllipseTexturePrimitive.finishServiceProbeConnection((byte) 11, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

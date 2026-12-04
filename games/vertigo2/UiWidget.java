@@ -278,7 +278,7 @@ class UiWidget extends IntrusiveNode {
         if (param0 >= -60) {
           return;
         }
-        TextHotspotBounds.a(1);
+        TextHotspotBounds.updateLoginPanelAndPollAction(1);
     }
 
     String getTooltipText(boolean param0) {
@@ -346,7 +346,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var6 = MeshProjectionAndLobbyResources.a((byte) -52);
+        var6 = MeshProjectionAndLobbyResources.getRecentAccountStatusMessage((byte) -52);
         if (var6 != null) {
           LoginDialogState.field_c.drawTooltip(var6, -48, PendingConnectionRequest.field_n, ContentTransitionDialog.field_db);
         }

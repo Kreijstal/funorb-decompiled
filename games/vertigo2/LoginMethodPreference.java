@@ -7,7 +7,7 @@ final class LoginMethodPreference {
     int field_b;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static void rasterizeClippedSolidCircle(int param0, int param1, int param2, int param3, boolean param4) {
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
         RuntimeException var5 = null;
@@ -36,8 +36,8 @@ final class LoginMethodPreference {
           }
           var7 = -param1;
           var8 = -1;
-          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
-          var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - param1, CanvasInputAndMusicPatchSupport.field_e);
+          var9 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
+          var10 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param0 - param1, CanvasInputAndMusicPatchSupport.field_e);
           RasterSpanAndClientResources.fillRasterSpan(-110, var10, HighscoreSummaryRow.field_e[param2], var9, param3);
           while (var6 > var5_int) {
             var8 += 2;
@@ -49,8 +49,8 @@ final class LoginMethodPreference {
               var12 = param2 + var6;
               if (var12 >= LobbyStyleAndMessageResources.field_e &&
                 WidgetContainer.field_D >= var11) {
-                var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + var5_int, CanvasInputAndMusicPatchSupport.field_e);
-                var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - var5_int, CanvasInputAndMusicPatchSupport.field_e);
+                var13 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param0 + var5_int, CanvasInputAndMusicPatchSupport.field_e);
+                var14 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param0 - var5_int, CanvasInputAndMusicPatchSupport.field_e);
                 if (var12 <= WidgetContainer.field_D) {
                   RasterSpanAndClientResources.fillRasterSpan(-123, var14, HighscoreSummaryRow.field_e[var12], var13, param3);
                 }
@@ -68,8 +68,8 @@ final class LoginMethodPreference {
             if (var11Lifetime1 > WidgetContainer.field_D) {
               continue;
             }
-            var13Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
-            var14Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
+            var13Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
+            var14Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
             if (WidgetContainer.field_D >= var12Lifetime1) {
               RasterSpanAndClientResources.fillRasterSpan(-88, var14Lifetime1, HighscoreSummaryRow.field_e[var12Lifetime1], var13Lifetime1, param3);
             }
@@ -86,7 +86,7 @@ final class LoginMethodPreference {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readLobbyStateUpdate(byte param0) {
         int stackIn_47_0 = 0;
         LobbyPlayerRow stackIn_53_0 = null;
         boolean stackIn_54_1 = false;
@@ -226,7 +226,7 @@ final class LoginMethodPreference {
                 var4 = new LobbyRoom(BrickPatternTextureFilter.field_A);
                 LobbyConnectionState.field_b.put(var4, (long)var3, 45);
               }
-              MidiNoteMask.a(var4, true, var1, true);
+              MidiNoteMask.decodeLobbyRoomOptions(var4, true, var1, true);
               DisplayNameAndLobbySupport.insertSortedLobbyRoom(true, var4);
               return;
             }
@@ -319,7 +319,7 @@ final class LoginMethodPreference {
                     return;
                   }
                   if (var2 == 20) {
-                    MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
+                    MidiNoteMask.decodeLobbyRoomOptions(BezierTexturePrimitive.field_j, true, var1, false);
                     return;
                   }
                   if (var2 == 21) {
@@ -341,7 +341,7 @@ final class LoginMethodPreference {
                     return;
                   }
                   HuffmanCodec.reportClientError((Throwable) null, "L1: " + RotationQuaternion.formatIncomingPacketDiagnostics(param0 + 181), 0);
-                  TileTextureFilter.b((byte) -115);
+                  TileTextureFilter.closeGameServiceSocket((byte) -115);
                   return;
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(-31016);
@@ -419,7 +419,7 @@ final class LoginMethodPreference {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
             BezierTexturePrimitive.field_j = new LobbyRoom(BrickPatternTextureFilter.field_A);
             BezierTexturePrimitive.field_j.setSecondaryKey(-1, (long)var3Lifetime1);
-            MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
+            MidiNoteMask.decodeLobbyRoomOptions(BezierTexturePrimitive.field_j, true, var1, false);
             Archive.field_h = 0L;
           } else {
             BezierTexturePrimitive.field_j = null;
@@ -453,8 +453,8 @@ final class LoginMethodPreference {
         }
     }
 
-    final static void b(byte param0) {
-        LoginDialogState.field_c = QuickChatCategoryArchive.a(107);
+    final static void initializeLoginPanel(byte param0) {
+        LoginDialogState.field_c = QuickChatCategoryArchive.getLoginWidgetTheme(107);
         AccountServiceResult.field_e = new ModalDialogHost();
         if (param0 != 44) {
           String var2 = (String) null;

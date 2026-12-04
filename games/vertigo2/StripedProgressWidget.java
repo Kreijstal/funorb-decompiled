@@ -77,7 +77,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static void i(int param0) {
+    final static void shutdownClientConnectionAndInput(int param0) {
         FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 126);
         if (null != DisplayNameSelectionPanel.field_F) {
           Vertigo2.detachCanvasInputListeners(DisplayNameSelectionPanel.field_F, (byte) -35);
@@ -89,9 +89,9 @@ final class StripedProgressWidget extends UiWidget {
           LobbyRoom.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
           HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(61, 0);
         }
-        TileTextureFilter.b((byte) 86);
+        TileTextureFilter.closeGameServiceSocket((byte) 86);
         if (param0 != -1733144127) {
-          StripedProgressWidget.i(-65);
+          StripedProgressWidget.shutdownClientConnectionAndInput(-65);
         }
     }
 
@@ -105,7 +105,7 @@ final class StripedProgressWidget extends UiWidget {
         field_H = null;
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int hitTestNoticeOverlayRow(int param0, boolean param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -150,15 +150,15 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static void a(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
+    final static void initializeAccountInterfaceAssets(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
         DisplayMode.field_c = WeightedCacheEntry.createAccountTextValidation(param2 + 7, "");
         DisplayMode.field_c.setValidationResult(0, false);
         if (param2 != -7) {
           return;
         }
         try {
-          StripedProgressWidget.a(param4, param3, param0, (byte) -57);
-          LoginMethodPreference.b((byte) 44);
+          StripedProgressWidget.loadCommonInterfaceArtwork(param4, param3, param0, (byte) -57);
+          LoginMethodPreference.initializeLoginPanel((byte) 44);
           ContactNamePrompt.field_Hb = ScrollableListLayout.field_a;
           ArrayWidgetContainer.field_F = ScrollableListLayout.field_a;
         } catch (RuntimeException runtimeException) {
@@ -305,7 +305,7 @@ final class StripedProgressWidget extends UiWidget {
         int var2 = 6 % ((-7 - param0) / 48);
     }
 
-    private final static void a(Archive param0, Archive param1, Archive param2, byte param3) {
+    private final static void loadCommonInterfaceArtwork(Archive param0, Archive param1, Archive param2, byte param3) {
         Sprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -361,7 +361,7 @@ final class StripedProgressWidget extends UiWidget {
             }
           }
           var9Lifetime1 = var17.field_t;
-          DelegatingCanvas.a((byte) -123);
+          DelegatingCanvas.pushRasterState((byte) -123);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j);
           var15 = new Sprite(var9Lifetime1, var9Lifetime1);

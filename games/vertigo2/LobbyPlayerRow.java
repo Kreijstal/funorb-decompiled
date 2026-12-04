@@ -63,23 +63,23 @@ final class LobbyPlayerRow extends UiPanel {
         int var15Lifetime2;
         var17 = Vertigo2.field_L ? 1 : 0;
         try {
-          var11 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, LobbyStyleAndMessageResources.field_e);
-          var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3, LobbyStyleAndMessageResources.field_e);
-          var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
-          var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
+          var11 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param5, LobbyStyleAndMessageResources.field_e);
+          var12 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param3, LobbyStyleAndMessageResources.field_e);
+          var13 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
+          var14 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
           if (param6 != 0) {
             return;
           }
-          var7_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5 + param0, LobbyStyleAndMessageResources.field_e);
-          var8 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3 - param0, LobbyStyleAndMessageResources.field_e);
+          var7_int = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param5 + param0, LobbyStyleAndMessageResources.field_e);
+          var8 = TextHotspotBounds.clampToRange((byte) -14, WidgetContainer.field_D, param3 - param0, LobbyStyleAndMessageResources.field_e);
           for (var15 = var11; var15 < var7_int; var15++) {
             RasterSpanAndClientResources.fillRasterSpan(-121, var13, HighscoreSummaryRow.field_e[var15], var14, param2);
           }
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
             RasterSpanAndClientResources.fillRasterSpan(param6 - 126, var13, HighscoreSummaryRow.field_e[var15Lifetime1], var14, param2);
           }
-          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param0, CanvasInputAndMusicPatchSupport.field_e);
-          var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
+          var9 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4 + param0, CanvasInputAndMusicPatchSupport.field_e);
+          var10 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
             var21 = HighscoreSummaryRow.field_e[var15Lifetime2];
             RasterSpanAndClientResources.fillRasterSpan(param6 - 105, var13, var21, var9, param2);

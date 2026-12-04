@@ -22,7 +22,7 @@ final class RoomPlayerListAndSpriteSupport {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void decodePlayerResultStatistics(PacketBuffer param0, int param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;

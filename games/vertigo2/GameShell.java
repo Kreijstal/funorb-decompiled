@@ -64,9 +64,9 @@ abstract class GameShell extends GameApplet {
             !(TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) <= var3) &&
             !(PlayerAvatarRenderer.getMouseIdleTicks((byte) -122) <= var3)) {
             this.field_t = false;
-            TileTextureFilter.b((byte) 85);
+            TileTextureFilter.closeGameServiceSocket((byte) 85);
             DomainValidationStatus.beginConnectionRecovery(param1 + 16);
-            StrongCacheEntry.a((byte) 102, TextFieldStyle.field_A, 2);
+            StrongCacheEntry.showLoginResponseNotice((byte) 102, TextFieldStyle.field_A, 2);
             FlipTextureFilter.g(1);
             ValidatedTextField.field_R = true;
             ProxySocketConnector.field_j = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(124) + 15000L;
@@ -84,7 +84,7 @@ abstract class GameShell extends GameApplet {
             GameplayScreen.field_f == 0 &&
             11 == PendingConnectionRequest.field_w &&
             !DefaultTextWidgetRenderer.canAttemptLogin((byte) -81)) {
-            ThreeSliceButtonStyle.c((byte) 117);
+            ThreeSliceButtonStyle.closeLoginProgressNotice((byte) 117);
           }
           if (-1 != GameplayScreen.field_f &&
             GameplayScreen.field_f != 0) {
@@ -98,20 +98,20 @@ abstract class GameShell extends GameApplet {
               DomainValidationStatus.beginConnectionRecovery(10);
               if (3 != GameplayScreen.field_f) {
                 if (GameplayScreen.field_f == 4) {
-                  StrongCacheEntry.a((byte) 102, WavePatternTextureFilter.field_E, 256);
+                  StrongCacheEntry.showLoginResponseNotice((byte) 102, WavePatternTextureFilter.field_E, 256);
                 } else {
                   if (GameplayScreen.field_f == 2) {
-                    StrongCacheEntry.a((byte) 102, LoginMethodPreference.field_d, 256);
+                    StrongCacheEntry.showLoginResponseNotice((byte) 102, LoginMethodPreference.field_d, 256);
                   } else {
                     if (GameplayScreen.field_f != 5) {
-                      StrongCacheEntry.a((byte) 102, PasswordFieldStyle.field_C, 256);
+                      StrongCacheEntry.showLoginResponseNotice((byte) 102, PasswordFieldStyle.field_C, 256);
                     } else {
-                      StrongCacheEntry.a((byte) 102, AbuseReportDialog.field_Pb, 5);
+                      StrongCacheEntry.showLoginResponseNotice((byte) 102, AbuseReportDialog.field_Pb, 5);
                     }
                   }
                 }
               } else {
-                StrongCacheEntry.a((byte) 102, ArchiveProvider.field_c, 256);
+                StrongCacheEntry.showLoginResponseNotice((byte) 102, ArchiveProvider.field_c, 256);
               }
               ValidatedTextField.field_R = true;
             }
@@ -158,9 +158,9 @@ abstract class GameShell extends GameApplet {
           if (0 != QuickChatHelpPanel.field_Lb) {
             WeightedCacheEntry.field_B = BufferedSocket.openClientResourceArchive(FixedPointTrigAndRasterSupport.field_f, 125);
           }
-          HuffmanCodec.field_b = FrameTimer.a(NineSliceFrame.field_d, false, true, false, 1);
-          FixedCapacityNodeCache.field_e = FrameTimer.a(DialogMessagePane.field_F, false, true, false, 1);
-          CheckboxSpriteStyle.field_b = FrameTimer.a(AccountRegistrationPanel.field_G, false, true, false, 1);
+          HuffmanCodec.field_b = FrameTimer.openClientResourceArchive(NineSliceFrame.field_d, false, true, false, 1);
+          FixedCapacityNodeCache.field_e = FrameTimer.openClientResourceArchive(DialogMessagePane.field_F, false, true, false, 1);
+          CheckboxSpriteStyle.field_b = FrameTimer.openClientResourceArchive(AccountRegistrationPanel.field_G, false, true, false, 1);
           WeightedCacheEntry.field_A = 2;
           DropTargetWidgetContainer.field_G = FixedCapacityNodeCache.field_e;
           TextFieldStyle.field_y = HuffmanCodec.field_b;
@@ -189,7 +189,7 @@ abstract class GameShell extends GameApplet {
           HighscoreSummaryRow.clearStaticReferencesIfRequested(2147483647);
           LabeledWidgetContainer.field_O = false;
           IntrusiveNode.field_h = StatefulWidgetRenderer.field_t;
-          StripedProgressWidget.a(CheckboxSpriteStyle.field_b, EllipseTexturePrimitive.field_i, (byte) -7, HuffmanCodec.field_b, FixedCapacityNodeCache.field_e);
+          StripedProgressWidget.initializeAccountInterfaceAssets(CheckboxSpriteStyle.field_b, EllipseTexturePrimitive.field_i, (byte) -7, HuffmanCodec.field_b, FixedCapacityNodeCache.field_e);
           if (MeshRasterAndLobbyResources.field_f ||
             null != MouseWheelInput.field_f) {
             stackIn_102_0 = MouseWheelInput.field_f;
@@ -199,7 +199,7 @@ abstract class GameShell extends GameApplet {
             RotationQuaternion.openLoginDialog(stackIn_102_0, stackIn_103_1, stackIn_105_2, stackIn_106_3);
           }
           if (GameMenuScreen.field_d) {
-            AlphaWidgetContainer.i(0);
+            AlphaWidgetContainer.showConnectingAccountDialog(0);
           }
           if (StrongCacheEntry.field_E == null) {
             StrongCacheEntry.field_E = PlayerNameAndMenuSupport.getSharedPcmMixer(param1 + 130);
@@ -238,7 +238,7 @@ abstract class GameShell extends GameApplet {
         if (WeightedCacheEntry.field_A == 13) {
           var3Lifetime2 = 1;
           if (GameHelpAndAccountText.field_d != null) {
-            stackIn_135_0 = (!GameHelpAndAccountText.field_d.a(-21493)) ? 0 : 1;
+            stackIn_135_0 = (!GameHelpAndAccountText.field_d.pollStartupResourceStages(-21493)) ? 0 : 1;
             var3Lifetime2 = stackIn_135_0;
             ProxySocketConnector.setClientLoadingProgress(false, GameHelpAndAccountText.field_d.field_j, GameHelpAndAccountText.field_d.field_h);
           }
@@ -291,7 +291,7 @@ abstract class GameShell extends GameApplet {
           int var5Lifetime2;
           int var5Lifetime3;
           var9 = Vertigo2.field_L ? 1 : 0;
-          var4 = JaggrabClient.a(QuickChatHelpPanel.field_Lb, QuickChatCategoryArchive.field_h, param2, 10000);
+          var4 = JaggrabClient.pollLoginPanelAction(QuickChatHelpPanel.field_Lb, QuickChatCategoryArchive.field_h, param2, 10000);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -327,11 +327,11 @@ abstract class GameShell extends GameApplet {
               var5Lifetime2 = ByteStorage.pollAccountLoginProtocol(24429, this.field_r, ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), CurveTextureFilter.getLoginFormAccountName(-91), this.field_v, false);
               if (var5Lifetime2 != -1) {
                 if (0 != var5Lifetime2) {
-                  StrongCacheEntry.a((byte) 102, IconLabelWidget.field_Kb, var5Lifetime2);
+                  StrongCacheEntry.showLoginResponseNotice((byte) 102, IconLabelWidget.field_Kb, var5Lifetime2);
                   IconLabelWidget.field_Kb = null;
                 } else {
                   RangeMaskTextureFilter.field_F = ChatMessage.field_p;
-                  ThreeSliceButtonStyle.c((byte) 117);
+                  ThreeSliceButtonStyle.closeLoginProgressNotice((byte) 117);
                   LobbyRosterAndAchievementLabels.field_c = false;
                   PendingConnectionRequest.field_w = 10;
                 }
@@ -381,10 +381,10 @@ abstract class GameShell extends GameApplet {
                 var7 = LobbyTabAndPlayerListState.field_d.getDownloadedPacket(-4);
                 if (var7 != null) {
                   var8 = LobbyInitializationAndMath.decodeCp1252String(32, var7.payload, 0, var7.position);
-                  PasswordFieldStyle.a(var8, (byte) -125);
+                  PasswordFieldStyle.handleCountryListDownloadResult(var8, (byte) -125);
                 } else {
                   var10 = (String) null;
-                  PasswordFieldStyle.a((String) null, (byte) 120);
+                  PasswordFieldStyle.handleCountryListDownloadResult((String) null, (byte) 120);
                 }
                 LobbyTabAndPlayerListState.field_d = null;
               }
@@ -393,7 +393,7 @@ abstract class GameShell extends GameApplet {
               var6 = (Exception) (Object) decompiledCaughtException;
               HuffmanCodec.reportClientError((Throwable) ((Object) var6), "S1", 0);
               var11 = (String) null;
-              PasswordFieldStyle.a((String) null, (byte) -39);
+              PasswordFieldStyle.handleCountryListDownloadResult((String) null, (byte) -39);
               LobbyTabAndPlayerListState.field_d = null;
             }
           }
@@ -446,7 +446,7 @@ abstract class GameShell extends GameApplet {
                 discarded$6 = this.processAccountUiActions(false, (byte) 116, false);
               }
             } else {
-              ByteArrayPoolSupport.c(-86);
+              ByteArrayPoolSupport.advanceStartupLogoAnimation(-86);
             }
           }
         }
@@ -531,7 +531,7 @@ abstract class GameShell extends GameApplet {
           } else {
             if (var2 != 2) {
               if (var2 == 3) {
-                ChatInputAndLoginNotice.a((byte) -118);
+                ChatInputAndLoginNotice.readCampaignProgressReply((byte) -118);
               } else {
                 if (4 == var2) {
                   GameHelpAndAccountText.readProgressAndScoreAcknowledgement(-104);
@@ -556,15 +556,15 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                IntHashTable.a((byte) 111);
+                                IntHashTable.readChatPermissionUpdate((byte) 111);
                                 return;
                               }
                               HuffmanCodec.reportClientError((Throwable) null, "MGS1: " + RotationQuaternion.formatIncomingPacketDiagnostics(115), 0);
-                              TileTextureFilter.b((byte) 127);
+                              TileTextureFilter.closeGameServiceSocket((byte) 127);
                               return;
                             }
                             stackIn_27_0 = (12 == var2);
-                            var3 = CrossPatternTextureFilter.a(stackIn_27_0, (byte) 52);
+                            var3 = CrossPatternTextureFilter.decodeIncomingChatMessage(stackIn_27_0, (byte) 52);
                             SelectiveColorScaleTextureFilter.handleIncomingChatMessage(false, var3);
                           }
                         } else {
@@ -586,7 +586,7 @@ abstract class GameShell extends GameApplet {
           return;
         }
         HuffmanCodec.reportClientError((Throwable) null, "MGS2: " + RotationQuaternion.formatIncomingPacketDiagnostics(117), 0);
-        TileTextureFilter.b((byte) -52);
+        TileTextureFilter.closeGameServiceSocket((byte) -52);
         return;
     }
 
@@ -689,7 +689,7 @@ abstract class GameShell extends GameApplet {
             ChatHistoryAndClientUi.resendPendingValueRequests((byte) -102, 5);
           }
           if (EmailAndPasswordLoginRequest.field_h[5]) {
-            CrossPatternTextureFilter.d(6, -2);
+            CrossPatternTextureFilter.resendPendingConnectionRequests(6, -2);
           }
           if (EmailAndPasswordLoginRequest.field_h[6]) {
             AccountResponseAndPendingRequests.resendPendingMatchResultRequests(-5996, 7);
@@ -828,7 +828,7 @@ abstract class GameShell extends GameApplet {
           var2 == 1) {
           if (11 == PendingConnectionRequest.field_w &&
             GameplayScreen.field_f == 0) {
-            ThreeSliceButtonStyle.c((byte) 117);
+            ThreeSliceButtonStyle.closeLoginProgressNotice((byte) 117);
           }
           return var2;
         }
@@ -839,7 +839,7 @@ abstract class GameShell extends GameApplet {
           this.field_v = -93;
         }
         DomainValidationStatus.beginConnectionRecovery(10);
-        StrongCacheEntry.a((byte) 102, IconLabelWidget.field_Kb, var2);
+        StrongCacheEntry.showLoginResponseNotice((byte) 102, IconLabelWidget.field_Kb, var2);
         ValidatedTextField.field_R = true;
         ProxySocketConnector.field_j = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(74) + 15000L;
         return var2;

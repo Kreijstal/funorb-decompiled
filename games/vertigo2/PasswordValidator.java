@@ -132,7 +132,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(byte[] param0, int param1, int param2, int param3, boolean param4, int param5) {
+    final static void sendCreateLobbyRoomRequest(byte[] param0, int param1, int param2, int param3, boolean param4, int param5) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var6 = null;
         int var7 = 0;

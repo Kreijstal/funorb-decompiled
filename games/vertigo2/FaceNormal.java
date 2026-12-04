@@ -56,7 +56,7 @@ final class FaceNormal {
     final static void consumeQueuedResponseAcknowledgement(boolean param0) {
         EmailLocalPartValidation var1 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
         if (var1 == null) {
-          TileTextureFilter.b((byte) 85);
+          TileTextureFilter.closeGameServiceSocket((byte) 85);
           return;
         }
         BitPacketBuffer var2 = SoundCache.field_f;
@@ -77,7 +77,7 @@ final class FaceNormal {
           return;
         }
         TextureMaterialProperties.field_g = 0;
-        CrossPatternTextureFilter.h(param0 - 14819);
+        CrossPatternTextureFilter.refreshChatConversationMode(param0 - 14819);
     }
 
     final static void switchActiveGameScreen(int param0) {

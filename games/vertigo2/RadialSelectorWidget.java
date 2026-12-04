@@ -56,7 +56,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var2 = new Sprite(param1.getFileByName("final_frame.jpg", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           var3 = var2.field_y;
           var4 = var2.field_t;
-          DelegatingCanvas.a((byte) -31);
+          DelegatingCanvas.pushRasterState((byte) -31);
           EmailLocalPartValidation.field_r = new Sprite(var3, param0 * var4 / 4);
           EmailLocalPartValidation.field_r.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

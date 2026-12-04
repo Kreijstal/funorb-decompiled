@@ -9,7 +9,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static String field_d;
     static double field_f;
 
-    final static void a(byte param0) {
+    final static void pushRasterState(byte param0) {
         RasterStateSnapshot var1 = (RasterStateSnapshot) (QuickChatMenuBuilder.field_b.removeFirst((byte) 92));
         if (var1 == null) {
           var1 = new RasterStateSnapshot();
@@ -21,7 +21,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int param0) {
+    final static void switchActiveNoticeToPauseMenu(int param0) {
         if (!FractalNoiseTextureFilter.isAccountCreationPromptActive(0)) {
           return;
         }
@@ -29,11 +29,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
           LevelSelectionList.openClientNoticeMenu(false, 4, -30962);
           return;
         }
-        DelegatingCanvas.a((byte) -2);
+        DelegatingCanvas.pushRasterState((byte) -2);
         LevelSelectionList.openClientNoticeMenu(false, 4, -30962);
     }
 
-    final static void a(int param0, UiPanel param1) {
+    final static void clearChildWidgetInputState(int param0, UiPanel param1) {
         UiPanel var4 = null;
         UiPanel var2 = null;
         int var3 = Vertigo2.field_L ? 1 : 0;

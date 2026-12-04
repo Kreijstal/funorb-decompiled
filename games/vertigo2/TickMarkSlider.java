@@ -31,7 +31,7 @@ final class TickMarkSlider extends InteractiveWidget {
     }
 
     final static void positionAnimatedChatPanel(int param0, int param1) {
-        RegistrationAgreementPane.b((byte) 77, param0);
+        RegistrationAgreementPane.setAnimatedChatPanelPosition((byte) 77, param0);
         if (param1 < 84) {
           TickMarkSlider.positionAnimatedChatPanel(-61, 78);
         }

@@ -60,8 +60,8 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         field_L = null;
     }
 
-    final static void i(int param0) {
-        ChatInputAndLoginNotice.a(param0 - 33);
+    final static void showConnectingAccountDialog(int param0) {
+        ChatInputAndLoginNotice.showLoginLoadingPanel(param0 - 33);
         if (param0 != 0) {
           AlphaWidgetContainer.clearStaticReferences(-95);
           DialogMessagePane.setPendingAccountAction(-14, 4);

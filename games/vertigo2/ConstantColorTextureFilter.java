@@ -17,7 +17,7 @@ final class ConstantColorTextureFilter extends TextureOperator {
         this(0);
     }
 
-    private final void d(int param0, int param1) {
+    private final void unpackFixedPointTextureColor(int param0, int param1) {
         if (param0 == -17016) {
           this.field_K = 4080 & param1 >> 4;
           this.field_G = (16711680 & param1) >> 12;
@@ -32,7 +32,7 @@ final class ConstantColorTextureFilter extends TextureOperator {
 
     private ConstantColorTextureFilter(int param0) {
         super(0, false);
-        this.d(-17016, param0);
+        this.unpackFixedPointTextureColor(-17016, param0);
     }
 
     final void decodeTextureParameter(byte param0, int param1, PacketBuffer param2) {
@@ -43,7 +43,7 @@ final class ConstantColorTextureFilter extends TextureOperator {
           }
           var4_int = param1;
           if (0 == var4_int) {
-            this.d(-17016, param2.readUnsignedMedium(0));
+            this.unpackFixedPointTextureColor(-17016, param2.readUnsignedMedium(0));
           }
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "te.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

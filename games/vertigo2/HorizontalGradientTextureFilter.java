@@ -50,7 +50,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                TileTextureFilter.b((byte) 115);
+                TileTextureFilter.closeGameServiceSocket((byte) 115);
               }
               LobbyRoom.field_Wb.position = 0;
             }

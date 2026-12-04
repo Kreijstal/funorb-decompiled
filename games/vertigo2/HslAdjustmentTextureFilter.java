@@ -18,7 +18,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
     private int field_E;
 
     final static void setClientRasterClip(int param0, int param1, int param2, int param3, int param4) {
-        DelegatingCanvas.a((byte) -50);
+        DelegatingCanvas.pushRasterState((byte) -50);
         if (param3 == -30486) {
           SoftwareRasterizer.intersectClip(param2, param0, param1, param4);
           return;

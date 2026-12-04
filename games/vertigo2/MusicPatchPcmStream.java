@@ -14,7 +14,7 @@ final class MusicPatchPcmStream extends PcmStream {
     static boolean field_y;
     static Model field_r;
 
-    final static void a(BitmapFont param0, int param1, Archive param2) {
+    final static void initializeQuickChatMenu(BitmapFont param0, int param1, Archive param2) {
         int var8 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -44,7 +44,7 @@ final class MusicPatchPcmStream extends PcmStream {
           param2.field_d = 0;
           QuickChatAndAccountResources.field_d = new QuickChatCategoryArchive(var3_int, param2, param2);
           KeyboardAndQuickChatResources.field_k = new QuickChatPhraseArchive(var3_int, param2, param2, new TextureFilterFactory());
-          var4 = ResizableModalDialog.e((byte) -113);
+          var4 = ResizableModalDialog.findDefaultQuickChatCategory((byte) -113);
           if (var4 == null) {
             var11 = (Throwable) null;
             HuffmanCodec.reportClientError((Throwable) null, "QC2", 0);
@@ -286,7 +286,7 @@ final class MusicPatchPcmStream extends PcmStream {
           param4.field_J.mixInto(param1, param0, param2);
           if (param3 < 49) {
             var13 = (Archive) null;
-            MusicPatchPcmStream.a((BitmapFont) null, 118, (Archive) null);
+            MusicPatchPcmStream.initializeQuickChatMenu((BitmapFont) null, 118, (Archive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -309,7 +309,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void a(boolean param0, byte param1, int param2, boolean param3, String param4) {
+    final static void openGameNoticeOverlay(boolean param0, byte param1, int param2, boolean param3, String param4) {
         String stackIn_4_0 = null;
         int stackIn_25_0 = 0;
         String stackIn_25_1 = null;
@@ -410,7 +410,7 @@ final class MusicPatchPcmStream extends PcmStream {
             MedalTimeAndNameStatus.field_d = stackIn_36_0 + stackIn_37_1;
           }
           TextureMaterialProperties.field_d = -(MedalTimeAndNameStatus.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
-          FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.a(MenuProjectionAndPointerState.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
+          FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.hitTestNoticeOverlayRow(MenuProjectionAndPointerState.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -426,7 +426,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawTranslucentDialogFrame(int param0, int param1, int param2, int param3, int param4, int param5) {
         Sprite var6 = new Sprite(param1, param0);
         int var7 = 47 % ((3 - param4) / 57);
         var6.bindAsRenderTarget();

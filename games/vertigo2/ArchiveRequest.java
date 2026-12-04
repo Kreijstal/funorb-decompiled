@@ -13,7 +13,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(int param0);
 
-    final static String a(byte param0, String param1, int param2) {
+    final static String getLobbyRoomStatusMessage(byte param0, String param1, int param2) {
         RuntimeException var3 = null;
         String stackIn_3_0 = null;
         String stackIn_9_0 = null;

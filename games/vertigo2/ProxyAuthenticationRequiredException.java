@@ -22,7 +22,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return var3 + (param1 + (param1 >>> 31)) % param2;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void positionQuickChatMenu(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         BirthDateChatEnableForm.field_L.setBoundsAndResetScroll(88, param0, param3, param2, param6);
         if (param4 == -4803) {
           if (TextureOperator.field_n != null) {
@@ -36,7 +36,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawChatContextMenusAndPrompts(byte param0, boolean param1) {
         if (NumericDateInputWidget.field_S != null) {
           WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }

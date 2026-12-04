@@ -81,11 +81,11 @@ final class ModalDialogHost extends WidgetWrapper {
         this.field_C = (UiWidget) ((Object) this.getTopOpenDialog(param0 + param0));
     }
 
-    final static void f(byte param0) {
+    final static void openBlankLoginForm(byte param0) {
         String var2 = (String) null;
         ProxySocketConnector.replaceLoginPanel((String) null, "", (byte) 33);
         if (param0 != -1) {
-          ModalDialogHost.f((byte) -45);
+          ModalDialogHost.openBlankLoginForm((byte) -45);
         }
     }
 
@@ -99,7 +99,7 @@ final class ModalDialogHost extends WidgetWrapper {
           this.field_J.addLast(var3, (byte) 27);
           var3.field_I = true;
           if (param1 != 0) {
-            ModalDialogHost.f((byte) 122);
+            ModalDialogHost.openBlankLoginForm((byte) 122);
           }
           var3.takeFocus((byte) 116, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
@@ -142,7 +142,7 @@ final class ModalDialogHost extends WidgetWrapper {
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 0) {
-          ModalDialogHost.f((byte) 76);
+          ModalDialogHost.openBlankLoginForm((byte) 76);
         }
         var2 = new IntrusiveDequeCursor(this.field_J);
         var3 = (ModalDialog) (var2.beginForward(4));

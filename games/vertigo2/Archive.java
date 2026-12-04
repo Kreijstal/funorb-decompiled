@@ -52,7 +52,7 @@ final class Archive {
           param1 = param1.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_k.findIndex(GameApplet.a(var6, (byte) -116), 1);
+          var4_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var6, (byte) -116), 1);
           if (!this.validateGroupId(var4_int, (byte) -81)) {
             return false;
           }
@@ -60,7 +60,7 @@ final class Archive {
             this.tryLoadAllGroups(((byte[]) (((Object[]) (this.field_e[0]))[0]))[5]);
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.a(var7, (byte) -121), 1);
+          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.hashArchiveName(var7, (byte) -121), 1);
           stackIn_10_0 = this.tryLoadFile(0, var4_int, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -104,7 +104,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -121), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var4, (byte) -121), 1);
           if (this.validateGroupId(var3_int, (byte) -75)) {
             stackIn_10_0 = var3_int;
             return stackIn_10_0;
@@ -210,7 +210,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -119), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var4, (byte) -119), 1);
           stackIn_5_0 = this.getGroupLoadPercent(var3_int, 100);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -301,12 +301,12 @@ final class Archive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_k.findIndex(GameApplet.a(var6, (byte) -94), param2 ^ 1);
+          var4_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var6, (byte) -94), param2 ^ 1);
           if (!this.validateGroupId(var4_int, (byte) -109)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.a(var7, (byte) -122), 1);
+          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.hashArchiveName(var7, (byte) -122), 1);
           stackIn_7_0 = this.getFile(var4_int, var5, (byte) -125);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -616,7 +616,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_t[param0].findIndex(GameApplet.a(var5, (byte) -108), 1);
+          var4_int = this.field_g.field_t[param0].findIndex(GameApplet.hashArchiveName(var5, (byte) -108), 1);
           if (!this.validateFileId(param0, var4_int, -20729)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
@@ -723,7 +723,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -100), param1 + 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var4, (byte) -100), param1 + 1);
           stackIn_4_0 = this.tryLoadGroup(param1 + 11321, var3_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -811,7 +811,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -103), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.hashArchiveName(var4, (byte) -103), 1);
           if (~var3_int <= param1) {
             return true;
           }

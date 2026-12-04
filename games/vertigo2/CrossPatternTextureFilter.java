@@ -45,7 +45,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         var8 = Vertigo2.field_L ? 1 : 0;
         if (param1 < 91) {
           var9 = (ChatMessage) null;
-          CrossPatternTextureFilter.a((ChatMessage) null, 86);
+          CrossPatternTextureFilter.formatChatMessagePrefix((ChatMessage) null, 86);
         }
         var12 = this.field_x.getMonochromeRow(param0, (byte) -72);
         var11 = var12;
@@ -118,7 +118,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         return var10Lifetime1;
     }
 
-    final static ChatMessage a(boolean param0, byte param1) {
+    final static ChatMessage decodeIncomingChatMessage(boolean param0, byte param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -195,7 +195,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         return new ChatMessage(param0);
     }
 
-    final static void h(int param0) {
+    final static void refreshChatConversationMode(int param0) {
         if (param0 != -14829) {
           CrossPatternTextureFilter.createMouseWheelInput(-116);
         }
@@ -225,7 +225,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         }
     }
 
-    final static String a(ChatMessage param0, int param1) {
+    final static String formatChatMessagePrefix(ChatMessage param0, int param1) {
         String stackIn_9_0 = null;
         String stackIn_34_0 = null;
         Object stackIn_37_0 = null;
@@ -330,7 +330,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         }
     }
 
-    final static void d(int param0, int param1) {
+    final static void resendPendingConnectionRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         PendingConnectionRequest var4 = null;
@@ -349,7 +349,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
             var2 = ArithmeticCombineTextureFilter.field_C.nextBackward(36);
           }
           if (param1 != -2) {
-            CrossPatternTextureFilter.a(false, (byte) 93);
+            CrossPatternTextureFilter.decodeIncomingChatMessage(false, (byte) 93);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -359,7 +359,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
+    final static void drawInBoundsRectangleBorder(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;

@@ -154,7 +154,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(Archive param0, Archive param1, Archive param2, byte param3) {
+    final static void initializeCharacterAnimations(Archive param0, Archive param1, Archive param2, byte param3) {
         int var5 = 0;
         int var6 = 0;
         byte[] var7 = null;

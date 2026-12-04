@@ -16,7 +16,7 @@ final class DomainValidationStatus {
         if (param1 < 72) {
           return (Sprite[]) null;
         }
-        return CachedMaterialTextureSource.a(param3, 1, param2, param0, -33);
+        return CachedMaterialTextureSource.createColoredNineSliceFrame(param3, 1, param2, param0, -33);
     }
 
     public static void resetStaticState(int param0) {
@@ -72,7 +72,7 @@ final class DomainValidationStatus {
           DiskArchiveRequest.field_E = true;
           return;
         }
-        if (!DisplayNameSelectionPanel.j(param0 - 10)) {
+        if (!DisplayNameSelectionPanel.passesStartupReadinessCheck(param0 - 10)) {
           RotationQuaternion.showConnectionRecoveryNotice(4);
           PendingConnectionRequest.field_w = 11;
           DiskArchiveRequest.field_E = true;

@@ -34,8 +34,8 @@ final class RasterTextOverlay {
         return var2;
     }
 
-    final static void c(int param0) {
-        SectorCacheStore.a(-32739);
+    final static void updateClosingChatPanel(int param0) {
+        SectorCacheStore.collapseChatPanelTransition(-32739);
         if (param0 != -2618) {
           field_i = (String) null;
         }
@@ -283,7 +283,7 @@ final class RasterTextOverlay {
             SlopeMagnitudeTextureFilter.field_A = new SecondaryNodeHashTable(64);
           }
           if (param0 >= -43) {
-            RasterTextOverlay.c(-19);
+            RasterTextOverlay.updateClosingChatPanel(-19);
           }
           if (QuickChatPhraseArchive.field_g == null) {
             QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(64);
@@ -502,7 +502,7 @@ final class RasterTextOverlay {
               if (248 == var9Lifetime1) {
                 CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) -77), 11514);
                 IconLabelWidget.field_Kb = BirthDateChatEnableForm.field_K;
-                TileTextureFilter.b((byte) 117);
+                TileTextureFilter.closeGameServiceSocket((byte) 117);
                 LobbyAndLoginResources.field_d = false;
                 stackIn_30_0 = var9Lifetime1;
                 return stackIn_30_0;
@@ -512,7 +512,7 @@ final class RasterTextOverlay {
                 ProxyAuthenticationRequiredException.field_d = NumericDateInputWidget.field_O;
                 LobbyLayoutAndPacketState.field_b = -1;
               } else {
-                AccountNameLoginRequest.pollGamePacketBytes(ArchiveNetworkClient.c(1), (byte) -104);
+                AccountNameLoginRequest.pollGamePacketBytes(ArchiveNetworkClient.getSessionResponseLength(1), (byte) -104);
                 MouseSnapshotSupport.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
                 SoundCache.field_f.position = 0;
               }
@@ -528,7 +528,7 @@ final class RasterTextOverlay {
                 for (var12 = 0; var12 < var11; var12++) {
                   AgeValidator.field_m[var12] = SoundCache.field_f.readCircumfixedString(true);
                 }
-                TileTextureFilter.b((byte) -106);
+                TileTextureFilter.closeGameServiceSocket((byte) -106);
                 LobbyAndLoginResources.field_d = false;
                 stackIn_44_0 = 100 + var11;
                 return stackIn_44_0;
@@ -545,7 +545,7 @@ final class RasterTextOverlay {
                 PendingIntegerArrayRequest.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.getActiveApplet((byte) 106));
               }
             }
-            TileTextureFilter.b((byte) 95);
+            TileTextureFilter.closeGameServiceSocket((byte) 95);
             LobbyAndLoginResources.field_d = false;
             stackIn_55_0 = SpriteSheetDecoder.field_f;
             return stackIn_55_0;

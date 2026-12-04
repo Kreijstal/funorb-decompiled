@@ -78,7 +78,7 @@ final class LobbyStyleAndMessageResources {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearChatMessageHistory(int param0) {
         int var1_int = 0;
         int var2 = Vertigo2.field_L ? 1 : 0;
         if (param0 != -5141) {

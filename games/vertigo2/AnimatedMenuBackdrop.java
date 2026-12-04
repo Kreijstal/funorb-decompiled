@@ -517,7 +517,7 @@ final class AnimatedMenuBackdrop {
         this.field_i.multiplyAndNormalizeQuaternion(this.field_b, 55);
         this.field_i.writeFixedPointRotationMatrix(this.field_d, -9);
         if (PendingConnectionRequest.field_t) {
-          RectangleTexturePrimitive.field_l.a(this.field_d, 28580);
+          RectangleTexturePrimitive.field_l.drawOriginCenteredTexturedMesh(this.field_d, 28580);
         } else {
           RegistrationAgreementPane.field_N.drawOpaque(0, 0);
         }

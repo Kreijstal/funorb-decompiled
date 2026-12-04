@@ -42,7 +42,7 @@ final class FixedCapacityNodeCache {
     }
 
     final static void updateInGameChatComposer(int param0, boolean param1, byte param2, int param3) {
-        ViewportAndTextDrawing.a(param0, param3, param2 ^ -10, param1);
+        ViewportAndTextDrawing.updatePrivateChatPanel(param0, param3, param2 ^ -10, param1);
         if (param2 != -120) {
           FixedCapacityNodeCache.updateInGameChatComposer(-64, false, (byte) -93, -119);
         }

@@ -56,9 +56,9 @@ final class WidgetAppearance {
         }
         if (LobbyStyleAndMessageResources.field_e <= param3 &&
           WidgetContainer.field_D >= param3) {
-          param4 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
-          param1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
-          StrongCacheEntry.a(param1, param4, (byte) -86, param3, param2);
+          param4 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
+          param1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
+          StrongCacheEntry.fillRasterRow(param1, param4, (byte) -86, param3, param2);
         }
     }
 

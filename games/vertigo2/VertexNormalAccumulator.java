@@ -21,13 +21,13 @@ final class VertexNormalAccumulator {
 
     public static void clearFontAndCaption(byte param0) {
         if (param0 >= -35) {
-          VertexNormalAccumulator.a(-77, -124, -40, (byte) 98, 38, -120, -51, -96);
+          VertexNormalAccumulator.rasterizeClippedBorderedEllipse(-77, -124, -40, (byte) 98, 38, -120, -51, -96);
         }
         field_a = null;
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
+    final static void rasterizeClippedBorderedEllipse(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         int stackIn_11_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
@@ -116,10 +116,10 @@ final class VertexNormalAccumulator {
           if (param6 >= LobbyStyleAndMessageResources.field_e &&
             WidgetContainer.field_D >= param6) {
             var57 = HighscoreSummaryRow.field_e[param6];
-            var40 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param2 + param4, CanvasInputAndMusicPatchSupport.field_e);
-            var41 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param2 + param4, CanvasInputAndMusicPatchSupport.field_e);
-            var42 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 - var11, CanvasInputAndMusicPatchSupport.field_e);
-            var43 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var11 + param4, CanvasInputAndMusicPatchSupport.field_e);
+            var40 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -param2 + param4, CanvasInputAndMusicPatchSupport.field_e);
+            var41 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param2 + param4, CanvasInputAndMusicPatchSupport.field_e);
+            var42 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4 - var11, CanvasInputAndMusicPatchSupport.field_e);
+            var43 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var11 + param4, CanvasInputAndMusicPatchSupport.field_e);
             RasterSpanAndClientResources.fillRasterSpan(param3 - 144, var40, var57, var42, param5);
             RasterSpanAndClientResources.fillRasterSpan(-97, var42, var57, var43, param7);
             RasterSpanAndClientResources.fillRasterSpan(-75, var43, var57, var41, param5);
@@ -181,8 +181,8 @@ final class VertexNormalAccumulator {
             if (var40Lifetime1 > WidgetContainer.field_D) {
               continue;
             }
-            var42Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var8_int + param4, CanvasInputAndMusicPatchSupport.field_e);
-            var43Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var8_int + param4, CanvasInputAndMusicPatchSupport.field_e);
+            var42Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, var8_int + param4, CanvasInputAndMusicPatchSupport.field_e);
+            var43Lifetime1 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, -var8_int + param4, CanvasInputAndMusicPatchSupport.field_e);
             if (var39 == 0) {
               if (LobbyStyleAndMessageResources.field_e <= var40Lifetime1) {
                 RasterSpanAndClientResources.fillRasterSpan(-95, var43Lifetime1, HighscoreSummaryRow.field_e[var40Lifetime1], var42Lifetime1, param5);
@@ -193,8 +193,8 @@ final class VertexNormalAccumulator {
               RasterSpanAndClientResources.fillRasterSpan(-98, var43Lifetime1, HighscoreSummaryRow.field_e[var41Lifetime1], var42Lifetime1, param5);
               continue;
             }
-            var44 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + var10, CanvasInputAndMusicPatchSupport.field_e);
-            var45 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 - var10, CanvasInputAndMusicPatchSupport.field_e);
+            var44 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4 + var10, CanvasInputAndMusicPatchSupport.field_e);
+            var45 = TextHotspotBounds.clampToRange((byte) -14, BitAndTextureDimensions.field_a, param4 - var10, CanvasInputAndMusicPatchSupport.field_e);
             if (var40Lifetime1 >= LobbyStyleAndMessageResources.field_e) {
               var58 = HighscoreSummaryRow.field_e[var40Lifetime1];
               RasterSpanAndClientResources.fillRasterSpan(param3 ^ -86, var43Lifetime1, var58, var45, param5);

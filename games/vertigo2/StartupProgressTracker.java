@@ -21,7 +21,7 @@ final class StartupProgressTracker {
         return IncomingPlayerInputBatch.getLobbyPlayerListContent((byte) 116);
     }
 
-    private final void a(AccountPacketAndNumericSupport param0, int param1, int param2) {
+    private final void updateStartupResourceProgress(AccountPacketAndNumericSupport param0, int param1, int param2) {
         float var4_float = 0.0f;
         try {
           var4_float = (float)(1 + this.field_d) + (float)param2 / 100.0f;
@@ -45,7 +45,7 @@ final class StartupProgressTracker {
         field_a = null;
     }
 
-    final static ModelMesh a(boolean param0, int[] param1, int param2) {
+    final static ModelMesh createTexturedSkyboxMesh(boolean param0, int[] param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -169,7 +169,7 @@ final class StartupProgressTracker {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean pollStartupResourceStages(int param0) {
         AccountPacketAndNumericSupport var2;
         int var3;
         AccountPacketAndNumericSupport var4;
@@ -178,24 +178,24 @@ final class StartupProgressTracker {
           var4 = this.field_c[this.field_d];
           var2 = var4;
           if (!var4.field_i.ensureIndexLoaded(0)) {
-            this.a(var4, 1, 0);
+            this.updateStartupResourceProgress(var4, 1, 0);
             return false;
           }
           if (var4.field_b >= 0 &&
             !var4.field_i.tryLoadGroup(11321, var4.field_b)) {
-            this.a(var2, 1, var4.field_i.getGroupLoadPercent(var4.field_b, 100));
+            this.updateStartupResourceProgress(var2, 1, var4.field_i.getGroupLoadPercent(var4.field_b, 100));
             return false;
           }
           if (null != var4.field_e &&
             !var4.field_i.tryLoadGroupByName(var4.field_e, param0 ^ -21493)) {
-            this.a(var2, 1, var4.field_i.getGroupLoadPercentByName(var4.field_e, param0 + 21493));
+            this.updateStartupResourceProgress(var2, 1, var4.field_i.getGroupLoadPercentByName(var4.field_e, param0 + 21493));
             return false;
           }
           if (var4.field_b < 0 &&
             null == var4.field_e &&
             var4.field_a != null &&
             !var4.field_i.tryLoadAllGroups((byte) -112)) {
-            this.a(var2, 1, var4.field_i.getArchiveLoadPercent(-1));
+            this.updateStartupResourceProgress(var2, 1, var4.field_i.getArchiveLoadPercent(-1));
             return false;
           }
           this.field_d = this.field_d + 1;

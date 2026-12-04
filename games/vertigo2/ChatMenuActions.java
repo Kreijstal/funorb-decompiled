@@ -12,19 +12,19 @@ final class ChatMenuActions {
           return;
         }
         if (-param4 + param0 < CanvasInputAndMusicPatchSupport.field_e) {
-          LoginMethodPreference.a(param0, param4, param1, param2, false);
+          LoginMethodPreference.rasterizeClippedSolidCircle(param0, param4, param1, param2, false);
           return;
         }
         if (BitAndTextureDimensions.field_a < param0 + param4) {
-          LoginMethodPreference.a(param0, param4, param1, param2, false);
+          LoginMethodPreference.rasterizeClippedSolidCircle(param0, param4, param1, param2, false);
           return;
         }
         if (LobbyStyleAndMessageResources.field_e > -param4 + param1) {
-          LoginMethodPreference.a(param0, param4, param1, param2, false);
+          LoginMethodPreference.rasterizeClippedSolidCircle(param0, param4, param1, param2, false);
           return;
         }
         if (param1 + param4 > WidgetContainer.field_D) {
-          LoginMethodPreference.a(param0, param4, param1, param2, false);
+          LoginMethodPreference.rasterizeClippedSolidCircle(param0, param4, param1, param2, false);
           return;
         }
         GrayscaleAverageTextureFilter.fillInBoundsCircle(param1, param4, (byte) -78, param2, param0);
@@ -33,13 +33,13 @@ final class ChatMenuActions {
     final static boolean handleChatOverlayInput(int param0, int param1, int param2, int param3) {
         if (ContactNamePrompt.field_Lb != null) {
           if (ContactNamePrompt.field_Lb.shouldDismissContextMenu(2)) {
-            BirthDateChatEnableForm.i(-109);
+            BirthDateChatEnableForm.closeClientContextMenu(-109);
             return true;
           }
           if (WeaveTextureFilter.field_z != null &&
             WeaveTextureFilter.field_z.handleReportDialogDismissal(false)) {
             WeaveTextureFilter.field_z = null;
-            BirthDateChatEnableForm.i(101);
+            BirthDateChatEnableForm.closeClientContextMenu(101);
             return true;
           }
           if (ContactNamePrompt.handleContactNamePromptInput((byte) -67)) {
@@ -48,7 +48,7 @@ final class ChatMenuActions {
           if (param0 != 12) {
             field_a = 13;
           }
-          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.routeLobbyChatShortcuts(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
@@ -60,27 +60,27 @@ final class ChatMenuActions {
           if (param0 != 12) {
             field_a = 13;
           }
-          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.routeLobbyChatShortcuts(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
         }
         if (WeaveTextureFilter.field_z.handleReportDialogDismissal(false)) {
           WeaveTextureFilter.field_z = null;
-          BirthDateChatEnableForm.i(101);
+          BirthDateChatEnableForm.closeClientContextMenu(101);
           return true;
         }
         if (ContactNamePrompt.handleContactNamePromptInput((byte) -67)) {
           return true;
         }
         if (param0 == 12) {
-          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.routeLobbyChatShortcuts(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
         }
         field_a = 13;
-        if (!CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
+        if (!CanvasInputAndViewportState.routeLobbyChatShortcuts(param2, param1, 19466, param3)) {
           return false;
         }
         return true;
@@ -126,7 +126,7 @@ final class ChatMenuActions {
         Sprite var20Lifetime5;
         Sprite var20Lifetime6;
         try {
-          StrongCacheEntry.a((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
+          StrongCacheEntry.openClientContextMenu((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
           if (param2 == 0) {
             var9 = ContactNamePrompt.field_Lb;
             var11 = CheckboxSpriteStyle.field_d[0];

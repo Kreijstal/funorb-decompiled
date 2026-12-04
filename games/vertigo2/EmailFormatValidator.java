@@ -102,9 +102,9 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (0 == var1) {
             var1 = 32;
           }
-          TextHotspotBounds.b(-88, -var1 + DelegatingCanvas.field_e);
+          TextHotspotBounds.setSoundEffectVolume(-88, -var1 + DelegatingCanvas.field_e);
         } else {
-          TextHotspotBounds.b(-128, 0);
+          TextHotspotBounds.setSoundEffectVolume(-128, 0);
         }
         var1Lifetime1 = -81 % ((-22 - param0) / 52);
     }

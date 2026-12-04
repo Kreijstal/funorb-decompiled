@@ -837,7 +837,7 @@ final class GameplayScreen {
               var6 = 20;
               var7 = 20;
               var8 = 170;
-              MusicPatchPcmStream.a(30 + var5 + 2 * var7, var4 + var6 * 2, var8 - var7, -(var4 / 2) + 320 - var6, -62, 150);
+              MusicPatchPcmStream.drawTranslucentDialogFrame(30 + var5 + 2 * var7, var4 + var6 * 2, var8 - var7, -(var4 / 2) + 320 - var6, -62, 150);
               ArchiveNetworkClient.field_c.drawParagraph(var3, 320 - var4 / 2, var8, var4, var5, 16777215, -1, 1, 1, 0);
               var8 = var8 + (var7 / 2 + var5);
               SoftwareRasterizer.drawHorizontalLine(320 - (var4 - 30) / 2, var8, var4 - 30, 5921370);
@@ -901,7 +901,7 @@ final class GameplayScreen {
             !this.field_c) {
             LobbyRoom.field_Xb = new CampaignScoreSubmission(0, 65535, ClientRuntimeState.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, AccountNameLoginRequest.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
             if (!QuickChatMenuBuilder.isGuestMode(49)) {
-              CachedMaterialTextureSource.a(3, -22754, LobbyRoom.field_Xb);
+              CachedMaterialTextureSource.storeAndSubmitHighscore(3, -22754, LobbyRoom.field_Xb);
             }
           }
           if (param0 != 0) {
@@ -1025,7 +1025,7 @@ final class GameplayScreen {
                   var3_int == 9 &&
                   param0.field_z != this.field_D.field_r.computeSimulationChecksum(param1 ^ 116)) {
                   HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(param1 + 77, 0);
-                  TileTextureFilter.b((byte) -79);
+                  TileTextureFilter.closeGameServiceSocket((byte) -79);
                 }
                 if (this.field_B >= 0 &&
                   this.field_F[this.field_B]) {
@@ -1090,7 +1090,7 @@ final class GameplayScreen {
         }
     }
 
-    final static void a(int param0, int param1, NineSliceFrame param2, int param3) {
+    final static void checkGameplayNoticeThemeGuard(int param0, int param1, NineSliceFrame param2, int param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1923,7 +1923,7 @@ final class GameplayScreen {
               var9 = var8Lifetime1 * 2 + (int)QuickChatHelpPanel.field_Nb;
               var10 = var8Lifetime1 * 2 + ArchiveNetworkClient.field_c.field_z;
               DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(93);
-              FullscreenFocusCanvas.a(false, 25, var9, 3 + DialWidgetStyle.field_c.field_C - var10);
+              FullscreenFocusCanvas.drawTiledHeaderStrip(false, 25, var9, 3 + DialWidgetStyle.field_c.field_C - var10);
               stackIn_171_0 = (var7_intLifetime1Lifetime1 != 0) ? 14586368 : 16777215;
               var11_intLifetime1 = stackIn_171_0;
               DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IncomingGamePacketReader.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)QuickChatHelpPanel.field_Nb / 2 + 25), DialWidgetStyle.field_c.field_C - var8Lifetime1, 2);

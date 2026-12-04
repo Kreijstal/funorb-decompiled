@@ -8,7 +8,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     static int field_M;
     private InteractiveWidget field_J;
 
-    final static void i(int param0) {
+    final static void closeClientContextMenu(int param0) {
         if (null != ContactNamePrompt.field_Lb &&
           null != ContactNamePrompt.field_Lb.field_l) {
           ContactNamePrompt.field_Lb.field_l.field_V = false;
@@ -32,7 +32,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          CachedMaterialTextureSource.a((byte) 115, this.field_I.getYear(false), this.field_I.getDay(-32410), this.field_I.getMonthIndex(0));
+          CachedMaterialTextureSource.sendDateOfBirthVerification((byte) 115, this.field_I.getYear(false), this.field_I.getDay(-32410), this.field_I.getMonthIndex(0));
           int var6_int = -75 / ((-63 - param2) / 51);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ql.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
@@ -108,7 +108,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             BirthDateValidationStatus.field_d != 1) {
             RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = StatefulWidgetRenderer.field_t;
             RadialSelectorWidget.field_O.field_lb = false;
-            DelegatingCanvas.a(0, RadialSelectorWidget.field_O.field_Mb);
+            DelegatingCanvas.clearChildWidgetInputState(0, RadialSelectorWidget.field_O.field_Mb);
             return;
           }
           RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = null;
@@ -167,7 +167,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               }
             }
             if (var6.field_tb != 0) {
-              StrongCacheEntry.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
+              StrongCacheEntry.openClientContextMenu(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
               var16 = ContactNamePrompt.field_Lb;
               var13_ref_String = ClampTextureFilter.field_B;
               var16.field_n.addTextMenuAction(var13_ref_String, 7, 0);

@@ -54,9 +54,9 @@ class ArchiveTextureSource implements TextureSource {
         return stackIn_6_0;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isChatComposerLayoutInstalled(byte param0) {
         if (param0 <= 112) {
-          ArchiveTextureSource.a((byte) 109);
+          ArchiveTextureSource.isChatComposerLayoutInstalled((byte) 109);
         }
         return LoadingProgressBar.field_a != null ? true : false;
     }

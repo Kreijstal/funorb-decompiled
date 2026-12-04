@@ -186,7 +186,7 @@ final class MeshRasterAndLobbyResources {
               var32 = var30 & 65280;
               var33 = var28 * var31 >>> 8 & 989790463 | (var28 * var32 & 16711885) >>> 8;
               var33 = var33 + 65793 * var29;
-              NameSuggestionsPanel.a(var27, var22, var24, var26, (byte) 107, var23, var25, (16711422 & var33) >> 1);
+              NameSuggestionsPanel.drawTranslucentSolidTriangle(var27, var22, var24, var26, (byte) 107, var23, var25, (16711422 & var33) >> 1);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -208,7 +208,7 @@ final class MeshRasterAndLobbyResources {
               var37 = var37 + var31 * 65793;
               var39 = (var30 * var36 & 16711862) >>> 8 | (-16711741 & var35 * var30) >>> 8;
               var39 = var39 + var33 * 65793;
-              DisplayNameSuggestionSupport.a(var25, (byte) -122, 255 & var38, var38 >> 16, 255 & var39, var22, 255 & var37 >> 8, var37 >> 16, var24, var23, 255 & var39 >> 8, var26, var39 >> 16, var37 & 255, var38 >> 8 & 255, var27);
+              DisplayNameSuggestionSupport.drawGouraudTriangleSortedByHeight(var25, (byte) -122, 255 & var38, var38 >> 16, 255 & var39, var22, 255 & var37 >> 8, var37 >> 16, var24, var23, 255 & var39 >> 8, var26, var39 >> 16, var37 & 255, var38 >> 8 & 255, var27);
             }
           }
           return;

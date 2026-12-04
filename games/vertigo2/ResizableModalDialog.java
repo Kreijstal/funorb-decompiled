@@ -236,7 +236,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_K = null;
     }
 
-    final static QuickChatCategoryDefinition e(byte param0) {
+    final static QuickChatCategoryDefinition findDefaultQuickChatCategory(byte param0) {
         int var1 = 0;
         int var2_int = 0;
         QuickChatCategoryDefinition var3 = null;

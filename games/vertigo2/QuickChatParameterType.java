@@ -9,7 +9,7 @@ final class QuickChatParameterType {
     static UiPanel field_f;
     static String field_b;
 
-    final static TextureOperator a(byte param0, PacketBuffer param1) {
+    final static TextureOperator decodeTextureOperator(byte param0, PacketBuffer param1) {
         int var6 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -56,7 +56,7 @@ final class QuickChatParameterType {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0, LobbyRoom param1, String param2, boolean param3) {
+    final static void openLobbyRoomContextMenu(byte param0, LobbyRoom param1, String param2, boolean param3) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -74,7 +74,7 @@ final class QuickChatParameterType {
         String var13 = null;
         PlayerContextMenu var14 = null;
         try {
-          StrongCacheEntry.a(CachedArchiveSource.field_v, -1, 4462, param1.getLobbyRoomId((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
+          StrongCacheEntry.openClientContextMenu(CachedArchiveSource.field_v, -1, 4462, param1.getLobbyRoomId((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
           if (param1.field_kc && (param1.field_xc == 2 ||
             !(HashNoiseTextureFilter.field_z < 2))) {
             var8 = ContactNamePrompt.field_Lb;
@@ -121,13 +121,13 @@ final class QuickChatParameterType {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static boolean updateLobbyModalInput(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 45)) {
-          BrickPatternTextureFilter.a(param1, param4, param6, 74);
+          BrickPatternTextureFilter.updateContextAndQuickChatMenus(param1, param4, param6, 74);
           if (ContactNamePrompt.field_Lb != null &&
             ContactNamePrompt.field_Lb.dispatchSelectedMenuAction(param2, param4, param6, param5, 2)) {
             param4 = false;
-            BirthDateChatEnableForm.i(113);
+            BirthDateChatEnableForm.closeClientContextMenu(113);
           }
           SpriteWidthsAndLobbySetup.applyContactListPromptAction(param4, (byte) -73, param6);
           IncomingPlayerInputBatch.processAbuseReportDialogResult(param3 ^ -21953, param4, param0);

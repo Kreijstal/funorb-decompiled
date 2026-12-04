@@ -12,7 +12,7 @@ final class AccountPacketAndNumericSupport {
     static ArgbSprite field_h;
     int field_b;
 
-    final static void a(java.math.BigInteger param0, java.math.BigInteger param1, byte[] param2, int param3, int param4, byte param5, PacketBuffer param6) {
+    final static void writeEncryptedAccountPayload(java.math.BigInteger param0, java.math.BigInteger param1, byte[] param2, int param3, int param4, byte param5, PacketBuffer param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

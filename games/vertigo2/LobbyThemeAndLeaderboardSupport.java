@@ -43,7 +43,7 @@ final class LobbyThemeAndLeaderboardSupport {
           MonochromeImageRowCache.checkLobbyThemeInitializationGuard(param12, (byte) -122, param19, param9);
           QuickChatAndAccountResources.configureMenuFrameLayout((byte) 107, param6, param2, param1, param7, param8);
           DateInputWidget.configureMenuAnchor(param11, param16, (byte) 122);
-          FrameTimer.a((byte) -113, param5, param14, param13);
+          FrameTimer.setClientNoticeRowColors((byte) -113, param5, param14, param13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class LobbyThemeAndLeaderboardSupport {
         field_d = null;
     }
 
-    final static LeaderboardRequest a(int param0, int param1, int param2, byte param3, int param4) {
+    final static LeaderboardRequest getOrRequestCampaignLeaderboard(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = Vertigo2.field_L ? 1 : 0;
         LeaderboardRequest var5 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.beginBackward((byte) 100));
         while (var5 != null) {

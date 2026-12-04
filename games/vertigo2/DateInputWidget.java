@@ -44,7 +44,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             if (param1.length() <= var3_int) {
               return true;
             }
-            if (DiagonalWaveTextureFilter.a(param1.charAt(var3_int), (byte) 115)) {
+            if (DiagonalWaveTextureFilter.isAllowedDisplayNameCharacter(param1.charAt(var3_int), (byte) 115)) {
               var3_int++;
               continue;
             }

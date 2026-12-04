@@ -263,7 +263,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
               DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.getReportedPlayerName(4), WeaveTextureFilter.field_z.field_Kb);
             }
             WeaveTextureFilter.field_z = null;
-            BirthDateChatEnableForm.i(30);
+            BirthDateChatEnableForm.closeClientContextMenu(30);
           }
         }
         if (param0 <= -46) {

@@ -260,44 +260,44 @@ final class FixedPointTrigAndRasterSupport {
 
     final static void fillClippedBorderedEllipse(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param1 == param7) {
-          CampaignProgressUpdate.a(param5, param6, (byte) 121, param0, param3, param7, param2);
+          CampaignProgressUpdate.fillClippedBorderedCircle(param5, param6, (byte) 121, param0, param3, param7, param2);
           return;
         }
         if (param4 != 16711680) {
           field_f = 45;
           if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
-            VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+            VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
           if (BitAndTextureDimensions.field_a < param7 + param0) {
-            VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+            VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
           if (param2 - param1 < LobbyStyleAndMessageResources.field_e) {
-            VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+            VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
           if (WidgetContainer.field_D < param2 + param1) {
-            VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+            VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
           StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
           return;
         }
         if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
-          VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+          VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
         if (BitAndTextureDimensions.field_a < param7 + param0) {
-          VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+          VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
         if (param2 - param1 < LobbyStyleAndMessageResources.field_e) {
-          VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+          VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
         if (WidgetContainer.field_D < param2 + param1) {
-          VertexNormalAccumulator.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
+          VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
         StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);

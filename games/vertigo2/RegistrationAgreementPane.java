@@ -16,7 +16,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
 
     private final String getAgreementLinkClosingTag(byte param0) {
         if (param0 != -88) {
-          RegistrationAgreementPane.b((byte) 47, 58);
+          RegistrationAgreementPane.setAnimatedChatPanelPosition((byte) 47, 58);
         }
         return "</col></u>";
     }
@@ -49,11 +49,11 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static void b(byte param0, int param1) {
+    final static void setAnimatedChatPanelPosition(byte param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         if (param0 != 77) {
-          RegistrationAgreementPane.b((byte) -108, -114);
+          RegistrationAgreementPane.setAnimatedChatPanelPosition((byte) -108, -114);
         }
         ChatPanelAndBackButtonResources.field_b = param1;
         if (GameOptionUnlockResources.field_b != TextFieldValidator.field_i) {
@@ -62,7 +62,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           param1 = param1 + (-param1 + DisplayNameAndLobbySupport.field_b) * var3 / var2;
         }
         DialWidgetStyle.field_c.setBoundsAndResetScroll(91, 640, 120, param1, TextFieldStyle.field_w);
-        ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, -24 + DisplayNameAndLobbySupport.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
+        ProxyAuthenticationRequiredException.positionQuickChatMenu(640, Archive.field_j, 0, -24 + DisplayNameAndLobbySupport.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
     }
 
     RegistrationAgreementPane(AccountCreationResultPanel param0) {

@@ -10,7 +10,7 @@ abstract class FrameTimer {
 
     abstract long getDelayMillis(int param0);
 
-    final static void a(byte param0, int param1, int param2, int param3) {
+    final static void setClientNoticeRowColors(byte param0, int param1, int param2, int param3) {
         if (param0 < -46) {
           CanvasInputAndViewportState.field_b = param2;
           DiskCacheWorker.field_c = param1;
@@ -108,7 +108,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static Archive a(int param0, boolean param1, boolean param2, boolean param3, int param4) {
+    final static Archive openClientResourceArchive(int param0, boolean param1, boolean param2, boolean param3, int param4) {
         if (!param3) {
           return ThreeSliceButtonStyle.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
         }
@@ -124,7 +124,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static BezierTexturePrimitive a(PacketBuffer param0, int param1) {
+    final static BezierTexturePrimitive decodeBezierTexturePrimitive(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
         BezierTexturePrimitive stackIn_3_0 = null;
