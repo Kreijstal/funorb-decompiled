@@ -72,9 +72,9 @@ final class BoardMessagePanel {
     final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
-        IndexedSprite[] var1 = new IndexedSprite[ok.field_vb];
-        for (var2 = 0; ok.field_vb > var2; var2++) {
-          var1[var2] = new IndexedSprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], BananarangAnimation.field_P[var2], LoginIdentifierType.field_f);
+        IndexedSprite[] var1 = new IndexedSprite[LobbyRosterPanel.field_vb];
+        for (var2 = 0; LobbyRosterPanel.field_vb > var2; var2++) {
+          var1[var2] = new IndexedSprite(LobbyRosterPanel.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], BananarangAnimation.field_P[var2], LoginIdentifierType.field_f);
         }
         if (param0 == 200) {
           CreaturePartAnimationReference.releaseStatics(-18073);

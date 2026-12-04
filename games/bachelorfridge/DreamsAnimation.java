@@ -69,8 +69,8 @@ final class DreamsAnimation extends EventAnimation {
         try {
           var2_int = CreatureProfileDialog.field_p;
           var3 = PointerYAndBoardTileState.field_m;
-          var4 = qs.field_m.field_jb.lineCount(param1, 500);
-          var5 = 6 + qs.field_m.field_jb.maxLineWidth(param1, 500);
+          var4 = CreatureArtworkAndCatalogState.field_m.field_jb.lineCount(param1, 500);
+          var5 = 6 + CreatureArtworkAndCatalogState.field_m.field_jb.maxLineWidth(param1, 500);
           var6 = 2 + LeaderboardRequestAndNoticeState.field_h * var4;
           var7 = ResetAnimation.a(12, var5, var2_int, -21264);
           if (param0 != -25942) {
@@ -79,7 +79,7 @@ final class DreamsAnimation extends EventAnimation {
           var8 = TextureLine.a(var6, var3, (byte) 126, 20);
           SoftwareRasterizer.drawRectangle(var7, var8, var5, var6, 0);
           SoftwareRasterizer.fillRectangle(1 + var7, 1 + var8, var5 - 2, var6 - 2, 16777088);
-          qs.field_m.field_jb.drawParagraph(param1, 3 + var7, -qs.field_m.field_jb.field_u + (MoveEvent.field_r + 1 + var8), 500, 1000, 0, -1, 0, 0, LeaderboardRequestAndNoticeState.field_h);
+          CreatureArtworkAndCatalogState.field_m.field_jb.drawParagraph(param1, 3 + var7, -CreatureArtworkAndCatalogState.field_m.field_jb.field_u + (MoveEvent.field_r + 1 + var8), 500, 1000, 0, -1, 0, 0, LeaderboardRequestAndNoticeState.field_h);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gp.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

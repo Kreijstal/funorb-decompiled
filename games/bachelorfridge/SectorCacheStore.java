@@ -45,9 +45,9 @@ final class SectorCacheStore {
                 return null;
               }
               this.field_a.seek((long)(6 * param0), (byte) -91);
-              this.field_a.readFully(6, 0, param1 ^ 4, rda.field_b);
-              var4_int = (rda.field_b[0] << 16 & 16711680) + ((rda.field_b[1] & 255) << 8) + (255 & rda.field_b[2]);
-              var5 = ((255 & rda.field_b[3]) << 16) + (65280 & rda.field_b[4] << 8) + (255 & rda.field_b[5]);
+              this.field_a.readFully(6, 0, param1 ^ 4, LobbyMenuButtonStyleState.field_b);
+              var4_int = (LobbyMenuButtonStyleState.field_b[0] << 16 & 16711680) + ((LobbyMenuButtonStyleState.field_b[1] & 255) << 8) + (255 & LobbyMenuButtonStyleState.field_b[2]);
+              var5 = ((255 & LobbyMenuButtonStyleState.field_b[3]) << 16) + (65280 & LobbyMenuButtonStyleState.field_b[4] << 8) + (255 & LobbyMenuButtonStyleState.field_b[5]);
               if (var4_int < 0) {
                 return null;
               }
@@ -83,21 +83,21 @@ final class SectorCacheStore {
                     var9 = 512;
                   }
                   var14 = 8;
-                  this.field_f.readFully(var14 + var9, 0, -1, rda.field_b);
-                  var12 = (rda.field_b[4] << 16 & 16711680) + ((255 & rda.field_b[5]) << 8) + (255 & rda.field_b[6]);
-                  var10 = ((255 & rda.field_b[0]) << 8) + (rda.field_b[1] & 255);
-                  var11 = ((rda.field_b[2] & 255) << 8) + (255 & rda.field_b[3]);
-                  var13 = rda.field_b[7] & 255;
+                  this.field_f.readFully(var14 + var9, 0, -1, LobbyMenuButtonStyleState.field_b);
+                  var12 = (LobbyMenuButtonStyleState.field_b[4] << 16 & 16711680) + ((255 & LobbyMenuButtonStyleState.field_b[5]) << 8) + (255 & LobbyMenuButtonStyleState.field_b[6]);
+                  var10 = ((255 & LobbyMenuButtonStyleState.field_b[0]) << 8) + (LobbyMenuButtonStyleState.field_b[1] & 255);
+                  var11 = ((LobbyMenuButtonStyleState.field_b[2] & 255) << 8) + (255 & LobbyMenuButtonStyleState.field_b[3]);
+                  var13 = LobbyMenuButtonStyleState.field_b[7] & 255;
                 } else {
                   if (510 < var9) {
                     var9 = 510;
                   }
                   var14 = 10;
-                  this.field_f.readFully(var9 + var14, 0, -1, rda.field_b);
-                  var12 = ((rda.field_b[6] & 255) << 16) + ((255 & rda.field_b[7]) << 8) + (rda.field_b[8] & 255);
-                  var11 = ((255 & rda.field_b[4]) << 8) + (rda.field_b[5] & 255);
-                  var13 = 255 & rda.field_b[9];
-                  var10 = (255 & rda.field_b[3]) + ((rda.field_b[0] & 255) << 24) + ((rda.field_b[1] << 16 & 16711680) + ((rda.field_b[2] & 255) << 8));
+                  this.field_f.readFully(var9 + var14, 0, -1, LobbyMenuButtonStyleState.field_b);
+                  var12 = ((LobbyMenuButtonStyleState.field_b[6] & 255) << 16) + ((255 & LobbyMenuButtonStyleState.field_b[7]) << 8) + (LobbyMenuButtonStyleState.field_b[8] & 255);
+                  var11 = ((255 & LobbyMenuButtonStyleState.field_b[4]) << 8) + (LobbyMenuButtonStyleState.field_b[5] & 255);
+                  var13 = 255 & LobbyMenuButtonStyleState.field_b[9];
+                  var10 = (255 & LobbyMenuButtonStyleState.field_b[3]) + ((LobbyMenuButtonStyleState.field_b[0] & 255) << 24) + ((LobbyMenuButtonStyleState.field_b[1] << 16 & 16711680) + ((LobbyMenuButtonStyleState.field_b[2] & 255) << 8));
                 }
                 if (param0 != var10) {
                   return null;
@@ -121,7 +121,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var16 < var15; var16++) {
                   incrementValue$0 = var7;
                   var7++;
-                  var6[incrementValue$0] = rda.field_b[var16];
+                  var6[incrementValue$0] = LobbyMenuButtonStyleState.field_b[var16];
                 }
                 var5 = var12;
               }
@@ -249,8 +249,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_a.seek((long)(param0 * 6), (byte) -121);
-                  this.field_a.readFully(6, 0, -1, rda.field_b);
-                  var8_int = (rda.field_b[3] << 16 & 16711680) + ((rda.field_b[4] & 255) << 8) + (rda.field_b[5] & 255);
+                  this.field_a.readFully(6, 0, -1, LobbyMenuButtonStyleState.field_b);
+                  var8_int = (LobbyMenuButtonStyleState.field_b[3] << 16 & 16711680) + ((LobbyMenuButtonStyleState.field_b[4] & 255) << 8) + (LobbyMenuButtonStyleState.field_b[5] & 255);
                   if (var8_int <= 0 ||
                     !(this.field_f.length(-1) / 520L >= (long)var8_int)) {
                     return false;
@@ -261,14 +261,14 @@ final class SectorCacheStore {
                     var8_int = 1;
                   }
                 }
-                rda.field_b[4] = (byte)(var8_int >> 8);
-                rda.field_b[2] = (byte)param3;
-                rda.field_b[3] = (byte)(var8_int >> 16);
-                rda.field_b[0] = (byte)(param3 >> 16);
-                rda.field_b[1] = (byte)(param3 >> 8);
-                rda.field_b[5] = (byte)var8_int;
+                LobbyMenuButtonStyleState.field_b[4] = (byte)(var8_int >> 8);
+                LobbyMenuButtonStyleState.field_b[2] = (byte)param3;
+                LobbyMenuButtonStyleState.field_b[3] = (byte)(var8_int >> 16);
+                LobbyMenuButtonStyleState.field_b[0] = (byte)(param3 >> 16);
+                LobbyMenuButtonStyleState.field_b[1] = (byte)(param3 >> 8);
+                LobbyMenuButtonStyleState.field_b[5] = (byte)var8_int;
                 this.field_a.seek((long)(6 * param0), (byte) -124);
-                this.field_a.write(-117, 0, rda.field_b, 6);
+                this.field_a.write(-117, 0, LobbyMenuButtonStyleState.field_b, 6);
                 var9 = 0;
                 var10 = 0;
                 scanLoop1: while (true) {
@@ -279,7 +279,7 @@ final class SectorCacheStore {
                       this.field_f.seek((long)(var8_int * 520), (byte) -91);
                       if (param0 <= 65535) {
                         try {
-                          this.field_f.readFully(8, 0, -1, rda.field_b);
+                          this.field_f.readFully(8, 0, -1, LobbyMenuButtonStyleState.field_b);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -289,13 +289,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var14 = 255 & rda.field_b[7];
-                        var12 = ((rda.field_b[0] & 255) << 8) + (rda.field_b[1] & 255);
-                        var13 = (rda.field_b[2] << 8 & 65280) + (255 & rda.field_b[3]);
-                        var11 = ((rda.field_b[5] & 255) << 8) + (rda.field_b[4] << 16 & 16711680) + (255 & rda.field_b[6]);
+                        var14 = 255 & LobbyMenuButtonStyleState.field_b[7];
+                        var12 = ((LobbyMenuButtonStyleState.field_b[0] & 255) << 8) + (LobbyMenuButtonStyleState.field_b[1] & 255);
+                        var13 = (LobbyMenuButtonStyleState.field_b[2] << 8 & 65280) + (255 & LobbyMenuButtonStyleState.field_b[3]);
+                        var11 = ((LobbyMenuButtonStyleState.field_b[5] & 255) << 8) + (LobbyMenuButtonStyleState.field_b[4] << 16 & 16711680) + (255 & LobbyMenuButtonStyleState.field_b[6]);
                       } else {
                         try {
-                          this.field_f.readFully(10, 0, -1, rda.field_b);
+                          this.field_f.readFully(10, 0, -1, LobbyMenuButtonStyleState.field_b);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -305,10 +305,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var11 = (16711680 & rda.field_b[6] << 16) - (-(65280 & rda.field_b[7] << 8) - (rda.field_b[8] & 255));
-                        var12 = (rda.field_b[3] & 255) + (((rda.field_b[2] & 255) << 8) + (16711680 & rda.field_b[1] << 16) + ((rda.field_b[0] & 255) << 24));
-                        var13 = (65280 & rda.field_b[4] << 8) + (255 & rda.field_b[5]);
-                        var14 = rda.field_b[9] & 255;
+                        var11 = (16711680 & LobbyMenuButtonStyleState.field_b[6] << 16) - (-(65280 & LobbyMenuButtonStyleState.field_b[7] << 8) - (LobbyMenuButtonStyleState.field_b[8] & 255));
+                        var12 = (LobbyMenuButtonStyleState.field_b[3] & 255) + (((LobbyMenuButtonStyleState.field_b[2] & 255) << 8) + (16711680 & LobbyMenuButtonStyleState.field_b[1] << 16) + ((LobbyMenuButtonStyleState.field_b[0] & 255) << 24));
+                        var13 = (65280 & LobbyMenuButtonStyleState.field_b[4] << 8) + (255 & LobbyMenuButtonStyleState.field_b[5]);
+                        var14 = LobbyMenuButtonStyleState.field_b[9] & 255;
                       }
                       if ((var12 == param0 &&
                         var13 == var10 &&
@@ -335,16 +335,16 @@ final class SectorCacheStore {
                       var11 = 0;
                     }
                     if (param0 <= 65535) {
-                      rda.field_b[5] = (byte)(var11 >> 8);
-                      rda.field_b[4] = (byte)(var11 >> 16);
-                      rda.field_b[7] = (byte)this.field_c;
-                      rda.field_b[6] = (byte)var11;
-                      rda.field_b[2] = (byte)(var10 >> 8);
-                      rda.field_b[3] = (byte)var10;
-                      rda.field_b[1] = (byte)param0;
-                      rda.field_b[0] = (byte)(param0 >> 8);
+                      LobbyMenuButtonStyleState.field_b[5] = (byte)(var11 >> 8);
+                      LobbyMenuButtonStyleState.field_b[4] = (byte)(var11 >> 16);
+                      LobbyMenuButtonStyleState.field_b[7] = (byte)this.field_c;
+                      LobbyMenuButtonStyleState.field_b[6] = (byte)var11;
+                      LobbyMenuButtonStyleState.field_b[2] = (byte)(var10 >> 8);
+                      LobbyMenuButtonStyleState.field_b[3] = (byte)var10;
+                      LobbyMenuButtonStyleState.field_b[1] = (byte)param0;
+                      LobbyMenuButtonStyleState.field_b[0] = (byte)(param0 >> 8);
                       this.field_f.seek((long)(var8_int * 520), (byte) -125);
-                      this.field_f.write(-64, 0, rda.field_b, 8);
+                      this.field_f.write(-64, 0, LobbyMenuButtonStyleState.field_b, 8);
                       var12 = -var9 + param3;
                       if (var12 > 512) {
                         var12 = 512;
@@ -352,18 +352,18 @@ final class SectorCacheStore {
                       this.field_f.write(-79, var9, param4, var12);
                       var9 = var9 + var12;
                     } else {
-                      rda.field_b[6] = (byte)(var11 >> 16);
-                      rda.field_b[7] = (byte)(var11 >> 8);
-                      rda.field_b[8] = (byte)var11;
-                      rda.field_b[0] = (byte)(param0 >> 24);
-                      rda.field_b[9] = (byte)this.field_c;
-                      rda.field_b[3] = (byte)param0;
-                      rda.field_b[2] = (byte)(param0 >> 8);
-                      rda.field_b[4] = (byte)(var10 >> 8);
-                      rda.field_b[1] = (byte)(param0 >> 16);
-                      rda.field_b[5] = (byte)var10;
+                      LobbyMenuButtonStyleState.field_b[6] = (byte)(var11 >> 16);
+                      LobbyMenuButtonStyleState.field_b[7] = (byte)(var11 >> 8);
+                      LobbyMenuButtonStyleState.field_b[8] = (byte)var11;
+                      LobbyMenuButtonStyleState.field_b[0] = (byte)(param0 >> 24);
+                      LobbyMenuButtonStyleState.field_b[9] = (byte)this.field_c;
+                      LobbyMenuButtonStyleState.field_b[3] = (byte)param0;
+                      LobbyMenuButtonStyleState.field_b[2] = (byte)(param0 >> 8);
+                      LobbyMenuButtonStyleState.field_b[4] = (byte)(var10 >> 8);
+                      LobbyMenuButtonStyleState.field_b[1] = (byte)(param0 >> 16);
+                      LobbyMenuButtonStyleState.field_b[5] = (byte)var10;
                       this.field_f.seek((long)(var8_int * 520), (byte) -110);
-                      this.field_f.write(-84, 0, rda.field_b, 10);
+                      this.field_f.write(-84, 0, LobbyMenuButtonStyleState.field_b, 10);
                       var12 = -var9 + param3;
                       if (var12 > 510) {
                         var12 = 510;

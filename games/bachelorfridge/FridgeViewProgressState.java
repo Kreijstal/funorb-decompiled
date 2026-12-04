@@ -98,7 +98,7 @@ final class FridgeViewProgressState {
             var3 = (String) null;
             FridgeViewProgressState.writeAppletSettingsCookie((java.applet.Applet) null, (String) null, 0);
           }
-          stackIn_3_0 = LobbyAcceptActionState.a(false, param0, param1 ^ 0);
+          stackIn_3_0 = LobbyAcceptActionState.getDisplayNameCharacterError(false, param0, param1 ^ 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

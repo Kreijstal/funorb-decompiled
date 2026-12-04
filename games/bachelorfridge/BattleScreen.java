@@ -382,7 +382,7 @@ final class BattleScreen extends BattleScreenBase {
           }
           this.drawBattleStatusHud((byte) -86);
           if (this.field_M != 0) {
-            qn.field_g.draw(-qn.field_g.field_q + 640, 0);
+            TileTargetIndicator.field_g.draw(-TileTargetIndicator.field_g.field_q + 640, 0);
             if (this.field_n >= 0 &&
               !this.field_cb) {
               var3 = (int)(Math.sin((double)ActiveBattleScreenState.field_c.field_L / 10.0 * 0.5) * 5.0);
@@ -824,7 +824,7 @@ final class BattleScreen extends BattleScreenBase {
           }
           var3 = 1;
           if (this.field_e.field_a) {
-            if ((!vs.field_d ||
+            if ((!PasswordSubstringAndLoginState.field_d ||
               !CreatureSpriteRenderer.field_q) &&
               !InvincibleAnimation.hasActiveChatOverlay((byte) -59)) {
               if (!(CreatureProfileDialog.field_p <= 0) &&
@@ -862,12 +862,12 @@ final class BattleScreen extends BattleScreenBase {
                 var4 = 1;
               }
               if (InvincibleEvent.field_q[99] ||
-                InvincibleEvent.field_q[rq.field_g]) {
+                InvincibleEvent.field_q[RageTileReactionAnimation.field_g]) {
                 var4 = 1;
                 this.field_s.panBoardBy(0, -8, 2962);
               }
               if (InvincibleEvent.field_q[96] ||
-                InvincibleEvent.field_q[oq.field_a]) {
+                InvincibleEvent.field_q[AccountDialogAndTextJoinState.field_a]) {
                 var4 = 1;
                 this.field_s.panBoardBy(8, 0, 2962);
               }
@@ -877,7 +877,7 @@ final class BattleScreen extends BattleScreenBase {
                 var4 = 1;
               }
             }
-            if (nd.field_h == 4) {
+            if (ShieldTileAnimation.field_h == 4) {
               this.field_s.panBoardBy(CreatureProfileDialog.field_p - this.field_R, PointerYAndBoardTileState.field_m - this.field_t, 2962);
               this.field_t = PointerYAndBoardTileState.field_m;
               var4 = 1;
@@ -1522,7 +1522,7 @@ final class BattleScreen extends BattleScreenBase {
         Sprite var2 = new Sprite(640, 480);
         OhNoSpecial.copyRasterPixelsToSprite(480, 640, var2, 0, (byte) 124, 0);
         AccountServiceResult.a(var2, this, (byte) -111);
-        sia.field_h = false;
+        OrbitingCreatureHighlight.field_h = false;
         FramedMessageDialog.a(true, 3, false);
     }
 
@@ -1662,7 +1662,7 @@ final class BattleScreen extends BattleScreenBase {
             }
             var3 = -(128 * (((CreatureActor) (var2)).field_s.tileX - ((CreatureActor) (var2)).field_s.tileY) >> 1) + 256;
             var4 = 208 - ((((CreatureActor) (var2)).field_s.tileY + ((CreatureActor) (var2)).field_s.tileX) * 64 >> 1);
-            this.field_j.addLast(new fu(this, this.field_s.field_b, this.field_s.field_B, var3, var4), true);
+            this.field_j.addLast(new BattleCameraPanAnimation(this, this.field_s.field_b, this.field_s.field_B, var3, var4), true);
             break;
           }
         }
@@ -2031,7 +2031,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_q = this.field_G[var3Lifetime1].field_s.tileX;
             this.field_E = this.field_G[var3Lifetime1].field_s.tileY;
             this.selectCreature(false, this.getCreatureActorAtTile(this.field_E, false, this.field_q));
-            if (nd.field_h == 4) {
+            if (ShieldTileAnimation.field_h == 4) {
               this.showCreatureDetails(this.field_P, (byte) -52);
             }
           }
@@ -2092,7 +2092,7 @@ final class BattleScreen extends BattleScreenBase {
           !this.field_ab &&
           !this.field_O.field_T &&
           this.field_f <= 0 &&
-          (nd.field_h & 4) == 0 &&
+          (ShieldTileAnimation.field_h & 4) == 0 &&
           -1 != this.field_B &&
           !this.field_J) {
           if (!this.hasPointerMovedPastClickThreshold(-3985)) {
@@ -2116,7 +2116,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_B = -1;
         }
         if (null != this.field_P &&
-          0 == (4 & nd.field_h) &&
+          0 == (4 & ShieldTileAnimation.field_h) &&
           this.field_B != -1 &&
           this.field_J) {
           if (!this.hasPointerMovedPastClickThreshold(-3985)) {
@@ -2191,7 +2191,7 @@ final class BattleScreen extends BattleScreenBase {
           1 == FoodListSelectionState.field_c) {
           this.field_E = this.field_s.field_h;
           this.field_q = this.field_s.field_s;
-          if (nd.field_h == 1 &&
+          if (ShieldTileAnimation.field_h == 1 &&
             0 <= this.field_q &&
             this.field_h.width > this.field_q &&
             this.field_E >= 0 &&
@@ -2538,7 +2538,7 @@ final class BattleScreen extends BattleScreenBase {
               var3 = new Sprite(640, 480);
               OhNoSpecial.copyRasterPixelsToSprite(480, 640, var3, 0, (byte) -90, 0);
               AccountServiceResult.a(var3, this, (byte) -111);
-              sia.field_h = false;
+              OrbitingCreatureHighlight.field_h = false;
               var2 = 3;
             }
             decompiledFrameRemainder0 = false;

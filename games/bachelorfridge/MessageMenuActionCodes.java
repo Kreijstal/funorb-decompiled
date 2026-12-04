@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MessageMenuActionCodes extends pu {
+final class MessageMenuActionCodes extends LobbySpectateAndArchiveState {
     static int[] field_l;
     private static String field_z;
 

@@ -102,7 +102,7 @@ final class MassPoisonEvent extends SpecialEvent {
         BufferedCacheFile.a((byte) -50);
     }
 
-    final static String a(ResourceArchive param0, byte param1, String param2, String param3) {
+    final static String formatArchiveLoadStatus(ResourceArchive param0, byte param1, String param2, String param3) {
         RuntimeException var4 = null;
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;

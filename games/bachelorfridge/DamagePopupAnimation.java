@@ -63,7 +63,7 @@ final class DamagePopupAnimation extends AnimationNode {
         }
     }
 
-    final static int[] a(int param0, int param1, boolean param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, boolean param2) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -73,9 +73,9 @@ final class DamagePopupAnimation extends AnimationNode {
         int var9 = 0;
         int var10 = 0;
         if (!param2) {
-          var3 = via.sampleFixedPointSine(param0, (byte) 73);
+          var3 = RadialSelectorPainter.sampleFixedPointSine(param0, (byte) 73);
           var4 = ManifestFileEntry.lookupFixedPointCosine(param0, (byte) -128);
-          var5 = via.sampleFixedPointSine(param1, (byte) 84);
+          var5 = RadialSelectorPainter.sampleFixedPointSine(param1, (byte) 84);
           var6 = ManifestFileEntry.lookupFixedPointCosine(param1, (byte) -128);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var6 * (long)var3 >> 16);
@@ -84,10 +84,10 @@ final class DamagePopupAnimation extends AnimationNode {
           return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
         }
         int[] var11 = (int[]) null;
-        DamagePopupAnimation.a((byte) -49, (int[]) null);
-        var3 = via.sampleFixedPointSine(param0, (byte) 73);
+        DamagePopupAnimation.selectCreatureAppearanceSprites((byte) -49, (int[]) null);
+        var3 = RadialSelectorPainter.sampleFixedPointSine(param0, (byte) 73);
         var4 = ManifestFileEntry.lookupFixedPointCosine(param0, (byte) -128);
-        var5 = via.sampleFixedPointSine(param1, (byte) 84);
+        var5 = RadialSelectorPainter.sampleFixedPointSine(param1, (byte) 84);
         var6 = ManifestFileEntry.lookupFixedPointCosine(param1, (byte) -128);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var6 * (long)var3 >> 16);
@@ -163,7 +163,7 @@ final class DamagePopupAnimation extends AnimationNode {
         field_m = null;
     }
 
-    final static Sprite[] a(byte param0, int[] param1) {
+    final static Sprite[] selectCreatureAppearanceSprites(byte param0, int[] param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite[] var3 = null;
@@ -175,23 +175,23 @@ final class DamagePopupAnimation extends AnimationNode {
         try {
           var3 = new Sprite[14];
           var2 = var3;
-          var3[1] = wo.field_k[1][param1[1]];
-          var3[0] = wo.field_k[0][param1[0]];
-          var3[2] = wo.field_k[2][param1[2]];
-          var3[3] = wo.field_k[3][param1[3]];
-          var3[5] = wo.field_k[5][param1[5]];
-          var3[8] = wo.field_k[8][param1[8]];
-          var3[4] = wo.field_k[4][param1[4]];
-          var3[9] = wo.field_k[9][param1[9]];
-          var3[10] = wo.field_k[10][param1[10]];
-          var3[7] = wo.field_k[7][param1[7]];
-          var3[6] = wo.field_k[6][param1[6]];
+          var3[1] = TransformedCreatureSpriteBank.field_k[1][param1[1]];
+          var3[0] = TransformedCreatureSpriteBank.field_k[0][param1[0]];
+          var3[2] = TransformedCreatureSpriteBank.field_k[2][param1[2]];
+          var3[3] = TransformedCreatureSpriteBank.field_k[3][param1[3]];
+          var3[5] = TransformedCreatureSpriteBank.field_k[5][param1[5]];
+          var3[8] = TransformedCreatureSpriteBank.field_k[8][param1[8]];
+          var3[4] = TransformedCreatureSpriteBank.field_k[4][param1[4]];
+          var3[9] = TransformedCreatureSpriteBank.field_k[9][param1[9]];
+          var3[10] = TransformedCreatureSpriteBank.field_k[10][param1[10]];
+          var3[7] = TransformedCreatureSpriteBank.field_k[7][param1[7]];
+          var3[6] = TransformedCreatureSpriteBank.field_k[6][param1[6]];
           if (param0 != -25) {
             field_m = (String) null;
           }
-          var3[11] = wo.field_k[11][param1[8]];
-          var3[12] = wo.field_k[12][param1[9]];
-          var3[13] = wo.field_k[13][param1[10]];
+          var3[11] = TransformedCreatureSpriteBank.field_k[11][param1[8]];
+          var3[12] = TransformedCreatureSpriteBank.field_k[12][param1[9]];
+          var3[13] = TransformedCreatureSpriteBank.field_k[13][param1[10]];
           stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -110,7 +110,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           if (param4 <= 71) {
             this.drawRankingsContent(-87);
           }
-          var6_int = oja.field_a[param2] + oja.field_a[1 + param2] >> 1;
+          var6_int = AccountNameSuggestionsAndClanText.field_a[param2] + AccountNameSuggestionsAndClanText.field_a[1 + param2] >> 1;
           this.field_k.drawCentred(param3, var6_int, param0, param1, -1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eca.UA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -384,9 +384,9 @@ final class RankingsMenu extends IconButtonMenuScreen {
         PalettedBitmapFont var5 = null;
         try {
           if (param2 != param0) {
-            SoftwareRasterizer.drawVerticalLineAlpha(oja.field_a[param0], 80, 276, 0, 64);
+            SoftwareRasterizer.drawVerticalLineAlpha(AccountNameSuggestionsAndClanText.field_a[param0], 80, 276, 0, 64);
           }
-          var4_int = oja.field_a[1 + param0] + oja.field_a[param0] >> 1;
+          var4_int = AccountNameSuggestionsAndClanText.field_a[1 + param0] + AccountNameSuggestionsAndClanText.field_a[param0] >> 1;
           var5 = EmbossOperator.field_n;
           ((BitmapFont) ((Object) var5)).drawCentred(param1, var4_int, 100, 10, -1);
         } catch (RuntimeException runtimeException) {

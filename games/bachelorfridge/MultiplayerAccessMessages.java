@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MultiplayerAccessMessages extends pu {
+final class MultiplayerAccessMessages extends LobbySpectateAndArchiveState {
     static String field_n;
     static int field_l;
     static String field_m;

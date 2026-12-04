@@ -47,19 +47,19 @@ final class AccountServiceResult {
         BattleScreen var8 = null;
         var7 = BachelorFridge.field_y;
         try {
-          pu.field_j = param1;
-          EmailValidationError.field_a = pu.field_j.field_G;
+          LobbySpectateAndArchiveState.field_j = param1;
+          EmailValidationError.field_a = LobbySpectateAndArchiveState.field_j.field_G;
           if (param2 != -111) {
             var8 = (BattleScreen) null;
             AccountServiceResult.a((Sprite) null, (BattleScreen) null, (byte) 68);
           }
-          var3_int = pu.field_j.field_h.field_b;
-          stackIn_6_0 = (var3_int == pu.field_j.field_n);
+          var3_int = LobbySpectateAndArchiveState.field_j.field_h.field_b;
+          stackIn_6_0 = (var3_int == LobbySpectateAndArchiveState.field_j.field_n);
           FridgeFoodTutorialLesson.field_m = stackIn_6_0;
           if (var3_int < 0) {
             stackIn_9_0 = null;
           } else {
-            stackIn_9_0 = pu.field_j.field_h.field_y[pu.field_j.field_h.field_b];
+            stackIn_9_0 = LobbySpectateAndArchiveState.field_j.field_h.field_y[LobbySpectateAndArchiveState.field_j.field_h.field_b];
           }
           NameSuggestionsPanel.field_G = stackIn_9_0;
           ReportRulesAndMenuArtworkState.field_m = param0;
@@ -82,7 +82,7 @@ final class AccountServiceResult {
             DraggableWidgetContainer.field_F = 0;
           }
           stackIn_27_0 = true;
-          if (1 != pu.field_j.field_h.field_o) {
+          if (1 != LobbySpectateAndArchiveState.field_j.field_h.field_o) {
             stackIn_28_1 = AchievementsMenu.field_o;
           } else {
             stackIn_28_1 = UiWidget.field_l;

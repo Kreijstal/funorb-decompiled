@@ -16,7 +16,7 @@ final class LobbyAcceptActionState extends IntrusiveNode {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1, int param2) {
+    final static String getDisplayNameCharacterError(boolean param0, CharSequence param1, int param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -29,7 +29,7 @@ final class LobbyAcceptActionState extends IntrusiveNode {
         RuntimeException var3_ref = null;
         var5 = BachelorFridge.field_y;
         try {
-          var3 = SuperSpeedAllEvent.a(param1, param0, (byte) -53);
+          var3 = SuperSpeedAllEvent.getDisplayNameFormatError(param1, param0, (byte) -53);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;

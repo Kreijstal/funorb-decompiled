@@ -63,7 +63,7 @@ final class TileEffectAnimation extends AnimationNode {
           StandardContentDialog.field_fb.writeInt(BattleStatisticsColumnLabels.field_c, param1 - 1615464796);
           StandardContentDialog.field_fb.writeLong(param1 + 1686281208, FixedCapacityNodeCache.field_a);
           var6 = 0;
-          if (vs.field_c) {
+          if (PasswordSubstringAndLoginState.field_c) {
             var6 = var6 | 1;
           }
           if (IntHashTable.field_b) {
@@ -76,7 +76,7 @@ final class TileEffectAnimation extends AnimationNode {
             var6 = var6 | 16;
           }
           StandardContentDialog.field_fb.writeByte(var6, 0);
-          var7 = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.getActiveClientApplet(param1 - 31768));
+          var7 = ArenaTileAndRatedAccessState.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.getActiveClientApplet(param1 - 31768));
           if (var7 == null) {
             var7 = "";
           }

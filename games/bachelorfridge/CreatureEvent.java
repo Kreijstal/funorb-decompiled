@@ -20,8 +20,8 @@ abstract class CreatureEvent extends BattleUpdate {
     void writeEventData(byte param0, PacketBuffer param1) {
         try {
           if (param0 > -12) {
-            uha var4 = (uha) null;
-            CreatureEvent.a((String) null, false, -42, (uha) null);
+            LobbyGameRosterEntry var4 = (LobbyGameRosterEntry) null;
+            CreatureEvent.a((String) null, false, -42, (LobbyGameRosterEntry) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -120,7 +120,7 @@ abstract class CreatureEvent extends BattleUpdate {
         this(param0, param1.readUnsignedShort((byte) 100), CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 21));
     }
 
-    final static void a(String param0, boolean param1, int param2, uha param3) {
+    final static void a(String param0, boolean param1, int param2, LobbyGameRosterEntry param3) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -138,7 +138,7 @@ abstract class CreatureEvent extends BattleUpdate {
         String var14 = null;
         PlayerContextMenu var15 = null;
         try {
-          SleepEvent.a(param3.f((byte) -92), (int[]) null, 0L, (String) null, (String) null, -1, -99, p.field_n, param3);
+          SleepEvent.openPlayerContextMenu(param3.f((byte) -92), (int[]) null, 0L, (String) null, (String) null, -1, -99, LobbyJoinActionState.field_n, param3);
           if (param3.field_Zb && (2 == param3.field_Lb ||
             !(BananarangSpecial.field_r < 2))) {
             var9 = NetworkGameClient.field_u;

@@ -75,7 +75,7 @@ final class DiveBomberAnimation extends EventAnimation {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (ona.isPowerOfTwoOrZero(param0, 34)) {
+          if (FridgeFoodIconWidget.isPowerOfTwoOrZero(param0, 34)) {
             stackIn_6_0 = (int)((long)param0 * ((long)param1.nextInt() & 4294967295L) >> 32);
             return stackIn_6_0;
           }
@@ -103,12 +103,12 @@ final class DiveBomberAnimation extends EventAnimation {
         if (param0 <= 44) {
           field_x = 70;
         }
-        String var1 = waa.a(true);
+        String var1 = StatisticsBoundsAndArchiveErrors.a(true);
         if (var1 != null &&
           !(var1.indexOf('@') < 0)) {
           var1 = "";
         }
-        return new AccountRequestField(waa.a(true), SleepAnimation.e(1071140296));
+        return new AccountRequestField(StatisticsBoundsAndArchiveErrors.a(true), SleepAnimation.e(1071140296));
     }
 
     final static void b(boolean param0) {

@@ -346,7 +346,7 @@ abstract class ArenaTheme {
                             var21 = stackIn_32_0;
                             var20 = var20 - (3 * var18 >> 4);
                             var19 = var19 - (var18 >> 2);
-                            nk.a(param3.field_y, -(var19 >> 1) + 64 + var13, -(var20 >> 1) + 36 + var14, var19, var20);
+                            ScaledSpriteRasterizer.drawScaledSprite(param3.field_y, -(var19 >> 1) + 64 + var13, -(var20 >> 1) + 36 + var14, var19, var20);
                             MusicPatch.field_g[var10][var21].draw(var13, -var18 + var14);
                           }
                         }

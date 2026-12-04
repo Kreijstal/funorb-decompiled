@@ -173,7 +173,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
             if (!param0.field_i) {
               if (param0.field_m == 0 &&
                 param0.field_j == 0) {
-                var4_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, iia.field_q);
+                var4_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, EliminateBattleTeamChange.field_q);
               } else {
                 var4_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, ColorKeyOperator.field_n);
               }
@@ -204,7 +204,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
 
     final static void pushAndIntersectRasterClip(int param0, byte param1, int param2, int param3, int param4) {
         int var5 = 71 / ((param1 - 52) / 45);
-        uc.pushRasterState(107);
+        BacteriumTimedPoseAnimation.pushRasterState(107);
         SoftwareRasterizer.intersectClip(param3, param2, param0, param4);
     }
 

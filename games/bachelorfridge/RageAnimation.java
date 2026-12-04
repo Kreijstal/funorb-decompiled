@@ -4,7 +4,7 @@
 final class RageAnimation extends EventAnimation {
     private RageEvent field_x;
     static StackedReportNoticeWidget field_v;
-    static ok field_w;
+    static LobbyRosterPanel field_w;
     static String field_y;
 
     final boolean isFinished(byte param0) {
@@ -69,7 +69,7 @@ final class RageAnimation extends EventAnimation {
     private final void applyRageEffects(int param0) {
         EventEffect var3_ref = null;
         CreatureActor var7 = null;
-        rq discarded$0 = null;
+        RageTileReactionAnimation discarded$0 = null;
         Object var3 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var6 = this.field_x.creature.resolveCreature(49, this.screen.field_h);
@@ -82,7 +82,7 @@ final class RageAnimation extends EventAnimation {
           CreaturePartAnimationReference.findMoveDefinitionById(-52, this.field_x.moveId);
           while (var3_ref != null) {
             var7 = var3_ref.target.resolveCreatureView(-27449, this.screen);
-            discarded$0 = new rq(this.screen, var7.field_s.tileX, var7.field_s.tileY);
+            discarded$0 = new RageTileReactionAnimation(this.screen, var7.field_s.tileX, var7.field_s.tileY);
             var3_ref.apply(var6, this.screen.field_h, 12);
             var3_ref = (EventEffect) (this.field_x.effects.nextForward(0));
           }

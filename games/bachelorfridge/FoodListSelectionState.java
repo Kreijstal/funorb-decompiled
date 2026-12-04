@@ -48,7 +48,7 @@ final class FoodListSelectionState {
             return;
           }
           if (4 == var1) {
-            SnowEvent.field_t = sr.field_d;
+            SnowEvent.field_t = MusicVolumeAndLocalizedStartupState.field_d;
             return;
           }
           if (var1 == 5) {
@@ -93,7 +93,7 @@ final class FoodListSelectionState {
           return;
         }
         if (4 == var1Lifetime1) {
-          SnowEvent.field_t = sr.field_d;
+          SnowEvent.field_t = MusicVolumeAndLocalizedStartupState.field_d;
           return;
         }
         if (var1Lifetime1 == 5) {

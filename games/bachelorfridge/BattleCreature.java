@@ -906,7 +906,7 @@ final class BattleCreature extends CreatureProfile {
             0 == this.tileY ||
             ~(this.battle.width - 1) == ~this.tileX ||
             this.battle.height - 1 == this.tileY)) {
-            param1.a(new ns(new CreatureRef(this)), (byte) 75);
+            param1.a(new EdgeCreatureDefeatChange(new CreatureRef(this)), (byte) 75);
             this.battle.field_R = false;
           }
           if (var6.field_m.countWithOffset(0) > 0) {

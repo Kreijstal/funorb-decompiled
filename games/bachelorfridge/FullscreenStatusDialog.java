@@ -28,25 +28,25 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             ArenaTheme.field_f = ArenaTheme.field_f - LoginPanel.field_D;
           }
           var2_int = -1;
-          if (null == oja.field_f) {
+          if (null == AccountNameSuggestionsAndClanText.field_f) {
             if (null != ActorAnimation.field_m) {
               var2_int = ActorAnimation.field_m.length;
             }
           } else {
-            var2_int = oja.field_f.length;
+            var2_int = AccountNameSuggestionsAndClanText.field_f.length;
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (LoginPanel.field_G > DreamsAnimation.field_A) {
               DreamsAnimation.field_A = DreamsAnimation.field_A + 1;
-              if (LoginPanel.field_E < DreamsAnimation.field_A && (oja.field_f == null ||
-                null == oja.field_f[FirstBattleTutorialLesson.field_l])) {
+              if (LoginPanel.field_E < DreamsAnimation.field_A && (AccountNameSuggestionsAndClanText.field_f == null ||
+                null == AccountNameSuggestionsAndClanText.field_f[FirstBattleTutorialLesson.field_l])) {
                 DreamsAnimation.field_A = DreamsAnimation.field_A - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (DreamsAnimation.field_A >= LoginPanel.field_G &&
-                  oja.field_f[(FirstBattleTutorialLesson.field_l + 1) % var2_int] == null) {
+                  AccountNameSuggestionsAndClanText.field_f[(FirstBattleTutorialLesson.field_l + 1) % var2_int] == null) {
                   DreamsAnimation.field_A = DreamsAnimation.field_A - 1;
                 }
               }
@@ -224,7 +224,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (LobbyGameCreationState.field_b != param1) {
-            if (r.field_m == param1) {
+            if (FridgeTutorialAndAssetState.field_m == param1) {
               var3 = PlaceCreatureEffect.field_k;
               this.height = this.height + 10;
               if (BuffVendorAnimation.e((byte) -127)) {

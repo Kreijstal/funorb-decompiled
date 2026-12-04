@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RefreshingSpecial extends SpecialOrder {
-    static oa field_p;
+    static ChatInputPrompt field_p;
     static long field_q;
 
     final CreatureEvent createEvent(BattleState param0, int param1) {

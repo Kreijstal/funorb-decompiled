@@ -57,7 +57,7 @@ final class CreatureDetailsPanel {
               if (ShoppingBagTutorialLesson.field_o.field_g != var4) {
                 var5 = QuickChatCategoryDefinition.field_t;
               } else {
-                var5 = nja.field_a;
+                var5 = LobbyTimerAndSpriteDecodeState.field_a;
               }
             }
             var6 = SingleButtonNoticeDialog.field_h[var3];
@@ -296,7 +296,7 @@ final class CreatureDetailsPanel {
               OneAnimation.field_E.draw(this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb);
               if (!(var14 instanceof CreatureMovementDefinition)) {
                 if (!(var14 instanceof SpecialMoveDefinition)) {
-                  if (var14 instanceof a) {
+                  if (var14 instanceof PassiveMoveDefinition) {
                     if (var14.field_b == 3) {
                       CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 16769792);
                     } else {

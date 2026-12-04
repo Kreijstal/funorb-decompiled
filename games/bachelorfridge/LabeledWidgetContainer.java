@@ -91,7 +91,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == SauceOfFlameAnimation.field_x) {
-            SauceOfFlameAnimation.field_x = QuickChatCategoryArchive.field_e.requestDirectSocket((byte) 121, oca.field_p, CurryArenaTheme.field_h);
+            SauceOfFlameAnimation.field_x = QuickChatCategoryArchive.field_e.requestDirectSocket((byte) 121, MarkBattleTileChange.field_p, CurryArenaTheme.field_h);
           }
           if (0 == SauceOfFlameAnimation.field_x.status) {
             return false;

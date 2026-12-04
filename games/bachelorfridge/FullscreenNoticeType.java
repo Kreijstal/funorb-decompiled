@@ -56,14 +56,14 @@ final class FullscreenNoticeType {
               break;
             }
             stackIn_21_0 = (BoundedRandomAccessFile.field_e[0] == -1) ? 1 : 0;
-            rba.field_b = stackIn_21_0;
+            LobbyPlayerPanelAndNoiseState.field_b = stackIn_21_0;
             DraggableWidgetContainer.e((byte) 31);
           }
           if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > (3500L + IntHashTable.field_a)) {
-            fieldTemp$0 = rba.field_b + 1;
-            rba.field_b = rba.field_b + 1;
+            fieldTemp$0 = LobbyPlayerPanelAndNoiseState.field_b + 1;
+            LobbyPlayerPanelAndNoiseState.field_b = LobbyPlayerPanelAndNoiseState.field_b + 1;
             if (fieldTemp$0 == BoundedRandomAccessFile.field_e.length) {
-              rba.field_b = 0;
+              LobbyPlayerPanelAndNoiseState.field_b = 0;
             }
             DraggableWidgetContainer.e((byte) 31);
           }

@@ -21,7 +21,7 @@ final class FridgeCreature extends IntrusiveNode {
     int field_k;
     private Sprite field_j;
     private int field_h;
-    static qc[] field_q;
+    static FridgeFoodGroup[] field_q;
     CreatureProfile field_g;
     static UiComponent field_f;
     private boolean field_t;
@@ -30,7 +30,7 @@ final class FridgeCreature extends IntrusiveNode {
         field_q = null;
         field_f = null;
         if (param0) {
-          field_q = (qc[]) null;
+          field_q = (FridgeFoodGroup[]) null;
         }
     }
 
@@ -154,7 +154,7 @@ final class FridgeCreature extends IntrusiveNode {
               !param2.equals("mouth")) {
               var5_array = CubicBezierCurve.loadRgbSpriteFramesByName("bacteria_components", param2 + "_0" + var4, param0, param1 - 51);
             } else {
-              var5_array = pi.loadColorSpriteFramesByName(param0, -8845, "bacteria_components", param2 + "_0" + var4);
+              var5_array = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param0, -8845, "bacteria_components", param2 + "_0" + var4);
             }
             for (var6 = 0; var6 < var5_array.length; var6++) {
               var3[10 * var4 + var6] = var5_array[var6];
@@ -230,7 +230,7 @@ final class FridgeCreature extends IntrusiveNode {
           if (this.field_l < -1 + this.field_m[0].length) {
             this.field_i.addLast(new BacteriumVerticalStepAnimation(this, 39), true);
             if (0 != this.field_m[this.field_u][1 + this.field_l].field_e) {
-              this.field_i.addLast(new ni(this), true);
+              this.field_i.addLast(new BacteriumLandingAnimation(this), true);
             }
           }
           return true;
@@ -242,7 +242,7 @@ final class FridgeCreature extends IntrusiveNode {
             this.field_i.addLast(new BacteriumVerticalStepAnimation(this, 39), true);
           }
           if (0 != this.field_m[this.field_u][this.field_l + 1].field_e) {
-            this.field_i.addLast(new ni(this), true);
+            this.field_i.addLast(new BacteriumLandingAnimation(this), true);
           }
           return true;
         }
@@ -285,7 +285,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (var2 < 1000) {
           this.field_i.addLast(new TimedCreatureActionAnimation(this), true);
         } else {
-          this.field_i.addLast(new uc(this), true);
+          this.field_i.addLast(new BacteriumTimedPoseAnimation(this), true);
         }
         if (var2 < 1020) {
           this.field_y = this.findLockedAbilityFoodIcon(124);
@@ -441,7 +441,7 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_r = new Random();
           this.field_j = new Sprite(39, 39);
           var5 = new int[256];
-          var8 = a.interpolateRgbGradient(0, 256, 16763049, 4552212);
+          var8 = PassiveMoveDefinition.interpolateRgbGradient(0, 256, 16763049, 4552212);
           var7 = var8;
           var6 = var7;
           var5Lifetime1 = var6;
@@ -454,6 +454,6 @@ final class FridgeCreature extends IntrusiveNode {
     }
 
     static {
-        field_q = new qc[9];
+        field_q = new FridgeFoodGroup[9];
     }
 }

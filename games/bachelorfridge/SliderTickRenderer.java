@@ -44,11 +44,11 @@ final class SliderTickRenderer implements WidgetRenderer {
 
     final static void loadFridgeInstructionArtwork(ResourceArchive param0, boolean param1) {
         try {
-          to.field_b = new Sprite(param0.getFileByName((byte) 123, "dirty-floor.jpg", ""), (java.awt.Component) ((Object) TBomberAnimation.field_y));
+          ArenaOverlaySpriteAndLabelState.field_b = new Sprite(param0.getFileByName((byte) 123, "dirty-floor.jpg", ""), (java.awt.Component) ((Object) TBomberAnimation.field_y));
           if (!param1) {
             field_h = true;
           }
-          r.field_n = new Sprite(param0.getFileByName((byte) 123, "instr_fridge_view.jpg", ""), (java.awt.Component) ((Object) TBomberAnimation.field_y));
+          FridgeTutorialAndAssetState.field_n = new Sprite(param0.getFileByName((byte) 123, "instr_fridge_view.jpg", ""), (java.awt.Component) ((Object) TBomberAnimation.field_y));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bka.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

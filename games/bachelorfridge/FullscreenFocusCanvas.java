@@ -43,9 +43,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (~ChatComposerState.field_d != param4) {
           var7 = ShapeRasterizerOperator.field_k;
         } else {
-          var7 = oka.field_t;
+          var7 = StandardTextFieldPainter.field_t;
         }
-        jna.updateChatComposerPanel(param1, param2, -1, param3, var7, param5, param6, param0);
+        ChatComposerAndPacketNode.updateChatComposerPanel(param1, param2, -1, param3, var7, param5, param6, param0);
     }
 
     final void a(int param0, PlatformTaskDispatcher param1) {
@@ -81,7 +81,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var10 = var8;
           var3 = var10.readUnsignedByte(16711935);
           var10.startBitAccess(1);
-          CreatureActionPanelState.field_o = ni.a((byte) 41, var10);
+          CreatureActionPanelState.field_o = BacteriumLandingAnimation.readPackedStartupMeshMaterials((byte) 41, var10);
           AlternateUsernameCredentials.field_l = new int[var3][];
           CreatureRemovalConfirmationDialog.field_i = new PackedCreatureMesh[var3];
           if (param1 < 110) {

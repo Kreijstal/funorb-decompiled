@@ -19,13 +19,13 @@ final class GameConnectionBootstrap {
           try {
             BrickPatternOperator.field_m = new BitPacketBuffer(param6);
             StandardContentDialog.field_fb = new BitPacketBuffer(param2);
-            vs.field_c = param5;
-            oja.field_c = param9;
+            PasswordSubstringAndLoginState.field_c = param5;
+            AccountNameSuggestionsAndClanText.field_c = param9;
             if (param7 != 64) {
               GameConnectionBootstrap.fillClippedEllipseInRasterRows(-73, -89, 99, 10, (byte) 120, -109);
             }
             GameKeyHandler.field_a = param10;
-            oca.field_p = param11;
+            MarkBattleTileChange.field_p = param11;
             BattleStatisticsColumnLabels.field_c = param12;
             FixedCapacityNodeCache.field_a = param0;
             IntHashTable.field_b = param4;

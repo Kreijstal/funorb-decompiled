@@ -49,20 +49,20 @@ final class NoisePermutationCacheEntry extends DualLinkNode {
           TriangleRasterizer.useRasterClip();
           FridgePlayerProfile.field_j = new int[]{0, 0, -270, 65536, 0, 0, 0, 69632, 0, 0, 0, 65536};
           TextInputWidget.field_G = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
-          via.sampleFixedPointSine(6144, (byte) 71);
+          RadialSelectorPainter.sampleFixedPointSine(6144, (byte) 71);
           ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
           ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
-          via.sampleFixedPointSine(6144, (byte) 66);
+          RadialSelectorPainter.sampleFixedPointSine(6144, (byte) 66);
           TriangleRasterizer.setProjectionCenter(320, 240);
           return;
         }
         TriangleRasterizer.useRasterClip();
         FridgePlayerProfile.field_j = new int[]{0, 0, -270, 65536, 0, 0, 0, 69632, 0, 0, 0, 65536};
         TextInputWidget.field_G = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
-        via.sampleFixedPointSine(6144, (byte) 71);
+        RadialSelectorPainter.sampleFixedPointSine(6144, (byte) 71);
         ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
         ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
-        via.sampleFixedPointSine(6144, (byte) 66);
+        RadialSelectorPainter.sampleFixedPointSine(6144, (byte) 66);
         TriangleRasterizer.setProjectionCenter(320, 240);
     }
 

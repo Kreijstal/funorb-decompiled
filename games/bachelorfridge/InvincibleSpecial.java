@@ -16,7 +16,7 @@ final class InvincibleSpecial extends SpecialOrder {
     }
 
     final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], BananarangAnimation.field_P[0], LoginIdentifierType.field_f);
+        IndexedSprite var1 = new IndexedSprite(LobbyRosterPanel.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], BananarangAnimation.field_P[0], LoginIdentifierType.field_f);
         if (param0 == -32124) {
           CreaturePartAnimationReference.releaseStatics(-18073);
           return var1;

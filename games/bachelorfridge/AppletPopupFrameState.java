@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class AppletPopupFrameState extends pu {
+final class AppletPopupFrameState extends LobbySpectateAndArchiveState {
     static java.awt.Frame field_n;
     static Sprite[][] field_m;
     static Sprite[] field_l;

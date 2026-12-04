@@ -54,7 +54,7 @@ final class TileCaptureFlash extends TileEffect {
           if (param1 != 4) {
             field_j = (byte[]) null;
           }
-          stackIn_6_0 = ws.a((byte) 98);
+          stackIn_6_0 = FirstDecodedSpriteFactory.buildFirstDecodedColorSprite((byte) 98);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

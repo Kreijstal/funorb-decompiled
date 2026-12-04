@@ -182,7 +182,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           }
           if (param0.field_m != 0 ||
             param0.field_j != 0) {
-            for (var2_int = 0; var2_int < qs.field_n; var2_int++) {
+            for (var2_int = 0; var2_int < CreatureArtworkAndCatalogState.field_n; var2_int++) {
               var3 = LobbyChatHistoryState.field_k[var2_int];
               if (var3.field_p == 2 &&
                 var3.field_m == param0.field_m &&

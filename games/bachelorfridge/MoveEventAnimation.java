@@ -44,13 +44,13 @@ final class MoveEventAnimation extends MovementAnimation {
           if (28 == param0.statusId) {
             var4_int = 20;
           }
-          this.field_q = wka.a(57, this.field_C, var4_int, this.field_r);
+          this.field_q = MoveAnimationTimingAndSessionType.a(57, this.field_C, var4_int, this.field_r);
           this.field_z = this.field_q;
           if (param2 != -3670) {
             field_A = (String[]) null;
           }
           if (param1) {
-            this.field_q = this.field_q + wka.a(57, this.field_C, var4_int, 1);
+            this.field_q = this.field_q + MoveAnimationTimingAndSessionType.a(57, this.field_C, var4_int, 1);
           }
           if (this.field_z != 0) {
             return;

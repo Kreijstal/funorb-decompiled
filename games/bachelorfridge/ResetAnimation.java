@@ -18,8 +18,8 @@ final class ResetAnimation extends EventAnimation {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          oja.field_f = param1;
-          if (null != oja.field_f &&
+          AccountNameSuggestionsAndClanText.field_f = param1;
+          if (null != AccountNameSuggestionsAndClanText.field_f &&
             3 > param1.length) {
             throw new IllegalArgumentException("");
           }

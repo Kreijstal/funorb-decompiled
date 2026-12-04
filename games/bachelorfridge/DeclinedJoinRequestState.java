@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class DeclinedJoinRequestState extends pu {
+final class DeclinedJoinRequestState extends LobbySpectateAndArchiveState {
     static String field_l;
     private static String field_z;
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LoginRetryGate extends pu {
+final class LoginRetryGate extends LobbySpectateAndArchiveState {
     static UiComponent field_l;
     static UiComponent field_m;
 

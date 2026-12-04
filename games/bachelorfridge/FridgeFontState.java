@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FridgeFontState extends pu {
+final class FridgeFontState extends LobbySpectateAndArchiveState {
     static int field_m;
     static PalettedBitmapFont field_l;
 

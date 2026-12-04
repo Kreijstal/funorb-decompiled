@@ -32,12 +32,12 @@ class MoveDefinition {
         int var3 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
-        qc var2 = null;
+        FridgeFoodGroup var2 = null;
         int var4 = 0;
         Sprite var5 = null;
         String var6 = null;
         int var7 = 0;
-        uu var8 = null;
+        FridgeFoodListTile var8 = null;
         int var9 = 0;
         RuntimeException decompiledCaughtException = null;
         var9 = BachelorFridge.field_y;
@@ -50,7 +50,7 @@ class MoveDefinition {
             var5 = PerlinNoiseOperator.field_y[var4];
             var6 = var2.field_a[var3].field_h;
             var7 = var2.field_a[var3].field_f;
-            var8 = new uu(var5, var4, var6, var7);
+            var8 = new FridgeFoodListTile(var5, var4, var6, var7);
             var8.field_rb = var1_int * var3;
             var8.inheritComponentStyle(TimedCreaturePoseAnimation.field_m, param0 ^ -127);
             FridgeFoodListState.field_b.addChildComponent(param0 ^ 33, var8);

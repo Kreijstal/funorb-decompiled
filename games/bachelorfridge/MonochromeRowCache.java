@@ -3,7 +3,7 @@
  */
 final class MonochromeRowCache {
     static String field_e;
-    private rca[] field_k;
+    private MonochromeCacheRowSlot[] field_k;
     private int field_l;
     private int[][] field_a;
     static Sprite[] field_h;
@@ -21,7 +21,7 @@ final class MonochromeRowCache {
         field_c = null;
         field_j = null;
         if (param0 >= -52) {
-          MonochromeRowCache.c(-93);
+          MonochromeRowCache.initializeLogoRasterization(-93);
         }
         field_e = null;
     }
@@ -36,7 +36,7 @@ final class MonochromeRowCache {
           this.field_k[var2] = GameMenuScreen.field_a;
         }
         if (param0) {
-          this.field_k = (rca[]) null;
+          this.field_k = (MonochromeCacheRowSlot[]) null;
         }
         return this.field_a;
     }
@@ -80,11 +80,11 @@ final class MonochromeRowCache {
     final int[] getMonochromeRow(int param0, int param1) {
         boolean stackIn_7_1 = false;
         boolean stackIn_18_1 = false;
-        rca var3;
-        rca var4;
+        MonochromeCacheRowSlot var3;
+        MonochromeCacheRowSlot var4;
         int var5;
-        rca var4Lifetime1;
-        rca var4Lifetime2;
+        MonochromeCacheRowSlot var4Lifetime1;
+        MonochromeCacheRowSlot var4Lifetime2;
         var5 = BachelorFridge.field_y;
         if (param1 != -1) {
           return (int[]) null;
@@ -109,12 +109,12 @@ final class MonochromeRowCache {
         } else {
           this.field_m = true;
           if (this.field_b <= this.field_g) {
-            var4Lifetime2 = (rca) (this.field_d.beginBackward(param1 ^ -7));
-            var3 = new rca(param0, var4Lifetime2.field_f);
+            var4Lifetime2 = (MonochromeCacheRowSlot) (this.field_d.beginBackward(param1 ^ -7));
+            var3 = new MonochromeCacheRowSlot(param0, var4Lifetime2.field_f);
             this.field_k[var4Lifetime2.field_g] = null;
             var4Lifetime2.unlink(false);
           } else {
-            var3 = new rca(param0, this.field_g);
+            var3 = new MonochromeCacheRowSlot(param0, this.field_g);
             this.field_g = this.field_g + 1;
           }
           this.field_k[param0] = var3;
@@ -135,7 +135,7 @@ final class MonochromeRowCache {
         this.field_d = null;
     }
 
-    final static void c(int param0) {
+    final static void initializeLogoRasterization(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -176,7 +176,7 @@ final class MonochromeRowCache {
         this.field_m = false;
         this.field_b = param0;
         this.field_l = param1;
-        this.field_k = new rca[this.field_l];
+        this.field_k = new MonochromeCacheRowSlot[this.field_l];
         this.field_a = new int[this.field_b][param2];
     }
 

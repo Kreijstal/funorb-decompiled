@@ -61,7 +61,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
           GasCloudSpecial.field_q = -(MiniCreatureStatsPanel.field_f >> 1) + FridgeCreature.field_w;
           BattleScreenBase.field_b = var1_int + StatusEffectInfo.field_a;
           var2 = GasCloudSpecial.field_q;
-          for (var3 = 0; pt.field_a.length > var3; var3++) {
+          for (var3 = 0; FrameAndConfirmButtonPainter.field_a.length > var3; var3++) {
             var4 = MessageMenuActionCodes.field_l[var3];
             if (var4 >= 0) {
               if (var4 != FoodDefinitionTableState.field_i.field_g) {
@@ -72,7 +72,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
             } else {
               var5 = QuickChatPhraseArchive.field_f;
             }
-            var6 = pt.field_a[var3];
+            var6 = FrameAndConfirmButtonPainter.field_a[var3];
             stackIn_12_0 = true;
             stackIn_13_1 = !(var4 < 0);
             var7 = AgeValidator.measureOverlayText(stackIn_12_0, stackIn_13_1, var6);
@@ -91,7 +91,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
               var2 = var2 + ShieldEvent.field_r;
             }
             if (0 <= var4) {
-              SlidingFoodIcon.field_b.drawText(var6, var8, var2 + mha.field_g, var5, -1);
+              SlidingFoodIcon.field_b.drawText(var6, var8, var2 + QueuedHighscoreQuery.field_g, var5, -1);
               var2 = var2 + (ShieldEvent.field_r + (DraggableWidgetContainer.field_J + BoardView.field_t));
             } else {
               RasterBuffer.field_a.drawText(var6, var8, DirectionalCreatureParticleTrail.field_l + var2, var5, -1);

@@ -100,7 +100,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
         IntrusiveDeque var4 = null;
         int var5 = 0;
         Object var6 = null;
-        nea var7 = null;
+        SocialContactListRow var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -132,7 +132,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           RageAnimation.field_w.field_u = true;
           RageAnimation.field_w.field_xb.field_wb.field_Z = null;
           var6 = null;
-          var7 = (nea) (var4.beginForward((byte) 90));
+          var7 = (SocialContactListRow) (var4.beginForward((byte) 90));
           while (var7 != null) {
             var8 = 0;
             if (var7.children == null) {
@@ -185,7 +185,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
               }
             }
             if (var7.field_R != 0) {
-              SleepEvent.a(-1, (int[]) null, 0L, var7.field_xb, var7.field_Cb, -1, -113, RageAnimation.field_w.field_xb, var7);
+              SleepEvent.openPlayerContextMenu(-1, (int[]) null, 0L, var7.field_xb, var7.field_Cb, -1, -113, RageAnimation.field_w.field_xb, var7);
               var17 = NetworkGameClient.field_u;
               var14_ref_String = SleepEvent.field_r;
               var17.field_a.addTextAction(var14_ref_String, true, 7);
@@ -195,16 +195,16 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
               var18.field_a.layoutActionMenu(0, false, var14, 0, var15);
             }
             var6 = var7;
-            var7 = (nea) (var4.nextForward(0));
+            var7 = (SocialContactListRow) (var4.nextForward(0));
           }
           if (RageAnimation.field_w.field_Ab.field_R != 0) {
-            RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_Ab.field_D, RageAnimation.field_w.field_Ab.field_M, RageAnimation.field_w.field_Ab.field_sb, RageAnimation.field_w.field_Ab.field_p, SuperSpeedAllSpecial.field_p, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
+            RefreshingSpecial.field_p = new ChatInputPrompt(RageAnimation.field_w.field_Ab.field_D, RageAnimation.field_w.field_Ab.field_M, RageAnimation.field_w.field_Ab.field_sb, RageAnimation.field_w.field_Ab.field_p, SuperSpeedAllSpecial.field_p, PendingFoodItemCount.field_i, CreatureArtworkAndCatalogState.field_m, CreatureArtworkAndCatalogState.field_m);
             GzipDecompressor.field_f = 2;
           }
           if (RageAnimation.field_w.field_yb.field_R == 0) {
             return;
           }
-          RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, TextureSampleOperator.field_p, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
+          RefreshingSpecial.field_p = new ChatInputPrompt(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, TextureSampleOperator.field_p, PendingFoodItemCount.field_i, CreatureArtworkAndCatalogState.field_m, CreatureArtworkAndCatalogState.field_m);
           GzipDecompressor.field_f = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

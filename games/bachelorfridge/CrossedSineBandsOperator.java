@@ -81,7 +81,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (param0 > -30) {
               field_l = (UiComponent) null;
             }
-            if (vs.field_d) {
+            if (PasswordSubstringAndLoginState.field_d) {
               var1 = ActiveBattleScreenState.field_c;
             } else {
               if (DirectionalCreatureSpriteReveal.field_n) {
@@ -169,14 +169,14 @@ final class CrossedSineBandsOperator extends TextureOperator {
               if (0 == var3.field_A) {
                 var14 = (Sprite) null;
                 AccountServiceResult.a((Sprite) null, (BattleScreen) (var1), (byte) -111);
-                sia.field_h = false;
+                OrbitingCreatureHighlight.field_h = false;
                 FramedMessageDialog.a(true, 3, false);
               }
               return true;
             }
             if (IncomingGamePacketState.field_a == 63) {
               ((BattleScreen) (var1)).field_h.field_h = BrickPatternOperator.field_m.readUnsignedByte(16711935);
-              if (vs.field_d) {
+              if (PasswordSubstringAndLoginState.field_d) {
                 CreatureReferenceAndRemovalState.a((byte) 120);
               }
               return true;
@@ -191,7 +191,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             }
             if (IncomingGamePacketState.field_a == 66) {
               ((BattleScreen) (var1)).field_h.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
-              if (vs.field_d) {
+              if (PasswordSubstringAndLoginState.field_d) {
                 AttackOrder.c((byte) -109);
               }
               return true;
@@ -200,7 +200,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
               return false;
             }
             ((BattleScreen) (var1)).field_V = BrickPatternOperator.field_m.readUnsignedByte(16711935);
-            if (vs.field_d) {
+            if (PasswordSubstringAndLoginState.field_d) {
               AttackOrder.c((byte) -122);
             }
             return true;
@@ -243,7 +243,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           }
           var11.tallyControlTileOwners(-57);
           if (IncomingGamePacketState.field_a == 57) {
-            vs.field_d = true;
+            PasswordSubstringAndLoginState.field_d = true;
             ActiveBattleScreenState.field_c = var11;
             AttackOrder.c((byte) -119);
             CreatureReferenceAndRemovalState.a((byte) 122);
@@ -253,7 +253,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             DirectionalCreatureSpriteReveal.field_n = true;
           }
           WeightedObjectCache.field_a = false;
-          sia.field_h = true;
+          OrbitingCreatureHighlight.field_h = true;
           ClientModeAndKeyboardState.field_m = -1;
           ArmPetAttackEffect.a((byte) 58, var2Lifetime1);
           return true;

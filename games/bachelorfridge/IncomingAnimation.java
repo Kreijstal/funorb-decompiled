@@ -6,10 +6,10 @@ import java.util.*;
 final class IncomingAnimation extends EventAnimation {
     private int field_C;
     private ActorAnimation field_y;
-    private qn field_x;
+    private TileTargetIndicator field_x;
     static MusicTrack field_z;
     private Sprite field_D;
-    private ws field_w;
+    private FirstDecodedSpriteFactory field_w;
     static IndexedSprite[] field_v;
     private int field_B;
     private IncomingEvent field_E;
@@ -17,7 +17,7 @@ final class IncomingAnimation extends EventAnimation {
 
     final static void registerThirdCategoryMoveDefinition(int param0, int param1, int param2, int param3, int param4, int param5, String param6, String param7, int param8) {
         try {
-          WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new a(param1, param4, param0, param6, param7, param3, param5, param8));
+          WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new PassiveMoveDefinition(param1, param4, param0, param6, param7, param3, param5, param8));
           if (param2 != 12635) {
             IncomingAnimation.layoutSlidingLobbyControls(-58);
           }
@@ -94,7 +94,7 @@ final class IncomingAnimation extends EventAnimation {
           return false;
         }
         if (this.field_w == ArchiveClientPollState.field_a) {
-          this.field_x = new qn(this.screen, this.field_E.field_s, this.field_E.field_r);
+          this.field_x = new TileTargetIndicator(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.field_x.attachTileEffect(0);
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.addChild(27799, this.field_y);
@@ -125,11 +125,11 @@ final class IncomingAnimation extends EventAnimation {
           return false;
         }
         if (TutorialLesson.field_g == this.field_w) {
-          this.field_x.c(-26450);
+          this.field_x.markTargetIndicatorComplete(-26450);
           this.field_w = SplitAnimation.field_w;
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 29);
         }
-        if (ov.field_e.length <= this.field_A) {
+        if (LoginCredentialsAndAppletState.field_e.length <= this.field_A) {
           this.d(-73);
           return true;
         }

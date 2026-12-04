@@ -63,7 +63,7 @@ final class FlirtAnimation extends EventAnimation {
         return false;
     }
 
-    final static String f(int param0) {
+    final static String getVisibleTooltipText(int param0) {
         if (AnimatedSpriteParticle.field_r) {
           if (param0 != 75) {
             field_x = (LoginIdentifierType) null;
@@ -79,7 +79,7 @@ final class FlirtAnimation extends EventAnimation {
           return null;
         }
         if (MoveEvent.field_o < BacteriumAnimation.field_i + MoveDefinition.field_i) {
-          return ov.field_g;
+          return LoginCredentialsAndAppletState.field_g;
         }
         if (param0 != 75) {
           field_x = (LoginIdentifierType) null;
@@ -109,7 +109,7 @@ final class FlirtAnimation extends EventAnimation {
         OhNoEvent.d(34);
         LeaderboardAndTutorialState.field_b = true;
         MatchResultCreatureEntry.field_f = false;
-        sia.field_h = true;
+        OrbitingCreatureHighlight.field_h = true;
         ClientModeAndKeyboardState.field_m = -3;
         if (param0 < -64) {
           FreezerAssetLoader.loadFreezerAssets((byte) -44, IterableNodeHashTable.field_a);
@@ -122,7 +122,7 @@ final class FlirtAnimation extends EventAnimation {
 
     private final void g(int param0) {
         EventEffect var3;
-        sia var5;
+        OrbitingCreatureHighlight var5;
         int var6;
         BattleCreature var7;
         CreatureActor var8;
@@ -140,7 +140,7 @@ final class FlirtAnimation extends EventAnimation {
           if (var3 instanceof SetFriendlyEffect) {
             var8 = var3.target.resolveCreatureView(param0 ^ 27448, this.screen);
             var8.playAnimation(-1, 6);
-            var5 = new sia(this.screen, var8.field_s.tileX, var8.field_s.tileY, this.field_w.creature.resolveCreatureView(-27449, this.screen));
+            var5 = new OrbitingCreatureHighlight(this.screen, var8.field_s.tileX, var8.field_s.tileY, this.field_w.creature.resolveCreatureView(-27449, this.screen));
             ((TileEffect) ((Object) var5)).attachTileEffect(0);
           }
           var3.apply(var7, this.screen.field_h, 12);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LocalizedTextResources extends pu {
+final class LocalizedTextResources extends LobbySpectateAndArchiveState {
     static UiComponent field_l;
     static VerticalScrollPane field_m;
 

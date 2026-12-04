@@ -87,7 +87,7 @@ final class QuickChatMenu extends UiComponent {
               }
               var8 = (String) null;
               PetAttackSpecial.a(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
-              ob.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, ChatComposerState.field_d, var5, AlternateUsernameCredentials.field_k);
+              TemporaryTileEffectAndLobbyState.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, ChatComposerState.field_d, var5, AlternateUsernameCredentials.field_k);
               OhNoAnimation.closeQuickChatMenu(-26);
               FloatingNotice.resetLobbyRequestThrottle(true);
             }
@@ -225,7 +225,7 @@ final class QuickChatMenu extends UiComponent {
           var12 = "</col>";
           for (var13 = 0; this.field_Cb > var13; var13++) {
             if (0 < this.field_Db[var13]) {
-              param6[var13] = var11 + oja.characterToString((byte) -113, this.field_Db[var13]).toUpperCase() + ": " + var12 + param6[var13];
+              param6[var13] = var11 + AccountNameSuggestionsAndClanText.characterToString((byte) -113, this.field_Db[var13]).toUpperCase() + ": " + var12 + param6[var13];
             }
             var14 = null;
             if (null != this.field_Hb[var13] ||

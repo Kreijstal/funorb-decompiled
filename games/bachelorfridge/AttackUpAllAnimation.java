@@ -116,21 +116,21 @@ final class AttackUpAllAnimation extends EventAnimation {
           }
           if (null != FridgeViewProgressState.field_d) {
             FridgeViewProgressState.field_d.freezeNormalProgressAnimation((byte) 47);
-            va.a((byte) 75);
+            BenefitsPreviewAndTooltipState.resetTooltipState((byte) 75);
             return;
           }
-          va.a((byte) 75);
+          BenefitsPreviewAndTooltipState.resetTooltipState((byte) 75);
           return;
         }
         if (param0 != 18) {
           return;
         }
         if (null == FridgeViewProgressState.field_d) {
-          va.a((byte) 75);
+          BenefitsPreviewAndTooltipState.resetTooltipState((byte) 75);
           return;
         }
         FridgeViewProgressState.field_d.freezeNormalProgressAnimation((byte) 47);
-        va.a((byte) 75);
+        BenefitsPreviewAndTooltipState.resetTooltipState((byte) 75);
     }
 
     public static void releaseStatics(byte param0) {

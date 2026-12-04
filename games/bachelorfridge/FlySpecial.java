@@ -114,7 +114,7 @@ final class FlySpecial extends SpecialOrder {
           if (param1 != 2) {
             field_t = (String) null;
           }
-          TextInputWidget.field_E = qs.a(false, var9);
+          TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, var9);
           ProgressDialog.a(true, var13);
           var14 = param0.getFileByName((byte) 123, "UnlockTable.csv", "");
           var10 = var14;
@@ -133,9 +133,9 @@ final class FlySpecial extends SpecialOrder {
           var7 = var12;
           var2Lifetime3 = var7;
           PacketBuffer var3 = new PacketBuffer(var16);
-          qs.b(false);
-          SpriteTileOperator.a(var16, -49);
-          wv.a((byte) -73, var16);
+          CreatureArtworkAndCatalogState.buildCatalogNameLookup(false);
+          SpriteTileOperator.decodeCreatureEntryCatalog(var16, -49);
+          CreatureTypeCatalogAndRowStyle.decodeCreatureTypeCatalog((byte) -73, var16);
           AdvanceTimedTileStage.field_m = null;
           BuffVendorEvent.field_t = null;
           QuickChatParameterType.field_a = null;

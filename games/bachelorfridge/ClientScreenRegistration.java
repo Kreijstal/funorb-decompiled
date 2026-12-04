@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ClientScreenRegistration extends pu {
+final class ClientScreenRegistration extends LobbySpectateAndArchiveState {
     final static void registerClientScreen(int param0, boolean param1, int[] param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_4_0 = null;

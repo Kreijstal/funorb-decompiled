@@ -235,7 +235,7 @@ final class EmbossOperator extends TextureOperator {
             if (255 < var15) {
               var15 = 255;
             }
-            var16 = ti.field_a[(var15 * (var15 + 1) >> 1) + var14] & 255;
+            var16 = EmailFieldCaptureState.field_a[(var15 * (var15 + 1) >> 1) + var14] & 255;
             var5 = var12 * var16 >> 8;
             var4 = var16 * var13 >> 8;
             var6 = var16 * 4096 >> 8;

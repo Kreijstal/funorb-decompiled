@@ -401,24 +401,24 @@ class UiWidget extends IntrusiveNode {
         try {
           var3 = new Sprite[14];
           var2 = var3;
-          var3[1] = qs.field_l[1][param1[1]];
-          var3[0] = qs.field_l[0][param1[0]];
-          var3[2] = qs.field_l[2][param1[2]];
-          var3[3] = qs.field_l[3][param1[3]];
-          var3[5] = qs.field_l[5][param1[5]];
+          var3[1] = CreatureArtworkAndCatalogState.field_l[1][param1[1]];
+          var3[0] = CreatureArtworkAndCatalogState.field_l[0][param1[0]];
+          var3[2] = CreatureArtworkAndCatalogState.field_l[2][param1[2]];
+          var3[3] = CreatureArtworkAndCatalogState.field_l[3][param1[3]];
+          var3[5] = CreatureArtworkAndCatalogState.field_l[5][param1[5]];
           if (param0 != -863) {
             stackIn_2_0 = (Sprite[]) null;
             return stackIn_2_0;
           }
-          var3[8] = qs.field_l[8][param1[8]];
-          var3[4] = qs.field_l[4][param1[4]];
-          var3[9] = qs.field_l[9][param1[9]];
-          var3[10] = qs.field_l[10][param1[10]];
-          var3[7] = qs.field_l[7][param1[7]];
-          var3[6] = qs.field_l[6][param1[6]];
-          var3[11] = qs.field_l[11][param1[8]];
-          var3[12] = qs.field_l[12][param1[9]];
-          var3[13] = qs.field_l[13][param1[10]];
+          var3[8] = CreatureArtworkAndCatalogState.field_l[8][param1[8]];
+          var3[4] = CreatureArtworkAndCatalogState.field_l[4][param1[4]];
+          var3[9] = CreatureArtworkAndCatalogState.field_l[9][param1[9]];
+          var3[10] = CreatureArtworkAndCatalogState.field_l[10][param1[10]];
+          var3[7] = CreatureArtworkAndCatalogState.field_l[7][param1[7]];
+          var3[6] = CreatureArtworkAndCatalogState.field_l[6][param1[6]];
+          var3[11] = CreatureArtworkAndCatalogState.field_l[11][param1[8]];
+          var3[12] = CreatureArtworkAndCatalogState.field_l[12][param1[9]];
+          var3[13] = CreatureArtworkAndCatalogState.field_l[13][param1[10]];
           stackIn_4_0 = var2;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -663,7 +663,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = FlirtAnimation.f(75);
+        var5 = FlirtAnimation.getVisibleTooltipText(75);
         if (var5 == null) {
           return;
         }

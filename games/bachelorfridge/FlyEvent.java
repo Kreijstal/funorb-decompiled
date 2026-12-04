@@ -60,7 +60,7 @@ final class FlyEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            FlyEvent.a((uha) null, (PacketBuffer) null, 81, true);
+            FlyEvent.a((LobbyGameRosterEntry) null, (PacketBuffer) null, 81, true);
           }
           stackIn_3_0 = new FlyAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -154,19 +154,19 @@ final class FlyEvent extends SpecialEvent {
         }
     }
 
-    final static void a(uha param0, PacketBuffer param1, int param2, boolean param3) {
+    final static void a(LobbyGameRosterEntry param0, PacketBuffer param1, int param2, boolean param3) {
         int var8 = 0;
-        uha stackIn_6_0 = null;
+        LobbyGameRosterEntry stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
-        uha stackIn_9_0 = null;
+        LobbyGameRosterEntry stackIn_9_0 = null;
         boolean stackIn_10_1 = false;
-        uha stackIn_12_0 = null;
+        LobbyGameRosterEntry stackIn_12_0 = null;
         int stackIn_13_1 = 0;
-        uha stackIn_15_0 = null;
+        LobbyGameRosterEntry stackIn_15_0 = null;
         boolean stackIn_16_1 = false;
-        uha stackIn_21_0 = null;
+        LobbyGameRosterEntry stackIn_21_0 = null;
         boolean stackIn_22_1 = false;
-        uha stackIn_24_0 = null;
+        LobbyGameRosterEntry stackIn_24_0 = null;
         boolean stackIn_25_1 = false;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
@@ -190,29 +190,29 @@ final class FlyEvent extends SpecialEvent {
           param0.field_Pb = param1.readUnsignedByte(16711935);
           param0.field_Kb = param1.readUnsignedByte(16711935);
           var4_int = param1.readUnsignedByte(16711935);
-          stackIn_6_0 = (uha) (param0);
+          stackIn_6_0 = (LobbyGameRosterEntry) (param0);
           stackIn_7_1 = (0 != (128 & var4_int));
           stackIn_6_0.field_Bb = stackIn_7_1;
-          stackIn_9_0 = (uha) (param0);
+          stackIn_9_0 = (LobbyGameRosterEntry) (param0);
           stackIn_10_1 = ((32 & var4_int) != 0);
           stackIn_9_0.field_dc = stackIn_10_1;
-          stackIn_12_0 = (uha) (param0);
+          stackIn_12_0 = (LobbyGameRosterEntry) (param0);
           if ((16 & var4_int) != 0) {
             stackIn_13_1 = 2;
           } else {
             stackIn_13_1 = 1;
           }
           stackIn_12_0.field_Lb = stackIn_13_1;
-          stackIn_15_0 = (uha) (param0);
+          stackIn_15_0 = (LobbyGameRosterEntry) (param0);
           stackIn_16_1 = (0 != (var4_int & 64));
           stackIn_15_0.field_Zb = stackIn_16_1;
           if (param2 < 47) {
             return;
           }
-          stackIn_21_0 = (uha) (param0);
+          stackIn_21_0 = (LobbyGameRosterEntry) (param0);
           stackIn_22_1 = (param0.field_Bb) && (param0.field_Pb > param0.field_Rb);
           stackIn_21_0.field_zb = stackIn_22_1;
-          stackIn_24_0 = (uha) (param0);
+          stackIn_24_0 = (LobbyGameRosterEntry) (param0);
           stackIn_25_1 = ((var4_int & 8) != 0);
           stackIn_24_0.field_Fb = stackIn_25_1;
           stackIn_28_0 = (0 == (var4_int & 4)) ? 0 : 1;

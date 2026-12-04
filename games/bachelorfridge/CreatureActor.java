@@ -303,7 +303,7 @@ final class CreatureActor extends IntrusiveNode {
         }
         if (var3 == 0 &&
           this.field_s.statusId != 0) {
-          var4Lifetime1 = nba.a(this.field_s.statusId, false);
+          var4Lifetime1 = LobbyFrameSpriteFactory.createCreatureStatusVisual(this.field_s.statusId, false);
           if (var4Lifetime1 != null) {
             this.field_n.addLast(var4Lifetime1, true);
           }

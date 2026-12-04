@@ -40,7 +40,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_F.field_z = false;
         this.field_F.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
         this.field_C.renderer = (WidgetRenderer) ((Object) new LinkWidgetRenderer());
-        this.field_G.renderer = (WidgetRenderer) ((Object) new oka(10000536));
+        this.field_G.renderer = (WidgetRenderer) ((Object) new StandardTextFieldPainter(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
@@ -250,9 +250,9 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     final static void detachMouseListeners(int param0, java.awt.Component param1) {
         try {
-          param1.removeMouseListener(uc.field_m);
-          param1.removeMouseMotionListener(uc.field_m);
-          param1.removeFocusListener(uc.field_m);
+          param1.removeMouseListener(BacteriumTimedPoseAnimation.field_m);
+          param1.removeMouseMotionListener(BacteriumTimedPoseAnimation.field_m);
+          param1.removeFocusListener(BacteriumTimedPoseAnimation.field_m);
           FlirtEvent.field_q = 0;
           if (param0 > -14) {
             java.awt.Component var3 = (java.awt.Component) null;

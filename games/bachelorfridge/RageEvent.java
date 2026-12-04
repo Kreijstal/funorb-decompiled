@@ -56,7 +56,7 @@ final class RageEvent extends SpecialEvent {
 
     final static void e(int param0) {
         MembershipBenefitsCaptionState.field_a.setBounds(18, 31407, CreatureMovementDefinition.field_o.field_sb - (IntrusiveDeque.field_c ? 2 + (TextureCubicCurve.field_j + 2 + 40) : 0), 0, 0);
-        oca.field_n.setBounds(18, param0 ^ 31407, TextureCubicCurve.field_j + 42, CreatureMovementDefinition.field_o.field_sb - (TextureCubicCurve.field_j + 2 + 40), param0);
+        MarkBattleTileChange.field_n.setBounds(18, param0 ^ 31407, TextureCubicCurve.field_j + 42, CreatureMovementDefinition.field_o.field_sb - (TextureCubicCurve.field_j + 2 + 40), param0);
         LocalizedTextResources.field_m.layoutVerticalScrollPane((byte) -58, CreatureMovementDefinition.field_o.field_p - 20, 0, 20, CreatureMovementDefinition.field_o.field_sb, TextureCubicCurve.field_j, 2);
     }
 

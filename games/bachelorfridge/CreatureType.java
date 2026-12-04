@@ -195,13 +195,13 @@ final class CreatureType {
               }
             }
             if (var8 >= 1) {
-              us.field_c.draw(param2 + 11, param1);
+              StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
             }
             if (var8 >= 2) {
-              us.field_c.draw(18 + param2, 3 + param1);
+              StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
             }
             if (var8 >= 3) {
-              us.field_c.draw(21 + param2, 10 + param1);
+              StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
             }
             return;
           }
@@ -219,13 +219,13 @@ final class CreatureType {
             }
           }
           if (var8 >= 1) {
-            us.field_c.draw(param2 + 11, param1);
+            StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
           }
           if (var8 >= 2) {
-            us.field_c.draw(18 + param2, 3 + param1);
+            StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
           }
           if (var8 >= 3) {
-            us.field_c.draw(21 + param2, 10 + param1);
+            StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
           }
           return;
         }
@@ -246,13 +246,13 @@ final class CreatureType {
               }
             }
             if (var8Lifetime1 >= 1) {
-              us.field_c.draw(param2 + 11, param1);
+              StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
             }
             if (var8Lifetime1 >= 2) {
-              us.field_c.draw(18 + param2, 3 + param1);
+              StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
             }
             if (var8Lifetime1 >= 3) {
-              us.field_c.draw(21 + param2, 10 + param1);
+              StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
             }
             return;
           }
@@ -268,13 +268,13 @@ final class CreatureType {
             }
           }
           if (var8Lifetime1 >= 1) {
-            us.field_c.draw(param2 + 11, param1);
+            StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
           }
           if (var8Lifetime1 >= 2) {
-            us.field_c.draw(18 + param2, 3 + param1);
+            StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
           }
           if (var8Lifetime1 >= 3) {
-            us.field_c.draw(21 + param2, 10 + param1);
+            StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
           }
           return;
         }
@@ -291,13 +291,13 @@ final class CreatureType {
             }
           }
           if (var8Lifetime1 >= 1) {
-            us.field_c.draw(param2 + 11, param1);
+            StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
           }
           if (var8Lifetime1 >= 2) {
-            us.field_c.draw(18 + param2, 3 + param1);
+            StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
           }
           if (var8Lifetime1 >= 3) {
-            us.field_c.draw(21 + param2, 10 + param1);
+            StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
           }
           return;
         }
@@ -309,26 +309,26 @@ final class CreatureType {
             return;
           }
           if (var8Lifetime1 >= 1) {
-            us.field_c.draw(param2 + 11, param1);
+            StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
           }
         } else {
           if (var8Lifetime1 < 1) {
             if (var8Lifetime1 >= 2) {
-              us.field_c.draw(18 + param2, 3 + param1);
+              StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
             }
             if (var8Lifetime1 < 3) {
               return;
             }
-            us.field_c.draw(21 + param2, 10 + param1);
+            StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
             return;
           }
-          us.field_c.draw(param2 + 11, param1);
+          StartupUiAndReportTextState.field_c.draw(param2 + 11, param1);
         }
         if (var8Lifetime1 >= 2) {
-          us.field_c.draw(18 + param2, 3 + param1);
+          StartupUiAndReportTextState.field_c.draw(18 + param2, 3 + param1);
         }
         if (var8Lifetime1 >= 3) {
-          us.field_c.draw(21 + param2, 10 + param1);
+          StartupUiAndReportTextState.field_c.draw(21 + param2, 10 + param1);
         }
         return;
     }
@@ -386,8 +386,8 @@ final class CreatureType {
             CreatureType.initializeAttackShapeNameIndex((byte) 26);
           }
           BattleResultsMenu.field_h = new IntrusiveNodeHashTable(16);
-          for (var1_int = 0; var1_int < ol.field_l.length; var1_int++) {
-            BattleResultsMenu.field_h.put((long)ol.field_l[var1_int].hashCode(), (byte) -55, new IntegerValueNode(var1_int));
+          for (var1_int = 0; var1_int < EmailDomainAndSampleSupport.field_l.length; var1_int++) {
+            BattleResultsMenu.field_h.put((long)EmailDomainAndSampleSupport.field_l[var1_int].hashCode(), (byte) -55, new IntegerValueNode(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

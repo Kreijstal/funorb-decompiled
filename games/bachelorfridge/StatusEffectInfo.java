@@ -37,7 +37,7 @@ final class StatusEffectInfo {
           }
           RisingBeamAnimation.selectMusicForClientState((byte) 22, ClientModeAndKeyboardState.field_m);
           OhNoEvent.field_s = ClientModeAndKeyboardState.field_m;
-          TimedAreaAttackAnimation.field_w = sia.field_h;
+          TimedAreaAttackAnimation.field_w = OrbitingCreatureHighlight.field_h;
           SplitAnimation.field_v = 0;
           if (ClientModeAndKeyboardState.field_m != 1 &&
             ClientModeAndKeyboardState.field_m != -3) {

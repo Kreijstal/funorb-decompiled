@@ -74,7 +74,7 @@ final class ScavengerSpecial extends SpecialOrder {
         if (param0 != 0) {
           ScavengerSpecial.releaseStatics(24);
         }
-        return rba.field_a.field_wb;
+        return LobbyPlayerPanelAndNoiseState.field_a.field_wb;
     }
 
     ScavengerSpecial(int param0, BattleCreature param1) {

@@ -28,11 +28,11 @@ final class RatedQueueAndKeyboardState {
         if (0 != param0) {
           if (param0 == 1) {
             IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
-            sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[2], 256, 96);
+            ModalDialogSoundState.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[2], 256, 96);
             IntHashTable.field_c.setLoopCount(-1);
-            sla.field_a.setLoopCount(-1);
-            ofa.a(0, IntHashTable.field_c);
-            ofa.a(0, sla.field_a);
+            ModalDialogSoundState.field_a.setLoopCount(-1);
+            FridgePanelLayout.registerSampleStreamForPlayback(0, IntHashTable.field_c);
+            FridgePanelLayout.registerSampleStreamForPlayback(0, ModalDialogSoundState.field_a);
             if (param1 != -1) {
               RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
               return;
@@ -48,14 +48,14 @@ final class RatedQueueAndKeyboardState {
               return;
             }
             IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
-            sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[5], 256, 96);
+            ModalDialogSoundState.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[5], 256, 96);
             BattleSoundAndDisarmState.field_b = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[4], 256, 96);
             IntHashTable.field_c.setLoopCount(-1);
-            sla.field_a.setLoopCount(-1);
+            ModalDialogSoundState.field_a.setLoopCount(-1);
             BattleSoundAndDisarmState.field_b.setLoopCount(-1);
-            ofa.a(0, IntHashTable.field_c);
-            ofa.a(~param1, sla.field_a);
-            ofa.a(0, BattleSoundAndDisarmState.field_b);
+            FridgePanelLayout.registerSampleStreamForPlayback(0, IntHashTable.field_c);
+            FridgePanelLayout.registerSampleStreamForPlayback(~param1, ModalDialogSoundState.field_a);
+            FridgePanelLayout.registerSampleStreamForPlayback(0, BattleSoundAndDisarmState.field_b);
             if (param1 == -1) {
               return;
             }
@@ -63,11 +63,11 @@ final class RatedQueueAndKeyboardState {
             return;
           }
           IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
-          sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[3], 256, 96);
+          ModalDialogSoundState.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[3], 256, 96);
           IntHashTable.field_c.setLoopCount(-1);
-          sla.field_a.setLoopCount(-1);
-          ofa.a(param1 + 1, IntHashTable.field_c);
-          ofa.a(0, sla.field_a);
+          ModalDialogSoundState.field_a.setLoopCount(-1);
+          FridgePanelLayout.registerSampleStreamForPlayback(param1 + 1, IntHashTable.field_c);
+          FridgePanelLayout.registerSampleStreamForPlayback(0, ModalDialogSoundState.field_a);
           if (param1 == -1) {
             return;
           }
@@ -76,7 +76,7 @@ final class RatedQueueAndKeyboardState {
         }
         IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[0], 256, 96);
         IntHashTable.field_c.setLoopCount(-1);
-        ofa.a(0, IntHashTable.field_c);
+        FridgePanelLayout.registerSampleStreamForPlayback(0, IntHashTable.field_c);
         if (param1 == -1) {
           return;
         }

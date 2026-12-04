@@ -99,7 +99,7 @@ final class FridgeInterface {
           if (param0 != 11) {
             this.field_q = (CreatureProfileDialog) null;
           }
-          rba.a(CreatureBounceAnimation.field_m, (byte) 58);
+          LobbyPlayerPanelAndNoiseState.a(CreatureBounceAnimation.field_m, (byte) 58);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.H(" + param0 + ')');
         }
@@ -265,7 +265,7 @@ final class FridgeInterface {
                   stackIn_120_1 = true;
                 }
                 if (!(stackIn_120_0 & !stackIn_120_1) ||
-                  4 == nd.field_h &&
+                  4 == ShieldTileAnimation.field_h &&
                   2 == FoodListSelectionState.field_c) {
                   this.field_t = false;
                   FoodListSelectionState.field_c = 0;
@@ -307,7 +307,7 @@ final class FridgeInterface {
                 this.field_d.field_c.field_k.field_a == 1)) {
                 stackIn_142_0 = (1 == FoodListSelectionState.field_c);
                 if ((!stackIn_142_0 & this.field_p) &&
-                  (decompiledFrameRemainder0 = (nd.field_h == 4))) {
+                  (decompiledFrameRemainder0 = (ShieldTileAnimation.field_h == 4))) {
                   decompiledFrameRemainder0 = (2 == FoodListSelectionState.field_c);
                 }
                 if (decompiledFrameRemainder0) {

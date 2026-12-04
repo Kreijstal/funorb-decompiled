@@ -15,7 +15,7 @@ final class LobbyDialogFrameState {
         try {
           LabeledWidgetContainer.field_I = param0;
           DraggableWidgetContainer.field_I = param1;
-          wo.field_j = param2;
+          TransformedCreatureSpriteBank.field_j = param2;
           if (param3) {
             field_a = (String) null;
           }
@@ -25,7 +25,7 @@ final class LobbyDialogFrameState {
     }
 
     final static void playLobbyInterfaceSound(int param0) {
-        ol.playSoundEffect(IconButtonMenuScreen.field_i[param0], true);
+        EmailDomainAndSampleSupport.playSoundEffect(IconButtonMenuScreen.field_i[param0], true);
     }
 
     static {

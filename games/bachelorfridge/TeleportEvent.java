@@ -54,22 +54,22 @@ final class TeleportEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final static jna a(PacketBuffer param0, boolean param1) {
-        jna var2 = null;
+    final static ChatComposerAndPacketNode readPacketNode(PacketBuffer param0, boolean param1) {
+        ChatComposerAndPacketNode var2 = null;
         RuntimeException var2_ref = null;
-        jna stackIn_2_0 = null;
-        jna stackIn_4_0 = null;
+        ChatComposerAndPacketNode stackIn_2_0 = null;
+        ChatComposerAndPacketNode stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            stackIn_2_0 = (jna) null;
+            stackIn_2_0 = (ChatComposerAndPacketNode) null;
             return stackIn_2_0;
           }
-          var2 = new jna();
-          var2.a(-115, param0);
+          var2 = new ChatComposerAndPacketNode();
+          var2.readNodePacketFields(-115, param0);
           stackIn_4_0 = var2;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

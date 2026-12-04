@@ -43,7 +43,7 @@ final class LevitateEvent extends SpecialEvent {
     }
 
     final static void playRandomCreatureSound(int param0, int param1) {
-        ol.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][param0 + DiveBomberAnimation.nextIntBelowBound(3, BattleSoundAndDisarmState.field_a, -2147483648)], true);
+        EmailDomainAndSampleSupport.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][param0 + DiveBomberAnimation.nextIntBelowBound(3, BattleSoundAndDisarmState.field_a, -2147483648)], true);
     }
 
     LevitateEvent(int param0, CreatureRef param1) {

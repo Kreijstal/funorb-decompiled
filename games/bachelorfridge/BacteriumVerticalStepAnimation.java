@@ -52,7 +52,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
             for (var11 = param6; param2 > var11; var11++) {
               var12 = EmbossOperator.field_k[var11];
               if (!param3) {
-                stackIn_23_0 = uc.field_k[var12];
+                stackIn_23_0 = BacteriumTimedPoseAnimation.field_k[var12];
               } else {
                 stackIn_23_0 = ChatComposerState.field_a[var12];
               }
@@ -150,18 +150,18 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         var1 = 92 / ((0 - param0) / 52);
         AnimationNode.field_i = null;
         if (CreaturePartTransform.field_i) {
-          oq.field_b.showConnectionFailure(2113632);
+          AccountDialogAndTextJoinState.field_b.showConnectionFailure(2113632);
         } else {
           var2 = ChargeAttackAnimation.field_o;
           if (0 < var2) {
             if (var2 != 1) {
-              AnimationNode.field_i = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var2)}, ra.field_j);
+              AnimationNode.field_i = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var2)}, NoEffectSpecialAnimation.field_j);
             } else {
               AnimationNode.field_i = ClientCanvasLayoutState.field_a;
             }
-            AnimationNode.field_i = rca.a(0, new CharSequence[]{(CharSequence) ((Object) AnimationNode.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) DualLinkNode.field_j)});
+            AnimationNode.field_i = MonochromeCacheRowSlot.joinAllText(0, new CharSequence[]{(CharSequence) ((Object) AnimationNode.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) DualLinkNode.field_j)});
           }
-          oq.field_b.closeDialog(-97);
+          AccountDialogAndTextJoinState.field_b.closeDialog(-97);
           IconButtonMenuScreen.showClientMessagePanel(2);
         }
     }

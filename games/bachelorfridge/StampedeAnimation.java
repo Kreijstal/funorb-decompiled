@@ -53,7 +53,7 @@ final class StampedeAnimation extends EventAnimation {
           LevitateAnimation.field_v = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_bottom", param1, -84);
           RandomBrickOperator.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("commonui", param1, -59, "jagex_logo_grey");
           DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);
-          LobbyConnectionMessages.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
+          LobbyConnectionMessages.field_q = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
           LoginBrowserState.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
           InterfaceFontState.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
           GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
@@ -62,8 +62,8 @@ final class StampedeAnimation extends EventAnimation {
           var5 = RageSpecial.loadIndexedSpriteFramesByName(29611, "commonui", "screen_options", param1);
           DateInputWidget.field_G = new IndexedSprite[4];
           StartupStatusTranslations.field_l = new IndexedSprite[4];
-          nea.field_Bb = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{StartupStatusTranslations.field_l, nea.field_Bb, DateInputWidget.field_G};
+          SocialContactListRow.field_Bb = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{StartupStatusTranslations.field_l, SocialContactListRow.field_Bb, DateInputWidget.field_G};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -84,7 +84,7 @@ final class StampedeAnimation extends EventAnimation {
             }
           }
           var9Lifetime1 = var17.field_p;
-          uc.pushRasterState(39);
+          BacteriumTimedPoseAnimation.pushRasterState(39);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
           var10 = new Sprite(var9Lifetime1, var9Lifetime1);

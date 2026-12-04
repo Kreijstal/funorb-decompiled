@@ -61,32 +61,32 @@ final class AttackOrder extends CreatureOrder {
           var17 = new PacketBuffer(param1);
           var18 = var17;
           var18.position = param1.length - 2;
-          ok.field_vb = var18.readUnsignedShort((byte) 62);
-          InsanoSauceSpecial.field_s = new int[ok.field_vb];
-          AirstrikeAnimation.field_D = new int[ok.field_vb];
-          BananarangAnimation.field_P = new byte[ok.field_vb][];
-          WrappedAngleInterpolator.field_d = new byte[ok.field_vb][];
-          UnratedGameLabelState.field_b = new boolean[ok.field_vb];
-          MartyrDefeatAnimation.field_j = new int[ok.field_vb];
-          ArrayWidgetContainer.field_A = new int[ok.field_vb];
-          var18.position = -(8 * ok.field_vb) + param1.length - 7;
-          ok.field_Bb = var18.readUnsignedShort((byte) 101);
+          LobbyRosterPanel.field_vb = var18.readUnsignedShort((byte) 62);
+          InsanoSauceSpecial.field_s = new int[LobbyRosterPanel.field_vb];
+          AirstrikeAnimation.field_D = new int[LobbyRosterPanel.field_vb];
+          BananarangAnimation.field_P = new byte[LobbyRosterPanel.field_vb][];
+          WrappedAngleInterpolator.field_d = new byte[LobbyRosterPanel.field_vb][];
+          UnratedGameLabelState.field_b = new boolean[LobbyRosterPanel.field_vb];
+          MartyrDefeatAnimation.field_j = new int[LobbyRosterPanel.field_vb];
+          ArrayWidgetContainer.field_A = new int[LobbyRosterPanel.field_vb];
+          var18.position = -(8 * LobbyRosterPanel.field_vb) + param1.length - 7;
+          LobbyRosterPanel.field_Bb = var18.readUnsignedShort((byte) 101);
           MassPoisonEvent.field_r = var18.readUnsignedShort((byte) 60);
           var3 = (var18.readUnsignedByte(16711935) & 255) + 1;
-          for (var4 = 0; var4 < ok.field_vb; var4++) {
+          for (var4 = 0; var4 < LobbyRosterPanel.field_vb; var4++) {
             MartyrDefeatAnimation.field_j[var4] = var17.readUnsignedShort((byte) 57);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < ok.field_vb; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < LobbyRosterPanel.field_vb; var4Lifetime1++) {
             AirstrikeAnimation.field_D[var4Lifetime1] = var18.readUnsignedShort((byte) 99);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < ok.field_vb; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < LobbyRosterPanel.field_vb; var4Lifetime2++) {
             ArrayWidgetContainer.field_A[var4Lifetime2] = var18.readUnsignedShort((byte) 67);
           }
           var4Lifetime3 = 7 % ((param0 - 60) / 48);
-          for (var5 = 0; var5 < ok.field_vb; var5++) {
+          for (var5 = 0; var5 < LobbyRosterPanel.field_vb; var5++) {
             InsanoSauceSpecial.field_s[var5] = var18.readUnsignedShort((byte) 105);
           }
-          var18.position = param1.length - (7 + 8 * ok.field_vb + (3 * var3 - 3));
+          var18.position = param1.length - (7 + 8 * LobbyRosterPanel.field_vb + (3 * var3 - 3));
           LoginIdentifierType.field_f = new int[var3];
           for (var5Lifetime1 = 1; var3 > var5Lifetime1; var5Lifetime1++) {
             LoginIdentifierType.field_f[var5Lifetime1] = var18.readUnsignedMedium(3);
@@ -95,7 +95,7 @@ final class AttackOrder extends CreatureOrder {
             }
           }
           var18.position = 0;
-          for (var5Lifetime2 = 0; ok.field_vb > var5Lifetime2; var5Lifetime2++) {
+          for (var5Lifetime2 = 0; LobbyRosterPanel.field_vb > var5Lifetime2; var5Lifetime2++) {
             var6 = ArrayWidgetContainer.field_A[var5Lifetime2];
             var7 = InsanoSauceSpecial.field_s[var5Lifetime2];
             var8 = var6 * var7;
@@ -558,7 +558,7 @@ final class AttackOrder extends CreatureOrder {
         } else {
           if (0 == (1 << ActiveBattleScreenState.field_c.field_n & ActiveBattleScreenState.field_c.field_h.field_f)) {
             if (ActiveBattleScreenState.field_c.field_h.field_f != 0) {
-              ArenaBoardLayout.field_k[12] = iia.field_o;
+              ArenaBoardLayout.field_k[12] = EliminateBattleTeamChange.field_o;
             } else {
               if ((1 << ActiveBattleScreenState.field_c.field_h.playerCount) - 1 == (1 << ActiveBattleScreenState.field_c.field_n | ActiveBattleScreenState.field_c.field_V)) {
                 ArenaBoardLayout.field_k[12] = MissileLaunchTileReveal.field_k;

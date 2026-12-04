@@ -37,7 +37,7 @@ final class TextureCubicCurve extends TextureShape {
           var9 = this.field_h * param2 >> 12;
           var10 = this.field_k * param0 >> 12;
           var11 = param2 * this.field_m >> 12;
-          ok.drawClippedCubicCurve(var5, false, var11, var7, var4, var6, var8, var9, var10, this.field_f);
+          LobbyRosterPanel.drawClippedCubicCurve(var5, false, var11, var7, var4, var6, var8, var9, var10, this.field_f);
           return;
         }
     }

@@ -81,7 +81,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         int var11 = 0;
         int var12 = 0;
         try {
-          qc.field_b.field_Z = param5;
+          FridgeFoodGroup.field_b.field_Z = param5;
           if (2 == ChatComposerState.field_d) {
             ChangeCreatureStatOrHealthEffect.field_k.field_Z = NanoGameClock.field_l;
           } else {
@@ -97,7 +97,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var11 = ChangeCreatureStatOrHealthEffect.field_k.measurePreferredWidth(-1);
           ChangeCreatureStatOrHealthEffect.field_k.setBounds(param1, 31407, var11, -var11 + (var9_int - 5), var10);
           var12 = param1 + (var10 + 5);
-          qc.field_b.setBounds(param8, 31407, var9_int, 0, 0);
+          FridgeFoodGroup.field_b.setBounds(param8, 31407, var9_int, 0, 0);
           RestoreOriginalTileChange.field_m.setBounds(var12, 31407, var9_int, 0, param8);
           if (param3 > -114) {
             field_w = (String) null;
@@ -263,7 +263,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (0 == var2) {
-            var9 = (MeshProjectionScratch) (us.field_e.beginForward((byte) 90));
+            var9 = (MeshProjectionScratch) (StartupUiAndReportTextState.field_e.beginForward((byte) 90));
             if (var9 == null) {
               GameStartedAndIgnoreListState.a((byte) -118);
               return;
@@ -328,7 +328,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            sia.writeReflectionCheckReply(var1, 108);
+            OrbitingCreatureHighlight.writeReflectionCheckReply(var1, 108);
             StandardContentDialog.field_fb.writeLengthByte((byte) -68, var1.position - var2);
           }
           return;

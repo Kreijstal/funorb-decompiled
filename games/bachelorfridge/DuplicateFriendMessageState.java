@@ -27,8 +27,8 @@ final class DuplicateFriendMessageState {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (oq.field_b != null) {
-            oq.field_b.closeDialog(param2 - 85);
+          if (AccountDialogAndTextJoinState.field_b != null) {
+            AccountDialogAndTextJoinState.field_b.closeDialog(param2 - 85);
           }
           FridgeScreen.field_e = new LoginPanel(param0, param1, false, true, true);
           ClientSurfaceAndLobbyLabels.field_l.replaceContent(FridgeScreen.field_e, param2 + 24);

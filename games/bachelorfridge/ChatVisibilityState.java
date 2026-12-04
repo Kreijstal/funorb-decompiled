@@ -68,7 +68,7 @@ final class ChatVisibilityState {
     }
 
     final static boolean isAvailableChatContact(String param0, long param1, int param2) {
-        nea var4 = null;
+        SocialContactListRow var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
         boolean stackIn_8_0 = false;

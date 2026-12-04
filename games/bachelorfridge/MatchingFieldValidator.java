@@ -95,7 +95,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 }
               }
               if (1 == ClientModeAndKeyboardState.field_m) {
-                sia.field_h = true;
+                OrbitingCreatureHighlight.field_h = true;
               }
               return;
             }
@@ -121,7 +121,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
         }
         if (1 == ClientModeAndKeyboardState.field_m) {
-          sia.field_h = true;
+          OrbitingCreatureHighlight.field_h = true;
         }
     }
 
@@ -157,12 +157,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var11 = 0;
           for (var12 = 0; 6 > var12; var12++) {
             if (var12 >= 5 ||
-              null != r.field_l[var12]) {
+              null != FridgeTutorialAndAssetState.field_l[var12]) {
               var13 = (-6 + SoundCache.field_a.field_p + 2) * var11 / (ArchiveIndex.field_k + 1) + 3;
               var11++;
               var7Lifetime1 = -var13 + (3 + ((2 + (-6 + SoundCache.field_a.field_p)) * var11 / (ArchiveIndex.field_k + 1) - 2));
               if (var12 < 5) {
-                r.field_l[var12].setBounds(var7Lifetime1, 31407, var8, var6_int, var13);
+                FridgeTutorialAndAssetState.field_l[var12].setBounds(var7Lifetime1, 31407, var8, var6_int, var13);
                 TimedCreaturePoseAnimation.field_o[var12].setBounds(var7Lifetime1, 31407, var9 - param1, param1, 0);
                 PasswordValidator.field_i[var12].setBounds(-param2 + var7Lifetime1 - param2, 31407, param0, var9, param2);
                 ArenaIntroductionTutorialLesson.field_m[var12].setBounds(var7Lifetime1 + (-param2 - param2), 31407, var8 - param1 - var10, var10, param2);

@@ -44,8 +44,8 @@ final class TileParticleBurst extends TileEffect {
             fieldTemp$2 = var2_ref.field_r + 1;
             var2_ref.field_r = var2_ref.field_r + 1;
             var3 = 8191 & 8192 * fieldTemp$2 / var2_ref.field_s;
-            var2_ref.field_p = via.sampleFixedPointSine(var3, (byte) 125) >> 12;
-            var2_ref.field_k = -((via.sampleFixedPointSine(var3, (byte) 109) >> 12) + 20);
+            var2_ref.field_p = RadialSelectorPainter.sampleFixedPointSine(var3, (byte) 125) >> 12;
+            var2_ref.field_k = -((RadialSelectorPainter.sampleFixedPointSine(var3, (byte) 109) >> 12) + 20);
             var2_ref.field_g = ManifestFileEntry.lookupFixedPointCosine(var3, (byte) -128) >> 12;
             var2_ref.update(true);
             stackIn_10_0 = var2_ref.field_h;
@@ -76,8 +76,8 @@ final class TileParticleBurst extends TileEffect {
             fieldTemp$1 = var2_refLifetime1.field_r + 1;
             var2_refLifetime1.field_r = var2_refLifetime1.field_r + 1;
             var3Lifetime1 = 8191 & 8192 * fieldTemp$1 / var2_refLifetime1.field_s;
-            var2_refLifetime1.field_p = via.sampleFixedPointSine(var3Lifetime1, (byte) 125) >> 12;
-            var2_refLifetime1.field_k = -((via.sampleFixedPointSine(var3Lifetime1, (byte) 109) >> 12) + 20);
+            var2_refLifetime1.field_p = RadialSelectorPainter.sampleFixedPointSine(var3Lifetime1, (byte) 125) >> 12;
+            var2_refLifetime1.field_k = -((RadialSelectorPainter.sampleFixedPointSine(var3Lifetime1, (byte) 109) >> 12) + 20);
             var2_refLifetime1.field_g = ManifestFileEntry.lookupFixedPointCosine(var3Lifetime1, (byte) -128) >> 12;
             var2_refLifetime1.update(true);
             stackIn_29_0 = var2_refLifetime1.field_h;
@@ -106,8 +106,8 @@ final class TileParticleBurst extends TileEffect {
           fieldTemp$0 = var2_refLifetime2.field_r + 1;
           var2_refLifetime2.field_r = var2_refLifetime2.field_r + 1;
           var3Lifetime2 = 8191 & 8192 * fieldTemp$0 / var2_refLifetime2.field_s;
-          var2_refLifetime2.field_p = via.sampleFixedPointSine(var3Lifetime2, (byte) 125) >> 12;
-          var2_refLifetime2.field_k = -((via.sampleFixedPointSine(var3Lifetime2, (byte) 109) >> 12) + 20);
+          var2_refLifetime2.field_p = RadialSelectorPainter.sampleFixedPointSine(var3Lifetime2, (byte) 125) >> 12;
+          var2_refLifetime2.field_k = -((RadialSelectorPainter.sampleFixedPointSine(var3Lifetime2, (byte) 109) >> 12) + 20);
           var2_refLifetime2.field_g = ManifestFileEntry.lookupFixedPointCosine(var3Lifetime2, (byte) -128) >> 12;
           var2_refLifetime2.update(true);
           stackIn_43_0 = var2_refLifetime2.field_h;

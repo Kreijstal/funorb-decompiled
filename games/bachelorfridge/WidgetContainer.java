@@ -90,7 +90,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean a(byte param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(byte param0, ResourceArchive param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -117,7 +117,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(double param0, int param1) {
+    final static void updateGammaLookupTable(double param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -134,7 +134,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (DualLinkDeque.field_e != param0) {
             for (var3_int = 0; var3_int < 256; var3_int++) {
               var4 = (int)(255.0 * Math.pow((double)var3_int / 255.0, param0));
-              stackIn_9_0 = jna.field_f;
+              stackIn_9_0 = ChatComposerAndPacketNode.field_f;
               stackIn_9_1 = var3_int;
               if (var4 > 255) {
                 stackIn_10_2 = 255;
@@ -182,7 +182,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var2 = new IntrusiveDequeCursor(this.children);
         if (param0 >= -26) {
           var5 = (ResourceArchive) null;
-          WidgetContainer.a((byte) 113, (ResourceArchive) null);
+          WidgetContainer.tryLoadAllArchiveGroups((byte) 113, (ResourceArchive) null);
         }
         var3 = (UiWidget) (var2.beginForward((byte) 106));
         while (var3 != null) {

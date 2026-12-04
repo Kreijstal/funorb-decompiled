@@ -191,12 +191,12 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_L.field_z = false;
         this.field_L.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
         this.field_M.renderer = (WidgetRenderer) ((Object) new LinkWidgetRenderer());
-        this.field_C.renderer = (WidgetRenderer) ((Object) new oka(10000536));
-        oka dupTemp$0 = new oka(10000536);
+        this.field_C.renderer = (WidgetRenderer) ((Object) new StandardTextFieldPainter(10000536));
+        StandardTextFieldPainter dupTemp$0 = new StandardTextFieldPainter(10000536);
         this.field_K.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_I.renderer = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_D.renderer = (WidgetRenderer) ((Object) new oka(10000536));
-        this.field_H.renderer = (WidgetRenderer) ((Object) new pt());
+        this.field_D.renderer = (WidgetRenderer) ((Object) new StandardTextFieldPainter(10000536));
+        this.field_H.renderer = (WidgetRenderer) ((Object) new FrameAndConfirmButtonPainter());
         PasswordMaskedTextRenderer dupTemp$1 = new PasswordMaskedTextRenderer(10000536);
         this.field_F.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$1);
@@ -208,7 +208,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_F, BacteriumHorizontalSlideAnimation.field_m, AccountConfirmationAndInputState.field_a, 170) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_C, FridgeInterface.field_u, DreamsAnimation.field_v, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(ResourceArchive.field_h, var3, 170, (byte) -32, this.field_D);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_H, true, this.width - 120, 5, LoginBrowserState.field_l, 11579568, ona.field_vb);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_H, true, this.width - 120, 5, LoginBrowserState.field_l, 11579568, FridgeFoodIconWidget.field_vb);
         this.addChild(var4, 38);
         var3 = var3 + var4.height;
         DefaultWidgetRenderer var5 = new DefaultWidgetRenderer(InterfaceFontState.field_a, 0, 0, 0, 0, 16777215, -1, 0, 0, InterfaceFontState.field_a.field_u, -1, 2147483647, true);

@@ -5,7 +5,7 @@ final class MeshFaceNormal {
     int field_b;
     int field_a;
     int field_e;
-    static ofa field_c;
+    static FridgePanelLayout field_c;
     static String field_d;
 
     final static void shutdownAppletServices(boolean param0) {
@@ -28,7 +28,7 @@ final class MeshFaceNormal {
 
     public static void releaseStatics(int param0) {
         if (param0 != 1) {
-          field_c = (ofa) null;
+          field_c = (FridgePanelLayout) null;
           field_c = null;
           field_d = null;
           return;

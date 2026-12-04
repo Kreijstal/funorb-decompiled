@@ -248,7 +248,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_O = new InteractiveWidget(MouseWheelInput.field_b, (WidgetListener) (this));
             }
           }
-          this.field_Q.renderer = (WidgetRenderer) ((Object) new oka(10000536));
+          this.field_Q.renderer = (WidgetRenderer) ((Object) new StandardTextFieldPainter(10000536));
           this.field_H.renderer = (WidgetRenderer) ((Object) new PasswordMaskedTextRenderer(10000536));
           var6 = new ThreePieceButtonRenderer();
           this.field_M.renderer = (WidgetRenderer) ((Object) var6);

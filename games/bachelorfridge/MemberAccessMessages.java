@@ -23,7 +23,7 @@ final class MemberAccessMessages {
         MusicPatchEnvelope.field_a[DirectionalCreatureParticleSweep.field_l] = param0;
         EmbossOperator.field_k[DirectionalCreatureParticleSweep.field_l] = DirectionalCreatureParticleSweep.field_l;
         ChatComposerState.field_a[DirectionalCreatureParticleSweep.field_l] = param1;
-        if (param1 >= waa.field_a) {
+        if (param1 >= StatisticsBoundsAndArchiveErrors.field_a) {
           if (HslAdjustOperator.field_u < param1) {
             AccountRequestState.field_c = param1;
           }
@@ -37,7 +37,7 @@ final class MemberAccessMessages {
             stackIn_34_0 = 0;
           }
           var7 = stackIn_34_0;
-          uc.field_k[DirectionalCreatureParticleSweep.field_l] = var7;
+          BacteriumTimedPoseAnimation.field_k[DirectionalCreatureParticleSweep.field_l] = var7;
           if (var7 < ScavengerSpecial.field_r) {
             ScavengerSpecial.field_r = var7;
           }
@@ -64,7 +64,7 @@ final class MemberAccessMessages {
           stackIn_7_0 = 0;
         }
         var7Lifetime1 = stackIn_7_0;
-        uc.field_k[DirectionalCreatureParticleSweep.field_l] = var7Lifetime1;
+        BacteriumTimedPoseAnimation.field_k[DirectionalCreatureParticleSweep.field_l] = var7Lifetime1;
         if (var7Lifetime1 < ScavengerSpecial.field_r) {
           ScavengerSpecial.field_r = var7Lifetime1;
         }

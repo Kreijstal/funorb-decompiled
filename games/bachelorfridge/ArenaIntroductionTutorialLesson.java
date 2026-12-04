@@ -67,7 +67,7 @@ final class ArenaIntroductionTutorialLesson extends TutorialLesson {
         if (this.field_e != 1) {
           return;
         }
-        MatchResultBattleUpdate.a(sia.field_j, 8640, 22997, 33000, var2 + 4096, 6480, 4096 + var2, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
+        MatchResultBattleUpdate.a(OrbitingCreatureHighlight.field_j, 8640, 22997, 33000, var2 + 4096, 6480, 4096 + var2, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
     }
 
     ArenaIntroductionTutorialLesson() {

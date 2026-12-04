@@ -30,7 +30,7 @@ final class OhNoEvent extends SpecialEvent {
         LoginCredentials.field_a = null;
         SnowAnimation.field_y = null;
         RageSpecial.field_p = null;
-        uu.field_vb = null;
+        FridgeFoodListTile.field_vb = null;
         LobbyEntryStyleAndIconState.field_b = null;
         ClientSurfaceAndLobbyLabels.field_f = null;
         LobbyOptionAndEffectSprites.field_b = null;
@@ -67,7 +67,7 @@ final class OhNoEvent extends SpecialEvent {
         FridgeViewProgressState.field_b = null;
         MenuAndFriendRemovalState.field_a = null;
         StripedProgressWidget.field_F = null;
-        sia.field_g = null;
+        OrbitingCreatureHighlight.field_g = null;
         QuickChatMenu.field_wb = null;
         ProxyAuthenticationRequiredException.field_a = null;
         DebouncedFieldValidator.field_b = null;

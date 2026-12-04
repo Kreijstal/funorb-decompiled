@@ -130,7 +130,7 @@ final class ProgressDialog extends ResizableModalDialog {
         int var22 = 0;
         var22 = BachelorFridge.field_y;
         try {
-          TextInputWidget.field_E = qs.a(false, new PacketBuffer(param1));
+          TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, new PacketBuffer(param1));
           WhirlpoolDigest.field_e = new MoveDefinition[TextInputWidget.field_E.length - 1];
           VerticalGradientOperator.field_m = 0;
           var2_int = 1;
@@ -179,7 +179,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var17 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 11, -16306);
               var18 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 12, -16306);
               var19 = SmallFoodCategoryIcons.a(13, 207, var2_int);
-              var20 = oaa.a(-74, var2_int);
+              var20 = TileFlameAndSharedArtwork.lookupCatalogNameIndex(-74, var2_int);
               var21 = PasswordValidator.a(var2_int, (byte) 83);
               TileOperator.a(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
             }

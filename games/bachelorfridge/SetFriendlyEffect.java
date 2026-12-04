@@ -106,11 +106,11 @@ final class SetFriendlyEffect extends EventEffect {
 
     final static void drawModalOverlay(byte param0, boolean param1) {
         if (param0 == -1) {
-          rda.a(param0 + 1, param1, true);
+          LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
           return;
         }
         SetFriendlyEffect.a(-108, -62, 102);
-        rda.a(param0 + 1, param1, true);
+        LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
     }
 
     static {
@@ -120,10 +120,10 @@ final class SetFriendlyEffect extends EventEffect {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void drawModalOverlayWithIntGuard(int param0, boolean param1) {
         if (param0 == -1) {
-          rda.a(param0 + 1, param1, true);
+          LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
           return;
         }
         SetFriendlyEffect.a(-108, -62, 102);
-        rda.a(param0 + 1, param1, true);
+        LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
     }
 }

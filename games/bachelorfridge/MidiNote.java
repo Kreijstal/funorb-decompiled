@@ -57,7 +57,7 @@ final class MidiNote extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = pi.loadColorSpriteFramesByName(param1, -8845, param2, param0);
+          var5 = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, param2, param0);
           var4 = var5;
           var5[1].field_n = var5[1].field_q;
           var5[3].field_o = var5[3].field_p;

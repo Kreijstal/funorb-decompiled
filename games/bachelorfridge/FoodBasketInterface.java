@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FoodBasketInterface extends pu {
+final class FoodBasketInterface extends LobbySpectateAndArchiveState {
     static UiComponent field_l;
 
     public static void clearStaticReferences(byte param0) {

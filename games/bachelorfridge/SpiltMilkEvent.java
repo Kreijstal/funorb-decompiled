@@ -160,7 +160,7 @@ final class SpiltMilkEvent extends SpecialEvent {
             if (GameOptionValueList.field_c != null &&
               GameOptionValueList.field_c.field_f) {
               FridgeRoutePlanner.leaveFullscreen((byte) 112);
-              BattleVictoryWarningAndAssets.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(BattleVictoryWarningAndAssets.field_e, r.field_m)), (byte) 93);
+              BattleVictoryWarningAndAssets.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(BattleVictoryWarningAndAssets.field_e, FridgeTutorialAndAssetState.field_m)), (byte) 93);
             }
             return;
           }

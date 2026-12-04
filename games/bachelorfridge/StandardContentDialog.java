@@ -6,7 +6,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static BitPacketBuffer field_fb;
     static long field_hb;
 
-    final static void a(int param0, mha param1, boolean param2) {
+    final static void a(int param0, QueuedHighscoreQuery param1, boolean param2) {
         BitPacketBuffer var3 = field_fb;
         var3.writeCipheredByte(param0, (byte) 122);
         if (!param2) {

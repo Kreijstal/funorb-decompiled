@@ -97,7 +97,7 @@ final class StartFloodEffect extends EventEffect {
           }
           LobbyConnectionMessages.field_n = true;
           if (BoardChangeAnimation.field_j == 0) {
-            var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, -125);
+            var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, ChatInputPrompt.field_wb, CreaturePoseAnimation.field_o, -125);
             var4 = var3_int + 3;
             LobbyConnectionMessages.field_l = new int[var4];
             SingleButtonNoticeDialog.field_h = new String[var4];
@@ -116,7 +116,7 @@ final class StartFloodEffect extends EventEffect {
             LobbyConnectionMessages.field_l[-1 + var4] = 1;
             FridgePlayerProfile.field_l[1] = 5;
           } else if (BoardChangeAnimation.field_j == 1) {
-            var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, 125);
+            var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, ChatInputPrompt.field_wb, CreaturePoseAnimation.field_o, 125);
             var4 = var3_int + 2;
             LobbyConnectionMessages.field_l = new int[var4];
             SingleButtonNoticeDialog.field_h = new String[var4];
@@ -318,7 +318,7 @@ final class StartFloodEffect extends EventEffect {
             EdgeDetectOperator.field_l = stackIn_116_0 + stackIn_117_1;
           }
           HailSpecial.field_s = BoundedRandomAccessFile.field_c - (EdgeDetectOperator.field_l >> 1);
-          a.field_m = new int[SingleButtonNoticeDialog.field_h.length][];
+          PassiveMoveDefinition.field_m = new int[SingleButtonNoticeDialog.field_h.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = HailSpecial.field_s;
           while (SingleButtonNoticeDialog.field_h.length > var4Lifetime3) {
@@ -329,11 +329,11 @@ final class StartFloodEffect extends EventEffect {
               var7Lifetime2 = FreezerPadlockSprite.measureMenuTextWidth(true, -84, SingleButtonNoticeDialog.field_h[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + BagAndTileDropSprites.field_d;
               var8Lifetime1 = CreatureBounceAnimation.field_k - (var7Lifetime2 >> 1);
-              a.field_m[var4Lifetime3] = new int[4];
-              a.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
-              a.field_m[var4Lifetime3][1] = var5Lifetime3;
-              a.field_m[var4Lifetime3][2] = var7Lifetime2 + (CreatureSpriteParticleEmitter.field_k << 1);
-              a.field_m[var4Lifetime3][3] = (PasswordEmailWarningState.field_d << 1) + DialogMessagePane.field_D;
+              PassiveMoveDefinition.field_m[var4Lifetime3] = new int[4];
+              PassiveMoveDefinition.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
+              PassiveMoveDefinition.field_m[var4Lifetime3][1] = var5Lifetime3;
+              PassiveMoveDefinition.field_m[var4Lifetime3][2] = var7Lifetime2 + (CreatureSpriteParticleEmitter.field_k << 1);
+              PassiveMoveDefinition.field_m[var4Lifetime3][3] = (PasswordEmailWarningState.field_d << 1) + DialogMessagePane.field_D;
               var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + BagAndTileDropSprites.field_d + (PasswordEmailWarningState.field_d << 1));
             }
             var4Lifetime3++;

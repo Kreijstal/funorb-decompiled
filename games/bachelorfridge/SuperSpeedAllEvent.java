@@ -5,7 +5,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
     static int field_q;
     static int field_r;
 
-    final static String a(CharSequence param0, boolean param1, byte param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, boolean param1, byte param2) {
         int var7 = 0;
         String stackIn_4_0 = null;
         String stackIn_9_0 = null;
@@ -129,7 +129,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (CharSequence) null;
-            SuperSpeedAllEvent.a((CharSequence) null, true, (byte) 120);
+            SuperSpeedAllEvent.getDisplayNameFormatError((CharSequence) null, true, (byte) 120);
           }
           stackIn_3_0 = new SuperSpeedAllAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -147,13 +147,13 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         }
     }
 
-    final static uha c(int param0, int param1) {
+    final static LobbyGameRosterEntry c(int param0, int param1) {
         if (param0 == -12411) {
-          return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
+          return null != FridgeScreen.field_g ? (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
         }
         CharSequence var3 = (CharSequence) null;
-        SuperSpeedAllEvent.a((CharSequence) null, true, (byte) 50);
-        return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
+        SuperSpeedAllEvent.getDisplayNameFormatError((CharSequence) null, true, (byte) 50);
+        return null != FridgeScreen.field_g ? (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
     }
 
     final static boolean d(int param0) {
@@ -163,7 +163,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         if (null == RefreshingSpecial.field_p) {
           return false;
         }
-        if (!RefreshingSpecial.field_p.b(true)) {
+        if (!RefreshingSpecial.field_p.handleContactNameKey(true)) {
           return false;
         }
         return true;

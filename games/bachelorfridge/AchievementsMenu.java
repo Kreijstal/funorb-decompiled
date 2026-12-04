@@ -69,12 +69,12 @@ final class AchievementsMenu extends IconButtonMenuScreen {
 
     private final Sprite getAchievementIcon(int param0, int param1) {
         if (this.isAchievementUnlocked(param1, true)) {
-          return og.field_a[param1];
+          return AchievementArtworkAndStatusEffects.field_a[param1];
         }
         if (param0 < 95) {
           return (Sprite) null;
         }
-        return ona.field_yb;
+        return FridgeFoodIconWidget.field_yb;
     }
 
     final Sprite getButtonIcon(int param0, byte param1) {
@@ -128,10 +128,10 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           if (this.isAchievementVisible(var7, 78)) {
             var8Lifetime1 = 0;
             if (var7 == this.field_t) {
-              var8Lifetime1 = 96 + (via.sampleFixedPointSine(ResourceArchive.field_b << 6, (byte) 103) >> 11);
+              var8Lifetime1 = 96 + (RadialSelectorPainter.sampleFixedPointSine(ResourceArchive.field_b << 6, (byte) 103) >> 11);
             } else {
               if (var7 == this.field_p) {
-                var8Lifetime1 = (via.sampleFixedPointSine(ResourceArchive.field_b << 6, (byte) 83) >> 12) + 32;
+                var8Lifetime1 = (RadialSelectorPainter.sampleFixedPointSine(ResourceArchive.field_b << 6, (byte) 83) >> 12) + 32;
               }
             }
             if (0 != var8Lifetime1) {
@@ -327,7 +327,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         int var2;
         this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m);
         if (1 == FoodListSelectionState.field_c) {
-          ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
+          EmailDomainAndSampleSupport.playSoundEffect(AirstrikeSpecial.field_r[0], true);
           var2 = this.findAchievementAtPoint((byte) -123, PointerXState.field_a, QuickChatCategoryDefinition.field_r);
           if (this.field_t == var2) {
             this.field_t = -1;

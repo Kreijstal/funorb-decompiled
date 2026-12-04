@@ -224,7 +224,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           for (var10_int = 0; var10_int < this.field_y.length; var10_int++) {
             this.field_y[var10_int].createRowCache(param4, (byte) -93, param3);
           }
-          WidgetContainer.a(param0, 81);
+          WidgetContainer.updateGammaLookupTable(param0, 81);
           MidiPcmStream.initializeTextureSamplingDimensions(-117, param3, param4);
           var26 = new int[param4 * param3];
           var10 = var26;
@@ -279,12 +279,12 @@ final class ProceduralTextureGraph extends DualLinkNode {
               if (var22 > 255) {
                 var22 = 255;
               }
-              var21 = jna.field_f[var21];
+              var21 = ChatComposerAndPacketNode.field_f[var21];
               if (var22 < 0) {
                 var22 = 0;
               }
-              var20 = jna.field_f[var20];
-              var22 = jna.field_f[var22];
+              var20 = ChatComposerAndPacketNode.field_f[var20];
+              var22 = ChatComposerAndPacketNode.field_f[var22];
               var23 = (var20 << 16) + (var21 << 8) + var22;
               if (var23 != 0) {
                 var23 = var23 | -16777216;

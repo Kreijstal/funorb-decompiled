@@ -136,12 +136,12 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
             if (var12.children == null) {
               var12.field_Ib = new UiComponent(0L, ClientException.field_c);
               var12.addChildComponent(-1, var12.field_Ib);
-              var12.field_Bb = new UiComponent(0L, wv.field_l);
+              var12.field_Bb = new UiComponent(0L, CreatureTypeCatalogAndRowStyle.field_l);
               if (IntrusiveDeque.field_c) {
                 var12.addChildComponent(-1, var12.field_Bb);
               }
               var12.field_Bb.field_N = 2;
-              var12.field_vb = new UiComponent(0L, qs.field_m);
+              var12.field_vb = new UiComponent(0L, CreatureArtworkAndCatalogState.field_m);
               var12.addChildComponent(~param2, var12.field_vb);
               var12.markChildComponentsDirty((byte) 118);
               var12.field_Fb = new UiComponent(0L, CreaturePoseEffect.field_k);
@@ -301,7 +301,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 if (var12.field_Db.field_R != 0) {
                   BuffVendorAnimation.a(var12.field_Eb, param1, 2);
                 } else {
-                  rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
+                  LobbyMenuButtonStyleState.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
                 }
               } else {
                 LobbyListAndActionState.sendLobbyActionForPlayer((byte) 90, var12.field_Eb, param1);
@@ -326,7 +326,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     if (var25_int == 1) {
                       var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, UiComponent.field_C);
                     }
-                    var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var25_int)}, pi.field_h);
+                    var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var25_int)}, ArenaTileAndRatedAccessState.field_h);
                   } else {
                     if (var6 <= var12.field_Jb) {
                       if (0 != (var8 & ~var12.field_xb)) {
@@ -438,7 +438,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 if (SnowEvent.field_q == param0 &&
                   ZombiesEvent.d(param2 - 124)) {
                   if (var26Lifetime1 != 0) {
-                    var24Lifetime2 = var34 + "<br>" + qn.field_h + (String) (var25);
+                    var24Lifetime2 = var34 + "<br>" + TileTargetIndicator.field_h + (String) (var25);
                   } else {
                     var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, TimedCreaturePoseAnimation.field_n);
                   }
@@ -446,7 +446,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   if (var26Lifetime1 == 0) {
                     var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, LobbyDialogFrameState.field_a);
                   } else {
-                    var24Lifetime2 = var34 + "<br>" + ra.field_l + (String) (var25);
+                    var24Lifetime2 = var34 + "<br>" + NoEffectSpecialAnimation.field_l + (String) (var25);
                   }
                 }
                 if (SnowEvent.field_q == param0 &&

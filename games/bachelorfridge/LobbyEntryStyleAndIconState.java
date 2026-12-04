@@ -40,73 +40,73 @@ final class LobbyEntryStyleAndIconState {
           }
           if (ContentTransitionDialog.field_X == null) {
             ContentTransitionDialog.field_X = new int[2 * param2];
-            if (uc.field_k == null ||
-              !(uc.field_k.length >= param2)) {
-              uc.field_k = new int[param2 * 2];
+            if (BacteriumTimedPoseAnimation.field_k == null ||
+              !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+              BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
             }
             if (EmbossOperator.field_k == null ||
               !(param0 + param2 <= EmbossOperator.field_k.length)) {
               EmbossOperator.field_k = new int[(param0 + param2) * 2];
             }
-            if (null == sr.field_c ||
-              !(sr.field_c.length >= param2)) {
-              sr.field_c = new boolean[param2 * 2];
+            if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+              !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+              MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
             }
           } else {
             if (param2 > ContentTransitionDialog.field_X.length) {
               ContentTransitionDialog.field_X = new int[2 * param2];
-              if (uc.field_k == null ||
-                !(uc.field_k.length >= param2)) {
-                uc.field_k = new int[param2 * 2];
+              if (BacteriumTimedPoseAnimation.field_k == null ||
+                !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+                BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
               }
               if (EmbossOperator.field_k == null ||
                 !(param0 + param2 <= EmbossOperator.field_k.length)) {
                 EmbossOperator.field_k = new int[(param0 + param2) * 2];
               }
-              if (null == sr.field_c ||
-                !(sr.field_c.length >= param2)) {
-                sr.field_c = new boolean[param2 * 2];
+              if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
               }
             } else {
-              if (uc.field_k == null) {
-                uc.field_k = new int[param2 * 2];
+              if (BacteriumTimedPoseAnimation.field_k == null) {
+                BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                 if (EmbossOperator.field_k == null ||
                   !(param0 + param2 <= EmbossOperator.field_k.length)) {
                   EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
-                if (null == sr.field_c ||
-                  !(sr.field_c.length >= param2)) {
-                  sr.field_c = new boolean[param2 * 2];
+                if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                  !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                  MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                 }
               } else {
-                if (uc.field_k.length < param2) {
-                  uc.field_k = new int[param2 * 2];
+                if (BacteriumTimedPoseAnimation.field_k.length < param2) {
+                  BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                   if (EmbossOperator.field_k == null ||
                     !(param0 + param2 <= EmbossOperator.field_k.length)) {
                     EmbossOperator.field_k = new int[(param0 + param2) * 2];
                   }
-                  if (null == sr.field_c ||
-                    !(sr.field_c.length >= param2)) {
-                    sr.field_c = new boolean[param2 * 2];
+                  if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                    !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                    MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                   }
                 } else {
                   if (EmbossOperator.field_k == null) {
                     EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                    if (null == sr.field_c ||
-                      !(sr.field_c.length >= param2)) {
-                      sr.field_c = new boolean[param2 * 2];
+                    if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                      !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                      MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                     }
                   } else {
                     if (param0 + param2 <= EmbossOperator.field_k.length) {
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     } else {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     }
                   }
@@ -126,73 +126,73 @@ final class LobbyEntryStyleAndIconState {
             }
             if (ContentTransitionDialog.field_X == null) {
               ContentTransitionDialog.field_X = new int[2 * param2];
-              if (uc.field_k == null ||
-                !(uc.field_k.length >= param2)) {
-                uc.field_k = new int[param2 * 2];
+              if (BacteriumTimedPoseAnimation.field_k == null ||
+                !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+                BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
               }
               if (EmbossOperator.field_k == null ||
                 !(param0 + param2 <= EmbossOperator.field_k.length)) {
                 EmbossOperator.field_k = new int[(param0 + param2) * 2];
               }
-              if (null == sr.field_c ||
-                !(sr.field_c.length >= param2)) {
-                sr.field_c = new boolean[param2 * 2];
+              if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
               }
             } else {
               if (param2 > ContentTransitionDialog.field_X.length) {
                 ContentTransitionDialog.field_X = new int[2 * param2];
-                if (uc.field_k == null ||
-                  !(uc.field_k.length >= param2)) {
-                  uc.field_k = new int[param2 * 2];
+                if (BacteriumTimedPoseAnimation.field_k == null ||
+                  !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+                  BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                 }
                 if (EmbossOperator.field_k == null ||
                   !(param0 + param2 <= EmbossOperator.field_k.length)) {
                   EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
-                if (null == sr.field_c ||
-                  !(sr.field_c.length >= param2)) {
-                  sr.field_c = new boolean[param2 * 2];
+                if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                  !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                  MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                 }
               } else {
-                if (uc.field_k == null) {
-                  uc.field_k = new int[param2 * 2];
+                if (BacteriumTimedPoseAnimation.field_k == null) {
+                  BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                   if (EmbossOperator.field_k == null ||
                     !(param0 + param2 <= EmbossOperator.field_k.length)) {
                     EmbossOperator.field_k = new int[(param0 + param2) * 2];
                   }
-                  if (null == sr.field_c ||
-                    !(sr.field_c.length >= param2)) {
-                    sr.field_c = new boolean[param2 * 2];
+                  if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                    !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                    MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                   }
                 } else {
-                  if (uc.field_k.length < param2) {
-                    uc.field_k = new int[param2 * 2];
+                  if (BacteriumTimedPoseAnimation.field_k.length < param2) {
+                    BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                     if (EmbossOperator.field_k == null ||
                       !(param0 + param2 <= EmbossOperator.field_k.length)) {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
                     }
-                    if (null == sr.field_c ||
-                      !(sr.field_c.length >= param2)) {
-                      sr.field_c = new boolean[param2 * 2];
+                    if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                      !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                      MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                     }
                   } else {
                     if (EmbossOperator.field_k == null) {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     } else {
                       if (param0 + param2 <= EmbossOperator.field_k.length) {
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       } else {
                         EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       }
                     }
@@ -212,109 +212,109 @@ final class LobbyEntryStyleAndIconState {
             }
             if (ContentTransitionDialog.field_X == null) {
               ContentTransitionDialog.field_X = new int[2 * param2];
-              if (uc.field_k == null ||
-                !(uc.field_k.length >= param2)) {
-                uc.field_k = new int[param2 * 2];
+              if (BacteriumTimedPoseAnimation.field_k == null ||
+                !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+                BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
               }
               if (EmbossOperator.field_k == null) {
                 EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                if (null == sr.field_c ||
-                  !(sr.field_c.length >= param2)) {
-                  sr.field_c = new boolean[param2 * 2];
+                if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                  !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                  MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                 }
               } else {
                 if (param0 + param2 <= EmbossOperator.field_k.length) {
-                  if (null == sr.field_c ||
-                    !(sr.field_c.length >= param2)) {
-                    sr.field_c = new boolean[param2 * 2];
+                  if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                    !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                    MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                   }
                 } else {
                   EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                  if (null == sr.field_c ||
-                    !(sr.field_c.length >= param2)) {
-                    sr.field_c = new boolean[param2 * 2];
+                  if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                    !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                    MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                   }
                 }
               }
             } else {
               if (param2 > ContentTransitionDialog.field_X.length) {
                 ContentTransitionDialog.field_X = new int[2 * param2];
-                if (uc.field_k == null ||
-                  !(uc.field_k.length >= param2)) {
-                  uc.field_k = new int[param2 * 2];
+                if (BacteriumTimedPoseAnimation.field_k == null ||
+                  !(BacteriumTimedPoseAnimation.field_k.length >= param2)) {
+                  BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                 }
                 if (EmbossOperator.field_k == null ||
                   !(param0 + param2 <= EmbossOperator.field_k.length)) {
                   EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
-                if (null == sr.field_c ||
-                  !(sr.field_c.length >= param2)) {
-                  sr.field_c = new boolean[param2 * 2];
+                if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                  !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                  MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                 }
               } else {
-                if (uc.field_k == null) {
-                  uc.field_k = new int[param2 * 2];
+                if (BacteriumTimedPoseAnimation.field_k == null) {
+                  BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                   if (EmbossOperator.field_k == null) {
                     EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                    if (null == sr.field_c ||
-                      !(sr.field_c.length >= param2)) {
-                      sr.field_c = new boolean[param2 * 2];
+                    if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                      !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                      MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                     }
                   } else {
                     if (param0 + param2 <= EmbossOperator.field_k.length) {
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     } else {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     }
                   }
                 } else {
-                  if (uc.field_k.length >= param2) {
+                  if (BacteriumTimedPoseAnimation.field_k.length >= param2) {
                     if (EmbossOperator.field_k == null) {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     } else {
                       if (param0 + param2 <= EmbossOperator.field_k.length) {
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       } else {
                         EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       }
                     }
                   } else {
-                    uc.field_k = new int[param2 * 2];
+                    BacteriumTimedPoseAnimation.field_k = new int[param2 * 2];
                     if (EmbossOperator.field_k == null) {
                       EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                      if (null == sr.field_c ||
-                        !(sr.field_c.length >= param2)) {
-                        sr.field_c = new boolean[param2 * 2];
+                      if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                        !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                        MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                       }
                     } else {
                       if (param0 + param2 <= EmbossOperator.field_k.length) {
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       } else {
                         EmbossOperator.field_k = new int[(param0 + param2) * 2];
-                        if (null == sr.field_c ||
-                          !(sr.field_c.length >= param2)) {
-                          sr.field_c = new boolean[param2 * 2];
+                        if (null == MusicVolumeAndLocalizedStartupState.field_c ||
+                          !(MusicVolumeAndLocalizedStartupState.field_c.length >= param2)) {
+                          MusicVolumeAndLocalizedStartupState.field_c = new boolean[param2 * 2];
                         }
                       }
                     }
@@ -327,7 +327,7 @@ final class LobbyEntryStyleAndIconState {
         DirectionalCreatureParticleSweep.field_l = 0;
         HslAdjustOperator.field_u = -2147483648;
         AccountRequestState.field_c = -2147483648;
-        waa.field_a = 2147483647;
+        StatisticsBoundsAndArchiveErrors.field_a = 2147483647;
         ScavengerSpecial.field_r = 2147483647;
     }
 
@@ -335,15 +335,15 @@ final class LobbyEntryStyleAndIconState {
         if (param1 < -8) {
           ProceduralTextureGraph.field_t = param0;
           LobbyChatHistoryState.field_k = new LobbyChatEntry[15 * param0];
-          oma.field_a = new int[3];
-          qs.field_n = 0;
+          ChatDisplayGroupCounts.field_a = new int[3];
+          CreatureArtworkAndCatalogState.field_n = 0;
           return;
         }
         field_a = (UiComponent) null;
         ProceduralTextureGraph.field_t = param0;
         LobbyChatHistoryState.field_k = new LobbyChatEntry[15 * param0];
-        oma.field_a = new int[3];
-        qs.field_n = 0;
+        ChatDisplayGroupCounts.field_a = new int[3];
+        CreatureArtworkAndCatalogState.field_n = 0;
     }
 
     public static void releaseStatics(int param0) {

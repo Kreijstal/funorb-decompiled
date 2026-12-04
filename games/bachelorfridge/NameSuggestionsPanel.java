@@ -89,7 +89,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_E[var5] = new InteractiveWidget(this.field_F[var5], (WidgetListener) (this));
               this.field_E[var5].renderer = (WidgetRenderer) ((Object) var4);
-              this.field_E[var5].tooltip = a.field_p;
+              this.field_E[var5].tooltip = PassiveMoveDefinition.field_p;
               this.field_E[var5].setBounds(0, 15, (byte) 59, 80, 16 * var5 + 20);
               this.addChild(this.field_E[var5], -125);
             }
@@ -136,7 +136,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
         if (this.field_F == null) {
           return;
         }
-        var5.drawParagraph(oja.field_b, this.x + param3, this.y + param1, this.width, 20, 16777215, -1, 0, 0, var5.field_u + var5.field_B);
+        var5.drawParagraph(AccountNameSuggestionsAndClanText.field_b, this.x + param3, this.y + param1, this.width, 20, 16777215, -1, 0, 0, var5.field_u + var5.field_B);
     }
 
     final boolean handleKey(int param0, int param1, char param2, UiWidget param3) {

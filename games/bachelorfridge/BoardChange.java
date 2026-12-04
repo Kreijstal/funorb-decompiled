@@ -39,8 +39,8 @@ abstract class BoardChange extends IntrusiveNode {
           UiComponent.field_fb.drawBattleScreen(106, param0);
         }
         if (TimedAreaAttackAnimation.field_w &&
-          sia.field_h) {
-          if (vs.field_d) {
+          OrbitingCreatureHighlight.field_h) {
+          if (PasswordSubstringAndLoginState.field_d) {
             stackIn_19_0 = (CreatureSpriteRenderer.field_q) ? 1 : 0;
           } else {
             stackIn_19_0 = 0;

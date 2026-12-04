@@ -81,7 +81,7 @@ final class DamageEffect extends EventEffect {
             this.field_k != 0) {
             var7.applyStatusAndRefreshTile((byte) 116, this.field_k);
             var7.recalculateCreatureStats(15);
-            var11.field_T.field_t[var6.ownerIndex] = sr.bitwiseOr(var10.field_T.field_t[var6.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
+            var11.field_T.field_t[var6.ownerIndex] = MusicVolumeAndLocalizedStartupState.bitwiseOr(var10.field_T.field_t[var6.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
           }
           if (!var7.hasStatus(32, (byte) -117)) {
             if (this.field_k == 15) {
@@ -206,7 +206,7 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(18, 0);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_String = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
+              var11_ref_String = ArenaTileAndRatedAccessState.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -251,7 +251,7 @@ final class DamageEffect extends EventEffect {
             } else {
               if (var9Lifetime1 == 248) {
                 SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 87);
-                CreatureSpriteParticleEmitter.field_m = oja.field_e;
+                CreatureSpriteParticleEmitter.field_m = AccountNameSuggestionsAndClanText.field_e;
                 GameStartedAndIgnoreListState.a((byte) -77);
                 DiskCacheRequest.field_x = false;
                 stackIn_33_0 = var9Lifetime1;
@@ -312,9 +312,9 @@ final class DamageEffect extends EventEffect {
               return stackIn_63_0;
             }
             var9Lifetime3 = CurryArenaTheme.field_h;
-            CurryArenaTheme.field_h = oja.field_c;
+            CurryArenaTheme.field_h = AccountNameSuggestionsAndClanText.field_c;
             DiskCacheRequest.field_x = true;
-            oja.field_c = var9Lifetime3;
+            AccountNameSuggestionsAndClanText.field_c = var9Lifetime3;
           }
           stackIn_65_0 = -1;
           return stackIn_65_0;
@@ -422,7 +422,7 @@ final class DamageEffect extends EventEffect {
             }
             var8.applyStatusAndRefreshTile((byte) 115, this.field_k);
             var8.recalculateCreatureStats(67);
-            param2.field_T.field_t[param1.ownerIndex] = sr.bitwiseOr(param2.field_T.field_t[param1.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
+            param2.field_T.field_t[param1.ownerIndex] = MusicVolumeAndLocalizedStartupState.bitwiseOr(param2.field_T.field_t[param1.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
           }
           if (var8.statusId != 32) {
             if (15 == this.field_k) {
@@ -519,7 +519,7 @@ final class DamageEffect extends EventEffect {
         BattleState var8 = null;
         BattleCreature var9 = null;
         Object stackIn_6_0 = null;
-        rka stackIn_8_0 = null;
+        CreatureKnockbackAnimation stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -537,7 +537,7 @@ final class DamageEffect extends EventEffect {
             param4.applyCreatureStatusWithNotice(-16007, this.target.resolveCreatureView(-27449, param4), 8);
           }
           if (var7 > 0) {
-            stackIn_8_0 = new rka(param4, this.target, new CreatureRef(param2.field_s), param3, var7);
+            stackIn_8_0 = new CreatureKnockbackAnimation(param4, this.target, new CreatureRef(param2.field_s), param3, var7);
             return (AnimationNode) ((Object) stackIn_8_0);
           }
           stackIn_6_0 = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class EquipmentRequirementAndFriendIndexState extends pu {
+final class EquipmentRequirementAndFriendIndexState extends LobbySpectateAndArchiveState {
     static DualLinkNodeHashTable field_m;
     static Sprite field_l;
     static String field_n;
@@ -22,7 +22,7 @@ final class EquipmentRequirementAndFriendIndexState extends pu {
         if (null == BacteriumHorizontalSlideAnimation.field_o) {
           return -1;
         }
-        if (qs.field_o > param1) {
+        if (CreatureArtworkAndCatalogState.field_o > param1) {
           if (param2) {
             field_n = (String) null;
             if (SnowEvent.field_u > param1) {
@@ -47,7 +47,7 @@ final class EquipmentRequirementAndFriendIndexState extends pu {
           }
           return -1;
         }
-        if (BacteriumHorizontalSlideAnimation.field_o.field_q + qs.field_o <= param1) {
+        if (BacteriumHorizontalSlideAnimation.field_o.field_q + CreatureArtworkAndCatalogState.field_o <= param1) {
           if (param2) {
             field_n = (String) null;
             if (SnowEvent.field_u <= param1 &&

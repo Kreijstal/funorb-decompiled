@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class StartupStatusTranslations extends pu {
+final class StartupStatusTranslations extends LobbySpectateAndArchiveState {
     static IndexedSprite[] field_l;
     static UiComponent field_n;
     static String[] field_m;

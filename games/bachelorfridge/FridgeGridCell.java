@@ -54,14 +54,14 @@ final class FridgeGridCell {
           }
           var4 = var14.readUnsignedByte(16711935);
           if (var4 != 0) {
-            vs.field_a[0] = CreatureViewerTutorialLesson.field_l;
+            PasswordSubstringAndLoginState.field_a[0] = CreatureViewerTutorialLesson.field_l;
             var5 = var3.field_i;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
-              vs.field_a[var6_int] = var14.readString(80);
+              PasswordSubstringAndLoginState.field_a[var6_int] = var14.readString(80);
             }
             LobbyEntryStyleAndIconState.ensureParallelLayoutArrays(var5, -10410, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              ml.a(var14, 2064384);
+              FridgeDoorArtworkAndPackedState.readPackedScoreRow(var14, 2064384);
               if (var6_intLifetime1 == 0) {
                 var3.field_h = CreaturePartAnimationReference.field_a;
                 var3.field_f = ChatComposerState.field_b;
@@ -84,12 +84,12 @@ final class FridgeGridCell {
             var10 = 0;
             while (var8 > var9) {
               var11 = EmbossOperator.field_k[var9];
-              var6[0][var10] = vs.field_a[var11];
+              var6[0][var10] = PasswordSubstringAndLoginState.field_a[var11];
               var7[0][4 * var10] = ChatComposerState.field_a[var11];
               var7[0][1 + var10 * 4] = CartoonExplosionSprites.field_a[var11];
               var7[0][2 + var10 * 4] = BattleResultsTutorialLesson.field_o[var11];
               var7[0][3 + var10 * 4] = ContentTransitionDialog.field_X[var11];
-              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, vs.field_a[var11]) &&
+              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, PasswordSubstringAndLoginState.field_a[var11]) &&
                 0 == BattleResultsTutorialLesson.field_o[var11] + CartoonExplosionSprites.field_a[var11] + ContentTransitionDialog.field_X[var11]) {
                 var6[0][var10] = null;
                 var10--;
@@ -102,12 +102,12 @@ final class FridgeGridCell {
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = EmbossOperator.field_k[var5 + var9Lifetime1];
-              var6[1][var13] = vs.field_a[var11Lifetime1];
+              var6[1][var13] = PasswordSubstringAndLoginState.field_a[var11Lifetime1];
               var7[1][4 * var13] = ChatComposerState.field_a[var11Lifetime1];
               var7[1][4 * var13 + 1] = CartoonExplosionSprites.field_a[var11Lifetime1];
               var7[1][4 * var13 + 2] = BattleResultsTutorialLesson.field_o[var11Lifetime1];
               var7[1][4 * var13 + 3] = ContentTransitionDialog.field_X[var11Lifetime1];
-              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, vs.field_a[var11Lifetime1]) &&
+              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, PasswordSubstringAndLoginState.field_a[var11Lifetime1]) &&
                 BattleResultsTutorialLesson.field_o[var11Lifetime1] + (CartoonExplosionSprites.field_a[var11Lifetime1] + ContentTransitionDialog.field_X[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;

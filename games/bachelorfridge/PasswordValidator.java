@@ -124,7 +124,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_31_0 = FlySpecial.field_q;
             return stackIn_31_0;
           }
-          if (vs.a(-62, var7, var5)) {
+          if (PasswordSubstringAndLoginState.containsTextOrReverse(-62, var7, var5)) {
             stackIn_21_0 = BuffVendorEvent.field_s;
             return stackIn_21_0;
           }
@@ -210,14 +210,14 @@ final class PasswordValidator extends TextFieldValidator {
           if (var2.equals("")) {
             return -1;
           }
-          return ((IntegerValueNode) (pga.field_b.get(true, (long)var2.hashCode()))).field_h;
+          return ((IntegerValueNode) (QuickChatParameterIndex.field_b.get(true, (long)var2.hashCode()))).field_h;
         }
         var2Lifetime1 = TextInputWidget.field_E[param0][19];
         var2Lifetime1 = var2Lifetime1.trim();
         if (var2Lifetime1.equals("")) {
           return -1;
         }
-        return ((IntegerValueNode) (pga.field_b.get(true, (long)var2Lifetime1.hashCode()))).field_h;
+        return ((IntegerValueNode) (QuickChatParameterIndex.field_b.get(true, (long)var2Lifetime1.hashCode()))).field_h;
     }
 
     PasswordValidator(TextInputWidget param0, TextInputWidget param1, TextInputWidget param2) {
@@ -235,7 +235,7 @@ final class PasswordValidator extends TextFieldValidator {
           return;
         }
         if (MeshFaceNormal.field_c != null) {
-          if (!MeshFaceNormal.field_c.a(param0, (byte) -113)) {
+          if (!MeshFaceNormal.field_c.updateAndPollPanelDismissal(param0, (byte) -113)) {
             return;
           }
           MeshFaceNormal.field_c = null;

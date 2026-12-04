@@ -129,8 +129,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         if (param0 != 10583) {
           return (Sprite[]) null;
         }
-        var1 = new Sprite[ok.field_vb];
-        for (var2 = 0; var2 < ok.field_vb; var2++) {
+        var1 = new Sprite[LobbyRosterPanel.field_vb];
+        for (var2 = 0; var2 < LobbyRosterPanel.field_vb; var2++) {
           var3 = InsanoSauceSpecial.field_s[var2] * ArrayWidgetContainer.field_A[var2];
           var20 = BananarangAnimation.field_P[var2];
           if (!UnratedGameLabelState.field_b[var2]) {
@@ -139,7 +139,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             for (var6_int = 0; var6_int < var3; var6_int++) {
               var9[var6_int] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd(255, (int) var20[var6_int])];
             }
-            var1[var2] = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var21);
+            var1[var2] = new Sprite(LobbyRosterPanel.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var21);
           } else {
             var22 = WrappedAngleInterpolator.field_d[var2];
             var16 = new int[var3];
@@ -148,7 +148,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             for (var7 = 0; var7 < var3; var7++) {
               var6[var7] = MassPoisonSpecial.bitwiseOr(MissileLaunchTileReveal.bitwiseAnd(var22[var7] << 24, -16777216), LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd((int) var20[var7], 255)]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(LobbyRosterPanel.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var16));
           }
         }
         CreaturePartAnimationReference.releaseStatics(-18073);

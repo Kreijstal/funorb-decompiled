@@ -549,11 +549,11 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1, byte param2) {
-        uha var6 = null;
-        uha var7 = null;
+        LobbyGameRosterEntry var6 = null;
+        LobbyGameRosterEntry var7 = null;
         BitPacketBuffer var4 = null;
         if (param0 != BoardTileType.field_i) {
-          var6 = (uha) (FridgeScreen.field_g.findFirstByKey((long)BoardTileType.field_i, (byte) -87));
+          var6 = (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)BoardTileType.field_i, (byte) -87));
           var7 = var6;
           if (var7 != null) {
             var7.field_Cb = null;

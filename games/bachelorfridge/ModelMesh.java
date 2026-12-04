@@ -572,7 +572,7 @@ final class ModelMesh extends ModelMeshBase {
                 this.isPointInTriangleBounds(TileParticleBurst.field_i + TriangleRasterizer.field_h, ProceduralTextureGraph.field_n + TriangleRasterizer.field_j, field_F[var9], field_F[var10], field_F[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = LobbyGameCreationState.field_a;
                 LobbyGameCreationState.field_a = LobbyGameCreationState.field_a + 1;
-                p.field_l[fieldTemp$13] = param2;
+                LobbyJoinActionState.field_l[fieldTemp$13] = param2;
                 param1 = false;
               }
               if ((var12 - var13) * (field_F[var11] - field_F[var10]) - (field_F[var9] - field_F[var10]) * (var14_int - var13) > 0) {
@@ -1059,7 +1059,7 @@ final class ModelMesh extends ModelMeshBase {
         int var10;
         int var11;
         int var12;
-        sr var13;
+        MusicVolumeAndLocalizedStartupState var13;
         int var14;
         int var15;
         int var16;

@@ -18,7 +18,7 @@ final class ActiveBattleScreenState {
     }
 
     final static void assembleLobbyChatWidgets(int param0, boolean param1) {
-        BitPacketBuffer.field_n = !param1 ? new LobbyTabPanel(WidgetWrapper.field_B, ByteStorage.field_f) : new LobbyTabPanel(ArenaBasicsTutorialLesson.field_l, sr.field_b);
+        BitPacketBuffer.field_n = !param1 ? new LobbyTabPanel(WidgetWrapper.field_B, ByteStorage.field_f) : new LobbyTabPanel(ArenaBasicsTutorialLesson.field_l, MusicVolumeAndLocalizedStartupState.field_b);
         DisableMoveSlotEffect.field_i = new UiComponent(0L, (UiComponent) null);
         DisableMoveSlotEffect.field_i.addChildComponent(-1, BitPacketBuffer.field_n.field_a);
         DisableMoveSlotEffect.field_i.addChildComponent(param0 - 1, IndexedGameOptionWidget.field_wb);

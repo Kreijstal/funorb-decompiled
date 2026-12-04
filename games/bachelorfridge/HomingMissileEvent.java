@@ -99,13 +99,13 @@ final class HomingMissileEvent extends SpecialEvent {
             MenuAndFriendRemovalState.writeQueuedPayloadRequest(param1, var4, (byte) -85);
             var4 = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.nextForward(0));
           }
-          var2 = us.field_e.beginForward((byte) 90);
+          var2 = StartupUiAndReportTextState.field_e.beginForward((byte) 90);
           if (param0 > -12) {
             HomingMissileEvent.restoreSavedRasterClipBounds((byte) -20);
           }
           while (var2 != null) {
             NormalMapOperator.b(param1, 0);
-            var2 = us.field_e.nextForward(0);
+            var2 = StartupUiAndReportTextState.field_e.nextForward(0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -25,7 +25,7 @@ final class WidgetRenderStyle {
         if (ParticleRandomAndLobbyLayoutState.a(param1, (byte) -89, param0)) {
           return true;
         }
-        if (sea.field_j) {
+        if (ToggleBoxPainter.field_j) {
           return false;
         }
         return GzipDecompressor.a(param2, 1, param1);
@@ -129,7 +129,7 @@ final class WidgetRenderStyle {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_ma = CreatureRemovalConfirmationDialog.field_i[var3];
             var4_ref_ma.computeBoundsIfNeeded(108);
-            rda.a(var3, 11259);
+            LobbyMenuButtonStyleState.a(var3, 11259);
             var5 = var4_ref_ma.field_u + var4_ref_ma.field_A >> 1;
             var6 = var4_ref_ma.field_B + var4_ref_ma.field_G >> 1;
             var7 = var4_ref_ma.field_I + var4_ref_ma.field_q >> 1;
@@ -146,7 +146,7 @@ final class WidgetRenderStyle {
           var5Lifetime1 = TileParticleBurst.field_g[11] >> 8;
           var6Lifetime1 = WhirlpoolDigest.field_d << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = via.sampleFixedPointSine(var6Lifetime1, (byte) 59) >> 8;
+          var8Lifetime1 = RadialSelectorPainter.sampleFixedPointSine(var6Lifetime1, (byte) 59) >> 8;
           var9Lifetime1 = ManifestFileEntry.lookupFixedPointCosine(var6Lifetime1, (byte) -128) >> 8;
           if (-1 != CreatureProfileDialog.field_p &&
             PointerYAndBoardTileState.field_m != -1) {
@@ -174,11 +174,11 @@ final class WidgetRenderStyle {
             }
             var21[var16] = -2147483648;
             var17 = CreatureRemovalConfirmationDialog.field_i[var16];
-            rda.a(var16, 11259);
+            LobbyMenuButtonStyleState.a(var16, 11259);
             for (var18 = 0; 3 > var18; var18++) {
               BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + AlternateUsernameCredentials.field_l[var15][var18];
             }
-            pt.a(true, TileParticleBurst.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
+            FrameAndConfirmButtonPainter.projectMeshForRasterization(true, TileParticleBurst.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
             QuickChatCategoryArchive.drawLitCreatureMeshFaces(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);
           }
           return;

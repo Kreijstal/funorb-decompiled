@@ -29,9 +29,9 @@ final class IntegerValueNode extends IntrusiveNode {
           boolean decompiledFrameRemainder0 = true;
           MoveEvent.field_o = MoveEvent.field_o + 1;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(ov.field_g));
+            decompiledFrameRemainder0 = !(param1.equals(LoginCredentialsAndAppletState.field_g));
           } else {
-            decompiledFrameRemainder0 = (null == ov.field_g);
+            decompiledFrameRemainder0 = (null == LoginCredentialsAndAppletState.field_g);
           }
           if (decompiledFrameRemainder0) {
             if (!AnimatedSpriteParticle.field_r) {
@@ -67,7 +67,7 @@ final class IntegerValueNode extends IntrusiveNode {
             SuperSpeedEvent.field_s = CreatureActionPanelState.field_n;
             IntrusiveDeque.field_b = StripeOperator.field_o;
           }
-          ov.field_g = param1;
+          LoginCredentialsAndAppletState.field_g = param1;
           if (!AnimatedSpriteParticle.field_r &&
             BacteriumAnimation.field_i > MoveEvent.field_o &&
             MissileLaunchTileReveal.field_f) {
@@ -104,12 +104,12 @@ final class IntegerValueNode extends IntrusiveNode {
 
     final static void refreshLobbyInputWidgets(boolean param0, int param1) {
         if (param1 >= 40) {
-          jna.a(true, param0);
+          ChatComposerAndPacketNode.refreshChatComposer(true, param0);
           StripeOperator.updateTransientLobbyWidgets((byte) -91, param0);
           return;
         }
         field_f = (InputValidationResult) null;
-        jna.a(true, param0);
+        ChatComposerAndPacketNode.refreshChatComposer(true, param0);
         StripeOperator.updateTransientLobbyWidgets((byte) -91, param0);
     }
 

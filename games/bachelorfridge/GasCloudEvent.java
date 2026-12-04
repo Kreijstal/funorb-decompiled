@@ -13,7 +13,7 @@ final class GasCloudEvent extends SpecialEvent {
           super.writeEventData((byte) -106, param1);
           if (param0 > -12) {
             java.awt.Component var4 = (java.awt.Component) null;
-            GasCloudEvent.a(-82, 11, (java.awt.Component) null, 70);
+            GasCloudEvent.createComponentRasterBuffer(-82, 11, (java.awt.Component) null, 70);
           }
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_s, 0);
@@ -58,7 +58,7 @@ final class GasCloudEvent extends SpecialEvent {
         return var2;
     }
 
-    final static RasterBuffer a(int param0, int param1, java.awt.Component param2, int param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, int param1, java.awt.Component param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -77,7 +77,7 @@ final class GasCloudEvent extends SpecialEvent {
               var4 = Class.forName("BufferedImageRasterBuffer");
               if (param3 != 29548) {
                 var6 = (java.awt.Component) null;
-                GasCloudEvent.a(-117, 32, (java.awt.Component) null, -59);
+                GasCloudEvent.createComponentRasterBuffer(-117, 32, (java.awt.Component) null, -59);
               }
               var5 = (RasterBuffer) (var4.newInstance());
               var5.initialize(param1, param2, param0, 256);

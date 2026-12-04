@@ -120,7 +120,7 @@ final class BananarangSpecial extends SpecialOrder {
             if (var8 != var13) {
               continue;
             }
-            var9 = ov.b(this.field_i, 60);
+            var9 = LoginCredentialsAndAppletState.b(this.field_i, 60);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -220,7 +220,7 @@ final class BananarangSpecial extends SpecialOrder {
     }
 
     final static void b(int param0) {
-        if (!vs.a(23864)) {
+        if (!PasswordSubstringAndLoginState.a(23864)) {
           return;
         }
         StartFloodEffect.a(param0, param0 - 3, false);

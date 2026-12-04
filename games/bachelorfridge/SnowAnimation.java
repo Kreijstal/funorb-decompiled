@@ -4,7 +4,7 @@
 final class SnowAnimation extends EventAnimation {
     static String field_A;
     static boolean field_z;
-    static uha field_w;
+    static LobbyGameRosterEntry field_w;
     static Sprite field_y;
     static int field_x;
     private SnowEvent field_v;

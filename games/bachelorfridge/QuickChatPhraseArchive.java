@@ -61,7 +61,7 @@ final class QuickChatPhraseArchive {
         return var3Lifetime1;
     }
 
-    QuickChatPhraseArchive(int param0, ResourceArchive param1, ResourceArchive param2, so param3) {
+    QuickChatPhraseArchive(int param0, ResourceArchive param1, ResourceArchive param2, AudioSourceMarker param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;

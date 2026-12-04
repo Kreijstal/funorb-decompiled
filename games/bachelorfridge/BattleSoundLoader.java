@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BattleSoundLoader extends pu {
+final class BattleSoundLoader extends LobbySpectateAndArchiveState {
     final static void loadBattleSoundSamples(int param0) {
         int var1_int = 0;
         int var2 = 0;

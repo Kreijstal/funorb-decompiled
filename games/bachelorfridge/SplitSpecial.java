@@ -30,14 +30,14 @@ final class SplitSpecial extends SpecialOrder {
         }
     }
 
-    final static nea b(int param0, int param1, boolean param2) {
-        nea stackIn_3_0 = null;
+    final static SocialContactListRow b(int param0, int param1, boolean param2) {
+        SocialContactListRow stackIn_3_0 = null;
         VerticalScrollPane stackIn_7_0;
         int stackIn_7_1;
         int stackIn_7_2;
         int stackIn_7_3;
         boolean stackIn_8_4 = false;
-        nea stackIn_12_0 = null;
+        SocialContactListRow stackIn_12_0 = null;
         UiComponent stackIn_35_0 = null;
         String stackIn_36_1 = null;
         UiComponent stackIn_39_0 = null;
@@ -46,13 +46,13 @@ final class SplitSpecial extends SpecialOrder {
         Object stackIn_91_0 = null;
         Object stackIn_104_0 = null;
         RuntimeException decompiledCaughtException = null;
-        nea stackOut_11_0;
+        SocialContactListRow stackOut_11_0;
         int var3_int = 0;
         RuntimeException var3 = null;
         IntrusiveDeque var4 = null;
         Object var5 = null;
         Object var6 = null;
-        nea var7 = null;
+        SocialContactListRow var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -70,24 +70,24 @@ final class SplitSpecial extends SpecialOrder {
         var19 = BachelorFridge.field_y;
         try {
           if (param0 != 0) {
-            stackIn_3_0 = (nea) null;
+            stackIn_3_0 = (SocialContactListRow) null;
             return stackIn_3_0;
           }
-          stackIn_7_0 = rba.field_a.field_xb;
+          stackIn_7_0 = LobbyPlayerPanelAndNoiseState.field_a.field_xb;
           stackIn_7_1 = LeaderboardRequestAndNoticeState.field_h + 2;
           stackIn_7_2 = 2;
           stackIn_7_3 = (LeaderboardRequestAndNoticeState.field_h * 3 + 6) * param1;
-          stackIn_8_4 = (QuickChatAndRetryState.field_m == rba.field_a.field_xb);
+          stackIn_8_4 = (QuickChatAndRetryState.field_m == LobbyPlayerPanelAndNoiseState.field_a.field_xb);
           boolean decompiledFrameRemainder0 = true;
           var3_int = ((VerticalScrollPane) (Object) stackIn_7_0).handleVerticalScrollInput(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
-          var4 = rba.field_a.field_wb.children;
+          var4 = LobbyPlayerPanelAndNoiseState.field_a.field_wb.children;
           var5 = null;
           if (PasswordEmailWarningState.field_c == 2) {
-            ov.field_d.field_u = true;
+            LoginCredentialsAndAppletState.field_d.field_u = true;
             FullscreenFocusCanvas.field_d.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{StandardContentDialog.field_gb}, FoodBasketWidgetState.field_c);
-            rba.field_a.field_xb.field_wb.field_Z = null;
+            LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Z = null;
             var6 = null;
-            var7 = (nea) (var4.beginForward((byte) 90));
+            var7 = (SocialContactListRow) (var4.beginForward((byte) 90));
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (null == var7))) {
               var8 = 0;
@@ -98,7 +98,7 @@ final class SplitSpecial extends SpecialOrder {
                 if (stackIn_12_0.children == null) {
                   var7.field_Db = new UiComponent(0L, ClientException.field_c);
                   var7.addChildComponent(~param0, var7.field_Db);
-                  var7.field_Eb = new UiComponent(0L, wv.field_l);
+                  var7.field_Eb = new UiComponent(0L, CreatureTypeCatalogAndRowStyle.field_l);
                   var7.addChildComponent(-1, var7.field_Eb);
                   var7.field_zb = new UiComponent(0L, ClientException.field_c);
                   var7.addChildComponent(-1, var7.field_zb);
@@ -106,7 +106,7 @@ final class SplitSpecial extends SpecialOrder {
                   var8 = 1;
                   var7.markChildComponentsDirty((byte) 121);
                 }
-                var7.field_sb = rba.field_a.field_wb.field_sb;
+                var7.field_sb = LobbyPlayerPanelAndNoiseState.field_a.field_wb.field_sb;
                 var9 = 0;
                 if (var7.field_vb != null) {
                   if (var7.field_vb == StandardContentDialog.field_gb) {
@@ -165,7 +165,7 @@ final class SplitSpecial extends SpecialOrder {
                   var7.field_hb = var9 - var7.field_p;
                 }
                 if (var8 != 0) {
-                  rba.field_a.field_wb.positionComponentBelow(false, var7, (UiComponent) (var6), 2);
+                  LobbyPlayerPanelAndNoiseState.field_a.field_wb.positionComponentBelow(false, var7, (UiComponent) (var6), 2);
                 }
                 var6 = var7;
                 if (null != var7.field_zb &&
@@ -178,11 +178,11 @@ final class SplitSpecial extends SpecialOrder {
                   }
                 } else {
                   var16 = var7.field_xb;
-                  SleepEvent.a(-1, (int[]) null, 0L, (String) null, var16, -1, -123, rba.field_a.field_xb, var7);
+                  SleepEvent.openPlayerContextMenu(-1, (int[]) null, 0L, (String) null, var16, -1, -123, LobbyPlayerPanelAndNoiseState.field_a.field_xb, var7);
                   if (var7.field_vb != null &&
                     !MembershipBenefitsArchiveState.isActivePrivateChatRecipient((byte) -24, NetworkGameClient.field_u.field_j) &&
                     !AlphaWidgetContainer.field_I) {
-                    if (!sea.field_j) {
+                    if (!ToggleBoxPainter.field_j) {
                       var17 = NetworkGameClient.field_u;
                       var18 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var16}, DirectionalCreatureParticleBurst.field_m);
                       var17.field_a.addTextAction(var18, true, 8);
@@ -193,39 +193,39 @@ final class SplitSpecial extends SpecialOrder {
                   }
                   var5 = var7;
                 }
-                var7 = (nea) (var4.nextForward(0));
+                var7 = (SocialContactListRow) (var4.nextForward(0));
                 continue;
               }
               break;
             }
             if (decompiledNaturalLoopExit0) {
-              if (rba.field_a.field_Ab.field_R != 0) {
-                RefreshingSpecial.field_p = new oa(rba.field_a.field_Ab.field_D, rba.field_a.field_Ab.field_M, rba.field_a.field_Ab.field_sb, rba.field_a.field_Ab.field_p, ColoredTilePulseEffect.field_g, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
+              if (LobbyPlayerPanelAndNoiseState.field_a.field_Ab.field_R != 0) {
+                RefreshingSpecial.field_p = new ChatInputPrompt(LobbyPlayerPanelAndNoiseState.field_a.field_Ab.field_D, LobbyPlayerPanelAndNoiseState.field_a.field_Ab.field_M, LobbyPlayerPanelAndNoiseState.field_a.field_Ab.field_sb, LobbyPlayerPanelAndNoiseState.field_a.field_Ab.field_p, ColoredTilePulseEffect.field_g, PendingFoodItemCount.field_i, CreatureArtworkAndCatalogState.field_m, CreatureArtworkAndCatalogState.field_m);
                 GzipDecompressor.field_f = 0;
               }
-              stackIn_91_0 = rba.field_a.field_yb;
+              stackIn_91_0 = LobbyPlayerPanelAndNoiseState.field_a.field_yb;
             }
             if (((UiComponent) (stackIn_91_0)).field_R != 0) {
-              RefreshingSpecial.field_p = new oa(rba.field_a.field_yb.field_D, rba.field_a.field_yb.field_M, rba.field_a.field_yb.field_sb, rba.field_a.field_yb.field_p, GameStartedAndIgnoreListState.field_f, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
+              RefreshingSpecial.field_p = new ChatInputPrompt(LobbyPlayerPanelAndNoiseState.field_a.field_yb.field_D, LobbyPlayerPanelAndNoiseState.field_a.field_yb.field_M, LobbyPlayerPanelAndNoiseState.field_a.field_yb.field_sb, LobbyPlayerPanelAndNoiseState.field_a.field_yb.field_p, GameStartedAndIgnoreListState.field_f, PendingFoodItemCount.field_i, CreatureArtworkAndCatalogState.field_m, CreatureArtworkAndCatalogState.field_m);
               GzipDecompressor.field_f = 1;
             }
             decompiledFrameRemainder0 = false;
           }
           else {
             FullscreenFocusCanvas.field_d.field_Z = QuickChatMenuRoot.field_b;
-            ov.field_d.field_u = false;
+            LoginCredentialsAndAppletState.field_d.field_u = false;
             if (PasswordEmailWarningState.field_c == 1) {
-              rba.field_a.field_xb.field_wb.field_Z = DamagePopupAnimation.field_m;
+              LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Z = DamagePopupAnimation.field_m;
               if (var19 != 0) {
-                rba.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
+                LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
               }
             } else {
-              rba.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
+              LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
             }
-            MouseInputHandler.a((byte) -126, rba.field_a.field_wb);
+            MouseInputHandler.a((byte) -126, LobbyPlayerPanelAndNoiseState.field_a.field_wb);
           }
           stackIn_104_0 = var5;
-          return (nea) (stackIn_104_0);
+          return (SocialContactListRow) (stackIn_104_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;

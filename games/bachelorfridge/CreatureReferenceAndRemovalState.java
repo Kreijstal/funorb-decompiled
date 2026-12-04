@@ -81,12 +81,12 @@ final class CreatureReferenceAndRemovalState {
           var3 = (PacketBuffer) null;
           CreatureReferenceAndRemovalState.readPackedCreatureReference((PacketBuffer) null, (byte) 14);
         }
-        if (null == uc.field_m) {
+        if (null == BacteriumTimedPoseAnimation.field_m) {
           return;
         }
-        var1 = uc.field_m;
+        var1 = BacteriumTimedPoseAnimation.field_m;
         synchronized (var1) {
-          uc.field_m = null;
+          BacteriumTimedPoseAnimation.field_m = null;
         }
     }
 

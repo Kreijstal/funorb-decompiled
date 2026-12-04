@@ -13,7 +13,7 @@ final class CreaturePoseAnimation extends AnimationNode {
 
     final static void a(int param0, int param1, int param2, byte param3, int param4) {
         MusicPatchEnvelope.field_i = param0;
-        mha.field_g = param2;
+        QueuedHighscoreQuery.field_g = param2;
         BoardView.field_t = param1;
         if (param3 != -64) {
           field_j = (String) null;

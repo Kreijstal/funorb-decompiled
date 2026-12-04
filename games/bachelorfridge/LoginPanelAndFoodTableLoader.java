@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LoginPanelAndFoodTableLoader extends pu {
+final class LoginPanelAndFoodTableLoader extends LobbySpectateAndArchiveState {
     static int field_l;
 
     final static int integerPower(int param0, int param1, byte param2) {
@@ -80,8 +80,8 @@ final class LoginPanelAndFoodTableLoader extends pu {
         if (!CreaturePartTransform.field_i) {
           throw new IllegalStateException();
         }
-        if (oq.field_b != null) {
-          oq.field_b.closeDialog(-96);
+        if (AccountDialogAndTextJoinState.field_b != null) {
+          AccountDialogAndTextJoinState.field_b.closeDialog(-96);
         }
         String var1 = ClientModeAndKeyboardState.getLoginNamePrefill(97);
         FridgeScreen.field_e = new LoginPanel(var1, (String) null, true, false, false);
@@ -102,7 +102,7 @@ final class LoginPanelAndFoodTableLoader extends pu {
         RuntimeException var2 = null;
         var4 = BachelorFridge.field_y;
         try {
-          TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
+          TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, new PacketBuffer(param0));
           ArchiveProceduralTextureProvider.field_h = new int[50][13];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
             for (var3 = 2; 15 > var3; var3++) {

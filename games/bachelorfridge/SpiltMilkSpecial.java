@@ -7,8 +7,8 @@ final class SpiltMilkSpecial extends SpecialOrder {
     final static void c(byte param0) {
         StandardContentDialog.field_fb.writeCipheredByte(95, (byte) 104);
         if (param0 != -69) {
-          uha var2 = (uha) null;
-          SpiltMilkSpecial.a((uha) null, -126);
+          LobbyGameRosterEntry var2 = (LobbyGameRosterEntry) null;
+          SpiltMilkSpecial.a((LobbyGameRosterEntry) null, -126);
         }
     }
 
@@ -53,8 +53,8 @@ final class SpiltMilkSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(uha param0, int param1) {
-        uha var2 = null;
+    final static void a(LobbyGameRosterEntry param0, int param1) {
+        LobbyGameRosterEntry var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         int stackIn_10_0 = 0;
@@ -68,10 +68,10 @@ final class SpiltMilkSpecial extends SpecialOrder {
           if (param1 != 0) {
             return;
           }
-          var2 = (uha) (NumericDateInputWidget.field_M.beginForward((byte) 90));
+          var2 = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.beginForward((byte) 90));
           while (var2 != null) {
-            if (var2.a(param1 ^ -7, param0)) {
-              var2 = (uha) (NumericDateInputWidget.field_M.nextForward(0));
+            if (var2.sortsBeforeLobbyGame(param1 ^ -7, param0)) {
+              var2 = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.nextForward(0));
               continue;
             }
             break;

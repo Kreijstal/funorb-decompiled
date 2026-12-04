@@ -371,7 +371,7 @@ final class BoardView {
           }
           while (1 > var3_int) {
             for (var4 = -1; var4 < 2; var4++) {
-              to.field_b.drawOpaque(ZombiesSpecial.positiveModulo(to.field_b.field_q, param1 ^ 1816304478, this.field_b) + var3_int * to.field_b.field_q, ZombiesSpecial.positiveModulo(to.field_b.field_p, 1816304479, this.field_B) + var4 * to.field_b.field_p);
+              ArenaOverlaySpriteAndLabelState.field_b.drawOpaque(ZombiesSpecial.positiveModulo(ArenaOverlaySpriteAndLabelState.field_b.field_q, param1 ^ 1816304478, this.field_b) + var3_int * ArenaOverlaySpriteAndLabelState.field_b.field_q, ZombiesSpecial.positiveModulo(ArenaOverlaySpriteAndLabelState.field_b.field_p, 1816304479, this.field_B) + var4 * ArenaOverlaySpriteAndLabelState.field_b.field_p);
             }
             var3_int++;
           }
@@ -493,7 +493,7 @@ final class BoardView {
         int var8Lifetime2;
         int var8Lifetime3;
         int var8Lifetime4;
-        param0 = param0 * (160 + (via.sampleFixedPointSine(ResourceArchive.field_b << 7, (byte) 58) >> 11));
+        param0 = param0 * (160 + (RadialSelectorPainter.sampleFixedPointSine(ResourceArchive.field_b << 7, (byte) 58) >> 11));
         param0 = param0 >> 8;
         for (var7 = param3; var7 < param2; var7++) {
           for (var8 = param1; var8 < param4; var8++) {
@@ -700,7 +700,7 @@ final class BoardView {
                   var14_double = var14_double + var12;
                   var11--;
                 }
-                sia.field_g.draw(-28 + var8, var9 - 14);
+                OrbitingCreatureHighlight.field_g.draw(-28 + var8, var9 - 14);
                 if (this.field_i.findQueuedCreatureOrder(var5, true) != null &&
                   var5.field_s.ownerIndex == this.field_i.field_n) {
                   CreatureActor.field_h.drawCentred("" + var6.field_v, -16 + var8 + 2, -26 + (30 + var9), 2 + var6.ownerIndex, -1);
@@ -1019,7 +1019,7 @@ final class BoardView {
           var9 = param1.field_f;
           var10 = param1.getHoverBlend((byte) -121);
           if (0.0f != var10) {
-            var11 = (int)((float)(via.sampleFixedPointSine(50 * ResourceArchive.field_b, (byte) 104) + 65536) * var10);
+            var11 = (int)((float)(RadialSelectorPainter.sampleFixedPointSine(50 * ResourceArchive.field_b, (byte) 104) + 65536) * var10);
             var5 = var5 - (int)(var10 * 30.0f);
             var6 = var6 - (var11 * 6 >> 16);
             var7 = var7 - (var11 * 4 >> 16);
@@ -1045,7 +1045,7 @@ final class BoardView {
           }
           if (0 < var6 &&
             var7 > 0) {
-            nk.a(this.field_y, param2.field_c + 64 - (var6 >> 1), -(var7 >> 1) + param2.field_a - (-param1.field_k - 24), var6, var7);
+            ScaledSpriteRasterizer.drawScaledSprite(this.field_y, param2.field_c + 64 - (var6 >> 1), -(var7 >> 1) + param2.field_a - (-param1.field_k - 24), var6, var7);
           }
           if (var8.field_s != 1) {
             stackIn_35_0 = (var8.field_s == 4) ? 1 : 0;
@@ -1923,7 +1923,7 @@ final class BoardView {
               var34 = this.getTileScreenPosition(var8Lifetime3, (byte) -100, var7Lifetime4);
               var6 = var34;
               if (var9 != -1) {
-                nk.a(this.field_y, 40 + var34.field_c, var34.field_a + 16, 38, 24);
+                ScaledSpriteRasterizer.drawScaledSprite(this.field_y, 40 + var34.field_c, var34.field_a + 16, 38, 24);
                 stackIn_67_0 = AppletPopupFrameState.field_m;
                 if (var9 < 4) {
                   stackIn_68_1 = var9;
@@ -2593,7 +2593,7 @@ final class BoardView {
         try {
           this.field_i = param0;
           this.field_I = this.field_i.field_h.tiles;
-          this.field_k = MovementAnimation.a(0, (ResourceArchive) null, this.field_i.field_h.field_E);
+          this.field_k = MovementAnimation.getAudioProviderByIndex(0, (ResourceArchive) null, this.field_i.field_h.field_E);
           ProgressDialog.field_U.setAsRasterTarget((byte) 127);
           this.field_z = this.field_i.field_h.height;
           this.field_a = this.field_i.field_h.width;
@@ -2642,7 +2642,7 @@ final class BoardView {
             }
             this.field_G[var2_intLifetime2] = new int[]{var3, var4, var5};
           }
-          this.field_v = a.interpolateRgbGradient(12889, 64, 16763049, 46335);
+          this.field_v = PassiveMoveDefinition.interpolateRgbGradient(12889, 64, 16763049, 46335);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

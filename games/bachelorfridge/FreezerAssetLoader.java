@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FreezerAssetLoader extends pu {
+final class FreezerAssetLoader extends LobbySpectateAndArchiveState {
     static byte[][] field_p;
     static IndexedSprite field_l;
     static GameClock field_m;
@@ -32,15 +32,15 @@ final class FreezerAssetLoader extends pu {
         IceTrayTopSpriteState.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_top");
         SpriteTileOperator.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_lower");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "freezer_open");
-        PerlinNoiseOperator.field_y = pi.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "food_icons");
-        MouldyFoodIconState.field_c = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_mouldy");
-        a.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_eaten");
+        PerlinNoiseOperator.field_y = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "food_icons");
+        MouldyFoodIconState.field_c = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_mouldy");
+        PassiveMoveDefinition.field_n = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_eaten");
         HighlightedFoodIcons.field_a = new Sprite[PerlinNoiseOperator.field_y.length];
         for (var2_int = 0; var2_int < HighlightedFoodIcons.field_a.length; var2_int++) {
           HighlightedFoodIcons.field_a[var2_int] = new Sprite(39, 39);
           HighlightedFoodIcons.field_a[var2_int].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 16700762);
-          nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
+          ScaledSpriteRasterizer.convertArgbSpriteToKeyedRgb((ArgbSprite) (PerlinNoiseOperator.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) -10);
         ClientSurfaceAndLobbyLabels.field_i = new Sprite[PerlinNoiseOperator.field_y.length];
@@ -48,17 +48,17 @@ final class FreezerAssetLoader extends pu {
           ClientSurfaceAndLobbyLabels.field_i[var2_intLifetime1] = new Sprite(39, 39);
           ClientSurfaceAndLobbyLabels.field_i[var2_intLifetime1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 12688481);
-          nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
+          ScaledSpriteRasterizer.convertArgbSpriteToKeyedRgb((ArgbSprite) (PerlinNoiseOperator.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) 114);
         LoginIdentifierType.loadNineSliceTilesWithFullEdges("basic_frame", param1, param0 + 152, "basic");
         WidgetStyle.field_w = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame", param1, -54, "basic");
         RageSpecial.field_p = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_hover", param1, -68, "basic");
         BattleState.field_I = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_pressed", param1, 60, "basic");
-        DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
+        DreamsEvent.field_r = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
         DiveBomberAnimation.expandSpriteFramesToFullSize(DreamsEvent.field_r, 96);
         ColorizeOperator.field_k = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_bg", param1, "basic", (byte) -127);
-        a.field_o = FullHealEvent.loadFirstColorSpriteByName("selected_splat", param1, "basic", (byte) 106);
+        PassiveMoveDefinition.field_o = FullHealEvent.loadFirstColorSpriteByName("selected_splat", param1, "basic", (byte) 106);
         SnowAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_button", param1, "basic", (byte) -46);
         OneAnimation.field_E = FullHealEvent.loadFirstColorSpriteByName("action_bg", param1, "basic", (byte) -97);
         RefreshingAnimation.field_v = FullHealEvent.loadFirstColorSpriteByName("padlock", param1, "basic", (byte) 70);
@@ -68,8 +68,8 @@ final class FreezerAssetLoader extends pu {
         DualLinkDeque.field_b = FullHealEvent.loadFirstColorSpriteByName("flingstuff", param1, "basic", (byte) 84);
         FlySpecial.field_p = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons", param1, -102);
         SmallFoodCategoryIcons.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons_small", param1, -121);
-        AccountRequestField.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
-        CreatureFeedingTutorialLesson.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
+        AccountRequestField.field_b = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
+        CreatureFeedingTutorialLesson.field_l = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
         FridgeViewProgressState.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
         for (var2_intLifetime2 = 0; var2_intLifetime2 < CreatureFeedingTutorialLesson.field_l.length; var2_intLifetime2++) {
           FridgeViewProgressState.field_b[var2_intLifetime2] = new Sprite(CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_q, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_p);
@@ -79,15 +79,15 @@ final class FreezerAssetLoader extends pu {
         }
         ZombiesAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -79, "shop_cost_left");
         EquipmentRequirementAndFriendIndexState.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 ^ -76, "shop_cost_right");
-        us.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 104, "shop_cost_mid");
-        FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) -122, us.field_b, EquipmentRequirementAndFriendIndexState.field_l, ZombiesAnimation.field_y);
+        StartupUiAndReportTextState.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 104, "shop_cost_mid");
+        FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) -122, StartupUiAndReportTextState.field_b, EquipmentRequirementAndFriendIndexState.field_l, ZombiesAnimation.field_y);
         ZombiesEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "shop_bg");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "button_add_to_cart");
         FridgeControlIconState.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");
         GreenTileParticleEffect.field_h = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy_hover");
         AccountServiceResult.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_green", param1, -76, "basic");
         RichTextLayout.field_g = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_yellow", param1, -94, "basic");
-        og.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_brown", param1, 43, "basic");
+        AchievementArtworkAndStatusEffects.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_brown", param1, 43, "basic");
         RasterClipAndTileIconState.field_l = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tab_shop");
         InvincibleSpecial.field_p = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, param0 ^ 43, "basic", "tab_shop_active");
         int[] var7 = new int[256];
@@ -107,15 +107,15 @@ final class FreezerAssetLoader extends pu {
         MoveInfoPanel.field_a = FullHealEvent.loadFirstColorSpriteByName("bag_hover", param1, "basic", (byte) 88);
         ConsumeCreatureRemainsEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("bag_bg", param1, "basic", (byte) -108);
         GameOptionValueList.field_d = FullHealEvent.loadFirstColorSpriteByName("bag_full_hover", param1, "basic", (byte) -111);
-        AppletPopupFrameState.field_l = pi.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
+        AppletPopupFrameState.field_l = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
         BattleEffectParticle.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
         EncodedUsernameCredentials.field_e = FullHealEvent.loadFirstColorSpriteByName("arena_sign_on", param1, "basic", (byte) 116);
-        ShoppingBagTutorialLesson.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");
+        ShoppingBagTutorialLesson.field_n = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");
         FoodBasketItemList.field_a = FullHealEvent.loadFirstColorSpriteByName("bin_shadow", param1, "basic", (byte) 117);
         BattleState.field_u = FullHealEvent.loadFirstColorSpriteByName("bin_shadow2", param1, "basic", (byte) -117);
         EmailLoginLabelState.field_d = FullHealEvent.loadFirstColorSpriteByName("mould_white", param1, "basic", (byte) 105);
         SauceOfFlameAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("mould_green", param1, "basic", (byte) 83);
-        StampedeEvent.field_q = pi.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "sporesplosion");
+        StampedeEvent.field_q = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "sporesplosion");
         DisableAnimation.field_v = FullHealEvent.loadFirstColorSpriteByName("thought_bubble", param1, "basic", (byte) -13);
         ArenaCombatTutorialLesson.field_l = FullHealEvent.loadFirstColorSpriteByName("burp", param1, "basic", (byte) 67);
         BattleVictoryWarningAndAssets.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "counter_numbers", param1, -116);

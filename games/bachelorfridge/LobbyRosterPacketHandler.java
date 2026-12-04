@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LobbyRosterPacketHandler extends pu {
+final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
     static String field_l;
 
     final static PackedCreatureMesh decodePackedCreatureMesh(boolean param0, BitPacketBuffer param1) {
@@ -120,7 +120,7 @@ final class LobbyRosterPacketHandler extends pu {
         int var3 = 0;
         long var3_long = 0L;
         int var4 = 0;
-        uha var4_ref_uha = null;
+        LobbyGameRosterEntry var4_ref_uha = null;
         int var5 = 0;
         LobbyPlayerEntry var7 = null;
         int var8 = 0;
@@ -128,9 +128,9 @@ final class LobbyRosterPacketHandler extends pu {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        uha var13 = null;
-        uha var14 = null;
-        uha var15 = null;
+        LobbyGameRosterEntry var13 = null;
+        LobbyGameRosterEntry var14 = null;
+        LobbyGameRosterEntry var15 = null;
         String var16 = null;
         LobbyPlayerEntry var17 = null;
         String var18 = null;
@@ -143,9 +143,9 @@ final class LobbyRosterPacketHandler extends pu {
         String var25 = null;
         String var26 = null;
         Object var27 = null;
-        uha var27_ref = null;
-        uha var28 = null;
-        uha var29 = null;
+        LobbyGameRosterEntry var27_ref = null;
+        LobbyGameRosterEntry var28 = null;
+        LobbyGameRosterEntry var29 = null;
         LobbyPlayerEntry var3_ref_emaLifetime1;
         LobbyPlayerEntry var3_ref_emaLifetime2;
         int var3Lifetime1;
@@ -236,9 +236,9 @@ final class LobbyRosterPacketHandler extends pu {
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 97);
-              var4_ref_uha = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3, (byte) -87));
+              var4_ref_uha = (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)var3, (byte) -87));
               if (var4_ref_uha == null) {
-                var4_ref_uha = new uha(CreatureActionPanelState.field_q);
+                var4_ref_uha = new LobbyGameRosterEntry(CreatureActionPanelState.field_q);
                 FridgeScreen.field_g.put(var4_ref_uha, 91, (long)var3);
               }
               FlyEvent.a(var4_ref_uha, var1, 80, true);
@@ -248,7 +248,7 @@ final class LobbyRosterPacketHandler extends pu {
             if (var2 == 9) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 54);
               var4 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-              var29 = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime4, (byte) -87));
+              var29 = (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime4, (byte) -87));
               if (var29 != null) {
                 if (var4 != 0) {
                   var29.field_Mb = DiveBomberAnimation.field_x;
@@ -261,11 +261,11 @@ final class LobbyRosterPacketHandler extends pu {
               return;
             }
             if (var2 == 10) {
-              var15 = (uha) (NumericDateInputWidget.field_M.beginForward((byte) 90));
+              var15 = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.beginForward((byte) 90));
               while (var15 != null) {
                 var15.unlink(false);
                 var15.unlinkSecondary(0);
-                var15 = (uha) (NumericDateInputWidget.field_M.nextForward(0));
+                var15 = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.nextForward(0));
               }
               return;
             }
@@ -274,7 +274,7 @@ final class LobbyRosterPacketHandler extends pu {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 100);
                 var4Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-                var27_ref = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime5, (byte) -87));
+                var27_ref = (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime5, (byte) -87));
                 if (var27_ref == null) {
                   return;
                 }
@@ -391,7 +391,7 @@ final class LobbyRosterPacketHandler extends pu {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 72);
-            var14 = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime6, (byte) -87));
+            var14 = (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime6, (byte) -87));
             var28 = var14;
             if (var14 == null) {
               return;
@@ -429,7 +429,7 @@ final class LobbyRosterPacketHandler extends pu {
           }
           if (var2 == 4) {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 45);
-            SnowAnimation.field_w = new uha(CreatureActionPanelState.field_q);
+            SnowAnimation.field_w = new LobbyGameRosterEntry(CreatureActionPanelState.field_q);
             SnowAnimation.field_w.setSecondaryKey(true, (long)var3Lifetime1);
             FlyEvent.a(SnowAnimation.field_w, var1, 54, false);
             FridgeGridCell.field_a = 0L;
@@ -441,7 +441,7 @@ final class LobbyRosterPacketHandler extends pu {
             EffectBatch.field_n = null;
           } else {
             if (null == EffectBatch.field_n) {
-              EffectBatch.field_n = new uha(CreatureActionPanelState.field_q);
+              EffectBatch.field_n = new LobbyGameRosterEntry(CreatureActionPanelState.field_q);
             }
           }
           if (var2 != 3) {

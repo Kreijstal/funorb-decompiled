@@ -35,7 +35,7 @@ final class FoodShopPanel {
         while (var2 < this.field_o.length) {
           if (var3 == 0) {
             if (this.field_o[var2] != 0) {
-              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var2, ClientSurfaceAndLobbyLabels.field_i[var2], new CreatureStatusEffectEntry(var2, this.field_o[var2])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new FridgeFoodIconWidget(var2, ClientSurfaceAndLobbyLabels.field_i[var2], new CreatureStatusEffectEntry(var2, this.field_o[var2])));
             }
             var2++;
             continue;
@@ -255,7 +255,7 @@ final class FoodShopPanel {
         Object var3;
         int var3_int;
         int var4_int;
-        ona var4;
+        FridgeFoodIconWidget var4;
         int var5;
         int var6;
         int var7;
@@ -413,13 +413,13 @@ final class FoodShopPanel {
             }
             if (decompiledFrameRemainder1) {
               if (this.isPointerInShopColumn(-22263)) {
-                var3Lifetime1 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
+                var3Lifetime1 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
                 while (var3Lifetime1 != null) {
-                  if (((ona) (var3Lifetime1)).field_R != 1) {
-                    var3Lifetime1 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
+                  if (((FridgeFoodIconWidget) (var3Lifetime1)).field_R != 1) {
+                    var3Lifetime1 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.nextForward(0));
                     continue;
                   }
-                  if (!FoodDefinitionTableState.field_h[((ona) (var3Lifetime1)).field_wb].field_e &&
+                  if (!FoodDefinitionTableState.field_h[((FridgeFoodIconWidget) (var3Lifetime1)).field_wb].field_e &&
                     ProxySocketConnector.field_f <= 0) {
                     break;
                   }
@@ -429,11 +429,11 @@ final class FoodShopPanel {
               }
               if (var2 != null) {
                 this.field_c.field_h = true;
-                this.field_p = new SlidingFoodIcon(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((ona) (var2)).field_wb);
-                this.field_o[((ona) (var2)).field_wb] = this.field_o[((ona) (var2)).field_wb] - 1;
-                ((ona) (var2)).field_zb.c((byte) -126);
-                if (((ona) (var2)).field_zb.field_f == 0) {
-                  ((ona) (var2)).unlink(false);
+                this.field_p = new SlidingFoodIcon(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((FridgeFoodIconWidget) (var2)).field_wb);
+                this.field_o[((FridgeFoodIconWidget) (var2)).field_wb] = this.field_o[((FridgeFoodIconWidget) (var2)).field_wb] - 1;
+                ((FridgeFoodIconWidget) (var2)).field_zb.c((byte) -126);
+                if (((FridgeFoodIconWidget) (var2)).field_zb.field_f == 0) {
+                  ((FridgeFoodIconWidget) (var2)).unlink(false);
                 }
                 this.rebuildFoodStockWidgets(-1);
               }
@@ -445,7 +445,7 @@ final class FoodShopPanel {
                   this.field_o[this.field_p.field_g] = this.field_o[this.field_p.field_g] + 1;
                   var3Lifetime2 = null;
                   if (QuickChatCategoryArchive.field_b.children != null) {
-                    var4 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
+                    var4 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
                     while (var4 != null) {
                       stackIn_109_0 = var4.field_wb;
                       stackIn_109_1 = this.field_p.field_g;
@@ -455,16 +455,16 @@ final class FoodShopPanel {
                       if (stackIn_109_0 == stackIn_109_1) {
                         var3Lifetime2 = var4;
                       }
-                      var4 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
+                      var4 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.nextForward(0));
                     }
                   }
                   if (var3Lifetime2 == null) {
-                    QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(this.field_p.field_g, ClientSurfaceAndLobbyLabels.field_i[this.field_p.field_g], new CreatureStatusEffectEntry(this.field_p.field_g, this.field_o[this.field_p.field_g])));
+                    QuickChatCategoryArchive.field_b.addChildComponent(-1, new FridgeFoodIconWidget(this.field_p.field_g, ClientSurfaceAndLobbyLabels.field_i[this.field_p.field_g], new CreatureStatusEffectEntry(this.field_p.field_g, this.field_o[this.field_p.field_g])));
                     if (var8 != 0) {
-                      ((ona) (var3Lifetime2)).field_zb.b(true);
+                      ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.b(true);
                     }
                   } else {
-                    ((ona) (var3Lifetime2)).field_zb.b(true);
+                    ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.b(true);
                   }
                   this.field_p = null;
                   this.rebuildFoodStockWidgets(-1);
@@ -486,7 +486,7 @@ final class FoodShopPanel {
           this.field_b = -94;
         }
         if (var2 != null) {
-          return ((ona) (var2)).field_wb;
+          return ((FridgeFoodIconWidget) (var2)).field_wb;
         }
         return -1;
     }
@@ -496,7 +496,7 @@ final class FoodShopPanel {
         int stackIn_14_1 = 0;
         int stackIn_14_2 = 0;
         int stackIn_15_3 = 0;
-        ona var2 = null;
+        FridgeFoodIconWidget var2 = null;
         int var3 = 0;
         var3 = BachelorFridge.field_y;
         if (!param0) {
@@ -518,10 +518,10 @@ final class FoodShopPanel {
           if (!this.field_q.field_vb.field_T) {
             DefaultWidgetRenderer.field_b.draw(594, 403);
             if (var3 != 0) {
-              oaa.field_a.draw(594, 403);
+              TileFlameAndSharedArtwork.field_a.draw(594, 403);
             }
           } else {
-            oaa.field_a.draw(594, 403);
+            TileFlameAndSharedArtwork.field_a.draw(594, 403);
           }
           stackIn_14_0 = CloseButtonSpriteState.field_m;
           stackIn_14_1 = 590;
@@ -534,11 +534,11 @@ final class FoodShopPanel {
           ((Sprite) (Object) stackIn_14_0).drawGrayRampTinted(stackIn_14_1, stackIn_14_2, stackIn_15_3);
           if (QuickChatCategoryArchive.field_b.children != null) {
             SoftwareRasterizer.setClip(this.field_q.field_kb, this.field_q.field_rb, this.field_q.field_kb + this.field_q.field_sb, this.field_q.field_rb + this.field_q.field_p);
-            var2 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
+            var2 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
               TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + var2.field_kb + 28, QuickChatCategoryArchive.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 16777215, -1);
               WidgetWrapper.field_z.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + (var2.field_kb + 28), QuickChatCategoryArchive.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 65793, -1);
-              var2 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
+              var2 = (FridgeFoodIconWidget) (QuickChatCategoryArchive.field_b.children.nextForward(0));
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
                 break;
@@ -647,10 +647,10 @@ final class FoodShopPanel {
         this.field_k.inheritComponentStyle(var3, param0 ^ 12760);
         this.field_n = FridgeRouteNode.createStyledWidget(12688481, 12688481, 12688481, (byte) -119, TileCaptureFlash.field_g, 12688481, 16777215, 12688481);
         this.field_e = FridgeRouteNode.createStyledWidget(12688481, 12688481, 12688481, (byte) -123, TileCaptureFlash.field_g, 12688481, 12688481, 12688481);
-        this.field_e.field_db = og.field_b;
-        this.field_e.field_A = og.field_b;
+        this.field_e.field_db = AchievementArtworkAndStatusEffects.field_b;
+        this.field_e.field_A = AchievementArtworkAndStatusEffects.field_b;
         this.field_e.field_N = 1;
-        this.field_e.field_eb = og.field_b;
+        this.field_e.field_eb = AchievementArtworkAndStatusEffects.field_b;
         this.field_m = new AxisScrollbar("scrollbar", this.field_e, new Sprite(8, 8), new Sprite(8, 8), this.field_n, this.field_e, true);
         QuickChatCategoryArchive.field_b = new UiComponent();
         QuickChatCategoryArchive.field_b.setBounds(506, 31407, 170, 442, 161);
@@ -868,7 +868,7 @@ final class FoodShopPanel {
             }
             if (this.field_o[var3_int] != 0 &&
               this.field_o[var3_int] != 0) {
-              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var3_int, ClientSurfaceAndLobbyLabels.field_i[var3_int], new CreatureStatusEffectEntry(var3_int, this.field_o[var3_int])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new FridgeFoodIconWidget(var3_int, ClientSurfaceAndLobbyLabels.field_i[var3_int], new CreatureStatusEffectEntry(var3_int, this.field_o[var3_int])));
             }
             var3_int++;
           }

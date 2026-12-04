@@ -70,7 +70,7 @@ final class HighlightedFoodIcons {
             var6 = ChatComposerState.field_d;
             var7 = 0;
             if (var6 == 2) {
-              var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, iia.field_q);
+              var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, EliminateBattleTeamChange.field_q);
               var8 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3}, ColorKeyOperator.field_n);
               var7 = -485 + (DisableSpecial.field_r.field_sb + HailAnimation.field_A.field_sb + PerlinNoiseOperator.field_r.stringWidth(var8) - PerlinNoiseOperator.field_r.stringWidth(var4));
               if (var7 < 0) {
@@ -103,7 +103,7 @@ final class HighlightedFoodIcons {
               var8 = stackIn_58_0;
               var4 = var4 + var3 + var8;
               if (!AlphaWidgetContainer.field_I) {
-                if (sea.field_j) {
+                if (ToggleBoxPainter.field_j) {
                   var5 = "";
                   var4 = "<col=999999>" + var4 + LineNoiseOperator.field_m + "</col>";
                   if (var10 != 0) {

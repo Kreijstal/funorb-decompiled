@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class CachedResourceArchiveFactory extends pu {
+final class CachedResourceArchiveFactory extends LobbySpectateAndArchiveState {
     private static String field_z;
 
     final static ResourceArchive createCachedResourceArchive(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {

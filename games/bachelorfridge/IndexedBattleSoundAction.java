@@ -51,7 +51,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
         AccountRequestState.field_b.field_vb.children.clear(102);
         var5 = 0;
         var6 = 0;
-        for (var7 = -1 + qs.field_n; 0 <= var7; var7--) {
+        for (var7 = -1 + CreatureArtworkAndCatalogState.field_n; 0 <= var7; var7--) {
           var8_ref_gs = LobbyChatHistoryState.field_k[var7];
           var9 = 0;
           if (!AlphaWidgetContainer.field_I &&
@@ -74,12 +74,12 @@ final class IndexedBattleSoundAction extends AnimationNode {
               var10 = DirectionalCreatureParticleTrail.a(var8_ref_gs, (byte) -118);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_gs.field_n);
               var12 = WidgetRenderStyle.getChatMessageColor(false, var8_ref_gs);
-              var8_ref_gs.field_h = new UiComponent(0L, uc.field_l, var11);
+              var8_ref_gs.field_h = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l, var11);
               var8_ref_gs.field_h.field_jb = PerlinNoiseOperator.field_r;
               var6 = var6 + param3;
-              var8_ref_gs.field_h.field_ab = ((uc.field_l.field_ab & 16711422) >> 1) + var12 - (var12 >> 1 & 8355711);
+              var8_ref_gs.field_h.field_ab = ((BacteriumTimedPoseAnimation.field_l.field_ab & 16711422) >> 1) + var12 - (var12 >> 1 & 8355711);
               var8_ref_gs.field_h.field_gb = var12;
-              var8_ref_gs.field_h.field_G = var12 + (-((16711423 & var12) >> 1) + (8355711 & uc.field_l.field_G >> 1));
+              var8_ref_gs.field_h.field_G = var12 + (-((16711423 & var12) >> 1) + (8355711 & BacteriumTimedPoseAnimation.field_l.field_G >> 1));
             }
           }
         }
@@ -87,7 +87,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
           var14 = (ResourceArchive) null;
           IndexedBattleSoundAction.loadFridgeViewBackdrop(-40, (ResourceArchive) null);
           var7Lifetime1 = 0;
-          for (var8 = 0; qs.field_n > var8; var8++) {
+          for (var8 = 0; CreatureArtworkAndCatalogState.field_n > var8; var8++) {
             var15 = LobbyChatHistoryState.field_k[var8];
             if (null != var15.field_h) {
               AccountRequestState.field_b.field_vb.addChildComponent(-1, var15.field_h);
@@ -125,7 +125,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
           return (LobbyChatEntry) (var4);
         }
         var7Lifetime2 = 0;
-        for (var8Lifetime1 = 0; qs.field_n > var8Lifetime1; var8Lifetime1++) {
+        for (var8Lifetime1 = 0; CreatureArtworkAndCatalogState.field_n > var8Lifetime1; var8Lifetime1++) {
           var16 = LobbyChatHistoryState.field_k[var8Lifetime1];
           if (null != var16.field_h) {
             AccountRequestState.field_b.field_vb.addChildComponent(-1, var16.field_h);

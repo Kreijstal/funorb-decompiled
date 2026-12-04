@@ -20,7 +20,7 @@ final class MoveCreatureEffect extends EventEffect {
         RuntimeException var2 = null;
         var6 = BachelorFridge.field_y;
         try {
-          TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
+          TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, new PacketBuffer(param0));
           NumericDateInputWidget.field_P = new GameOptionValueList[TextInputWidget.field_E.length - 1];
           if (param1 != 22) {
             field_k = (QuickChatParameterType) null;

@@ -210,7 +210,7 @@ final class GzipDecompressor {
               var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var23Lifetime3Lifetime2);
               if (var11 != 0) {
                 var49 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-                var24 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var49, 7995)}, iia.field_q);
+                var24 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var49, 7995)}, EliminateBattleTeamChange.field_q);
                 var26Lifetime6Lifetime3 = var24;
                 var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
                 var26Lifetime6Lifetime3 = var24;
@@ -240,7 +240,7 @@ final class GzipDecompressor {
                   var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var30);
                   if (var11 != 0) {
                     var50 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-                    var31 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var50, 7995)}, iia.field_q);
+                    var31 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var50, 7995)}, EliminateBattleTeamChange.field_q);
                     var7Lifetime1Lifetime6 = var31;
                     var7Lifetime1Lifetime6 = var31;
                     var32 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
@@ -271,7 +271,7 @@ final class GzipDecompressor {
                 var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var33);
                 if (var11 != 0) {
                   var51 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-                  var34 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var51, 7995)}, iia.field_q);
+                  var34 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var51, 7995)}, EliminateBattleTeamChange.field_q);
                   var35 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
                   var9 = PerlinNoiseOperator.field_r.stringWidth(var34);
                   var10 = PerlinNoiseOperator.field_r.stringWidth(var35);
@@ -291,7 +291,7 @@ final class GzipDecompressor {
               var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var36);
               if (var11 != 0) {
                 var52 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-                var37 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var52, 7995)}, iia.field_q);
+                var37 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var52, 7995)}, EliminateBattleTeamChange.field_q);
                 var7Lifetime1Lifetime6 = var37;
                 var7Lifetime1Lifetime6 = var37;
                 var38 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
@@ -319,7 +319,7 @@ final class GzipDecompressor {
             var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var39);
             if (var11 != 0) {
               var53 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-              var40 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
+              var40 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, EliminateBattleTeamChange.field_q);
               var41 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
               var9 = PerlinNoiseOperator.field_r.stringWidth(var40);
               var10 = PerlinNoiseOperator.field_r.stringWidth(var41);
@@ -332,7 +332,7 @@ final class GzipDecompressor {
             }
           } else {
             var53 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
-            var40 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
+            var40 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, EliminateBattleTeamChange.field_q);
             var41 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
             var9 = PerlinNoiseOperator.field_r.stringWidth(var40);
             var10 = PerlinNoiseOperator.field_r.stringWidth(var41);

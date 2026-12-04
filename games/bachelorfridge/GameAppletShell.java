@@ -27,8 +27,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             NameSuggestionsPanel.field_H = true;
           }
-          if (null != ov.field_f) {
-            ov.field_f.destroy();
+          if (null != LoginCredentialsAndAppletState.field_f) {
+            LoginCredentialsAndAppletState.field_f.destroy();
           }
           try {
             this.onShutdown(76);
@@ -179,8 +179,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = DropTargetWidgetContainer.field_C;
-                if (ov.field_f != null) {
-                  var1 = ov.field_f;
+                if (LoginCredentialsAndAppletState.field_f != null) {
+                  var1 = LoginCredentialsAndAppletState.field_f;
                 }
                 var2_ref = PlatformTaskDispatcher.field_m;
                 if (var2_ref != null) {
@@ -193,9 +193,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 MonochromeRowCache.recordMaximumHeapMegabytes((byte) -21);
                 this.createCanvas(50);
-                ProgressDialog.field_U = GasCloudEvent.a(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
+                ProgressDialog.field_U = GasCloudEvent.createComponentRasterBuffer(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
                 this.initialize((byte) 91);
-                FreezerAssetLoader.field_m = us.createNanoGameClock(-4127);
+                FreezerAssetLoader.field_m = StartupUiAndReportTextState.createNanoGameClock(-4127);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ResizableModalDialog.field_K) {
@@ -340,9 +340,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (null != ov.field_f &&
-            this != ov.field_f) {
-            stackIn_10_0 = ov.field_f.getDocumentBase();
+          if (null != LoginCredentialsAndAppletState.field_f &&
+            this != LoginCredentialsAndAppletState.field_f) {
+            stackIn_10_0 = LoginCredentialsAndAppletState.field_f.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();
@@ -426,9 +426,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (ov.field_f != null &&
-            this != ov.field_f) {
-            stackIn_12_0 = ov.field_f.getParameter(param0);
+          if (LoginCredentialsAndAppletState.field_f != null &&
+            this != LoginCredentialsAndAppletState.field_f) {
+            stackIn_12_0 = LoginCredentialsAndAppletState.field_f.getParameter(param0);
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getParameter(param0);
@@ -544,9 +544,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (null != ov.field_f &&
-            this != ov.field_f) {
-            stackIn_10_0 = ov.field_f.getAppletContext();
+          if (null != LoginCredentialsAndAppletState.field_f &&
+            this != LoginCredentialsAndAppletState.field_f) {
+            stackIn_10_0 = LoginCredentialsAndAppletState.field_f.getAppletContext();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getAppletContext();
@@ -577,8 +577,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           if (decompiledFrameRemainder0) {
             if (RemoveDefeatedCreatureEffect.field_j == null) {
-              if (null != ov.field_f) {
-                var2 = ov.field_f;
+              if (null != LoginCredentialsAndAppletState.field_f) {
+                var2 = LoginCredentialsAndAppletState.field_f;
                 if (var4 != 0) {
                   var2 = DropTargetWidgetContainer.field_C;
                   var2 = RemoveDefeatedCreatureEffect.field_j;
@@ -681,7 +681,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ov.field_f = param0;
+          LoginCredentialsAndAppletState.field_f = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -736,9 +736,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (RemoveDefeatedCreatureEffect.field_j != null) {
           return null;
         }
-        if (ov.field_f != null &&
-          this != ov.field_f) {
-          return ov.field_f.getCodeBase();
+        if (LoginCredentialsAndAppletState.field_f != null &&
+          this != LoginCredentialsAndAppletState.field_f) {
+          return LoginCredentialsAndAppletState.field_f.getCodeBase();
         }
         return super.getCodeBase();
     }

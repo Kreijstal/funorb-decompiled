@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, ufa {
+final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, NumericDateInputMarker {
     static String field_g;
     DateInputWidget field_e;
     static String field_f;

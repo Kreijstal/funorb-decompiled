@@ -60,11 +60,11 @@ final class HomingMissileAnimation extends EventAnimation {
         if (EmbossOperator.field_m == this.field_z) {
           this.field_v = new ActorAnimation(this.screen, this.field_C.field_q, this.field_C.field_r);
           this.addChild(27799, this.field_v);
-          this.field_z = qn.field_i;
+          this.field_z = TileTargetIndicator.field_i;
           this.field_l = 40;
           return false;
         }
-        if (this.field_z == qn.field_i) {
+        if (this.field_z == TileTargetIndicator.field_i) {
           this.field_z = ReportAbuseLabelAndAssets.field_a;
           this.field_A.startMissileTileFadeOut((byte) -19);
         }
@@ -170,7 +170,7 @@ final class HomingMissileAnimation extends EventAnimation {
           SoftwareRasterizer.restoreClip(LobbyConnectionMessages.field_p);
           return;
         }
-        if (this.field_z == qn.field_i) {
+        if (this.field_z == TileTargetIndicator.field_i) {
           var10 = this.screen.field_s.getTileScreenPosition(this.field_C.field_r, (byte) -112, this.field_C.field_q);
           var3 = 400 * this.field_l / 40;
           this.field_B.draw(var10.field_c, 60 - this.field_B.field_o - var3 + var10.field_a);

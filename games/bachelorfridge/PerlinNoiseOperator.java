@@ -155,7 +155,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
-        this.field_s = rba.getNoisePermutationTable(this.field_v, -123);
+        this.field_s = LobbyPlayerPanelAndNoiseState.getNoisePermutationTable(this.field_v, -123);
         this.initializeNoiseOctaves(param0 ^ -61);
         if (param0 != -68) {
           discarded$1 = this.interpolateNoiseCell(-16, -33, -101, 0, 61, 126, 106);

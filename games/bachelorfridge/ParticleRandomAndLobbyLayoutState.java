@@ -20,16 +20,16 @@ final class ParticleRandomAndLobbyLayoutState {
         RageEvent.e(0);
         LobbyAcceptActionState.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
         BoardTile.field_f.setBounds(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
-        nea.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
+        SocialContactListRow.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
         MartyrDefeatAnimation.field_m.setBounds(30, 31407, 68, 5, 5);
         if (param0 == -6) {
-          nd.field_i.setBounds(30, param0 + 31413, 78, 75, 5);
+          ShieldTileAnimation.field_i.setBounds(30, param0 + 31413, 78, 75, 5);
           ScavengerSpecial.field_q.setBounds(30, param0 ^ -31403, 48, 155, 5);
           SplitSpecial.field_p.setBounds(30, 31407, 48, 205, 5);
           var2 = IntrusiveDeque.field_c ? 250 : 200;
           ModalDialog.field_F.setBounds(30, param0 + 31413, -var2 + 363, var2 + 5, 5);
           TextLinkRegion.field_l.setBounds(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
-          p.field_n.layoutVerticalScrollPane((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), TextureCubicCurve.field_j, 2);
+          LobbyJoinActionState.field_n.layoutVerticalScrollPane((byte) -58, -10 + (SocialContactListRow.field_yb.field_p - 32), 5, 37, -5 + (SocialContactListRow.field_yb.field_sb - 5), TextureCubicCurve.field_j, 2);
           var3 = (FullHealSpecial.field_r.field_sb + 2) / 2;
           RatedGameButtonState.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
           if (!IntrusiveDeque.field_c) {
@@ -74,13 +74,13 @@ final class ParticleRandomAndLobbyLayoutState {
                   return true;
                 }
                 var5 = (String) null;
-                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               if (var3 == 0) {
                 if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                   var5 = (String) null;
-                  PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                  PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                   return true;
                 }
                 return true;
@@ -94,7 +94,7 @@ final class ParticleRandomAndLobbyLayoutState {
               }
               if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                 var5Lifetime2 = (String) null;
-                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               return true;
@@ -128,7 +128,7 @@ final class ParticleRandomAndLobbyLayoutState {
           }
           if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
             var5Lifetime1 = (String) null;
-            PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+            PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
             return true;
           }
           return true;

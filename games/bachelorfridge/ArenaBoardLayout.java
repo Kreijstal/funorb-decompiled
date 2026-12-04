@@ -43,14 +43,14 @@ final class ArenaBoardLayout extends IntrusiveNode {
         } else {
           ChargeAttackEvent.field_t = ColorizeOperator.field_n;
         }
-        nja.a(param6, (byte) 81);
+        LobbyTimerAndSpriteDecodeState.advanceLobbyTransitions(param6, (byte) 81);
         if (CrossedSineBandsOperator.field_q > 0) {
           ColorGradientOperator.updateLobbyPrimaryControls(param9, 0, param4, param6);
         }
         VerticalScrollbar.field_yb.field_L = BattleEffectParticle.field_g.field_L;
         VerticalScrollbar.field_yb.field_N = param5;
         if (0 < CreatureActionPanelState.field_p) {
-          sr.a(true, param6, param4, param9);
+          MusicVolumeAndLocalizedStartupState.a(true, param6, param4, param9);
         }
         if (FridgeFontState.field_m > 0) {
           CreaturePoseEffect.a(param0, param6, param9, param4, (byte) -51);

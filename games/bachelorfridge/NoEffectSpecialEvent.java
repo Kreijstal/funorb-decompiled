@@ -218,7 +218,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
     final AnimationNode createAnimation(int param0, BattleScreen param1) {
         RuntimeException var3 = null;
         BattleState var4 = null;
-        ra stackIn_3_0 = null;
+        NoEffectSpecialAnimation stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -228,7 +228,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
             var4 = (BattleState) null;
             this.applySpecialEvent((BattleState) null, 89);
           }
-          stackIn_3_0 = new ra(param1, this);
+          stackIn_3_0 = new NoEffectSpecialAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -79,8 +79,8 @@ final class IncomingSpecial extends SpecialOrder {
                     stackIn_37_1 = var8;
                   }
                   var13 = stackIn_34_0 + stackIn_37_1;
-                  if (var13 < ov.field_e.length) {
-                    var14 = ov.field_e[var13];
+                  if (var13 < LoginCredentialsAndAppletState.field_e.length) {
+                    var14 = LoginCredentialsAndAppletState.field_e[var13];
                     var15 = new DamageEffect(new CreatureRef(var12), false, 1, var14, 0);
                     var6.effects.addLast(var15, true);
                   }

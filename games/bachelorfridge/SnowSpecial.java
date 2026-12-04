@@ -126,15 +126,15 @@ final class SnowSpecial extends SpecialOrder {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        nea var6 = null;
+        SocialContactListRow var6 = null;
         String var7 = null;
-        nea var7_ref = null;
+        SocialContactListRow var7_ref = null;
         String var8 = null;
         int var9 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
         String var5Lifetime1;
-        nea var6Lifetime1;
+        SocialContactListRow var6Lifetime1;
         var9 = BachelorFridge.field_y;
         try {
           var1 = BrickPatternOperator.field_m;
@@ -167,7 +167,7 @@ final class SnowSpecial extends SpecialOrder {
               }
             }
             if (null == var6) {
-              var6 = new nea();
+              var6 = new SocialContactListRow();
               HomingMissileSpecial.field_s.put(var6, 91, (long)var8.hashCode());
               fieldTemp$0 = ArenaIntroductionTutorialLesson.field_l;
               ArenaIntroductionTutorialLesson.field_l = ArenaIntroductionTutorialLesson.field_l + 1;
@@ -222,7 +222,7 @@ final class SnowSpecial extends SpecialOrder {
             }
           }
           if (var6Lifetime1 == null) {
-            var6Lifetime1 = new nea();
+            var6Lifetime1 = new SocialContactListRow();
             EquipmentRequirementAndFriendIndexState.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$1 = SuperSpeedAnimation.field_v;
             SuperSpeedAnimation.field_v = SuperSpeedAnimation.field_v + 1;
@@ -236,7 +236,7 @@ final class SnowSpecial extends SpecialOrder {
           var6Lifetime1.field_Ab = var5Lifetime1;
           var6Lifetime1.field_xb = var4_ref_StringLifetime1;
           var6Lifetime1.unlink(false);
-          var7_ref = (nea) (FridgeStainPlacement.field_j.beginForward((byte) 90));
+          var7_ref = (SocialContactListRow) (FridgeStainPlacement.field_j.beginForward((byte) 90));
           scanLoop1: while (true) {
             if (var7_ref != null) {
               stackOut_49_0 = DropTargetWidgetContainer.a(param0 ^ -29797, var7_ref, var6Lifetime1);
@@ -246,7 +246,7 @@ final class SnowSpecial extends SpecialOrder {
                 break scanLoop1;
               }
               if (stackIn_50_0) {
-                var7_ref = (nea) (FridgeStainPlacement.field_j.nextForward(0));
+                var7_ref = (SocialContactListRow) (FridgeStainPlacement.field_j.nextForward(0));
                 continue;
               }
             }

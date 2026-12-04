@@ -126,7 +126,7 @@ final class FlyAnimation extends EventAnimation {
         int var3 = this.field_B * this.field_F + this.field_x;
         var3 = var3 + this.screen.field_s.field_B;
         int var4 = this.field_F >> 3 & 1;
-        int var5 = (via.sampleFixedPointSine(this.field_F << 8, (byte) 102) >> 13) + 64;
+        int var5 = (RadialSelectorPainter.sampleFixedPointSine(this.field_F << 8, (byte) 102) >> 13) + 64;
         int var6 = 65536;
         if (this.field_F > -64 &&
           this.field_F < 64) {
@@ -142,7 +142,7 @@ final class FlyAnimation extends EventAnimation {
             AppletPopupFrameState.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
             var7Lifetime1 = -(var5 >> 2) + 64;
             var8 = 48 - (var5 >> 2);
-            nk.a(this.screen.field_s.field_y, -(var7Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8 >> 1)), var7Lifetime1, var8);
+            ScaledSpriteRasterizer.drawScaledSprite(this.screen.field_s.field_y, -(var7Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8 >> 1)), var7Lifetime1, var8);
             if (!this.field_A) {
               CreatureFoodSlotEntry.field_j[var4].drawFlippedHorizontal(var2, -45 + var3 - var5);
               return;
@@ -153,7 +153,7 @@ final class FlyAnimation extends EventAnimation {
           AppletPopupFrameState.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
           var7Lifetime1Lifetime1 = -(var5 >> 2) + 64;
           var8Lifetime2 = 48 - (var5 >> 2);
-          nk.a(this.screen.field_s.field_y, -(var7Lifetime1Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8Lifetime2 >> 1)), var7Lifetime1Lifetime1, var8Lifetime2);
+          ScaledSpriteRasterizer.drawScaledSprite(this.screen.field_s.field_y, -(var7Lifetime1Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8Lifetime2 >> 1)), var7Lifetime1Lifetime1, var8Lifetime2);
           if (!this.field_A) {
             CreatureFoodSlotEntry.field_j[var4].drawFlippedHorizontal(var2, -45 + var3 - var5);
             return;
@@ -163,7 +163,7 @@ final class FlyAnimation extends EventAnimation {
         }
         var7Lifetime2 = -(var5 >> 2) + 64;
         var8Lifetime1 = 48 - (var5 >> 2);
-        nk.a(this.screen.field_s.field_y, -(var7Lifetime2 >> 1) + 64 + var2, 24 + (var3 - (var8Lifetime1 >> 1)), var7Lifetime2, var8Lifetime1);
+        ScaledSpriteRasterizer.drawScaledSprite(this.screen.field_s.field_y, -(var7Lifetime2 >> 1) + 64 + var2, 24 + (var3 - (var8Lifetime1 >> 1)), var7Lifetime2, var8Lifetime1);
         if (!this.field_A) {
           CreatureFoodSlotEntry.field_j[var4].drawFlippedHorizontal(var2, -45 + var3 - var5);
           return;

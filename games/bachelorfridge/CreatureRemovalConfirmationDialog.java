@@ -39,7 +39,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           param1.field_g = false;
           param1.field_e = 0;
           QuickChatAndRetryState.field_l = new QuickChatCategoryArchive(var3_int, param1, param1);
-          WrappedAngleInterpolator.field_h = new QuickChatPhraseArchive(var3_int, param1, param1, new oe());
+          WrappedAngleInterpolator.field_h = new QuickChatPhraseArchive(var3_int, param1, param1, new FoodItemPacketAndAudioSupport());
           var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
             var12 = (Throwable) null;
@@ -111,7 +111,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           if (AlphaWidgetContainer.field_I) {
             var5 = CreatureStatusEffectEntry.field_h;
           } else {
-            if (!sea.field_j) {
+            if (!ToggleBoxPainter.field_j) {
               var5 = FoodBasketWidgetState.field_a;
             } else {
               var5 = ContentTransitionDialog.field_eb;
@@ -119,13 +119,13 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           }
           var7 = (String) null;
           EventEffect.setChatHeaderText(SlowAllAnimation.field_w, 5, var5, 0, (String) null);
-          HailAnimation.field_A.field_G = (8355711 & uc.field_l.field_G >> 1) + SlowAllAnimation.field_w - ((SlowAllAnimation.field_w & 16711422) >> 1);
-          HailAnimation.field_A.field_ab = ((uc.field_l.field_ab & 16711423) >> 1) - (8355711 & SlowAllAnimation.field_w >> 1) + SlowAllAnimation.field_w;
-          HailAnimation.field_A.field_w = ((uc.field_l.field_w & 16711423) >> 1) + (-((SlowAllAnimation.field_w & 16711423) >> 1) + SlowAllAnimation.field_w);
+          HailAnimation.field_A.field_G = (8355711 & BacteriumTimedPoseAnimation.field_l.field_G >> 1) + SlowAllAnimation.field_w - ((SlowAllAnimation.field_w & 16711422) >> 1);
+          HailAnimation.field_A.field_ab = ((BacteriumTimedPoseAnimation.field_l.field_ab & 16711423) >> 1) - (8355711 & SlowAllAnimation.field_w >> 1) + SlowAllAnimation.field_w;
+          HailAnimation.field_A.field_w = ((BacteriumTimedPoseAnimation.field_l.field_w & 16711423) >> 1) + (-((SlowAllAnimation.field_w & 16711423) >> 1) + SlowAllAnimation.field_w);
           CreatureSpriteRenderer.field_C = HailAnimation.field_A;
           EdgeDetectOperator.field_q = DisableSpecial.field_r;
           IconButtonMenuScreen.field_h = new UiComponent(0L, param4);
-          qc.field_b = new UiComponent(0L, param3);
+          FridgeFoodGroup.field_b = new UiComponent(0L, param3);
           RestoreOriginalTileChange.field_m = new UiComponent(0L, (UiComponent) null);
           BacteriumHorizontalStepAnimation.field_p = new UiComponent(0L, param1);
           HailAnimation.field_A = new UiComponent(0L, param0);
@@ -136,9 +136,9 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           }
           DisableSpecial.field_r = new UiComponent(0L, EdgeDetectOperator.field_q);
           BacteriumHorizontalStepAnimation.field_p.addChildComponent(param2 ^ -56, DisableSpecial.field_r);
-          BoardChangeAnimation.field_k = new UiComponent(0L, uc.field_l, FlySpecial.field_s);
-          ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, uc.field_l);
-          IconButtonMenuScreen.field_h.addChildComponent(param2 ^ -56, qc.field_b);
+          BoardChangeAnimation.field_k = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l, FlySpecial.field_s);
+          ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l);
+          IconButtonMenuScreen.field_h.addChildComponent(param2 ^ -56, FridgeFoodGroup.field_b);
           IconButtonMenuScreen.field_h.addChildComponent(-1, RestoreOriginalTileChange.field_m);
           RestoreOriginalTileChange.field_m.addChildComponent(param2 ^ -56, BacteriumHorizontalStepAnimation.field_p);
           RestoreOriginalTileChange.field_m.addChildComponent(param2 ^ -56, BoardChangeAnimation.field_k);
@@ -230,7 +230,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           return;
         }
         ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
-        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -95, 310, 16777215, us.field_a, 65793);
+        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -95, 310, 16777215, StartupUiAndReportTextState.field_a, 65793);
         EventAnimation.field_r.draw(244, 330);
         BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
         EventAnimation.field_r.draw(350, 330);

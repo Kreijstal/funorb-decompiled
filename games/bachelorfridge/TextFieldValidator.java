@@ -30,7 +30,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final static Sprite[] a(Sprite param0, boolean param1) {
+    final static Sprite[] createCenterOnlyFrameSprites(Sprite param0, boolean param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite var3 = null;
@@ -43,7 +43,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           if (!param1) {
             var3 = (Sprite) null;
-            TextFieldValidator.a((Sprite) null, true);
+            TextFieldValidator.createCenterOnlyFrameSprites((Sprite) null, true);
           }
           var4 = new Sprite[9];
           var2 = var4;
@@ -82,7 +82,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static void playCreatureSound(byte param0, int param1) {
         int var2 = 84 % ((param0 + 18) / 34);
-        ol.playSoundEffect(PizzaPartyAnimation.field_y[param1], true);
+        EmailDomainAndSampleSupport.playSoundEffect(PizzaPartyAnimation.field_y[param1], true);
     }
 
     public final void onTextSubmitted(TextInputWidget param0, int param1) {

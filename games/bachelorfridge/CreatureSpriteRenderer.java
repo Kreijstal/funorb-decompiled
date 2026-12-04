@@ -123,7 +123,7 @@ final class CreatureSpriteRenderer {
           return;
         }
         this.field_D = UiWidget.selectFoodAppearanceSprites(-863, this.field_l);
-        DamagePopupAnimation.a((byte) -25, this.field_l);
+        DamagePopupAnimation.selectCreatureAppearanceSprites((byte) -25, this.field_l);
         this.field_A = true;
         if (param0 != 8) {
           this.loadCreaturePartSprites(-65);

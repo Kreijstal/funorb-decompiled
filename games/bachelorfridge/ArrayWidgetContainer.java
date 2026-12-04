@@ -204,9 +204,9 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         try {
           BoardChangeBatch.field_l.serviceOutput();
           CreatureFeedingTutorialLesson.field_m.serviceOutput();
-          rq.field_f = rq.field_f - 1;
-          if (0 == rq.field_f) {
-            rq.field_f = 200;
+          RageTileReactionAnimation.field_f = RageTileReactionAnimation.field_f - 1;
+          if (0 == RageTileReactionAnimation.field_f) {
+            RageTileReactionAnimation.field_f = 200;
             var1 = (ActiveSoundEffect) (SocketConnector.field_d.beginForward((byte) 90));
             while (var1 != null) {
               if (!var1.field_h.isLinked((byte) -106)) {

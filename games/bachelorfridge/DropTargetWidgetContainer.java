@@ -13,7 +13,7 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
           PizzaArenaTheme.preloadJagexLogoAudio(param2, 64);
           FullscreenFocusCanvas.loadClientLogoModel(param2, 112);
           MembershipBenefitsArchiveState.a(param2, param3);
-          MonochromeRowCache.c(-95);
+          MonochromeRowCache.initializeLogoRasterization(-95);
           NoisePermutationCacheEntry.e(65536);
           WhirlpoolDigest.field_d = 0 - CreatureHitFlashAnimation.field_l;
         } catch (RuntimeException runtimeException) {
@@ -66,7 +66,7 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static boolean a(int param0, nea param1, nea param2) {
+    final static boolean a(int param0, SocialContactListRow param1, SocialContactListRow param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_19_0 = null;

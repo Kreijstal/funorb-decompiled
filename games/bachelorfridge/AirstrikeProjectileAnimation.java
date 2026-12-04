@@ -30,7 +30,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         var2 = var2 + this.field_j.field_s.field_b;
         var3 = var3 + this.field_j.field_s.field_B;
         int var4 = (this.field_w & 13) >> 3;
-        int var5 = (via.sampleFixedPointSine(this.field_w << 8, (byte) 65) >> 13) + 64;
+        int var5 = (RadialSelectorPainter.sampleFixedPointSine(this.field_w << 8, (byte) 65) >> 13) + 64;
         if (this.field_w < 0) {
           var6 = var5;
           if (this.field_w > -32) {
@@ -42,7 +42,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         if (param0 >= -10) {
           this.field_m = true;
           var7 = -(var5 >> 2) + 48;
-          nk.a(this.field_j.field_s.field_y, -(var6Lifetime1 >> 1) + (64 + var2), -(var7 >> 1) + var3 + 24, var6Lifetime1, var7);
+          ScaledSpriteRasterizer.drawScaledSprite(this.field_j.field_s.field_y, -(var6Lifetime1 >> 1) + (64 + var2), -(var7 >> 1) + var3 + 24, var6Lifetime1, var7);
           if (!this.field_m) {
             CreatureFoodSlotEntry.field_j[var4].drawFlippedHorizontal(var2, -45 + (var3 - var5));
             return;
@@ -51,7 +51,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
           return;
         }
         var7Lifetime1 = -(var5 >> 2) + 48;
-        nk.a(this.field_j.field_s.field_y, -(var6Lifetime1 >> 1) + (64 + var2), -(var7Lifetime1 >> 1) + var3 + 24, var6Lifetime1, var7Lifetime1);
+        ScaledSpriteRasterizer.drawScaledSprite(this.field_j.field_s.field_y, -(var6Lifetime1 >> 1) + (64 + var2), -(var7Lifetime1 >> 1) + var3 + 24, var6Lifetime1, var7Lifetime1);
         if (!this.field_m) {
           CreatureFoodSlotEntry.field_j[var4].drawFlippedHorizontal(var2, -45 + (var3 - var5));
           return;

@@ -58,7 +58,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
             var8 = (CharSequence) ((Object) param2);
             var4_long = MassPoisonSpecial.encodeBase37AccountName(var8, true);
           }
-          stackIn_6_0 = ov.createLoginCredentials(var4_long, param1, (String) (var6), param3, (byte) 58);
+          stackIn_6_0 = LoginCredentialsAndAppletState.createLoginCredentials(var4_long, param1, (String) (var6), param3, (byte) 58);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -84,7 +84,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
         int var2 = (int)((-Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0) + 1.0) * 256.0);
         if (param0 > 103) {
           if (this.field_e == 0) {
-            MatchResultBattleUpdate.a(sia.field_j, 3360, 22997, 16000, 4096 + var2, 3520, 4096 + var2, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
+            MatchResultBattleUpdate.a(OrbitingCreatureHighlight.field_j, 3360, 22997, 16000, 4096 + var2, 3520, 4096 + var2, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
           }
           return;
         }

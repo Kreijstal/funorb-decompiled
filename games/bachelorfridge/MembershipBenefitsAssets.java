@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MembershipBenefitsAssets extends pu {
+final class MembershipBenefitsAssets extends LobbySpectateAndArchiveState {
     static String field_l;
 
     final static void dismissActiveChatContextMenu(int param0) {
@@ -21,16 +21,16 @@ final class MembershipBenefitsAssets extends pu {
         NetworkGameClient.field_u = null;
     }
 
-    final static nea findIgnoredPlayerByName(String param0, int param1) {
+    final static SocialContactListRow findIgnoredPlayerByName(String param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        nea var3 = null;
+        SocialContactListRow var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        nea stackIn_13_0 = null;
+        SocialContactListRow stackIn_13_0 = null;
         Object stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -40,14 +40,14 @@ final class MembershipBenefitsAssets extends pu {
         try {
           if (HomingMissileSpecial.field_s == null) {
             stackIn_3_0 = null;
-            return (nea) (stackIn_3_0);
+            return (SocialContactListRow) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param0);
           var2 = HomingMissileSpecial.normalizePlayerName(0, var6);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (nea) (HomingMissileSpecial.field_s.findFirstByKey((long)var2.hashCode(), (byte) -87));
+          var3 = (SocialContactListRow) (HomingMissileSpecial.field_s.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (true) {
             if (var3 == null) {
               if (param1 < -110) {
@@ -55,7 +55,7 @@ final class MembershipBenefitsAssets extends pu {
               }
               MembershipBenefitsAssets.ensureMembershipBenefitsAssetsLoaded(-9);
               stackIn_18_0 = null;
-              return (nea) (stackIn_18_0);
+              return (SocialContactListRow) (stackIn_18_0);
             }
             var7 = (CharSequence) ((Object) var3.field_xb);
             var4 = HomingMissileSpecial.normalizePlayerName(0, var7);
@@ -63,7 +63,7 @@ final class MembershipBenefitsAssets extends pu {
               var4 = var3.field_xb;
             }
             if (!var4.equals(var2)) {
-              var3 = (nea) (HomingMissileSpecial.field_s.findNextWithSameKey((byte) -31));
+              var3 = (SocialContactListRow) (HomingMissileSpecial.field_s.findNextWithSameKey((byte) -31));
               continue;
             }
             break;

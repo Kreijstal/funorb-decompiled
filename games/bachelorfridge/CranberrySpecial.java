@@ -75,23 +75,23 @@ final class CranberrySpecial extends SpecialOrder {
         var5 = BachelorFridge.field_y;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            oma.field_a[var2_int] = 0;
+            ChatDisplayGroupCounts.field_a[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < qs.field_n; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < CreatureArtworkAndCatalogState.field_n; var2_intLifetime1++) {
             if (param1.field_p == LobbyChatHistoryState.field_k[var2_intLifetime1].field_p) {
               dupTemp$3 = LobbyChatHistoryState.field_k[var2_intLifetime1].getChatDisplayPriority((byte) 124);
-              oma.field_a[dupTemp$3] = oma.field_a[dupTemp$3] + 1;
+              ChatDisplayGroupCounts.field_a[dupTemp$3] = ChatDisplayGroupCounts.field_a[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param1.getChatDisplayPriority((byte) 124);
-          oma.field_a[dupTemp$0] = oma.field_a[dupTemp$0] + 1;
+          ChatDisplayGroupCounts.field_a[dupTemp$0] = ChatDisplayGroupCounts.field_a[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; qs.field_n > var3; var3++) {
+          for (var3 = 0; CreatureArtworkAndCatalogState.field_n > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (LobbyChatHistoryState.field_k[var3].field_p == param1.field_p) {
               var4 = LobbyChatHistoryState.field_k[var3].getChatDisplayPriority((byte) 119);
-              if (oma.field_a[var4] > ProceduralTextureGraph.field_t) {
-                oma.field_a[var4] = oma.field_a[var4] - 1;
+              if (ChatDisplayGroupCounts.field_a[var4] > ProceduralTextureGraph.field_t) {
+                ChatDisplayGroupCounts.field_a[var4] = ChatDisplayGroupCounts.field_a[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }
@@ -102,9 +102,9 @@ final class CranberrySpecial extends SpecialOrder {
             }
           }
           var3Lifetime1 = 16 / ((-12 - param0) / 59);
-          qs.field_n = var2_intLifetime2;
-          fieldTemp$1 = qs.field_n;
-          qs.field_n = qs.field_n + 1;
+          CreatureArtworkAndCatalogState.field_n = var2_intLifetime2;
+          fieldTemp$1 = CreatureArtworkAndCatalogState.field_n;
+          CreatureArtworkAndCatalogState.field_n = CreatureArtworkAndCatalogState.field_n + 1;
           LobbyChatHistoryState.field_k[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

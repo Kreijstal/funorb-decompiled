@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ClientModeAndKeyboardState extends pu {
+final class ClientModeAndKeyboardState extends LobbySpectateAndArchiveState {
     static Sprite[] field_l;
     static int field_m;
 
@@ -69,7 +69,7 @@ final class ClientModeAndKeyboardState extends pu {
           }
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!ml.a(-130697146, (char) var3) &&
+            if (!FridgeDoorArtworkAndPackedState.isAsciiLetter(-130697146, (char) var3) &&
               !MiniCreatureStatsPanel.isAsciiDigit((char) var3, 48)) {
               return true;
             }

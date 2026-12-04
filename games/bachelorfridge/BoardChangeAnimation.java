@@ -18,24 +18,24 @@ final class BoardChangeAnimation extends AnimationNode {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        nc var4 = null;
-        mha var5 = null;
+        QueuedHighscoreSubmission var4 = null;
+        QueuedHighscoreQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (nc) (StartupTextFontState.field_c.beginForward((byte) 90));
+          var4 = (QueuedHighscoreSubmission) (StartupTextFontState.field_c.beginForward((byte) 90));
           while (var4 != null) {
-            qn.a(param0, var4, -8692);
-            var4 = (nc) (StartupTextFontState.field_c.nextForward(0));
+            TileTargetIndicator.writeHighscoreSubmissionPacket(param0, var4, -8692);
+            var4 = (QueuedHighscoreSubmission) (StartupTextFontState.field_c.nextForward(0));
           }
           if (param1 != 1) {
             return;
           }
-          var5 = (mha) (LoginPacketKind.field_g.beginForward((byte) 90));
+          var5 = (QueuedHighscoreQuery) (LoginPacketKind.field_g.beginForward((byte) 90));
           while (var5 != null) {
             StandardContentDialog.a(param0, var5, true);
-            var5 = (mha) (LoginPacketKind.field_g.nextForward(param1 - 1));
+            var5 = (QueuedHighscoreQuery) (LoginPacketKind.field_g.nextForward(param1 - 1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -45,7 +45,7 @@ final class BoardChangeAnimation extends AnimationNode {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, uha param5, int param6, int param7) {
+    final static void a(int param0, boolean param1, int param2, int param3, int param4, LobbyGameRosterEntry param5, int param6, int param7) {
         LobbyOptionWidget[][] stackIn_36_0 = null;
         int stackIn_37_1 = 0;
         int stackIn_55_0 = 0;
@@ -110,7 +110,7 @@ final class BoardChangeAnimation extends AnimationNode {
                         EmailUpdateMessages.field_b[var13_int] = true;
                       }
                     } else {
-                      uu.field_yb = true;
+                      FridgeFoodListTile.field_yb = true;
                     }
                   }
                   var8_int = 0;

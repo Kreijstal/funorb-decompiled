@@ -48,28 +48,28 @@ final class AirstrikeSpecial extends SpecialOrder {
         UiComponent var3 = null;
         try {
           TeleportAnimation.field_x = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 + 12213, "display_name_changed");
-          rba.field_a = new ok(0L, ob.field_g, BananarangAnimation.field_A, ClampOperator.field_p);
-          RageAnimation.field_w = new ok(0L, ob.field_g, ClamsAnimation.field_z, SleepEvent.field_r);
-          ov.field_d = new UiComponent(0L, (UiComponent) null);
-          FullscreenFocusCanvas.field_d = new UiComponent(0L, qs.field_m);
+          LobbyPlayerPanelAndNoiseState.field_a = new LobbyRosterPanel(0L, TemporaryTileEffectAndLobbyState.field_g, BananarangAnimation.field_A, ClampOperator.field_p);
+          RageAnimation.field_w = new LobbyRosterPanel(0L, TemporaryTileEffectAndLobbyState.field_g, ClamsAnimation.field_z, SleepEvent.field_r);
+          LoginCredentialsAndAppletState.field_d = new UiComponent(0L, (UiComponent) null);
+          FullscreenFocusCanvas.field_d = new UiComponent(0L, CreatureArtworkAndCatalogState.field_m);
           FullscreenFocusCanvas.field_d.field_N = 1;
-          TileSpriteRevealEffect.field_k = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
+          TileSpriteRevealEffect.field_k = new UiComponent(0L, EliminateBattleTeamChange.field_m, DelayedGamePacket.field_j);
           IceTrayTopSpriteState.field_d = new UiComponent(0L, GameConnectionBootstrap.field_a, BomberTileDropAnimation.field_f);
           if (param0 != -12238) {
             field_s = (int[]) null;
           }
           CreatureHitFlashAnimation.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
-          ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
-          ov.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
-          ov.field_d.addChildComponent(-1, IceTrayTopSpriteState.field_d);
-          ov.field_d.addChildComponent(param0 ^ 12237, rba.field_a);
-          ov.field_d.addChildComponent(-1, CreatureHitFlashAnimation.field_k);
-          rba.field_a.field_xb.field_wb.inheritComponentStyle(qs.field_m, 80);
-          rba.field_a.field_xb.field_wb.field_Y = 1;
-          var5 = rba.field_a.field_xb.field_wb;
+          LoginCredentialsAndAppletState.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
+          LoginCredentialsAndAppletState.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
+          LoginCredentialsAndAppletState.field_d.addChildComponent(-1, IceTrayTopSpriteState.field_d);
+          LoginCredentialsAndAppletState.field_d.addChildComponent(param0 ^ 12237, LobbyPlayerPanelAndNoiseState.field_a);
+          LoginCredentialsAndAppletState.field_d.addChildComponent(-1, CreatureHitFlashAnimation.field_k);
+          LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.inheritComponentStyle(CreatureArtworkAndCatalogState.field_m, 80);
+          LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Y = 1;
+          var5 = LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb;
           var6 = var5;
           var6.field_N = 1;
-          RageAnimation.field_w.field_xb.field_wb.inheritComponentStyle(qs.field_m, 88);
+          RageAnimation.field_w.field_xb.field_wb.inheritComponentStyle(CreatureArtworkAndCatalogState.field_m, 88);
           var3 = RageAnimation.field_w.field_xb.field_wb;
           RageAnimation.field_w.field_xb.field_wb.field_Y = 1;
           var3.field_N = 1;

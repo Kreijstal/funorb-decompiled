@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class TutorialLesson {
-    static ws field_g;
+    static FirstDecodedSpriteFactory field_g;
     int field_a;
     static String[] field_k;
     String field_j;
@@ -199,6 +199,6 @@ abstract class TutorialLesson {
 
     static {
         field_f = new PcmSample[10];
-        field_g = new ws();
+        field_g = new FirstDecodedSpriteFactory();
     }
 }

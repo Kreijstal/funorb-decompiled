@@ -13,7 +13,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (uc.field_m != null) {
+          if (BacteriumTimedPoseAnimation.field_m != null) {
             UiNode.field_n = 0;
             FlirtEvent.field_q = 0;
             DirectionalCreatureSpriteReveal.field_j = true;
@@ -54,7 +54,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == uc.field_m) {
+          if (null == BacteriumTimedPoseAnimation.field_m) {
             return;
           }
           UiNode.field_n = 0;
@@ -84,7 +84,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (uc.field_m != null) {
+          if (BacteriumTimedPoseAnimation.field_m != null) {
             UiNode.field_n = 0;
             FishRainEvent.field_u = param0.getX();
             GameSocketState.field_c = param0.getY();
@@ -129,7 +129,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (null != uc.field_m) {
+          if (null != BacteriumTimedPoseAnimation.field_m) {
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = param0.getX();
             ReportTextField.field_A = param0.getY();
@@ -152,7 +152,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (null != uc.field_m) {
+          if (null != BacteriumTimedPoseAnimation.field_m) {
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = -1;
             ReportTextField.field_A = -1;
@@ -254,7 +254,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (uc.field_m != null) {
+          if (BacteriumTimedPoseAnimation.field_m != null) {
             FlirtEvent.field_q = 0;
           }
         } catch (RuntimeException runtimeException) {
@@ -278,7 +278,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (uc.field_m == null) {
+          if (BacteriumTimedPoseAnimation.field_m == null) {
             return;
           }
           UiNode.field_n = 0;

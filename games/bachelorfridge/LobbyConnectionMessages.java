@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LobbyConnectionMessages extends pu {
+final class LobbyConnectionMessages extends LobbySpectateAndArchiveState {
     static String field_s;
     static boolean field_n;
     static String field_r;

@@ -103,7 +103,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
             TBomberAnimation.field_v = 2147483647;
             PasswordEmailWarningState.field_a = 2147483647;
             GasCloudAnimation.field_C = 2147483647;
-            iia.field_p = 2147483647;
+            EliminateBattleTeamChange.field_p = 2147483647;
             var15 = 2048 + this.field_u * MaskBlendOperator.field_k[var14];
             var16 = var15 >> 12;
             var17 = 1 + var16;
@@ -193,7 +193,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
                 } else {
                   var11 = var10 * var10 + var9 * var9 >> 12;
                 }
-                if (var11 >= iia.field_p) {
+                if (var11 >= EliminateBattleTeamChange.field_p) {
                   if (TBomberAnimation.field_v > var11) {
                     PasswordEmailWarningState.field_a = GasCloudAnimation.field_C;
                     GasCloudAnimation.field_C = TBomberAnimation.field_v;
@@ -211,8 +211,8 @@ final class VoronoiNoiseOperator extends TextureOperator {
                 } else {
                   PasswordEmailWarningState.field_a = GasCloudAnimation.field_C;
                   GasCloudAnimation.field_C = TBomberAnimation.field_v;
-                  TBomberAnimation.field_v = iia.field_p;
-                  iia.field_p = var11;
+                  TBomberAnimation.field_v = EliminateBattleTeamChange.field_p;
+                  EliminateBattleTeamChange.field_p = var11;
                 }
               }
             }
@@ -226,7 +226,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
                     var3[var14] = PasswordEmailWarningState.field_a;
                   } else {
                     if (2 == var18Lifetime1) {
-                      var3[var14] = -iia.field_p + TBomberAnimation.field_v;
+                      var3[var14] = -EliminateBattleTeamChange.field_p + TBomberAnimation.field_v;
                     }
                   }
                 }
@@ -234,7 +234,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
                 var3[var14] = TBomberAnimation.field_v;
               }
             } else {
-              var3[var14] = iia.field_p;
+              var3[var14] = EliminateBattleTeamChange.field_p;
             }
           }
         }
@@ -301,7 +301,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
     }
 
     final void finishDecoding(byte param0) {
-        this.field_t = rba.getNoisePermutationTable(this.field_o, -96);
+        this.field_t = LobbyPlayerPanelAndNoiseState.getNoisePermutationTable(this.field_o, -96);
         this.b(false);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;

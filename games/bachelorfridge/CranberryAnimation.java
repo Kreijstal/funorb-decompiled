@@ -48,7 +48,7 @@ final class CranberryAnimation extends EventAnimation {
     }
 
     final static void e(byte param0) {
-        ol.playSoundEffect(IconButtonMenuScreen.field_i[1], true);
+        EmailDomainAndSampleSupport.playSoundEffect(IconButtonMenuScreen.field_i[1], true);
         if (param0 < 86) {
           field_v = (Sprite[]) null;
         }
@@ -59,11 +59,11 @@ final class CranberryAnimation extends EventAnimation {
         if (param0 != 0) {
           field_v = (Sprite[]) null;
           DefaultWidgetRenderer.registerBoardTileDefinitions(16);
-          og.a(12);
+          AchievementArtworkAndStatusEffects.registerStatusEffectDefinitions(12);
           return;
         }
         DefaultWidgetRenderer.registerBoardTileDefinitions(16);
-        og.a(12);
+        AchievementArtworkAndStatusEffects.registerStatusEffectDefinitions(12);
     }
 
     public static void clearCranberryAnimationSprites(int param0) {

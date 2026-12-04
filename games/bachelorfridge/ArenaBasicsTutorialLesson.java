@@ -8,7 +8,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
     static int field_n;
 
     ArenaBasicsTutorialLesson() {
-        super(true, new String[]{StampedeSpecial.field_p, FlySpecial.field_t}, via.field_c);
+        super(true, new String[]{StampedeSpecial.field_p, FlySpecial.field_t}, RadialSelectorPainter.field_c);
         this.field_c = new int[][]{new int[]{150, 190}, new int[]{160, 390}};
     }
 

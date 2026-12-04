@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FridgeFoodInstructionText extends pu {
+final class FridgeFoodInstructionText extends LobbySpectateAndArchiveState {
     static String field_m;
     static String field_n;
     static InputValidationResult field_o;

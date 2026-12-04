@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class PointerYAndBoardTileState extends pu {
+final class PointerYAndBoardTileState extends LobbySpectateAndArchiveState {
     static Calendar field_o;
     static int field_m;
     static LobbyOptionWidget[][] field_n;

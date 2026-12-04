@@ -95,13 +95,13 @@ final class TextLinkRegion extends IntrusiveNode {
             PizzaArenaTheme.field_h.drawGrayModulated(2, 2, MembershipAccentColorState.field_o);
             StartupStatusTranslations.a(0, 2, var11, var11.field_p, 0, var11.field_q, 1, 87);
             PizzaArenaTheme.field_h = var11;
-            vs.field_b = PizzaArenaTheme.field_h.copyFlippedHorizontal();
+            PasswordSubstringAndLoginState.field_b = PizzaArenaTheme.field_h.copyFlippedHorizontal();
             var12 = new Sprite(195, 221);
             var6 = var12.field_q / 2;
             var12.bindAsRenderTarget();
             ShuffleEvent.field_q.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{RageEvent.field_q}, LevitateAnimation.field_x), var6, 40, 16777215, -1);
-            MidiNoteMask.field_f.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{RageEvent.field_q}, ni.field_k), var6, 60, 16777215, -1);
-            ShuffleEvent.field_q.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SpecialOrder.field_l}, ra.field_p), var6, 110, 16777215, -1);
+            MidiNoteMask.field_f.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{RageEvent.field_q}, BacteriumLandingAnimation.field_k), var6, 60, 16777215, -1);
+            ShuffleEvent.field_q.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SpecialOrder.field_l}, NoEffectSpecialAnimation.field_p), var6, 110, 16777215, -1);
             MidiNoteMask.field_f.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SpecialOrder.field_l}, FloatingNotice.field_i), var6, 130, 16777215, -1);
             ShuffleEvent.field_q.drawCentred(MatchingFieldValidator.field_g, var6, 180, 16777215, -1);
             MidiNoteMask.field_f.drawCentred(LobbyPlayerEntry.field_Lb, var6, 200, 16777215, -1);
@@ -123,7 +123,7 @@ final class TextLinkRegion extends IntrusiveNode {
             SnowEvent.field_u = 434 + (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
             MembershipBenefitsArchiveState.field_l = null;
             AgeValidator.field_h = (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2 + 390;
-            qs.field_o = (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2 + 231;
+            CreatureArtworkAndCatalogState.field_o = (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2 + 231;
           }
           if (null == BagpipeAnimation.field_x) {
             return;
@@ -272,7 +272,7 @@ final class TextLinkRegion extends IntrusiveNode {
               var1.drawAdditive(1, -1, var2Lifetime4);
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
-            stackIn_56_0 = qs.field_o;
+            stackIn_56_0 = CreatureArtworkAndCatalogState.field_o;
             stackIn_56_1 = WaveformOperator.field_l;
             stackIn_56_2 = 91;
             stackIn_57_3 = (ClearPendingPetAttackEffect.field_i.field_g == 0);
@@ -294,7 +294,7 @@ final class TextLinkRegion extends IntrusiveNode {
           if (PizzaArenaTheme.field_h != null) {
             var1_int = -(PizzaArenaTheme.field_h.field_o / 2) + 357;
             PizzaArenaTheme.field_h.draw(-PizzaArenaTheme.field_h.field_n + 269, var1_int);
-            vs.field_b.draw(586, var1_int);
+            PasswordSubstringAndLoginState.field_b.draw(586, var1_int);
             if (PointerYAndBoardTileState.field_m > var1_int &&
               PointerYAndBoardTileState.field_m < var1_int + PizzaArenaTheme.field_h.field_p) {
               var2Lifetime5 = (LobbyEntryStyleAndIconState.lookupWrappedSine(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
@@ -308,16 +308,16 @@ final class TextLinkRegion extends IntrusiveNode {
                 } else {
                   if (CreatureProfileDialog.field_p > 586 &&
                     CreatureProfileDialog.field_p < PizzaArenaTheme.field_h.field_q + 586) {
-                    vs.field_b.drawAdditive(585, var1_int - 1, var2Lifetime5);
-                    vs.field_b.drawAdditive(587, -1 + var1_int, var2Lifetime5);
-                    vs.field_b.drawAdditive(585, var1_int + 1, var2Lifetime5);
-                    vs.field_b.drawAdditive(587, var1_int + 1, var2Lifetime5);
+                    PasswordSubstringAndLoginState.field_b.drawAdditive(585, var1_int - 1, var2Lifetime5);
+                    PasswordSubstringAndLoginState.field_b.drawAdditive(587, -1 + var1_int, var2Lifetime5);
+                    PasswordSubstringAndLoginState.field_b.drawAdditive(585, var1_int + 1, var2Lifetime5);
+                    PasswordSubstringAndLoginState.field_b.drawAdditive(587, var1_int + 1, var2Lifetime5);
                   }
                 }
               }
             }
           }
-          va.a(127);
+          BenefitsPreviewAndTooltipState.drawBenefitsScreenshotPreview(127);
           ActorAnimation.field_m[FirstBattleTutorialLesson.field_l].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

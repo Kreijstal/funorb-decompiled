@@ -14,7 +14,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         BattleParticle var6 = null;
         int var2 = BananarangAnimation.field_v.nextInt() & 8191;
         int var3 = (255 & BananarangAnimation.field_v.nextInt()) + 128;
-        int var4 = var3 * via.sampleFixedPointSine(var2, (byte) 72) >> 16;
+        int var4 = var3 * RadialSelectorPainter.sampleFixedPointSine(var2, (byte) 72) >> 16;
         if (param0 == 99) {
           var5 = var3 * ManifestFileEntry.lookupFixedPointCosine(var2, (byte) -128) >> 16;
           var6 = new BattleParticle(var4, 0, var5, 0, 0, 0, 128, -2);
@@ -86,14 +86,14 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
           if (param1 == 6) {
             var2 = 2;
           }
-          ol.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, BattleSoundAndDisarmState.field_a, -2147483648)], true);
+          EmailDomainAndSampleSupport.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, BattleSoundAndDisarmState.field_a, -2147483648)], true);
           return;
         }
         HoveringStatusVisual.a(88, 16);
         if (param1 == 6) {
           var2 = 2;
         }
-        ol.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, BattleSoundAndDisarmState.field_a, -2147483648)], true);
+        EmailDomainAndSampleSupport.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, BattleSoundAndDisarmState.field_a, -2147483648)], true);
     }
 
     public HoveringStatusVisual() {

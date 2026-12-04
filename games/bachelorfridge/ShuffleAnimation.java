@@ -161,12 +161,12 @@ final class ShuffleAnimation extends EventAnimation {
           } else {
             stackIn_3_0 = 0;
           }
-          SleepEvent.a(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (VerticalScrollPane) null, param0.field_h);
+          SleepEvent.openPlayerContextMenu(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (VerticalScrollPane) null, param0.field_h);
           if (param0.field_p == 0 &&
             !CreaturePartAnimationSequence.a(-75) &&
             SnowAnimation.field_w == null &&
             EffectBatch.field_n == null) {
-            if (!sea.field_j) {
+            if (!ToggleBoxPainter.field_j) {
               var6 = NetworkGameClient.field_u;
               var7 = LobbyMessageActionState.field_j;
               var6.field_a.addTextAction(var7, true, 14);
@@ -179,7 +179,7 @@ final class ShuffleAnimation extends EventAnimation {
             !CreaturePartAnimationSequence.a(125) &&
             null != SnowAnimation.field_w &&
             param0.field_d == SnowAnimation.field_w.f((byte) -106)) {
-            if (!sea.field_j) {
+            if (!ToggleBoxPainter.field_j) {
               var10 = NetworkGameClient.field_u;
               var11 = ShapeRasterizerOperator.field_k;
               var10.field_a.addTextAction(var11, true, 14);

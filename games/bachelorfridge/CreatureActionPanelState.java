@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class CreatureActionPanelState extends pu {
+final class CreatureActionPanelState extends LobbySpectateAndArchiveState {
     static int field_n;
     static String field_m;
     static int field_p;

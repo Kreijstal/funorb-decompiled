@@ -30,7 +30,7 @@ final class BananarangAnimation extends EventAnimation {
         GreenTileParticleEffect.field_h = null;
         FlySpecial.field_p = null;
         GameMenuScreen.field_d = null;
-        a.field_n = null;
+        PassiveMoveDefinition.field_n = null;
         ArchiveRequest.field_r = null;
         RageSpecial.field_p = null;
         ColorizeOperator.field_k = null;
@@ -56,10 +56,10 @@ final class BananarangAnimation extends EventAnimation {
           BlendModeOperator.field_k = null;
           SnowAnimation.field_y = null;
           AccountServiceResult.field_b = null;
-          us.field_b = null;
+          StartupUiAndReportTextState.field_b = null;
           BattleState.field_I = null;
           CreatureFeedingTutorialLesson.field_l = null;
-          a.field_o = null;
+          PassiveMoveDefinition.field_o = null;
           FridgeControlIconState.field_a = null;
           RichTextLayout.field_g = null;
           ZombiesAnimation.field_y = null;
@@ -89,10 +89,10 @@ final class BananarangAnimation extends EventAnimation {
         BlendModeOperator.field_k = null;
         SnowAnimation.field_y = null;
         AccountServiceResult.field_b = null;
-        us.field_b = null;
+        StartupUiAndReportTextState.field_b = null;
         BattleState.field_I = null;
         CreatureFeedingTutorialLesson.field_l = null;
-        a.field_o = null;
+        PassiveMoveDefinition.field_o = null;
         FridgeControlIconState.field_a = null;
         RichTextLayout.field_g = null;
         ZombiesAnimation.field_y = null;
@@ -308,7 +308,7 @@ final class BananarangAnimation extends EventAnimation {
           if (this.field_x != this.field_G) {
             return true;
           }
-          this.field_F = ov.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
           return true;
         }
         if (this.field_O != this.field_R.field_s.tileX) {
@@ -369,7 +369,7 @@ final class BananarangAnimation extends EventAnimation {
           if (this.field_x != this.field_G) {
             return true;
           }
-          this.field_F = ov.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
           return true;
         }
         if (this.field_I == this.field_R.field_s.tileY) {
@@ -426,7 +426,7 @@ final class BananarangAnimation extends EventAnimation {
         if (this.field_w &&
           this.field_D == this.field_K &&
           this.field_x == this.field_G) {
-          this.field_F = ov.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
           return true;
         }
         return true;
@@ -455,7 +455,7 @@ final class BananarangAnimation extends EventAnimation {
           var5 = 16;
           var6 = 64 - (var5 >> 2);
           var7 = 48 - (var5 >> 2);
-          nk.a(this.screen.field_s.field_y, -(var6 >> 1) + var9.field_c + 64, -(var7 >> 1) + (var9.field_a + 24), var6, var7);
+          ScaledSpriteRasterizer.drawScaledSprite(this.screen.field_s.field_y, -(var6 >> 1) + var9.field_c + 64, -(var7 >> 1) + (var9.field_a + 24), var6, var7);
           this.field_J.drawRotated(ResourceArchive.field_b << 12, -var5 - 20 + var9.field_a, 64 + var9.field_c, -1049413117, 3072);
           return;
         }
@@ -465,7 +465,7 @@ final class BananarangAnimation extends EventAnimation {
         var5Lifetime1 = 16;
         var6Lifetime1 = 64 - (var5Lifetime1 >> 2);
         var7Lifetime1 = 48 - (var5Lifetime1 >> 2);
-        nk.a(this.screen.field_s.field_y, -(var6Lifetime1 >> 1) + var8.field_c + 64, -(var7Lifetime1 >> 1) + (var8.field_a + 24), var6Lifetime1, var7Lifetime1);
+        ScaledSpriteRasterizer.drawScaledSprite(this.screen.field_s.field_y, -(var6Lifetime1 >> 1) + var8.field_c + 64, -(var7Lifetime1 >> 1) + (var8.field_a + 24), var6Lifetime1, var7Lifetime1);
         this.field_J.drawRotated(ResourceArchive.field_b << 12, -var5Lifetime1 - 20 + var8.field_a, 64 + var8.field_c, -1049413117, 3072);
     }
 

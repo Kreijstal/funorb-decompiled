@@ -31,7 +31,7 @@ final class ScoringTileFlash extends TileEffect {
     }
 
     final static void pushSpriteRasterTarget(int param0, Sprite param1) {
-        uc.pushRasterState(125);
+        BacteriumTimedPoseAnimation.pushRasterState(125);
         if (param0 != 0) {
           return;
         }

@@ -56,7 +56,7 @@ final class RageSpecial extends SpecialOrder {
 
     final static void configureMembershipChoiceFrames(int param0, Sprite[] param1, byte param2, int param3) {
         DraggableWidgetContainer.field_I = new InterfaceFrameSprites(param1);
-        wo.field_j = param0;
+        TransformedCreatureSpriteBank.field_j = param0;
         if (param2 != 15) {
           return;
         }
@@ -141,11 +141,11 @@ final class RageSpecial extends SpecialOrder {
         TutorialLesson.field_k[9] = ArenaIntroductionTutorialLesson.field_o;
         TutorialLesson.field_k[17] = GzipDecompressor.field_c;
         TutorialLesson.field_k[11] = RaiseSpecial.field_r;
-        TutorialLesson.field_k[21] = us.field_d;
+        TutorialLesson.field_k[21] = StartupUiAndReportTextState.field_d;
         TutorialLesson.field_k[20] = DisableSpecial.field_q;
         TutorialLesson.field_k[5] = CranberryEvent.field_r;
         TutorialLesson.field_k[4] = ByteStorage.field_a;
-        TutorialLesson.field_k[15] = qc.field_e;
+        TutorialLesson.field_k[15] = FridgeFoodGroup.field_e;
     }
 
     static {

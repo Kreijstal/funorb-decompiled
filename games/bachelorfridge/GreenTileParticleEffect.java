@@ -41,7 +41,7 @@ final class GreenTileParticleEffect extends TileEffect {
               IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);
             } else {
               if (0 == DirectionalCreatureParticleBurst.field_j) {
-                rda.a(0, param2, false);
+                LobbyMenuButtonStyleState.drawDialogOverlay(0, param2, false);
                 IncomingEvent.drawRasterToCanvas(0, -76, param1, 0);
               } else {
                 MaskBlendOperator.a(param1, -128);
@@ -106,7 +106,7 @@ final class GreenTileParticleEffect extends TileEffect {
             return (Sprite) (stackIn_2_0);
           }
           var4_int = -101 / ((-66 - param1) / 41);
-          stackIn_4_0 = nja.buildFirstDecodedColorSprite(true);
+          stackIn_4_0 = LobbyTimerAndSpriteDecodeState.buildFirstDecodedColorSprite(true);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -12,8 +12,8 @@ final class QuickChatAndRetryState extends IntrusiveNode {
     static QuickChatCategoryArchive field_l;
 
     final static void showLoginRetryPanel(byte param0) {
-        if (null != oq.field_b) {
-          oq.field_b.closeDialog(-79);
+        if (null != AccountDialogAndTextJoinState.field_b) {
+          AccountDialogAndTextJoinState.field_b.closeDialog(-79);
         }
         MartyrEvent.field_q = new DisplayNameSelectionPanel();
         if (param0 < -4) {

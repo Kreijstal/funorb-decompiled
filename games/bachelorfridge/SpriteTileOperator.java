@@ -7,7 +7,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
     static int field_t;
     static IndexedSprite field_r;
 
-    final static Sprite[] a(byte param0, ResourceArchive param1, String param2, String param3) {
+    final static Sprite[] loadTrimmedNineSliceFramesByName(byte param0, ResourceArchive param1, String param2, String param3) {
         Sprite[] var4 = null;
         RuntimeException var4_ref = null;
         Sprite[] var5 = null;
@@ -21,7 +21,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = pi.loadColorSpriteFramesByName(param1, -8845, param2, param3);
+          var5 = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, param2, param3);
           var4 = var5;
           var5[1].field_n = var5[1].field_q;
           var5[3].field_o = var5[3].field_p;
@@ -92,7 +92,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         return var11;
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeCreatureEntryCatalog(byte[] param0, int param1) {
         int var2_int = 0;
         String var3 = null;
         String var4 = null;
@@ -108,7 +108,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         RuntimeException var2 = null;
         var9 = BachelorFridge.field_y;
         try {
-          TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
+          TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, new PacketBuffer(param0));
           if (param1 > -40) {
             SpriteTileOperator.clearTileSpriteAndCaption((byte) 123);
           }
@@ -142,7 +142,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         field_s = null;
         if (param0 != 86) {
           String var2 = (String) null;
-          SpriteTileOperator.a((byte) 1, (ResourceArchive) null, (String) null, (String) null);
+          SpriteTileOperator.loadTrimmedNineSliceFramesByName((byte) 1, (ResourceArchive) null, (String) null, (String) null);
         }
         field_r = null;
     }

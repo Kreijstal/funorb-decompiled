@@ -4,7 +4,7 @@
 final class MeshData extends MeshObject {
     private short[] field_k;
     byte[] field_e;
-    sr[] field_D;
+    MusicVolumeAndLocalizedStartupState[] field_D;
     private byte[] field_r;
     short[] field_x;
     private int[][] field_n;
@@ -14,7 +14,7 @@ final class MeshData extends MeshObject {
     int[] field_v;
     private byte[] field_y;
     private short[] field_g;
-    sr[] field_m;
+    MusicVolumeAndLocalizedStartupState[] field_m;
     private byte[] field_f;
     int[] field_p;
     private int[][] field_G;
@@ -473,16 +473,16 @@ final class MeshData extends MeshObject {
         int var14;
         int var15;
         MeshFaceNormal var16;
-        sr var17;
-        sr var18;
-        sr var19;
+        MusicVolumeAndLocalizedStartupState var17;
+        MusicVolumeAndLocalizedStartupState var18;
+        MusicVolumeAndLocalizedStartupState var19;
         int var1Lifetime1;
         if (this.field_D != null) {
           return;
         }
-        this.field_D = new sr[this.field_F];
+        this.field_D = new MusicVolumeAndLocalizedStartupState[this.field_F];
         for (var1 = 0; var1 < this.field_F; var1++) {
-          this.field_D[var1] = new sr();
+          this.field_D[var1] = new MusicVolumeAndLocalizedStartupState();
         }
         var1Lifetime1 = 0;
         while (true) {

@@ -181,7 +181,7 @@ final class MaskBlendOperator extends TextureOperator {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = uc.field_j;
+            stackIn_4_0 = BacteriumTimedPoseAnimation.field_j;
             return stackIn_4_0;
           }
           if (var2_int > 255) {
@@ -190,7 +190,7 @@ final class MaskBlendOperator extends TextureOperator {
           }
           var3 = RemoveDefeatedCreatureEffect.splitOnCharacter(-1, '.', param1);
           if (var3.length < 2) {
-            stackIn_10_0 = uc.field_j;
+            stackIn_10_0 = BacteriumTimedPoseAnimation.field_j;
             return stackIn_10_0;
           }
           var4 = var3;
@@ -199,7 +199,7 @@ final class MaskBlendOperator extends TextureOperator {
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = ol.validateEmailDomainLabel(var6, 5431);
+            var7 = EmailDomainAndSampleSupport.validateEmailDomainLabel(var6, 5431);
             if (var7 != null) {
               stackIn_18_0 = var7;
               return stackIn_18_0;

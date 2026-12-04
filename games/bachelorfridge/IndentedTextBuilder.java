@@ -89,7 +89,7 @@ final class IndentedTextBuilder {
           if (WhirlpoolDigest.field_d < 150) {
             BuffVendorSpecial.field_r.drawHalfSize(var3, var4);
           } else {
-            nd.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            ShieldTileAnimation.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
           }
           var6 = WhirlpoolDigest.field_d - 125;
           if (var6 > 0 &&
@@ -109,7 +109,7 @@ final class IndentedTextBuilder {
         } else {
           StartupArchiveState.restoreRasterState(110);
           if (WhirlpoolDigest.field_d >= 150) {
-            nd.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            ShieldTileAnimation.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
             var6 = WhirlpoolDigest.field_d - 125;
             if (var6 > 0 &&
               var6 < 50) {

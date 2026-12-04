@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EffectBatch extends BattleUpdate {
-    static uha field_n;
+    static LobbyGameRosterEntry field_n;
     IntrusiveDeque field_m;
     static Sprite[] field_k;
     static UiComponent field_l;
@@ -142,7 +142,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 4) {
-              this.field_m.addLast(uha.decodeCreaturePoseEffect(param0, -7), true);
+              this.field_m.addLast(LobbyGameRosterEntry.decodeCreaturePoseEffect(param0, -7), true);
               continue;
             }
             if (5 == var3) {

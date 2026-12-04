@@ -221,7 +221,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
             this.field_n.addLast(var6, true);
           }
         }
-        oma.a(this.field_g, this.field_f, this.field_n, this.field_j, -72, this.field_i);
+        ChatDisplayGroupCounts.a(this.field_g, this.field_f, this.field_n, this.field_j, -72, this.field_i);
         if (param0 >= 0) {
           return false;
         }
@@ -237,8 +237,8 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
         var2 = BachelorFridge.field_y;
         try {
           PasswordConfirmationAndNameIndex.field_b = new IntrusiveNodeHashTable(8);
-          for (var1_int = 0; ra.field_k.length > var1_int; var1_int++) {
-            PasswordConfirmationAndNameIndex.field_b.put((long)ra.field_k[var1_int].toLowerCase().hashCode(), (byte) -81, new IntegerValueNode(var1_int));
+          for (var1_int = 0; NoEffectSpecialAnimation.field_k.length > var1_int; var1_int++) {
+            PasswordConfirmationAndNameIndex.field_b.put((long)NoEffectSpecialAnimation.field_k[var1_int].toLowerCase().hashCode(), (byte) -81, new IntegerValueNode(var1_int));
           }
           if (param0 != -22021) {
             DirectionalCreatureParticleSweep.resetStaticState(11);

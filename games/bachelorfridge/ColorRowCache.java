@@ -31,12 +31,12 @@ final class ColorRowCache {
         this.field_f = null;
     }
 
-    final static void b(byte param0) {
+    final static void advanceLobbyInterfaceTimers(byte param0) {
         if (param0 != -116) {
           return;
         }
-        SlidingFoodIcon.b((byte) 117);
-        qs.c(-10901);
+        SlidingFoodIcon.tickChatPanelTransition((byte) 117);
+        CreatureArtworkAndCatalogState.decrementLobbyTransitionTimers(-10901);
     }
 
     final static void clearSharedDrawingContexts(byte param0) {

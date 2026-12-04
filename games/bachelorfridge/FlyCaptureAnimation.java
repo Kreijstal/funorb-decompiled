@@ -4,7 +4,7 @@
 final class FlyCaptureAnimation extends AnimationNode {
     static String field_m;
     private BattleScreen field_p;
-    private ns field_o;
+    private EdgeCreatureDefeatChange field_o;
     static EmailValidationError field_n;
     private boolean field_j;
     private ActorAnimation field_k;
@@ -106,7 +106,7 @@ final class FlyCaptureAnimation extends AnimationNode {
         return false;
     }
 
-    FlyCaptureAnimation(BattleScreen param0, ns param1) {
+    FlyCaptureAnimation(BattleScreen param0, EdgeCreatureDefeatChange param1) {
         this.field_q = false;
         try {
           this.field_p = param0;

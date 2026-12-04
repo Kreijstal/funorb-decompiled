@@ -237,7 +237,7 @@ final class FridgeScreen {
         }
         var4 = (FridgeCreature) (this.field_m.beginForward((byte) 90));
         while (var4 != null) {
-          nk.a(WhiteNoiseOperator.field_k, param1 + (var4.field_n + 22), 9 + var4.field_k, 28, 18);
+          ScaledSpriteRasterizer.drawScaledSprite(WhiteNoiseOperator.field_k, param1 + (var4.field_n + 22), 9 + var4.field_k, 28, 18);
           var4.drawCreature((byte) 83, param1);
           var4 = (FridgeCreature) (this.field_m.nextForward(0));
         }
@@ -295,8 +295,8 @@ final class FridgeScreen {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        nc var4 = null;
-        mha var4_ref = null;
+        QueuedHighscoreSubmission var4 = null;
+        QueuedHighscoreQuery var4_ref = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -330,10 +330,10 @@ final class FridgeScreen {
           var2 = var28.readUnsignedByte(16711935);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) 70);
-            var4_ref = (mha) (LoginPacketKind.field_g.beginForward((byte) 90));
+            var4_ref = (QueuedHighscoreQuery) (LoginPacketKind.field_g.beginForward((byte) 90));
             while (var4_ref != null) {
               if (var4_ref.field_f != var3) {
-                var4_ref = (mha) (LoginPacketKind.field_g.nextForward(0));
+                var4_ref = (QueuedHighscoreQuery) (LoginPacketKind.field_g.nextForward(0));
                 continue;
               }
               break;
@@ -426,10 +426,10 @@ final class FridgeScreen {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort((byte) 46);
             var28.readLong(-109);
-            var4 = (nc) (StartupTextFontState.field_c.beginForward((byte) 90));
+            var4 = (QueuedHighscoreSubmission) (StartupTextFontState.field_c.beginForward((byte) 90));
             while (var4 != null) {
               if (var4.field_j != var3Lifetime1) {
-                var4 = (nc) (StartupTextFontState.field_c.nextForward(0));
+                var4 = (QueuedHighscoreSubmission) (StartupTextFontState.field_c.nextForward(0));
                 continue;
               }
               break;
@@ -587,7 +587,7 @@ final class FridgeScreen {
           FoodBasketInterface.initializeFoodBasketInterface(true, (byte) 99, 0);
           IndexedBattleSoundAction.createFoodListViewport(37);
           StatusEffectInfo.a(true);
-          sia.field_h = false;
+          OrbitingCreatureHighlight.field_h = false;
           FramedMessageDialog.a(true, 12, true);
         }
     }

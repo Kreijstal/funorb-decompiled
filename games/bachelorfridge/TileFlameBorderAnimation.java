@@ -23,7 +23,7 @@ final class TileFlameBorderAnimation extends TileEffect {
           field_i = (String) null;
         }
         for (var5 = param2; param3 > var5; var5++) {
-          oaa.a(var5, (byte) -121, this.advanceFlameHeight(58), param1);
+          TileFlameAndSharedArtwork.drawFadingFlameColumn(var5, (byte) -121, this.advanceFlameHeight(58), param1);
         }
     }
 
@@ -83,7 +83,7 @@ final class TileFlameBorderAnimation extends TileEffect {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         for (var5 = param2; var5 < param1; var5++) {
-          oaa.a(param0, (byte) -113, this.advanceFlameHeight(param3 - 83), var5);
+          TileFlameAndSharedArtwork.drawFadingFlameColumn(param0, (byte) -113, this.advanceFlameHeight(param3 - 83), var5);
         }
         if (param3 != 128) {
           this.a(93, -70, 105, 70, 45);
@@ -147,7 +147,7 @@ final class TileFlameBorderAnimation extends TileEffect {
           param0 = param0 + param4;
           while (param4 <= param0) {
             var7 = param2 >> 16;
-            oaa.a(var7, (byte) -127, this.advanceFlameHeight(param1 ^ 8296), param4);
+            TileFlameAndSharedArtwork.drawFadingFlameColumn(var7, (byte) -127, this.advanceFlameHeight(param1 ^ 8296), param4);
             param2 = param2 + var6;
             param4++;
           }
@@ -159,7 +159,7 @@ final class TileFlameBorderAnimation extends TileEffect {
           param3 = param3 + param2;
           while (param3 >= param2) {
             var7 = param4 >> 16;
-            oaa.a(param2, (byte) -115, this.advanceFlameHeight(99), var7);
+            TileFlameAndSharedArtwork.drawFadingFlameColumn(param2, (byte) -115, this.advanceFlameHeight(99), var7);
             param4 = param4 + var6;
             param2++;
           }

@@ -23,12 +23,12 @@ final class DualLinkDequeIterator implements Iterator {
         RuntimeException var1 = null;
         var2 = BachelorFridge.field_y;
         try {
-          pga.field_b = new IntrusiveNodeHashTable(128);
+          QuickChatParameterIndex.field_b = new IntrusiveNodeHashTable(128);
           if (param0 != 80) {
             return;
           }
           for (var1_int = 0; ShieldSpecial.field_t.length > var1_int; var1_int++) {
-            pga.field_b.put((long)ShieldSpecial.field_t[var1_int].hashCode(), (byte) 61, new IntegerValueNode(var1_int));
+            QuickChatParameterIndex.field_b.put((long)ShieldSpecial.field_t[var1_int].hashCode(), (byte) 61, new IntegerValueNode(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

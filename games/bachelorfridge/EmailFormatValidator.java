@@ -169,8 +169,8 @@ final class EmailFormatValidator extends TextFieldValidator {
           field_g = (String) null;
         }
         int var1 = BomberTileDropAnimation.d((byte) 89);
-        int var2 = nka.a((byte) -74);
-        DraggableWidgetContainer.field_I.drawFrame((LabeledWidgetContainer.field_I << 1) + var2, 9, -wo.field_j + StatusEffectInfo.field_a, GasCloudSpecial.field_q - LabeledWidgetContainer.field_I, (wo.field_j << 1) + var1);
+        int var2 = DateInputCounterState.getDateInputCounter((byte) -74);
+        DraggableWidgetContainer.field_I.drawFrame((LabeledWidgetContainer.field_I << 1) + var2, 9, -TransformedCreatureSpriteBank.field_j + StatusEffectInfo.field_a, GasCloudSpecial.field_q - LabeledWidgetContainer.field_I, (TransformedCreatureSpriteBank.field_j << 1) + var1);
         ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);
     }
 

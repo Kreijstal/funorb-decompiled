@@ -521,23 +521,23 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,0", (byte) 113);
                 if (var2 != null) {
-                  pt.field_b[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FrameAndConfirmButtonPainter.field_b[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,1", (byte) 123);
                 if (var2 != null) {
-                  pt.field_b[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FrameAndConfirmButtonPainter.field_b[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,2", (byte) 98);
                 if (var2 != null) {
-                  pt.field_b[2] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FrameAndConfirmButtonPainter.field_b[2] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,3", (byte) 111);
                 if (var2 != null) {
-                  pt.field_b[3] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FrameAndConfirmButtonPainter.field_b[3] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,4", (byte) 90);
                 if (null != var2) {
-                  pt.field_b[4] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FrameAndConfirmButtonPainter.field_b[4] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,0", (byte) 107);
                 if (null != var2) {
@@ -621,11 +621,11 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_left", (byte) 117);
                 if (null != var2) {
-                  oq.field_a = 255 & var2[0];
+                  AccountDialogAndTextJoinState.field_a = 255 & var2[0];
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_down", (byte) 81);
                 if (var2 != null) {
-                  rq.field_g = 255 & var2[0];
+                  RageTileReactionAnimation.field_g = 255 & var2[0];
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_right", (byte) 125);
                 if (null != var2) {
@@ -841,7 +841,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("dairy", (byte) 101);
                 if (var2 != null) {
-                  sr.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  MusicVolumeAndLocalizedStartupState.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("fruitnveg", (byte) 116);
                 if (null != var2) {
@@ -947,11 +947,11 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("phases,0", (byte) 122);
                 if (null != var2) {
-                  fu.field_l[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  BattleCameraPanAnimation.field_l[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("phases,1", (byte) 75);
                 if (var2 != null) {
-                  fu.field_l[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  BattleCameraPanAnimation.field_l[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("phase", (byte) 87);
                 if (null != var2) {
@@ -975,7 +975,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("cooldown", (byte) 120);
                 if (null != var2) {
-                  ona.field_xb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FridgeFoodIconWidget.field_xb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("cooldown_ready", (byte) 111);
                 if (null != var2) {
@@ -1215,7 +1215,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("need_at_least_four", (byte) 83);
                 if (null != var2) {
-                  us.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  StartupUiAndReportTextState.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("ERROR_NOT_ENOUGH_MONEY", (byte) 117);
                 if (null != var2) {
@@ -2152,7 +2152,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ENTER_ARENA", (byte) 92);
                 if (null != var2) {
-                  oe.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FoodItemPacketAndAudioSupport.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CREATUREVIEWER_HELP", (byte) 72);
                 if (var2 != null) {
@@ -2184,7 +2184,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_BASICS_HELP", (byte) 118);
                 if (var2 != null) {
-                  via.field_c = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  RadialSelectorPainter.field_c = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CAMERA", (byte) 75);
                 if (null != var2) {
@@ -2216,7 +2216,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ATTACKS", (byte) 98);
                 if (var2 != null) {
-                  uu.field_zb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FridgeFoodListTile.field_zb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_KILL_EM_ALL", (byte) 103);
                 if (var2 != null) {

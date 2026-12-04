@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class LobbyListAndActionState extends IntrusiveNode {
-    static ws field_i;
+    static FirstDecodedSpriteFactory field_i;
     static Sprite[] field_h;
     static IntrusiveDeque field_g;
     static boolean[] field_f;
@@ -44,7 +44,7 @@ class LobbyListAndActionState extends IntrusiveNode {
     }
 
     static {
-        field_i = new ws();
+        field_i = new FirstDecodedSpriteFactory();
         field_f = new boolean[]{true, true, false, false, false, false, false, false, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, false, true, false, false, false, false, true, true, false, true, true, false};
     }
 }

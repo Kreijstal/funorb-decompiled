@@ -3,11 +3,11 @@
  */
 final class FlyCaptureFollowupAnimation extends TileEffect {
     static Sprite field_f;
-    private ns field_i;
+    private EdgeCreatureDefeatChange field_i;
     static String field_h;
     private int field_g;
 
-    FlyCaptureFollowupAnimation(BattleScreen param0, ns param1, int param2, int param3) {
+    FlyCaptureFollowupAnimation(BattleScreen param0, EdgeCreatureDefeatChange param1, int param2, int param3) {
         super(param0, param2, param3);
         try {
           this.field_i = param1;

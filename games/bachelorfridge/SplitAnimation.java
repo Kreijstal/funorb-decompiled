@@ -4,7 +4,7 @@
 final class SplitAnimation extends EventAnimation {
     private SplitEvent field_y;
     static FullscreenNoticeType field_x;
-    static ws field_w;
+    static FirstDecodedSpriteFactory field_w;
     static int field_v;
 
     private final void b(boolean param0) {
@@ -142,6 +142,6 @@ final class SplitAnimation extends EventAnimation {
 
     static {
         field_x = new FullscreenNoticeType();
-        field_w = new ws();
+        field_w = new FirstDecodedSpriteFactory();
     }
 }

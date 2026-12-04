@@ -95,7 +95,7 @@ final class ColorFillOperator extends TextureOperator {
           stackIn_8_0 = 0;
         }
         var2 = stackIn_8_0;
-        stackIn_13_0 = (vs.field_d) || (DirectionalCreatureSpriteReveal.field_n);
+        stackIn_13_0 = (PasswordSubstringAndLoginState.field_d) || (DirectionalCreatureSpriteReveal.field_n);
         stackIn_15_1 = 14;
         stackIn_15_2 = 13;
         stackIn_15_3 = 15;

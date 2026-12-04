@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class GameMenuScreen {
-    static rca field_a;
+    static MonochromeCacheRowSlot field_a;
     int field_b;
     private MenuSelectionState field_e;
     static IndexedSprite field_d;
@@ -86,7 +86,7 @@ class GameMenuScreen {
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_o[5], 25, (var3 + 1) * MidiNoteMask.field_g.field_u + 40, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var4 = 570;
         var5 = 20 + var3 * MidiNoteMask.field_g.field_u;
-        vw.field_a[2].field_b[102].draw(-(vw.field_a[0].field_b[0].field_d / 2) + var4, 16 + var5);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[102].draw(-(AppletContainerAndAudioProviderState.field_a[0].field_b[0].field_d / 2) + var4, 16 + var5);
         var6 = ResourceArchive.field_b;
         var7 = (int)(Math.sin(0.5 * ((double)((var5 * var4 << 2) + var6) / 40.0)) * 30.0);
         var8 = (int)(Math.cos((double)(var6 + (var4 * var5 << 2)) / 40.0 * 0.5) * 15.0);
@@ -102,7 +102,7 @@ class GameMenuScreen {
         boolean decompiledFrameRemainder0 = true;
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_o[6], 25, MidiNoteMask.field_g.field_u * var3 + 40, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var5Lifetime1 = MidiNoteMask.field_g.field_u * (-2 + var3) + 40;
-        vw.field_a[1].field_b[102].draw(-(vw.field_a[0].field_b[0].field_d / 2) + var4, var5Lifetime1 - 14);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[102].draw(-(AppletContainerAndAudioProviderState.field_a[0].field_b[0].field_d / 2) + var4, var5Lifetime1 - 14);
         var7Lifetime1 = (int)(32.0 * Math.sin((double)(var6 + (var4 * var5Lifetime1 << 2)) / 80.0 * 0.5));
         var8Lifetime1 = (int)(Math.cos(0.5 * ((double)((var5Lifetime1 * var4 << 2) + var6) / 80.0)) * 15.0);
         var9 = 0.5 * ((double)(var6 + (var4 * var5Lifetime1 << 2)) / 80.0) + 1.5707963267948966;
@@ -183,7 +183,7 @@ class GameMenuScreen {
             ClientModeAndKeyboardState.field_m == 0) {
             return DefaultWidgetRenderer.field_e;
           }
-          return pga.field_a;
+          return QuickChatParameterIndex.field_a;
         }
         if (!param1) {
           this.handleHelpPageSelectionKeys(true);
@@ -195,7 +195,7 @@ class GameMenuScreen {
         int stackIn_11_0 = 0;
         int stackIn_11_1 = 0;
         RuntimeException decompiledCaughtException = null;
-        uu var2 = null;
+        FridgeFoodListTile var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         var3 = BachelorFridge.field_y;
@@ -204,7 +204,7 @@ class GameMenuScreen {
           RasterBuffer.field_d.updateTwoAxisScrollPosition(GameStartedAndIgnoreListState.field_a * 32, false, 32, 105);
           BacteriumHorizontalSlideAnimation.field_q.updateComponentTreeInput(19842, true);
           BacteriumHorizontalSlideAnimation.field_q.updateTwoAxisScrollPosition(GameStartedAndIgnoreListState.field_a * 32, false, 32, 121);
-          var2 = (uu) (FridgeFoodListState.field_b.children.beginForward((byte) 90));
+          var2 = (FridgeFoodListTile) (FridgeFoodListState.field_b.children.beginForward((byte) 90));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var2 == null))) {
             stackIn_11_0 = ~var2.field_R;
@@ -213,14 +213,14 @@ class GameMenuScreen {
               if (stackIn_11_0 == stackIn_11_1) {
                 if (ProxySocketConnector.field_f <= 0 &&
                   !FoodDefinitionTableState.field_h[var2.field_Cb].field_e) {
-                  var2 = (uu) (FridgeFoodListState.field_b.children.nextForward(0));
+                  var2 = (FridgeFoodListTile) (FridgeFoodListState.field_b.children.nextForward(0));
                   continue;
                 }
                 Crc32Table.a(32, (byte) 121);
                 RasterBuffer.playBattleSound(7, param1 ^ 29576);
                 ImageProducerRasterBuffer.a(param1 - 28204, var2.field_Cb, 1);
               }
-              var2 = (uu) (FridgeFoodListState.field_b.children.nextForward(0));
+              var2 = (FridgeFoodListTile) (FridgeFoodListState.field_b.children.nextForward(0));
               continue;
             }
             break;
@@ -280,7 +280,7 @@ class GameMenuScreen {
           CrossedSineBandsOperator.field_l.updateComponentTreeInput(19842, true);
           if (CrossedSineBandsOperator.field_l.field_R == 1) {
             StatusEffectInfo.a(true);
-            sia.field_h = true;
+            OrbitingCreatureHighlight.field_h = true;
             FramedMessageDialog.a(true, -3, true);
           }
           EffectBatch.field_l.updateComponentTreeInput(19842, true);
@@ -327,8 +327,8 @@ class GameMenuScreen {
             BananarangAnimation.field_Q = 4;
             FoodListSelectionState.a(97);
           }
-          sea.field_k.updateComponentTreeInput(19842, true);
-          if (sea.field_k.field_R == 1) {
+          ToggleBoxPainter.field_k.updateComponentTreeInput(19842, true);
+          if (ToggleBoxPainter.field_k.field_R == 1) {
             Crc32Table.a(31, (byte) -91);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 5;
@@ -376,7 +376,7 @@ class GameMenuScreen {
         int var2;
         ColorGradientOperator.field_p.drawOpaque(0, 0);
         DirectByteStorage.field_j.drawOpaque(137, 0);
-        ml.field_a.drawOpaque(127, 0);
+        FridgeDoorArtworkAndPackedState.field_a.drawOpaque(127, 0);
         var2 = 137;
         VoronoiNoiseOperator.field_r.draw(418 + var2, 41);
         if (FloodEvent.field_q &&
@@ -416,10 +416,10 @@ class GameMenuScreen {
           }
           if (decompiledSharedTail0) {
             TwoAxisScrollPane.field_yb = new Sprite[4][];
-            TwoAxisScrollPane.field_yb[0] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
-            TwoAxisScrollPane.field_yb[1] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
-            TwoAxisScrollPane.field_yb[2] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
-            TwoAxisScrollPane.field_yb[3] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
+            TwoAxisScrollPane.field_yb[0] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
+            TwoAxisScrollPane.field_yb[1] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
+            TwoAxisScrollPane.field_yb[2] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
+            TwoAxisScrollPane.field_yb[3] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
           }
         }
         var2 = 590;
@@ -994,7 +994,7 @@ class GameMenuScreen {
                 LevitateEvent.field_q >= ResourceArchive.field_b) {
                 break regionExit2;
               }
-              ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
+              EmailDomainAndSampleSupport.playSoundEffect(AirstrikeSpecial.field_r[0], true);
               LevitateEvent.field_q = 20 + ResourceArchive.field_b;
               if (var9 == 0) {
                 break regionExit2;
@@ -1042,7 +1042,7 @@ class GameMenuScreen {
                 }
               }
               if (this.field_e.isLeftKey(param0 ^ 88)) {
-                sr.decreaseMusicVolume((byte) -107);
+                MusicVolumeAndLocalizedStartupState.decreaseMusicVolume((byte) -107);
               }
               if (!this.field_e.isRightKey((byte) -73)) {
                 break regionExit2;
@@ -1069,7 +1069,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               if (null == GameOptionValueList.field_c) {
-                oq.a(param2, false);
+                AccountDialogAndTextJoinState.a(param2, false);
                 if (var9 == 0) {
                   break regionExit2;
                 }
@@ -1100,8 +1100,8 @@ class GameMenuScreen {
               if (LobbyChatEntry.field_f != null) {
                 LobbyChatEntry.field_f.resetFridgeView(param2, false);
               }
-              vs.field_d = false;
-              sia.field_h = false;
+              PasswordSubstringAndLoginState.field_d = false;
+              OrbitingCreatureHighlight.field_h = false;
               ByteStorage.field_b = true;
               if (CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 102)) {
                 break regionExit1;
@@ -1212,7 +1212,7 @@ class GameMenuScreen {
                 }
                 FridgeViewProgressState.field_c = -3;
                 ((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).leaveBattleView(8, param2);
-                vs.field_d = false;
+                PasswordSubstringAndLoginState.field_d = false;
                 Crc32Table.a(39, (byte) -97);
                 if (var9 == 0) {
                   break regionExit2;
@@ -1322,7 +1322,7 @@ class GameMenuScreen {
     }
 
     private final void openAccountScreenFromMenu(boolean param0, int param1) {
-        if (vs.field_d) {
+        if (PasswordSubstringAndLoginState.field_d) {
           FramedMessageDialog.a(true, -5, param0);
         }
         if (param1 != -17807) {
@@ -1587,7 +1587,7 @@ class GameMenuScreen {
             }
             return 60 + this.getButtonLeft(param0, true);
           }
-          return this.getButtonLeft(param0, true) + sia.field_j.field_p / 2;
+          return this.getButtonLeft(param0, true) + OrbitingCreatureHighlight.field_j.field_p / 2;
         }
         if (param1 != 40) {
           this.field_e = (MenuSelectionState) null;
@@ -1863,8 +1863,8 @@ class GameMenuScreen {
         var16 = BachelorFridge.field_y;
         if (this.field_b == 6 && (param1 == 0 ||
           param1 == 2)) {
-          var4 = this.getButtonLeft(param1, true) + sia.field_j.field_p / 4;
-          var5_int = this.getButtonTop(param1, (byte) -88) + sia.field_j.field_q / 4;
+          var4 = this.getButtonLeft(param1, true) + OrbitingCreatureHighlight.field_j.field_p / 4;
+          var5_int = this.getButtonTop(param1, (byte) -88) + OrbitingCreatureHighlight.field_j.field_q / 4;
           var6 = 16384;
           if (2 == param1) {
             var6 = -16384;
@@ -1875,7 +1875,7 @@ class GameMenuScreen {
               return;
             }
           }
-          sia.field_j.drawRotated(var6, var5_int, var4, -1049413117, 2048);
+          OrbitingCreatureHighlight.field_j.drawRotated(var6, var5_int, var4, -1049413117, 2048);
           return;
         }
         var4Lifetime1 = BufferedSocket.field_b[this.field_b][param1];
@@ -1940,7 +1940,7 @@ class GameMenuScreen {
             var13 = 16763392;
           }
         }
-        var20 = a.interpolateRgbGradient(var12, 32, param2 + 16763049, var13);
+        var20 = PassiveMoveDefinition.interpolateRgbGradient(var12, 32, param2 + 16763049, var13);
         LobbyOptionWidget.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {
@@ -1955,7 +1955,7 @@ class GameMenuScreen {
           var15 = stackIn_36_0;
           var15 += 7;
           SoftwareRasterizer.setClip(var10, var9, var15 + var10, var9 + var11);
-          ni.field_j.drawOpaque(var10, var9);
+          BacteriumLandingAnimation.field_j.drawOpaque(var10, var9);
           SoftwareRasterizer.restoreClip(BattleScreenBase.field_c);
           ClientCanvasLayoutState.field_c.draw(-ClientCanvasLayoutState.field_c.field_q + 2 * var15 + 2 * var10 >> 1, -var11 + (2 * ClientCanvasLayoutState.field_c.field_p + var9 * 2) >> 1);
         }
@@ -2035,13 +2035,13 @@ class GameMenuScreen {
         var3 += 2;
         MidiNoteMask.field_g.drawText(EventAnimation.field_t[1], 25, 30 + MidiNoteMask.field_g.field_u * var3, 3518976, -1);
         var3++;
-        vw.field_a[0].field_b[80].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[80].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[2], 99, var3 * MidiNoteMask.field_g.field_u + 30, -64 + (var2 - 10), 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3++;
-        vw.field_a[2].field_b[80].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[80].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[3], 99, 30 + MidiNoteMask.field_g.field_u * var3, -10 + var2 - 64, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3++;
-        vw.field_a[1].field_b[80].drawScaled(25, var3 * MidiNoteMask.field_g.field_u + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[80].drawScaled(25, var3 * MidiNoteMask.field_g.field_u + 30, 64, 32);
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[4], 99, MidiNoteMask.field_g.field_u * var3 + 30, var2 - 64 - 10, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3 += 4;
         if (param0 > -20) {
@@ -2049,33 +2049,33 @@ class GameMenuScreen {
         }
         LinkTextWidget.field_D.drawText(EventAnimation.field_t[5], 25, 30 + MidiNoteMask.field_g.field_u * var3, FullHealAnimation.field_v, -1);
         var3++;
-        vw.field_a[0].field_b[120].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
-        vw.field_a[2].field_b[120].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
-        vw.field_a[1].field_b[120].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[120].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[120].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[120].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
         MidiNoteMask.field_g.drawText(EventAnimation.field_t[6], 227, 30 + (MidiNoteMask.field_g.field_u * (var3 + 1) + 3 * MidiNoteMask.field_g.field_u / 8), 3518976, -1);
         var3 += 3;
-        vw.field_a[0].field_b[88].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
-        vw.field_a[2].field_b[88].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
-        vw.field_a[1].field_b[88].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[88].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[88].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[88].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[7], 227, 30 + MidiNoteMask.field_g.field_u * var3, -10 + (-192 + var2), 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3 += 2;
-        vw.field_a[0].field_b[80].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
-        vw.field_a[0].field_b[103].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
-        vw.field_a[0].field_b[95].drawScaled(25, -32 + (30 + var3 * MidiNoteMask.field_g.field_u), 64, 32);
-        vw.field_a[2].field_b[80].drawScaled(89, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
-        vw.field_a[2].field_b[103].drawScaled(89, var3 * MidiNoteMask.field_g.field_u + 30, 64, 32);
-        vw.field_a[2].field_b[95].drawScaled(89, var3 * MidiNoteMask.field_g.field_u + 30 - 32, 64, 32);
-        vw.field_a[1].field_b[80].drawScaled(153, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
-        vw.field_a[1].field_b[103].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
-        vw.field_a[1].field_b[95].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u - 32, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[80].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[103].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[95].drawScaled(25, -32 + (30 + var3 * MidiNoteMask.field_g.field_u), 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[80].drawScaled(89, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[103].drawScaled(89, var3 * MidiNoteMask.field_g.field_u + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[95].drawScaled(89, var3 * MidiNoteMask.field_g.field_u + 30 - 32, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[80].drawScaled(153, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[103].drawScaled(153, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[95].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u - 32, 64, 32);
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[8], 227, 30 + (var3 * MidiNoteMask.field_g.field_u - MidiNoteMask.field_g.field_u / 2), -192 + var2 - 10, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3++;
-        vw.field_a[0].field_b[80].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
-        vw.field_a[0].field_b[109].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
-        vw.field_a[2].field_b[80].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
-        vw.field_a[2].field_b[109].drawScaled(89, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
-        vw.field_a[1].field_b[80].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
-        vw.field_a[1].field_b[109].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[80].drawScaled(25, 30 + MidiNoteMask.field_g.field_u * var3, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[0].field_b[109].drawScaled(25, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[80].drawScaled(89, MidiNoteMask.field_g.field_u * var3 + 30, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[2].field_b[109].drawScaled(89, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[80].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
+        AppletContainerAndAudioProviderState.field_a[1].field_b[109].drawScaled(153, 30 + var3 * MidiNoteMask.field_g.field_u, 64, 32);
         MidiNoteMask.field_g.drawText(EventAnimation.field_t[9], 227, (1 + var3) * MidiNoteMask.field_g.field_u + 30 + 3 * MidiNoteMask.field_g.field_u / 8, 3518976, -1);
     }
 
@@ -2162,21 +2162,21 @@ class GameMenuScreen {
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[1], 25, -10 + (MidiNoteMask.field_g.field_u * var2 + 40), 590, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2 += 2;
         MidiNoteMask.field_g.drawText(EventAnimation.field_j[2], 25, 40 - (-(var2 * MidiNoteMask.field_g.field_u) + 10), 3518976, -1);
-        r.field_n.draw(25, 40 + var2 * MidiNoteMask.field_g.field_u);
-        int var4 = 10 + (25 + r.field_n.field_q);
-        int var3 = -r.field_n.field_q + 590;
+        FridgeTutorialAndAssetState.field_n.draw(25, 40 + var2 * MidiNoteMask.field_g.field_u);
+        int var4 = 10 + (25 + FridgeTutorialAndAssetState.field_n.field_q);
+        int var3 = -FridgeTutorialAndAssetState.field_n.field_q + 590;
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[4], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
-        pt.drawBeveledRectangleOutline(315, 3518976, 145, true, var2 * MidiNoteMask.field_g.field_u + 40 - MidiNoteMask.field_g.field_u / 2, 180, 5, (byte) 111, 350);
+        FrameAndConfirmButtonPainter.drawBeveledRectangleOutline(315, 3518976, 145, true, var2 * MidiNoteMask.field_g.field_u + 40 - MidiNoteMask.field_g.field_u / 2, 180, 5, (byte) 111, 350);
         var2++;
         WidgetTheme.drawConnectorBrackets(180, 270, -1271, 234, MidiNoteMask.field_g.field_u * (1 + var2) + 40, 350, 5, 3518976);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[5], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2++;
-        pt.drawBeveledRectangleOutline(283, 3518976, 215, true, (var2 + 1) * MidiNoteMask.field_g.field_u + 40, 280, 5, (byte) 53, 350);
+        FrameAndConfirmButtonPainter.drawBeveledRectangleOutline(283, 3518976, 215, true, (var2 + 1) * MidiNoteMask.field_g.field_u + 40, 280, 5, (byte) 53, 350);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[6], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2++;
-        pt.drawBeveledRectangleOutline(322, 3518976, 295, true, 40 + MidiNoteMask.field_g.field_u * (var2 + 1), 360, 10, (byte) 64, 350);
+        FrameAndConfirmButtonPainter.drawBeveledRectangleOutline(322, 3518976, 295, true, 40 + MidiNoteMask.field_g.field_u * (var2 + 1), 360, 10, (byte) 64, 350);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[7], var4, var2 * MidiNoteMask.field_g.field_u + 40, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
-        var3 = r.field_n.field_q;
+        var3 = FridgeTutorialAndAssetState.field_n.field_q;
         int var5 = 1;
         if (SetMoveSlotCooldownEffect.field_k == 0) {
           var5 = 0;
@@ -2189,7 +2189,7 @@ class GameMenuScreen {
     }
 
     static {
-        field_a = new rca(0, 0);
+        field_a = new MonochromeCacheRowSlot(0, 0);
         field_c = "Wallet: ";
         field_f = "Welcome. Click the tooltips to continue.";
     }

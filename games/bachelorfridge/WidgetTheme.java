@@ -31,7 +31,7 @@ final class WidgetTheme {
         int var7_int = 0;
         WidgetStyle var6 = null;
         WidgetStyle var7 = null;
-        via discarded$0 = null;
+        RadialSelectorPainter discarded$0 = null;
         SliderTickRenderer discarded$1 = null;
         WidgetStyle var8 = null;
         Sprite[] var9 = null;
@@ -62,9 +62,9 @@ final class WidgetTheme {
           this.field_k = 3;
           this.field_n = -1;
           this.field_p = 3;
-          var4.createStateStyle(0, (byte) 78).setTextColor(15658734, -25251).setBackgroundSprites(MovementAnimation.a(7829367, -95, 10066329, 8947848), (byte) -40);
-          var4.createStateStyle(1, (byte) 78).setBackgroundSprites(MovementAnimation.a(13421772, -34, 10066329, 11184810), (byte) -40);
-          var4.createStateStyle(3, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -32, 7829367, 8947848), (byte) -40).setHorizontalOffset((byte) -88, 1).setVerticalOffset((byte) 0, 1);
+          var4.createStateStyle(0, (byte) 78).setTextColor(15658734, -25251).setBackgroundSprites(MovementAnimation.createThinSolidFrame(7829367, -95, 10066329, 8947848), (byte) -40);
+          var4.createStateStyle(1, (byte) 78).setBackgroundSprites(MovementAnimation.createThinSolidFrame(13421772, -34, 10066329, 11184810), (byte) -40);
+          var4.createStateStyle(3, (byte) 78).setBackgroundSprites(MovementAnimation.createThinSolidFrame(10066329, -32, 7829367, 8947848), (byte) -40).setHorizontalOffset((byte) -88, 1).setVerticalOffset((byte) 0, 1);
           if (!param1) {
             this.field_i = (WidgetRenderer) null;
           }
@@ -84,12 +84,12 @@ final class WidgetTheme {
           var7.field_m = 0;
           var7.setNineSliceSpritesForAllStates((byte) 95, BoundedRandomAccessFile.createCenterOnlyFrame(8947848, -16));
           var7.createStateStyle(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.createCenterOnlyFrame(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
-          this.field_h = (WidgetRenderer) ((Object) new sea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new via(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          this.field_h = (WidgetRenderer) ((Object) new ToggleBoxPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new RadialSelectorPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderTickRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new WidgetStyle();
           var17.copyStyleTo(-24, var8);
-          var8.createStateStyle(0, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);
+          var8.createStateStyle(0, (byte) 78).setBackgroundSprites(MovementAnimation.createThinSolidFrame(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);
           var8.createStateStyle(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
           this.field_s = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
@@ -386,7 +386,7 @@ final class WidgetTheme {
     final static void snapshotPointerInput(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = uc.field_m;
+        var1 = BacteriumTimedPoseAnimation.field_m;
         synchronized (var1) {
           UiNode.field_n = UiNode.field_n + 1;
           LevitateEvent.field_t = FlirtEvent.field_q;
@@ -401,7 +401,7 @@ final class WidgetTheme {
           PointerXState.field_a = FishRainEvent.field_u;
           QuickChatCategoryDefinition.field_r = GameSocketState.field_c;
           BevelOperator.field_l = 0;
-          nd.field_h = BattleUpdate.field_f;
+          ShieldTileAnimation.field_h = BattleUpdate.field_f;
         }
     }
 

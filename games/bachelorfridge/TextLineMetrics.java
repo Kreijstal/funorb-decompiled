@@ -43,7 +43,7 @@ final class TextLineMetrics {
     final static void b(byte param0) {
         RuntimeException decompiledCaughtException = null;
         LobbyPlayerEntry var1 = null;
-        uha var1_ref = null;
+        LobbyGameRosterEntry var1_ref = null;
         RuntimeException var1_ref2 = null;
         int var2 = 0;
         int var3 = 0;
@@ -63,7 +63,7 @@ final class TextLineMetrics {
             }
             var1 = (LobbyPlayerEntry) (SpectatorListState.field_l.nextForward(0));
           }
-          var1_ref = (uha) (NumericDateInputWidget.field_M.beginForward((byte) 90));
+          var1_ref = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.beginForward((byte) 90));
           while (var1_ref != null) {
             if (var1_ref.field_Mb > 0) {
               var1_ref.field_Mb = var1_ref.field_Mb - 1;
@@ -74,7 +74,7 @@ final class TextLineMetrics {
                 }
               }
             }
-            var1_ref = (uha) (NumericDateInputWidget.field_M.nextForward(0));
+            var1_ref = (LobbyGameRosterEntry) (NumericDateInputWidget.field_M.nextForward(0));
           }
           var1Lifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.beginForward((byte) 90));
           while (var1Lifetime1 != null) {

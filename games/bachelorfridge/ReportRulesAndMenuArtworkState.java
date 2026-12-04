@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ReportRulesAndMenuArtworkState extends pu {
+final class ReportRulesAndMenuArtworkState extends LobbySpectateAndArchiveState {
     static Sprite field_p;
     static String field_q;
     static Random field_o;

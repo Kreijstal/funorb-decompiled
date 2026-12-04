@@ -48,7 +48,7 @@ abstract class MovementAnimation extends AnimationNode {
           var5 = 0;
           if (param3 != 258048) {
             var11 = (ResourceArchive) null;
-            MovementAnimation.a(-52, (ResourceArchive) null, -120);
+            MovementAnimation.getAudioProviderByIndex(-52, (ResourceArchive) null, -120);
           }
           var6 = param2;
           var7 = param2 + param0;
@@ -153,14 +153,14 @@ abstract class MovementAnimation extends AnimationNode {
         field_o = null;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createThinSolidFrame(int param0, int param1, int param2, int param3) {
         if (param1 > -13) {
           return (Sprite[]) null;
         }
-        return to.a(param0, param2, -25974, 1, param3);
+        return ArenaOverlaySpriteAndLabelState.createSolidNineSliceFrame(param0, param2, -25974, 1, param3);
     }
 
-    final static ArenaTheme a(int param0, ResourceArchive param1, int param2) {
+    final static ArenaTheme getAudioProviderByIndex(int param0, ResourceArchive param1, int param2) {
         RuntimeException var3 = null;
         ArenaTheme stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -171,7 +171,7 @@ abstract class MovementAnimation extends AnimationNode {
           if (param0 != 0) {
             field_o = (String) null;
           }
-          stackIn_3_0 = vw.field_a[param2];
+          stackIn_3_0 = AppletContainerAndAudioProviderState.field_a[param2];
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

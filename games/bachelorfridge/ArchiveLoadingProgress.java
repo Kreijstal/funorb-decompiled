@@ -58,7 +58,7 @@ final class ArchiveLoadingProgress {
             ArchiveLoadingProgress.loadMinimalStartupSprites(-41, (ResourceArchive) null);
           }
           FullscreenStatusDialog.field_S = FullHealEvent.loadFirstColorSpriteByName("loading", param1, "minimal", (byte) -74);
-          ml.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridgedoor2d");
+          FridgeDoorArtworkAndPackedState.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridgedoor2d");
           ColorGradientOperator.field_p = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridge_left");
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qha.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

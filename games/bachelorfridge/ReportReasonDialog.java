@@ -183,7 +183,7 @@ final class ReportReasonDialog extends UiComponent {
         AttackOrder.c((byte) -124);
         CreatureReferenceAndRemovalState.a((byte) 78);
         ClientModeAndKeyboardState.field_m = -1;
-        sia.field_h = true;
+        OrbitingCreatureHighlight.field_h = true;
         ArmPetAttackEffect.a((byte) 58, var2);
     }
 
@@ -349,7 +349,7 @@ final class ReportReasonDialog extends UiComponent {
               discarded$0 = this.field_Cb.append(param11);
             }
             var16Lifetime2 = 0;
-            var17 = param6.field_jb.stringWidth(oe.field_a);
+            var17 = param6.field_jb.stringWidth(FoodItemPacketAndAudioSupport.field_a);
             if (var17 > var16Lifetime2) {
               var16Lifetime2 = var17;
             }
@@ -375,7 +375,7 @@ final class ReportReasonDialog extends UiComponent {
             var17Lifetime5 = 0;
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
-            var18Lifetime3 = this.appendReasonHeading(var16Lifetime2, var28[0], (byte) -57, oe.field_a, param6, var18Lifetime3);
+            var18Lifetime3 = this.appendReasonHeading(var16Lifetime2, var28[0], (byte) -57, FoodItemPacketAndAudioSupport.field_a, param6, var18Lifetime3);
             var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[6], -13403, var28[0]);
             var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[9], -13403, var28[0]);
             var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[5], -13403, var28[0]);

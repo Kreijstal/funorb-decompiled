@@ -599,7 +599,7 @@ final class MoveInfoPanel {
     }
 
     final static void setListEntryColors(int param0, int param1, int param2, int param3) {
-        nja.field_a = param2;
+        LobbyTimerAndSpriteDecodeState.field_a = param2;
         CreatureHitFlashAnimation.field_f = param1;
         QuickChatCategoryDefinition.field_t = param0;
         if (param3 < 106) {
@@ -959,7 +959,7 @@ final class MoveInfoPanel {
           for (var3_int = 0; var3_int < 256; var3_int++) {
             this.field_o[var3_int] = var3_int * 65793;
           }
-          this.field_b = a.interpolateRgbGradient(12889, 64, 16763049, 46335);
+          this.field_b = PassiveMoveDefinition.interpolateRgbGradient(12889, 64, 16763049, 46335);
           this.field_k = new Sprite(84, 84);
           this.field_k.bindAsRenderTarget();
           SoftwareRasterizer.addRadialGlow(672, 672, 672, 128, this.field_o);

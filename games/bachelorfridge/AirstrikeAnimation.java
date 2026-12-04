@@ -161,7 +161,7 @@ final class AirstrikeAnimation extends EventAnimation {
         String[] var19 = null;
         try {
           var19 = (String[]) null;
-          BagpipeAnimation.a(param4, param8, param13, param10, 1, param0, param6, param5, param12, param14, param9, param16, param2, param1, (String[]) null, param11, param7, param15, 22914);
+          BagpipeAnimation.configureSharedInterfaceResources(param4, param8, param13, param10, 1, param0, param6, param5, param12, param14, param9, param16, param2, param1, (String[]) null, param11, param7, param15, 22914);
           if (param3 != 0) {
             var18 = (ResourceArchive) null;
             AirstrikeAnimation.loadPalettedFontById((byte) 115, 95, 37, (ResourceArchive) null, (ResourceArchive) null);
@@ -282,7 +282,7 @@ final class AirstrikeAnimation extends EventAnimation {
         Object var5Lifetime2;
         if (RefreshingSpecial.field_p == null) {
         } else {
-          var3 = RefreshingSpecial.field_p.b(param2, 93);
+          var3 = RefreshingSpecial.field_p.updateAndPollContactNamePrompt(param2, 93);
           if (0 == var3) {
           } else {
             if (var3 == 2 &&
@@ -302,7 +302,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var5Lifetime1 = InterfaceFrameSprites.a(-26181, param1, var4);
                 }
                 if (GzipDecompressor.field_f == 1) {
-                  var5Lifetime1 = via.removeFriendByName(param1, var4, -75);
+                  var5Lifetime1 = RadialSelectorPainter.removeFriendByName(param1, var4, -75);
                 }
                 if (GzipDecompressor.field_f == 2) {
                   var5Lifetime1 = RisingBeamAnimation.requestAddIgnoredPlayer(var4, (byte) -80, param1);

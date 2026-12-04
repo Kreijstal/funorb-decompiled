@@ -118,15 +118,15 @@ class CreatureProfile extends IntrusiveNode {
           return var3.field_t;
         }
         if (this.hasEquippedMove(36, param0 - 78)) {
-          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(87, 36))).field_r;
+          return ((PassiveMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(87, 36))).field_r;
         }
         if (this.hasEquippedMove(35, 9)) {
-          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(param0 ^ 12, 35))).field_r;
+          return ((PassiveMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(param0 ^ 12, 35))).field_r;
         }
         if (!this.hasEquippedMove(34, 9)) {
           return var3.field_t;
         }
-        return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(-42, 34))).field_r;
+        return ((PassiveMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-42, 34))).field_r;
     }
 
     void writeCreatureData(byte param0, PacketBuffer param1) {
@@ -501,7 +501,7 @@ class CreatureProfile extends IntrusiveNode {
           return var3.field_r;
         }
         if (this.hasEquippedMove(53, 9)) {
-          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(-82, 53))).field_q;
+          return ((PassiveMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-82, 53))).field_q;
         }
         return var3.field_r;
     }

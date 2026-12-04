@@ -140,11 +140,11 @@ final class BoardChangeBatch extends BattleUpdate {
             }
             var3 = param0.readUnsignedByte(16711935);
             if (var3 == 1) {
-              this.field_k.addLast(new oca(param0), true);
+              this.field_k.addLast(new MarkBattleTileChange(param0), true);
               continue;
             }
             if (var3 == 0) {
-              this.field_k.addLast(new iia(param0), true);
+              this.field_k.addLast(new EliminateBattleTeamChange(param0), true);
               continue;
             }
             if (var3 == 2) {
@@ -172,7 +172,7 @@ final class BoardChangeBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 8) {
-              this.field_k.addLast(new ns(param0), true);
+              this.field_k.addLast(new EdgeCreatureDefeatChange(param0), true);
               continue;
             }
             if (var3 != 9) {

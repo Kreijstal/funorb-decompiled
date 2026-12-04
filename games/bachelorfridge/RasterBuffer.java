@@ -190,7 +190,7 @@ abstract class RasterBuffer {
     }
 
     final static void playBattleSound(int param0, int param1) {
-        ol.playSoundEffect(PlayerRoster.field_d[param0], true);
+        EmailDomainAndSampleSupport.playSoundEffect(PlayerRoster.field_d[param0], true);
         if (param1 != 7758) {
           field_a = (BitmapFont) null;
         }

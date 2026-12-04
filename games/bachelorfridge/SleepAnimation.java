@@ -165,9 +165,9 @@ final class SleepAnimation extends EventAnimation {
                 var10 = var10 ^ 285L;
             }
             var12 = var10 ^ var2;
-            field_v[0][var0] = sr.bitwiseOr(var12, sr.bitwiseOr(sr.bitwiseOr(sr.bitwiseOr(sr.bitwiseOr(sr.bitwiseOr(var6 << 40, sr.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32), var10 << 24), var8 << 16), var4 << 8));
+            field_v[0][var0] = MusicVolumeAndLocalizedStartupState.bitwiseOr(var12, MusicVolumeAndLocalizedStartupState.bitwiseOr(MusicVolumeAndLocalizedStartupState.bitwiseOr(MusicVolumeAndLocalizedStartupState.bitwiseOr(MusicVolumeAndLocalizedStartupState.bitwiseOr(MusicVolumeAndLocalizedStartupState.bitwiseOr(var6 << 40, MusicVolumeAndLocalizedStartupState.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32), var10 << 24), var8 << 16), var4 << 8));
             for (var14 = 1; var14 < 8; var14++) {
-                field_v[var14][var0] = sr.bitwiseOr(field_v[var14 - 1][var0] << 56, field_v[-1 + var14][var0] >>> 8);
+                field_v[var14][var0] = MusicVolumeAndLocalizedStartupState.bitwiseOr(field_v[var14 - 1][var0] << 56, field_v[-1 + var14][var0] >>> 8);
             }
             var0++;
         }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArchiveClientPollState {
-    static ws field_a;
+    static FirstDecodedSpriteFactory field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 < 38) {
@@ -21,11 +21,11 @@ final class ArchiveClientPollState {
         if (param0 == 72) {
           return 0;
         }
-        field_a = (ws) null;
+        field_a = (FirstDecodedSpriteFactory) null;
         return 0;
     }
 
     static {
-        field_a = new ws();
+        field_a = new FirstDecodedSpriteFactory();
     }
 }

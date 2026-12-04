@@ -40,39 +40,39 @@ final class SlidingFoodIcon {
         var1 = 1;
         var2 = SmallInterfaceFontState.field_a;
         if (0 == var2) {
-          HazmatSpecial.field_p = MusicTrack.load(oaa.field_b, "", "bf_titlescreen_version2");
+          HazmatSpecial.field_p = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_titlescreen_version2");
           stackIn_32_0 = (HazmatSpecial.field_p == null) ? 0 : 1;
           var1Lifetime1 = stackIn_32_0;
         } else {
           if (var2 == 1) {
-            PizzaPartyAnimation.field_z = MusicTrack.load(oaa.field_b, "", "bf_shopping_screen");
+            PizzaPartyAnimation.field_z = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_shopping_screen");
             stackIn_36_0 = (null == PizzaPartyAnimation.field_z) ? 0 : 1;
             var1Lifetime1 = stackIn_36_0;
           } else {
             if (var2 != 2) {
               if (var2 == 3) {
-                IncomingAnimation.field_z = MusicTrack.load(oaa.field_b, "", "bf_main_view2");
+                IncomingAnimation.field_z = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_main_view2");
                 stackIn_44_0 = (IncomingAnimation.field_z == null) ? 0 : 1;
                 var1Lifetime1 = stackIn_44_0;
               } else {
                 if (var2 != 4) {
                   if (5 == var2) {
-                    LoginPacketKind.field_e[1] = MusicTrack.load(oaa.field_b, "", "bf_new_battle3");
+                    LoginPacketKind.field_e[1] = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_new_battle3");
                     stackIn_52_0 = (null == LoginPacketKind.field_e[1]) ? 0 : 1;
                     var1Lifetime1 = stackIn_52_0;
                   } else {
                     if (var2 == 6) {
-                      LoginPacketKind.field_e[2] = MusicTrack.load(oaa.field_b, "", "bf_new_battle2");
+                      LoginPacketKind.field_e[2] = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_new_battle2");
                       stackIn_56_0 = (LoginPacketKind.field_e[2] == null) ? 0 : 1;
                       var1Lifetime1 = stackIn_56_0;
                     } else {
                       if (var2 == 7) {
-                        ArenaCombatTutorialLesson.field_m = MusicTrack.load(oaa.field_b, "", "bf_competition_arena_intro_jingle");
+                        ArenaCombatTutorialLesson.field_m = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_competition_arena_intro_jingle");
                         stackIn_60_0 = (null == ArenaCombatTutorialLesson.field_m) ? 0 : 1;
                         var1Lifetime1 = stackIn_60_0;
                       } else {
                         if (var2 == 8) {
-                          ByteStorage.field_h = MusicTrack.load(oaa.field_b, "", "bf_competition_lose_jingle");
+                          ByteStorage.field_h = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_competition_lose_jingle");
                           stackIn_64_0 = (null == ByteStorage.field_h) ? 0 : 1;
                           var1Lifetime1 = stackIn_64_0;
                         } else {
@@ -130,12 +130,12 @@ final class SlidingFoodIcon {
                                 }
                               }
                             } else {
-                              rba.field_c = MusicTrack.load(oaa.field_b, "", "bf_combat_arena");
-                              stackIn_72_0 = (null == rba.field_c) ? 0 : 1;
+                              LobbyPlayerPanelAndNoiseState.field_c = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_combat_arena");
+                              stackIn_72_0 = (null == LobbyPlayerPanelAndNoiseState.field_c) ? 0 : 1;
                               var1Lifetime1 = stackIn_72_0;
                             }
                           } else {
-                            FridgePlayerProfile.field_d = MusicTrack.load(oaa.field_b, "", "bf_competition_victory_jingle");
+                            FridgePlayerProfile.field_d = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_competition_victory_jingle");
                             stackIn_68_0 = (null == FridgePlayerProfile.field_d) ? 0 : 1;
                             var1Lifetime1 = stackIn_68_0;
                           }
@@ -144,13 +144,13 @@ final class SlidingFoodIcon {
                     }
                   }
                 } else {
-                  LoginPacketKind.field_e[0] = MusicTrack.load(oaa.field_b, "", "bf_new_battle1");
+                  LoginPacketKind.field_e[0] = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_new_battle1");
                   stackIn_48_0 = (LoginPacketKind.field_e[0] == null) ? 0 : 1;
                   var1Lifetime1 = stackIn_48_0;
                 }
               }
             } else {
-              TileSpriteRevealEffect.field_i = MusicTrack.load(oaa.field_b, "", "bf_main_view1");
+              TileSpriteRevealEffect.field_i = MusicTrack.load(TileFlameAndSharedArtwork.field_b, "", "bf_main_view1");
               stackIn_40_0 = (TileSpriteRevealEffect.field_i == null) ? 0 : 1;
               var1Lifetime1 = stackIn_40_0;
             }
@@ -194,7 +194,7 @@ final class SlidingFoodIcon {
         RasterBuffer.playBattleSound(4, 7758);
     }
 
-    final static void b(byte param0) {
+    final static void tickChatPanelTransition(byte param0) {
         if (0 < FishRainSpecial.field_t) {
           FishRainSpecial.field_t = FishRainSpecial.field_t - 1;
         }

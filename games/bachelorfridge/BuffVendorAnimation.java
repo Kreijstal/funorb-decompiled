@@ -120,7 +120,7 @@ final class BuffVendorAnimation extends EventAnimation {
     }
 
     final boolean isFinished(byte param0) {
-        tka var2 = null;
+        IncomingProjectileTileAnimation var2 = null;
         if (this.field_x) {
           return true;
         }
@@ -136,7 +136,7 @@ final class BuffVendorAnimation extends EventAnimation {
         }
         if (!this.field_v) {
           this.field_y.creature.resolveCreatureView(-27449, this.screen).playAnimation(-1, 2);
-          var2 = new tka(this.screen, this.field_y.field_r, this.field_y.field_u);
+          var2 = new IncomingProjectileTileAnimation(this.screen, this.field_y.field_r, this.field_y.field_u);
           ((TileEffect) ((Object) var2)).attachTileEffect(0);
           this.field_v = true;
           return false;

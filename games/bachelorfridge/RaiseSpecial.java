@@ -68,7 +68,7 @@ final class RaiseSpecial extends SpecialOrder {
               return true;
             }
           }
-          var2Lifetime1 = ra.field_r;
+          var2Lifetime1 = NoEffectSpecialAnimation.field_r;
           if (!param0) {
             RaiseSpecial.a(false, '5');
           }

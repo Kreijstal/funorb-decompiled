@@ -15,8 +15,8 @@ final class AirstrikeEvent extends SpecialEvent {
         int var1Lifetime2;
         if (null != IntHashTable.field_c) {
           ModalDialogHost.a(true, IntHashTable.field_c);
-          if (sla.field_a != null) {
-            ModalDialogHost.a(true, sla.field_a);
+          if (ModalDialogSoundState.field_a != null) {
+            ModalDialogHost.a(true, ModalDialogSoundState.field_a);
           }
           if (null != BattleSoundAndDisarmState.field_b) {
             ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
@@ -24,14 +24,14 @@ final class AirstrikeEvent extends SpecialEvent {
           var1 = -27 % ((param0 + 33) / 39);
           return;
         }
-        if (sla.field_a == null) {
+        if (ModalDialogSoundState.field_a == null) {
           if (null != BattleSoundAndDisarmState.field_b) {
             ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
           }
           var1Lifetime1 = -27 % ((param0 + 33) / 39);
           return;
         }
-        ModalDialogHost.a(true, sla.field_a);
+        ModalDialogHost.a(true, ModalDialogSoundState.field_a);
         if (null != BattleSoundAndDisarmState.field_b) {
           ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
         }

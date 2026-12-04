@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class InstructionsCaptionState extends pu {
+final class InstructionsCaptionState extends LobbySpectateAndArchiveState {
     static String field_l;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, int param9, int param10, Sprite[] param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {

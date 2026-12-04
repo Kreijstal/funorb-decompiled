@@ -187,7 +187,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_unable");
                 if (null != var2) {
-                  oja.field_e = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  AccountNameSuggestionsAndClanText.field_e = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_ineligible");
                 if (var2 != null) {
@@ -219,7 +219,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_xunread");
                 if (null != var2) {
-                  ra.field_j = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  NoEffectSpecialAnimation.field_j = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_gotowebsite");
                 if (null != var2) {
@@ -247,7 +247,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_public");
                 if (var2 != null) {
-                  uha.field_Vb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  LobbyGameRosterEntry.field_Vb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_ignore");
                 if (null != var2) {
@@ -379,7 +379,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_owner");
                 if (null != var2) {
-                  iia.field_n = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  EliminateBattleTeamChange.field_n = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_players");
                 if (var2 != null) {
@@ -395,7 +395,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_elapsed_time");
                 if (var2 != null) {
-                  fu.field_s = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  BattleCameraPanAnimation.field_s = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_play_rated");
                 if (var2 != null) {
@@ -471,7 +471,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "send_pm");
                 if (var2 != null) {
-                  oka.field_t = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  StandardTextFieldPainter.field_t = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "invite_accept_xs_game");
                 if (var2 != null) {
@@ -487,7 +487,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "join_request_xs_game");
                 if (null != var2) {
-                  p.field_m = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  LobbyJoinActionState.field_m = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "join_withdraw_request_xs_game");
                 if (var2 != null) {
@@ -707,7 +707,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "status_spectate");
                 if (null != var2) {
-                  pu.field_k = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  LobbySpectateAndArchiveState.field_k = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "status_playing");
                 if (null != var2) {
@@ -791,7 +791,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_clan");
                 if (null != var2) {
-                  oja.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  AccountNameSuggestionsAndClanText.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_friends");
                 if (var2 != null) {
@@ -847,7 +847,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "privatequickchat_to_x");
                 if (var2 != null) {
-                  iia.field_q = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  EliminateBattleTeamChange.field_q = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "privatechat_blankarea_explanation");
                 if (null != var2) {
@@ -899,7 +899,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needrating");
                 if (var2 != null) {
-                  oca.field_o = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  MarkBattleTileChange.field_o = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_unratedonly");
                 if (var2 != null) {
@@ -935,7 +935,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playerneedsratedgames");
                 if (var2 != null) {
-                  pi.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ArenaTileAndRatedAccessState.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_youneedratedgames");
                 if (null != var2) {
@@ -963,7 +963,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_trychanging2");
                 if (var2 != null) {
-                  qn.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  TileTargetIndicator.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needchanging1");
                 if (null != var2) {
@@ -971,7 +971,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needchanging2");
                 if (null != var2) {
-                  ra.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  NoEffectSpecialAnimation.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_mightchange");
                 if (var2 != null) {
@@ -1045,7 +1045,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_pillar_0");
                 if (null != var2) {
-                  oe.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  FoodItemPacketAndAudioSupport.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_0");
                 if (var2 != null) {
@@ -1065,7 +1065,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_4");
                 if (var2 != null) {
-                  qc.field_e = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  FridgeFoodGroup.field_e = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_5");
                 if (null != var2) {
@@ -1105,7 +1105,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_2_1");
                 if (null != var2) {
-                  us.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  StartupUiAndReportTextState.field_d = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_2_2");
                 if (null != var2) {
@@ -1225,7 +1225,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "connectionlost_withreason");
                 if (var2 != null) {
-                  ok.field_Cb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  LobbyRosterPanel.field_Cb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "passwordverificationrequired");
                 if (null != var2) {
@@ -1557,7 +1557,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_suggestions");
                 if (null != var2) {
-                  oja.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  AccountNameSuggestionsAndClanText.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_more_suggestions");
                 if (null != var2) {
@@ -1565,11 +1565,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_select_alternative");
                 if (null != var2) {
-                  a.field_p = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  PassiveMoveDefinition.field_p = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_optin_news");
                 if (var2 != null) {
-                  ona.field_vb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FridgeFoodIconWidget.field_vb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_agreeterms");
                 if (var2 != null) {
@@ -2451,7 +2451,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mp_acceptrematch");
                 if (null != var2) {
-                  iia.field_o = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  EliminateBattleTeamChange.field_o = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mp_acceptrematch_unrated");
                 if (var2 != null) {
@@ -2786,7 +2786,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "fs_nonmember");
                 if (null != var2) {
-                  oa.field_wb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  ChatInputPrompt.field_wb = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_close");
                 if (null != var2) {
@@ -2838,11 +2838,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mb_full_access_2");
                 if (null != var2) {
-                  ni.field_k = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  BacteriumLandingAnimation.field_k = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mb_achievement_count_1");
                 if (var2 != null) {
-                  ra.field_p = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  NoEffectSpecialAnimation.field_p = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mb_achievement_count_2");
                 if (var2 != null) {
@@ -2882,11 +2882,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_name,0");
                 if (var2 != null) {
-                  oe.field_b[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FoodItemPacketAndAudioSupport.field_b[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_name,1");
                 if (var2 != null) {
-                  oe.field_b[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  FoodItemPacketAndAudioSupport.field_b[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_long_name,0");
                 if (var2 != null) {

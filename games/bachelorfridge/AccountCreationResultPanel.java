@@ -20,7 +20,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           return false;
         }
-        AccountServiceResult var2 = nea.pollAccountCreationResult((byte) 94);
+        AccountServiceResult var2 = SocialContactListRow.pollAccountCreationResult((byte) 94);
         if (var2 != null) {
           this.showAccountCreationResult(-12331, false, var2);
           if (param0 <= -32) {

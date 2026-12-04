@@ -34,7 +34,7 @@ final class ResetTileSweepTimer extends BoardChange {
 
     final static void a(int param0) {
         BacteriumHorizontalStepAnimation.field_p = null;
-        qc.field_b = null;
+        FridgeFoodGroup.field_b = null;
         CreatureSpriteRenderer.field_q = true;
         ChangeCreatureStatOrHealthEffect.field_k = null;
         IconButtonMenuScreen.field_h = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PasswordMaskedTextRenderer extends oka {
+final class PasswordMaskedTextRenderer extends StandardTextFieldPainter {
     static boolean field_v;
     static InputValidationResult field_u;
 
@@ -25,7 +25,7 @@ final class PasswordMaskedTextRenderer extends oka {
           if (param1 != 1) {
             PasswordMaskedTextRenderer.releaseStatics(35);
           }
-          stackIn_3_0 = uu.buildCharacterFilledString(param0.text.length(), param1 + 82, '*');
+          stackIn_3_0 = FridgeFoodListTile.buildCharacterFilledString(param0.text.length(), param1 + 82, '*');
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

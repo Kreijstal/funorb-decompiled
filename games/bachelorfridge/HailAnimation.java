@@ -118,7 +118,7 @@ final class HailAnimation extends EventAnimation {
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var3_int = StandardContentDialog.field_fb.position;
           IndentedTextBuilder.writeGameOptionEntry(param1.field_g, StandardContentDialog.field_fb, (byte) -93);
-          oe.a(-21332, StandardContentDialog.field_fb, param0);
+          FoodItemPacketAndAudioSupport.writeFoodItemAppearance(-21332, StandardContentDialog.field_fb, param0);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var3_int);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jba.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -147,13 +147,13 @@ final class HailAnimation extends EventAnimation {
 
     final static void attachMouseListeners(int param0, java.awt.Component param1) {
         try {
-          param1.addMouseListener(uc.field_m);
+          param1.addMouseListener(BacteriumTimedPoseAnimation.field_m);
           if (param0 != -30229) {
             FridgeCreature var3 = (FridgeCreature) null;
             HailAnimation.sendPlaceFoodAction((FridgeFoodItem) null, (FridgeCreature) null, -106);
           }
-          param1.addMouseMotionListener(uc.field_m);
-          param1.addFocusListener(uc.field_m);
+          param1.addMouseMotionListener(BacteriumTimedPoseAnimation.field_m);
+          param1.addFocusListener(BacteriumTimedPoseAnimation.field_m);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jba.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

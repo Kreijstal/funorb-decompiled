@@ -127,12 +127,12 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             var3 = 46 / ((param0 + 32) / 45);
             var2_int = param1.indexOf('@');
             if (var2_int == -1) {
-              stackIn_10_0 = uc.field_j;
+              stackIn_10_0 = BacteriumTimedPoseAnimation.field_j;
               return stackIn_10_0;
             }
             var4 = param1.substring(0, var2_int);
             var5 = param1.substring(1 + var2_int);
-            var6 = ona.validateEmailLocalPart(var4, -15679);
+            var6 = FridgeFoodIconWidget.validateEmailLocalPart(var4, -15679);
             if (var6 == null) {
               stackIn_15_0 = MaskBlendOperator.validateEmailDomain((byte) 117, var5);
               return stackIn_15_0;
@@ -193,7 +193,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         int var20 = 0;
         var20 = BachelorFridge.field_y;
         try {
-          uc.field_l = param8;
+          BacteriumTimedPoseAnimation.field_l = param8;
           HazmatEvent.field_u[4] = 16711935;
           HazmatEvent.field_u[0] = 16764000;
           HazmatEvent.field_u[3] = 16736511;
@@ -236,7 +236,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           DisableSpecial.field_r = new UiComponent(0L, (UiComponent) null);
           DisableSpecial.field_r.field_eb = var16;
           ResetAnimation.field_w.addChildComponent(-1, DisableSpecial.field_r);
-          r.field_l = new UiComponent[5];
+          FridgeTutorialAndAssetState.field_l = new UiComponent[5];
           ArenaIntroductionTutorialLesson.field_m = new UiComponent[5];
           TimedCreaturePoseAnimation.field_o = new UiComponent[5];
           PasswordValidator.field_i = new UiComponent[5];
@@ -258,24 +258,24 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
                 }
               } else {
                 if (!ResizableModalDialog.field_O) {
-                  stackIn_27_0 = uha.field_Vb;
+                  stackIn_27_0 = LobbyGameRosterEntry.field_Vb;
                 } else {
                   stackIn_27_0 = FlyEvent.field_r;
                 }
                 var19 = stackIn_27_0;
               }
               if (decompiledFrameRemainder0) {
-                r.field_l[var18] = new UiComponent(0L, param0);
-                TimedCreaturePoseAnimation.field_o[var18] = new UiComponent(0L, uc.field_l, var19);
+                FridgeTutorialAndAssetState.field_l[var18] = new UiComponent(0L, param0);
+                TimedCreaturePoseAnimation.field_o[var18] = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l, var19);
                 PasswordValidator.field_i[var18] = new UiComponent(0L, (UiComponent) null);
                 PasswordValidator.field_i[var18].field_Y = 1;
-                ArenaIntroductionTutorialLesson.field_m[var18] = new UiComponent(0L, uc.field_l);
+                ArenaIntroductionTutorialLesson.field_m[var18] = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l);
                 ArenaIntroductionTutorialLesson.field_m[var18].field_Y = 1;
-                r.field_l[var18].addChildComponent(param9 + 30802, TimedCreaturePoseAnimation.field_o[var18]);
-                r.field_l[var18].addChildComponent(-1, PasswordValidator.field_i[var18]);
-                r.field_l[var18].addChildComponent(-1, ArenaIntroductionTutorialLesson.field_m[var18]);
-                r.field_l[var18].markChildComponentsDirty((byte) 126);
-                SoundCache.field_a.addChildComponent(param9 ^ 30802, r.field_l[var18]);
+                FridgeTutorialAndAssetState.field_l[var18].addChildComponent(param9 + 30802, TimedCreaturePoseAnimation.field_o[var18]);
+                FridgeTutorialAndAssetState.field_l[var18].addChildComponent(-1, PasswordValidator.field_i[var18]);
+                FridgeTutorialAndAssetState.field_l[var18].addChildComponent(-1, ArenaIntroductionTutorialLesson.field_m[var18]);
+                FridgeTutorialAndAssetState.field_l[var18].markChildComponentsDirty((byte) 126);
+                SoundCache.field_a.addChildComponent(param9 ^ 30802, FridgeTutorialAndAssetState.field_l[var18]);
                 ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               }
               var18++;

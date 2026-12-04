@@ -39,7 +39,7 @@ final class PlaceCreatureEffect extends EventEffect {
         if (param0 <= 9) {
           return false;
         }
-        return !sea.field_j ? true : false;
+        return !ToggleBoxPainter.field_j ? true : false;
     }
 
     final static void a(byte param0, int param1, Sprite param2, int[] param3, int param4, int param5, Sprite param6) {

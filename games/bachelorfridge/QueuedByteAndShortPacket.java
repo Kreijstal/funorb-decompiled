@@ -45,7 +45,7 @@ final class QueuedByteAndShortPacket extends IntrusiveNode {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.restoreSavedRasterClipBounds((byte) -121);
             if (param4) {
-              FoodDefinitionTableState.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, oa.field_Bb, param1);
+              FoodDefinitionTableState.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, ChatInputPrompt.field_Bb, param1);
             } else {
               EmbossOperator.a(param2, (byte) 11, var9, param0, param1, WrappedAngleInterpolator.field_i);
             }
@@ -95,14 +95,14 @@ final class QueuedByteAndShortPacket extends IntrusiveNode {
         }
         var4 = (var2_int * 53 >> 8) + 84;
         var5 = 6144 + (1400 * param0 >> 8);
-        var6 = via.sampleFixedPointSine(4096 - var5 & 8191, (byte) 97);
+        var6 = RadialSelectorPainter.sampleFixedPointSine(4096 - var5 & 8191, (byte) 97);
         if (param1 != 16777215) {
           return;
         }
         try {
           var7 = ManifestFileEntry.lookupFixedPointCosine(8191 & 4096 - var5, (byte) -128);
           TextInputWidget.field_G = new int[]{-var4, 90, -42, var6, 0, -var7, 0, 65536, 0, var7, 0, var6};
-          ni.field_l.projectAndDrawWithTransforms(FridgePlayerProfile.field_j, TextInputWidget.field_G);
+          BacteriumLandingAnimation.field_l.projectAndDrawWithTransforms(FridgePlayerProfile.field_j, TextInputWidget.field_G);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + param1 + ')');
         }
@@ -145,16 +145,16 @@ final class QueuedByteAndShortPacket extends IntrusiveNode {
           QueuedByteAndShortPacket.drawStyledInterfaceCaption(-60, 62, -68, 126, true, (String) null);
         }
         if (DualLinkNode.field_l > param4) {
-          qn.a(param4, param1, param3, param2, 69, param5);
+          TileTargetIndicator.fillClippedRasterRectangle(param4, param1, param3, param2, 69, param5);
         } else {
           if (param1 > SnowAnimation.field_x) {
-            qn.a(param4, param1, param3, param2, 69, param5);
+            TileTargetIndicator.fillClippedRasterRectangle(param4, param1, param3, param2, 69, param5);
           } else {
             if (param3 < SpriteTileOperator.field_q) {
-              qn.a(param4, param1, param3, param2, 69, param5);
+              TileTargetIndicator.fillClippedRasterRectangle(param4, param1, param3, param2, 69, param5);
             } else {
               if (param5 > GreenCreatureParticleBurst.field_n) {
-                qn.a(param4, param1, param3, param2, 69, param5);
+                TileTargetIndicator.fillClippedRasterRectangle(param4, param1, param3, param2, 69, param5);
               } else {
                 AgeValidator.fillRasterRectangle(param4, -1, param5, param3, param1, param2);
               }

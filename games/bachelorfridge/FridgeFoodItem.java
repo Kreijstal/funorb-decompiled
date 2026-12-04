@@ -50,7 +50,7 @@ final class FridgeFoodItem {
         if (this.field_a) {
           RemoveDefeatedCreatureEffect.field_m.drawRotated(0, 20 + this.field_j, 36 + (this.field_p + param1), -1049413117, (-this.field_b + 1024) * 4);
         }
-        nk.a(WhiteNoiseOperator.field_k, param1 + 16 + this.field_p, 4 + this.field_j, 48, 28);
+        ScaledSpriteRasterizer.drawScaledSprite(WhiteNoiseOperator.field_k, param1 + 16 + this.field_p, 4 + this.field_j, 48, 28);
         if (this.field_a) {
           if (this.field_b == 0) {
             MouldyFoodIconState.field_c[this.field_e].draw(16 + this.field_p + param1, -22 + this.field_j);
@@ -64,7 +64,7 @@ final class FridgeFoodItem {
             }
           }
         } else {
-          a.field_n[this.field_e].draw(this.field_p + 16 + param1, this.field_j - 22);
+          PassiveMoveDefinition.field_n[this.field_e].draw(this.field_p + 16 + param1, this.field_j - 22);
         }
         if (param0) {
           this.a(true);
@@ -118,7 +118,7 @@ final class FridgeFoodItem {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, waa.field_a, param0 - 2392, 0);
+          BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, StatisticsBoundsAndArchiveErrors.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
             FridgeFoodItem.sortAndLimitRankingRows(127, 20);
           }

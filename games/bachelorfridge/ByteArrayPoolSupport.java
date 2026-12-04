@@ -37,8 +37,8 @@ final class ByteArrayPoolSupport {
           0 < MouseWheelInput.field_d) {
           fieldTemp$5 = MouseWheelInput.field_d - 1;
           MouseWheelInput.field_d = MouseWheelInput.field_d - 1;
-          var2_ref_byte__Lifetime2 = ok.field_zb[fieldTemp$5];
-          ok.field_zb[MouseWheelInput.field_d] = null;
+          var2_ref_byte__Lifetime2 = LobbyRosterPanel.field_zb[fieldTemp$5];
+          LobbyRosterPanel.field_zb[MouseWheelInput.field_d] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (TimedAreaAttackAnimation.field_o != null) {

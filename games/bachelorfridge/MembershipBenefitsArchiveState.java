@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MembershipBenefitsArchiveState extends pu {
+final class MembershipBenefitsArchiveState extends LobbySpectateAndArchiveState {
     static ResourceArchive field_l;
     static int field_m;
 
@@ -13,14 +13,14 @@ final class MembershipBenefitsArchiveState extends pu {
           return;
         }
         try {
-          uc.pushRasterState(76);
-          nd.field_g = new Sprite(var3, 3 * var4 / 4);
-          nd.field_g.bindAsRenderTarget();
+          BacteriumTimedPoseAnimation.pushRasterState(76);
+          ShieldTileAnimation.field_g = new Sprite(var3, 3 * var4 / 4);
+          ShieldTileAnimation.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ClanLabelAndArtworkState.field_a = new Sprite(var3, var4 - nd.field_g.field_p);
+          ClanLabelAndArtworkState.field_a = new Sprite(var3, var4 - ShieldTileAnimation.field_g.field_p);
           ClanLabelAndArtworkState.field_a.bindAsRenderTarget();
-          var2.drawOpaque(0, -nd.field_g.field_p);
-          ClanLabelAndArtworkState.field_a.field_u = nd.field_g.field_p;
+          var2.drawOpaque(0, -ShieldTileAnimation.field_g.field_p);
+          ClanLabelAndArtworkState.field_a.field_u = ShieldTileAnimation.field_g.field_p;
           StartupArchiveState.restoreRasterState(99);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sha.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

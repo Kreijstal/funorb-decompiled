@@ -295,7 +295,7 @@ final class BattleState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 < 0) {
-            param2 = ov.b(param2, 60);
+            param2 = LoginCredentialsAndAppletState.b(param2, 60);
             param3 = -param3;
           }
           if (param1 >= 68) {
@@ -857,7 +857,7 @@ final class BattleState {
         try {
           if (~param2 > param4) {
             param2 = -param2;
-            param0 = ov.b(param0, 60);
+            param0 = LoginCredentialsAndAppletState.b(param0, 60);
           }
           var6_int = this.getUnblockedDisplacement(param0, param2, param1, (byte) -44);
           param1.moveInDirection(false, var6_int, param0);
@@ -1795,7 +1795,7 @@ final class BattleState {
           while (var7 < 7) {
             var9 = this.rosters[var3Lifetime1].field_b[var7];
             if (var9 != null) {
-              this.field_T.field_C[var3Lifetime1] = sr.bitwiseOr(this.field_T.field_C[var3Lifetime1], 1L << var9.field_o.field_b);
+              this.field_T.field_C[var3Lifetime1] = MusicVolumeAndLocalizedStartupState.bitwiseOr(this.field_T.field_C[var3Lifetime1], 1L << var9.field_o.field_b);
             }
             var7++;
           }
@@ -2834,7 +2834,7 @@ final class BattleState {
             if (BuffVendorAnimation.field_w[this.tiles[var3][var4].terrain].field_b &&
               !this.tiles[var3][var4].field_m &&
               this.tiles[var3][var4].field_j == 0) {
-              var8.a(new oca(var3, var4), (byte) 60);
+              var8.a(new MarkBattleTileChange(var3, var4), (byte) 60);
             }
           }
         }
@@ -2977,7 +2977,7 @@ final class BattleState {
             stackIn_15_1 = (var4 != 0);
             stackIn_14_0.field_c = stackIn_15_1;
             if (var4 != 0) {
-              param0.a(new iia(var3_int), (byte) 116);
+              param0.a(new EliminateBattleTeamChange(var3_int), (byte) 116);
             }
             var3_int++;
           }

@@ -59,10 +59,10 @@ final class MusicPatchEnvelope {
           if (ChatComposerState.field_a[param1] < ChatComposerState.field_a[param3]) {
             return false;
           }
-          if (uc.field_k[param3] < uc.field_k[param1]) {
+          if (BacteriumTimedPoseAnimation.field_k[param3] < BacteriumTimedPoseAnimation.field_k[param1]) {
             return true;
           }
-          if (uc.field_k[param1] < uc.field_k[param3]) {
+          if (BacteriumTimedPoseAnimation.field_k[param1] < BacteriumTimedPoseAnimation.field_k[param3]) {
             return false;
           }
           if (param2 != -17596) {
@@ -78,10 +78,10 @@ final class MusicPatchEnvelope {
           }
           return !(param1 <= param3);
         }
-        if (uc.field_k[param1] > uc.field_k[param3]) {
+        if (BacteriumTimedPoseAnimation.field_k[param1] > BacteriumTimedPoseAnimation.field_k[param3]) {
           return true;
         }
-        if (uc.field_k[param1] < uc.field_k[param3]) {
+        if (BacteriumTimedPoseAnimation.field_k[param1] < BacteriumTimedPoseAnimation.field_k[param3]) {
           return false;
         }
         if (ChatComposerState.field_a[param3] < ChatComposerState.field_a[param1]) {

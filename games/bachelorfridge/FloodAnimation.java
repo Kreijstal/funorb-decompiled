@@ -25,7 +25,7 @@ final class FloodAnimation extends EventAnimation {
         this.field_A = this.field_A + 1;
         IntPoint var5 = this.field_v[fieldTemp$1];
         IntPoint var6 = var5;
-        pi var3 = new pi(this.screen, var6.field_c, var6.field_a);
+        ArenaTileAndRatedAccessState var3 = new ArenaTileAndRatedAccessState(this.screen, var6.field_c, var6.field_a);
         ((TileEffect) ((Object) var3)).attachTileEffect(0);
         this.screen.field_h.tiles[var5.field_c][var5.field_a].field_i = false;
         int var4 = 75 % ((71 - param0) / 47);

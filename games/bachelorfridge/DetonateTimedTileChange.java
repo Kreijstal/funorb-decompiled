@@ -98,7 +98,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
         }
     }
 
-    final static void a(boolean param0, uha param1, int param2, boolean param3) {
+    final static void a(boolean param0, LobbyGameRosterEntry param1, int param2, boolean param3) {
         LobbyOptionWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -498,7 +498,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   RestoreBaseTileFlags.field_o = new byte[CreatureActionPanelState.field_q];
                 }
                 ShieldSpecial.field_q = false;
-                uu.field_yb = false;
+                FridgeFoodListTile.field_yb = false;
                 for (var17_int = 0; var17_int < var7; var17_int++) {
                   EmailUpdateMessages.field_b[var17_int] = false;
                 }
@@ -575,7 +575,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                       }
                     }
                     if (var12 != 0) {
-                      var31_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
+                      var31_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, MarkBattleTileChange.field_o);
                       var21 = var31_ref;
                       var21 = var31_ref;
                       if (var21 != null) {
@@ -608,7 +608,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   !ShieldSpecial.field_q) {
                   var22 = null;
                   var23 = 0;
-                  if (uu.field_yb) {
+                  if (FridgeFoodListTile.field_yb) {
                     var22 = "</col>" + QueuedByteAndShortPacket.field_j + "<col=A00000>";
                     var25 = var22;
                     var22 = var25;

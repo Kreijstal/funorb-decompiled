@@ -43,7 +43,7 @@ final class LobbyRatingAndInvitePrompts {
             param7 == param3 &&
             param9 == param6 &&
             param2 == param0) {
-            oe.a(param3, param8, -117, param9, param0, param5);
+            FoodItemPacketAndAudioSupport.drawRasterLine(param3, param8, -117, param9, param0, param5);
             return;
           }
           var10_int = param5;
@@ -71,7 +71,7 @@ final class LobbyRatingAndInvitePrompts {
             var32 = var24 * var23;
             var33 = (var31 + (var27 + var29) >> 12) + param5;
             var34 = (var30 + (var28 + var32) >> 12) + param3;
-            oe.a(var11, param8, -88, var33, var34, var10_int);
+            FoodItemPacketAndAudioSupport.drawRasterLine(var11, param8, -88, var33, var34, var10_int);
             var10_int = var33;
             var11 = var34;
           }

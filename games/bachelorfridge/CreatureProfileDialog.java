@@ -346,7 +346,7 @@ final class CreatureProfileDialog {
                 if (var8_ref_oha instanceof SpecialMoveDefinition) {
                   CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 14971949);
                 } else {
-                  if (var8_ref_oha instanceof a) {
+                  if (var8_ref_oha instanceof PassiveMoveDefinition) {
                     if (var8_ref_oha.field_b == 3) {
                       CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_q >> 1) + (-1 + var6_int), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 16769792);
                     } else {
@@ -451,13 +451,13 @@ final class CreatureProfileDialog {
               var10 = WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb];
               var7 = var10;
               if (BananarangEvent.field_s.field_g.hasEquippedMove(MatchResultCreatureEntry.field_g[var3].field_vb, 9)) {
-                a.field_o.rotateNearest(a.field_o.field_n << 3, a.field_o.field_o << 3, (1 + var4) * 16, 16 * var5 + 16, 0, 4096);
+                PassiveMoveDefinition.field_o.rotateNearest(PassiveMoveDefinition.field_o.field_n << 3, PassiveMoveDefinition.field_o.field_o << 3, (1 + var4) * 16, 16 * var5 + 16, 0, 4096);
               }
               boolean decompiledFrameRemainder2 = true;
               OneAnimation.field_E.drawRotated(0, var5, var4, -1049413117, 4096);
               if (!(var7 instanceof CreatureMovementDefinition)) {
                 if (!(var7 instanceof SpecialMoveDefinition)) {
-                  if (!(var7 instanceof a)) {
+                  if (!(var7 instanceof PassiveMoveDefinition)) {
                     if (var7 instanceof BasicMoveDefinition) {
                       if (((BasicMoveDefinition) (var10)).field_p != 1 &&
                         ((BasicMoveDefinition) (var10)).field_p != 2) {
@@ -502,7 +502,7 @@ final class CreatureProfileDialog {
                 var9 = WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb];
                 var7 = var9;
                 if (BananarangEvent.field_s.field_g.hasEquippedMove(MatchResultCreatureEntry.field_g[var3].field_vb, 9)) {
-                  a.field_o.rotateNearest(a.field_o.field_n << 3, a.field_o.field_o << 3, var4 * 16 + 16, (1 + var5) * 16, 0, 4096);
+                  PassiveMoveDefinition.field_o.rotateNearest(PassiveMoveDefinition.field_o.field_n << 3, PassiveMoveDefinition.field_o.field_o << 3, var4 * 16 + 16, (1 + var5) * 16, 0, 4096);
                 }
                 boolean decompiledFrameRemainder1 = true;
                 OneAnimation.field_E.drawRotated(0, var5, var4, -1049413117, 4096);
@@ -510,7 +510,7 @@ final class CreatureProfileDialog {
                   CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
                 } else {
                   if (!(var7 instanceof SpecialMoveDefinition)) {
-                    if (var7 instanceof a) {
+                    if (var7 instanceof PassiveMoveDefinition) {
                       if (var9.field_b != 3) {
                         if (4 != var9.field_b) {
                           if (var9.field_b == 2) {
@@ -644,7 +644,7 @@ final class CreatureProfileDialog {
         }
         PcmSample var2 = PizzaPartyAnimation.field_y[param0];
         if (var2 != null) {
-          ol.playSoundEffect(var2, true);
+          EmailDomainAndSampleSupport.playSoundEffect(var2, true);
         }
     }
 
@@ -787,7 +787,7 @@ final class CreatureProfileDialog {
           BananarangEvent.field_s.field_g.field_f = -1;
           RasterBuffer.playBattleSound(13, 7758);
           OneEvent.setHoveredFoodIconIndex(0, -121);
-          a.interpolateRgbGradient(15843842, 32, 16763049, 16435458);
+          PassiveMoveDefinition.interpolateRgbGradient(15843842, 32, 16763049, 16435458);
           Crc32Table.a(16, (byte) -61);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

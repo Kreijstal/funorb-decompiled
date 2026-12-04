@@ -41,9 +41,9 @@ final class DisableAnimation extends EventAnimation {
         }
     }
 
-    final static nea b(int param0, String param1) {
+    final static SocialContactListRow b(int param0, String param1) {
         String var2 = null;
-        nea var3 = null;
+        SocialContactListRow var3 = null;
         String var4 = null;
         int var5 = 0;
         String var6 = null;
@@ -51,7 +51,7 @@ final class DisableAnimation extends EventAnimation {
         CharSequence var8 = null;
         Object stackIn_7_0 = null;
         Object stackIn_10_0 = null;
-        nea stackIn_19_0 = null;
+        SocialContactListRow stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -67,19 +67,19 @@ final class DisableAnimation extends EventAnimation {
           }
           if (param1.length() == 0) {
             stackIn_7_0 = null;
-            return (nea) (stackIn_7_0);
+            return (SocialContactListRow) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param1);
           var2 = HomingMissileSpecial.normalizePlayerName(0, var7);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (nea) (stackIn_10_0);
+            return (SocialContactListRow) (stackIn_10_0);
           }
           if (param0 > -19) {
             var6 = (String) null;
             DisableAnimation.isPlayerIgnored((byte) -52, (String) null);
           }
-          var3 = (nea) (EquipmentRequirementAndFriendIndexState.field_m.findFirstByKey((long)var2.hashCode(), (byte) -87));
+          var3 = (SocialContactListRow) (EquipmentRequirementAndFriendIndexState.field_m.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_xb);
             var4 = HomingMissileSpecial.normalizePlayerName(0, var8);
@@ -87,7 +87,7 @@ final class DisableAnimation extends EventAnimation {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (nea) (EquipmentRequirementAndFriendIndexState.field_m.findNextWithSameKey((byte) -31));
+            var3 = (SocialContactListRow) (EquipmentRequirementAndFriendIndexState.field_m.findNextWithSameKey((byte) -31));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class TargetedAttackEvent extends AttackEvent {
-    static ws field_x;
+    static FirstDecodedSpriteFactory field_x;
     boolean field_t;
     static String field_v;
     static String field_u;
@@ -71,11 +71,11 @@ final class TargetedAttackEvent extends AttackEvent {
           MiniCreatureStatsPanel.field_h = FullHealEvent.loadFirstColorSpriteByName("mini_stat_bg", param1, "basic", (byte) -35);
           MassPoisonSpecial.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -93, "stats_tabs");
           FullHealEvent.loadFirstColorSpriteByName("splat_stat", param1, "basic", (byte) 105);
-          DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
+          DreamsEvent.field_r = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
           DiveBomberAnimation.expandSpriteFramesToFullSize(DreamsEvent.field_r, 122);
           GasCloudEvent.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_b", param1, "basic", (byte) -15);
           ShieldAnimation.field_w = FullHealEvent.loadFirstColorSpriteByName("chat_splat", param1, "basic", (byte) -75);
-          qn.field_g = FullHealEvent.loadFirstColorSpriteByName("clock_splat", param1, "basic", (byte) 121);
+          TileTargetIndicator.field_g = FullHealEvent.loadFirstColorSpriteByName("clock_splat", param1, "basic", (byte) 121);
           ShuffleSpecial.field_r = FullHealEvent.loadFirstColorSpriteByName("top_bar", param1, "basic", (byte) 70);
           ScavengerAnimation.field_w = FullHealEvent.loadFirstColorSpriteByName("bottom_bar", param1, "basic", (byte) 86);
           FullHealAnimation.field_C = FullHealEvent.loadFirstColorSpriteByName("bubble_number", param1, "basic", (byte) 100);
@@ -85,19 +85,19 @@ final class TargetedAttackEvent extends AttackEvent {
           WidgetStyle.field_w = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame", param1, 87, "basic");
           RageSpecial.field_p = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_hover", param1, -115, "basic");
           BattleState.field_I = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_pressed", param1, 74, "basic");
-          AccountRequestField.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
-          CreatureFeedingTutorialLesson.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
+          AccountRequestField.field_b = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
+          CreatureFeedingTutorialLesson.field_l = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
           AlphaWidgetContainer.field_D = AccountRequestField.field_b;
           TextureEllipse.field_j = new Sprite(16, 16);
           TextureEllipse.field_j.bindAsRenderTarget();
           AccountRequestField.field_b[2].drawHalfSize(0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -45);
           AppletPopupFrameState.field_m = new Sprite[4][];
-          AppletPopupFrameState.field_m[0] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_hp");
-          AppletPopupFrameState.field_m[1] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_speed");
-          AppletPopupFrameState.field_m[2] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_attack");
-          AppletPopupFrameState.field_m[3] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_special");
-          ResizableModalDialog.field_M = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "status_icons");
+          AppletPopupFrameState.field_m[0] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_hp");
+          AppletPopupFrameState.field_m[1] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_speed");
+          AppletPopupFrameState.field_m[2] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_attack");
+          AppletPopupFrameState.field_m[3] = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_special");
+          ResizableModalDialog.field_M = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "status_icons");
           DefaultWidgetRenderer.field_h = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "doughnut", param1)[0];
           var10 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_ones", param1);
           ChangeCreatureStatOrHealthEffect.field_i = new IndexedSprite[3];
@@ -110,7 +110,7 @@ final class TargetedAttackEvent extends AttackEvent {
           CreatureFoodSlotEntry.field_j = new IndexedSprite[]{var10[13], var10[14]};
           FoodDefinitionTableState.field_f = var10[5];
           ThreePieceButtonRenderer.field_u = var10[0];
-          uu.field_vb = var10[1];
+          FridgeFoodListTile.field_vb = var10[1];
           ChangeCreatureStatOrHealthEffect.field_i[0] = var10[17];
           ChangeCreatureStatOrHealthEffect.field_i[2] = var10[19];
           ChangeCreatureStatOrHealthEffect.field_i[1] = var10[18];
@@ -147,7 +147,7 @@ final class TargetedAttackEvent extends AttackEvent {
           FoodListSelectionState.field_b[1] = var11[15];
           FoodListSelectionState.field_b[0] = var11[14];
           Object var3 = null;
-          TextLineMetrics.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "snowflakes");
+          TextLineMetrics.field_b = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "snowflakes");
           QuickChatParameterType.field_b = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_head");
           PacketBuffer.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_eyes");
           IterableDualLinkDeque.field_d = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "cat_paw", param1);
@@ -162,7 +162,7 @@ final class TargetedAttackEvent extends AttackEvent {
               SauceOfFlameAnimation.field_v[var5_int][var6_int] = var4[3 * var5_int + var6_int];
             }
           }
-          EmailUpdateMessages.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
+          EmailUpdateMessages.field_a = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
           var12 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "milk_jam", param1);
           var5 = var12;
           CreatureActionPanelState.field_l = new IndexedSprite[7];
@@ -192,14 +192,14 @@ final class TargetedAttackEvent extends AttackEvent {
             PlayerContextMenu.field_h[var6_intLifetime5] = SleepAnimation.field_y[var6_intLifetime5].copyFlippedHorizontal();
           }
           SetFriendlyEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("target", param1, "basic", (byte) -124);
-          FontColorPalette.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "select_drop");
+          FontColorPalette.field_b = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "select_drop");
           BacteriumFoodContactAnimation.field_j = new Sprite[FontColorPalette.field_b.length];
           for (var6_intLifetime6 = 0; FontColorPalette.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (FontColorPalette.field_b[var6_intLifetime6])).copyArgb());
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6].flipHorizontal();
             GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
-          sia.field_g = FullHealEvent.loadFirstColorSpriteByName("hp_meter", param1, "basic", (byte) -11);
+          OrbitingCreatureHighlight.field_g = FullHealEvent.loadFirstColorSpriteByName("hp_meter", param1, "basic", (byte) -11);
           FridgeRoutePlanner.field_k = FullHealEvent.loadFirstColorSpriteByName("status_frame", param1, "basic", (byte) 64);
           ShieldAnimation.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -64, "char_select_bg");
           StickyAnimation.field_x = FullHealEvent.loadFirstColorSpriteByName("selected_dot", param1, "basic", (byte) 110);
@@ -215,9 +215,9 @@ final class TargetedAttackEvent extends AttackEvent {
           BoardTileShadowSprites.field_a = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_shadows", param1);
           CurryArenaTheme.field_g = FullHealEvent.loadFirstColorSpriteByName("skull", param1, "basic", (byte) 117);
           GameStartedAndIgnoreListState.field_d = new Sprite[9];
-          var6 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_1");
-          var7 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_2");
-          var8 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_3");
+          var6 = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_1");
+          var7 = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_2");
+          var8 = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_3");
           GameStartedAndIgnoreListState.field_d[0] = (Sprite) ((Object) ((ArgbSprite) (var6[0])).copyArgb());
           GameStartedAndIgnoreListState.field_d[1] = (Sprite) ((Object) ((ArgbSprite) (var6[1])).copyArgb());
           GameStartedAndIgnoreListState.field_d[2] = (Sprite) ((Object) ((ArgbSprite) (var6[2])).copyArgb());
@@ -227,12 +227,12 @@ final class TargetedAttackEvent extends AttackEvent {
           GameStartedAndIgnoreListState.field_d[6] = (Sprite) ((Object) ((ArgbSprite) (var7[0])).copyArgb());
           GameStartedAndIgnoreListState.field_d[7] = (Sprite) ((Object) ((ArgbSprite) (var7[1])).copyArgb());
           GameStartedAndIgnoreListState.field_d[8] = (Sprite) ((Object) ((ArgbSprite) (var8[0])).copyArgb());
-          RisingBeamAnimation.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
-          CartoonExplosionSprites.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
-          QuarterWaveTrigTable.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
-          LoginCredentials.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");
-          TutorialLesson.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "goo_particles");
-          NormalMapOperator.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "heal_particles");
+          RisingBeamAnimation.field_f = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
+          CartoonExplosionSprites.field_d = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
+          QuarterWaveTrigTable.field_f = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
+          LoginCredentials.field_a = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");
+          TutorialLesson.field_b = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "goo_particles");
+          NormalMapOperator.field_l = ArenaTileAndRatedAccessState.loadColorSpriteFramesByName(param1, -8845, "basic", "heal_particles");
           MusicPatchEnvelope.field_m = FullHealEvent.loadFirstColorSpriteByName("swipe", param1, "basic", (byte) 78);
           OneSpecial.field_r = (Sprite) ((Object) ((ArgbSprite) (MusicPatchEnvelope.field_m)).copyArgb());
           OneSpecial.field_r.flipHorizontal();
@@ -249,7 +249,7 @@ final class TargetedAttackEvent extends AttackEvent {
             param1.writeByte(this.field_t ? 128 : 0, 0);
           }
           if (param0 >= -12) {
-            field_x = (ws) null;
+            field_x = (FirstDecodedSpriteFactory) null;
           }
           param1.writeByte(this.field_w, 0);
         } catch (RuntimeException runtimeException) {
@@ -400,7 +400,7 @@ final class TargetedAttackEvent extends AttackEvent {
     }
 
     static {
-        field_x = new ws();
+        field_x = new FirstDecodedSpriteFactory();
         field_v = "Add <%0> to ignore list";
         field_u = "No options available";
     }

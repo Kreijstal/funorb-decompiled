@@ -32,7 +32,7 @@ final class BoardEdgeTile extends BoardTile {
           if (param2.length() == 0) {
             return true;
           }
-          if (vs.a(param1 - 20165, param2, param0)) {
+          if (PasswordSubstringAndLoginState.containsTextOrReverse(param1 - 20165, param2, param0)) {
             return false;
           }
           if (VerticalScrollbar.containsNameVariant(param0, param2, true)) {

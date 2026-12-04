@@ -22,12 +22,12 @@ final class CreatureReadyMessageState {
           }
           var3_int = 0;
           var4 = GasCloudSpecial.field_q;
-          while (pt.field_a.length > var3_int) {
+          while (FrameAndConfirmButtonPainter.field_a.length > var3_int) {
             var5 = MessageMenuActionCodes.field_l[var3_int];
             if (var5 < 0) {
               var4 = var4 + MusicPatchEnvelope.field_i;
             } else {
-              var6 = AgeValidator.measureOverlayText(true, true, pt.field_a[var3_int]);
+              var6 = AgeValidator.measureOverlayText(true, true, FrameAndConfirmButtonPainter.field_a[var3_int]);
               var4 = var4 + DraggableWidgetContainer.field_J;
               var7 = ByteArrayPoolSupport.field_a - (var6 >> 1);
               if (SleepAnimation.containsPointInRectangle(BoardView.field_t + (ShieldEvent.field_r << 1), param2, var6 + (ConfirmedEmailAvailabilityValidator.field_k << 1), 1, var7 - ConfirmedEmailAvailabilityValidator.field_k, var4, param0)) {
@@ -124,7 +124,7 @@ final class CreatureReadyMessageState {
             }
           }
           for (var4_int = 0; var4_int < 5; var4_int++) {
-            var5 = r.field_l[var4_int];
+            var5 = FridgeTutorialAndAssetState.field_l[var4_int];
             if (var5 != null) {
               if (0 != var5.field_R) {
                 LineNoiseOperator.openChatFilterMenu(var4_int, var5, (byte) 124);
@@ -135,7 +135,7 @@ final class CreatureReadyMessageState {
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {
-            HslAdjustOperator.field_n = new ReportReasonDialog(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
+            HslAdjustOperator.field_n = new ReportReasonDialog(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, CreatureArtworkAndCatalogState.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
           }
           var10 = IndexedBattleSoundAction.rebuildChatHistoryRows(param0, (byte) 114, AxisScrollbar.field_Bb, LeaderboardRequestAndNoticeState.field_h);
           if (var10 != null) {

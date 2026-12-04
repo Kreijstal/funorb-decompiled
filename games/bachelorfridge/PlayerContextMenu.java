@@ -18,7 +18,7 @@ final class PlayerContextMenu {
     final void addLobbyInvitationActions(boolean param0) {
         String var3;
         int var4;
-        uha var5;
+        LobbyGameRosterEntry var5;
         var4 = BachelorFridge.field_y;
         if (null == SnowAnimation.field_w) {
           var5 = SuperSpeedAllEvent.c(-12411, this.field_k);
@@ -34,7 +34,7 @@ final class PlayerContextMenu {
                 if (!var5.field_gc &&
                   var5.field_Fb && (!var5.field_Zb ||
                   var5.field_zb)) {
-                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{var3}, p.field_m), true, 2);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{var3}, LobbyJoinActionState.field_m), true, 2);
                 }
               }
               if (var5.field_gc) {
@@ -226,7 +226,7 @@ final class PlayerContextMenu {
         RuntimeException decompiledCaughtException = null;
         String var4 = null;
         RuntimeException var4_ref = null;
-        nea var5 = null;
+        SocialContactListRow var5 = null;
         int var6 = 0;
         String var7 = null;
         try {
@@ -256,7 +256,7 @@ final class PlayerContextMenu {
             if (var5 != null) {
               if (!MembershipBenefitsArchiveState.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
-                if (!sea.field_j) {
+                if (!ToggleBoxPainter.field_j) {
                   this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, DirectionalCreatureParticleBurst.field_m), true, 8);
                 }
                 this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, FridgeRoutePlanner.field_i), true, 18);
@@ -389,7 +389,7 @@ final class PlayerContextMenu {
 
     private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
-          HslAdjustOperator.field_n = new ReportReasonDialog(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
+          HslAdjustOperator.field_n = new ReportReasonDialog(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, CreatureArtworkAndCatalogState.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
           return true;
         }
         if (param2 != -12211) {
@@ -420,7 +420,7 @@ final class PlayerContextMenu {
               var4_ref = RisingBeamAnimation.requestAddIgnoredPlayer(this.field_j, (byte) -80, param0);
             }
           } else {
-            var4_ref = via.removeFriendByName(param0, this.field_j, -100);
+            var4_ref = RadialSelectorPainter.removeFriendByName(param0, this.field_j, -100);
           }
         }
         if (var4_ref == null) {

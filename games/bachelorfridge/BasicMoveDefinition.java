@@ -16,10 +16,10 @@ final class BasicMoveDefinition extends MoveDefinition {
 
     final static void a(int param0, ResourceArchive param1) {
         try {
-          vw.field_a = new ArenaTheme[3];
-          vw.field_a[param0] = (ArenaTheme) ((Object) new PizzaArenaTheme(param1));
-          vw.field_a[1] = (ArenaTheme) ((Object) new DessertArenaTheme(param1));
-          vw.field_a[2] = (ArenaTheme) ((Object) new CurryArenaTheme(param1));
+          AppletContainerAndAudioProviderState.field_a = new ArenaTheme[3];
+          AppletContainerAndAudioProviderState.field_a[param0] = (ArenaTheme) ((Object) new PizzaArenaTheme(param1));
+          AppletContainerAndAudioProviderState.field_a[1] = (ArenaTheme) ((Object) new DessertArenaTheme(param1));
+          AppletContainerAndAudioProviderState.field_a[2] = (ArenaTheme) ((Object) new CurryArenaTheme(param1));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "t.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

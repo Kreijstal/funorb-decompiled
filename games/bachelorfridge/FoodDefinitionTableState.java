@@ -171,7 +171,7 @@ final class FoodDefinitionTableState extends IntrusiveNode {
           return (Sprite[]) null;
         }
         for (var3 = 0; 50 > var3; var3++) {
-          var5[var3] = DelayedGamePacket.copySpriteWithTransparentMask(qs.field_l[param0][var3], (byte) 112);
+          var5[var3] = DelayedGamePacket.copySpriteWithTransparentMask(CreatureArtworkAndCatalogState.field_l[param0][var3], (byte) 112);
         }
         return var2;
     }

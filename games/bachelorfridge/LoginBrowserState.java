@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LoginBrowserState extends pu {
+final class LoginBrowserState extends LobbySpectateAndArchiveState {
     static String field_m;
     static BitmapFont field_l;
 

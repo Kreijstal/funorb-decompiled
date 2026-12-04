@@ -92,14 +92,14 @@ final class BattleResultsMenu extends GameMenuScreen {
           this.drawMatchAwardColumns(-74);
         }
         var2 = LobbyConnectionMessages.field_o.length;
-        var3 = pu.field_j.field_h.playerCount;
+        var3 = LobbySpectateAndArchiveState.field_j.field_h.playerCount;
         var4 = 40;
         var5 = 110;
         var6 = 14;
         var7 = 9 * var6 + 6;
         var8 = 560 / var3;
         for (var9 = 0; var3 > var9; var9++) {
-          var10 = pu.field_j.field_h.field_y[var9];
+          var10 = LobbySpectateAndArchiveState.field_j.field_h.field_y[var9];
           var11 = 16777215;
           var12 = 8947848;
           var5Lifetime1 = 110;
@@ -151,7 +151,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         if (param1 != 19950) {
           this.field_g = (BitmapFont) null;
         }
-        if (!pu.field_j.field_e.field_a &&
+        if (!LobbySpectateAndArchiveState.field_j.field_e.field_a &&
           param0 == 0) {
           return false;
         }
@@ -252,16 +252,16 @@ final class BattleResultsMenu extends GameMenuScreen {
         var7 = BachelorFridge.field_y;
         var3 = 0;
         var4 = -1;
-        var5 = pu.field_j.field_h.playerCount;
+        var5 = LobbySpectateAndArchiveState.field_j.field_h.playerCount;
         if (param0 <= 35) {
           return -83;
         }
         for (var6 = 0; var6 < var5; var6++) {
-          if (var3 < pu.field_j.field_h.field_H[var6].getStat(param1, (byte) 68)) {
+          if (var3 < LobbySpectateAndArchiveState.field_j.field_h.field_H[var6].getStat(param1, (byte) 68)) {
             var4 = var6;
-            var3 = pu.field_j.field_h.field_H[var6].getStat(param1, (byte) 68);
+            var3 = LobbySpectateAndArchiveState.field_j.field_h.field_H[var6].getStat(param1, (byte) 68);
           } else {
-            if (var3 == pu.field_j.field_h.field_H[var6].getStat(param1, (byte) 68)) {
+            if (var3 == LobbySpectateAndArchiveState.field_j.field_h.field_H[var6].getStat(param1, (byte) 68)) {
               var4 = -2;
             }
           }

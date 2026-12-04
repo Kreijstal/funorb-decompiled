@@ -12,7 +12,7 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
     static UiComponent field_p;
     static String field_l;
 
-    private final int c(boolean param0) {
+    private final int getBubbleAnimationDuration(boolean param0) {
         if (param0) {
           return 86;
         }
@@ -32,7 +32,7 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         }
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (fieldTemp$0 > this.c(false)) {
+        if (fieldTemp$0 > this.getBubbleAnimationDuration(false)) {
           this.restoreBacteriumSpritePosition((byte) -125);
           return true;
         }
