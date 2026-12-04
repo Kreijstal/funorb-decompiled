@@ -37,9 +37,9 @@ final class j extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        hl var4_ref_hl = null;
+        DelayedIncomingPacket var4_ref_hl = null;
         int var4 = 0;
-        hl var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -52,7 +52,7 @@ final class j extends IntrusiveNode {
           var2_long = gk.correctedCurrentTimeMillis(109);
           if (ir.field_d != 0 &&
             GrayscaleAverageTextureFilter.field_A < 0) {
-            var4_ref_hl = (hl) (LeaderboardRequest.field_t.beginBackward((byte) 100));
+            var4_ref_hl = (DelayedIncomingPacket) (LeaderboardRequest.field_t.beginBackward((byte) 100));
             if (var4_ref_hl != null &&
               var2_long > var4_ref_hl.field_p) {
               var4_ref_hl.unlink(2);
@@ -96,7 +96,7 @@ final class j extends IntrusiveNode {
                 var4 = 0;
               }
             }
-            var5 = new hl((long)var4 + var2_long, GrayscaleAverageTextureFilter.field_A, new byte[ca.field_b]);
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, GrayscaleAverageTextureFilter.field_A, new byte[ca.field_b]);
             for (var6 = 0; ca.field_b > var6; var6++) {
               var5.field_n[var6] = SoundCache.field_f.payload[var6];
             }
@@ -113,7 +113,7 @@ final class j extends IntrusiveNode {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
         }
     }
 

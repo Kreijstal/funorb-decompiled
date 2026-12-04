@@ -40,14 +40,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     final static void initializeGameViewPanels(boolean param0) {
         MouseWheelInput.field_k = new UiPanel(0L, (UiPanel) null);
         if (MidiPcmStream.field_S) {
-          MouseWheelInput.field_k.b(LoginFlowResources.field_c, 121);
+          MouseWheelInput.field_k.addChildWidget(LoginFlowResources.field_c, 121);
         }
-        MouseWheelInput.field_k.b(BufferedRandomAccessFile.field_j, 118);
+        MouseWheelInput.field_k.addChildWidget(BufferedRandomAccessFile.field_j, 118);
         if (!param0) {
           ShapeDrawingTextureFilter.field_D = new lb(SpriteState.field_A, MouseWheelInput.field_k);
           ca.field_h = new UiPanel(0L, (UiPanel) null);
-          ca.field_h.b(ShapeDrawingTextureFilter.field_D.field_b, 123);
-          ca.field_h.b(DirectByteStorage.field_j, 123);
+          ca.field_h.addChildWidget(ShapeDrawingTextureFilter.field_D.field_b, 123);
+          ca.field_h.addChildWidget(DirectByteStorage.field_j, 123);
           PcmOutputWorker.layoutLobbyAndGamePanels(98);
           return;
         }
@@ -86,7 +86,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           super.updatePointer((byte) 122, param1, param2, param3);
           this.field_L.field_F = this.canSubmitDisplayName(-94);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ne.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ne.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -164,7 +164,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -207,7 +207,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -223,7 +223,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(var4, -86, false);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ne.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ne.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -296,7 +296,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -330,7 +330,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 

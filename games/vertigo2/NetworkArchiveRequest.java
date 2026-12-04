@@ -105,7 +105,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -147,7 +147,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -199,7 +199,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           ChatPacketAndOverlaySupport.field_p = param9.field_a;
           LobbyPreviewResources.field_c = param0.field_k;
           vj.field_f = param9.field_u;
-          b.field_m = param9.field_o;
+          PlayerContextMenu.field_m = param9.field_o;
           HorizontalGradientTextureFilter.field_z = param9.field_k;
           AccountNameAvailabilityValidator.field_q = param0.field_C;
           GameKeyHandler.field_e = param9.field_E;
@@ -228,7 +228,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param9.field_C = StandardContentDialog.field_hb;
           param9.field_bb = PcmOutputWorker.field_f;
           param9.field_A = MovingLevelTile.field_z;
-          param9.field_o = b.field_m;
+          param9.field_o = PlayerContextMenu.field_m;
           param9.field_u = vj.field_f;
           param9.field_D = LobbyAndRasterUtilities.field_g;
           param9.field_N = StandardContentDialog.field_jb;
@@ -366,7 +366,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_93_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_86_0), ((StringBuilder) (Object) stackIn_92_1).append(stackIn_93_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_86_0), ((StringBuilder) (Object) stackIn_92_1).append(stackIn_93_2).append(')').toString());
         }
     }
 

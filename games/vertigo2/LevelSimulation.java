@@ -409,7 +409,7 @@ final class LevelSimulation {
           } else {
             stackIn_143_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_142_0), ((StringBuilder) (Object) stackIn_142_1).append(stackIn_143_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_142_0), ((StringBuilder) (Object) stackIn_142_1).append(stackIn_143_2).append(')').toString());
         }
     }
 
@@ -587,7 +587,7 @@ final class LevelSimulation {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -705,7 +705,7 @@ final class LevelSimulation {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -809,7 +809,7 @@ final class LevelSimulation {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(')').toString());
         }
     }
 
@@ -927,7 +927,7 @@ final class LevelSimulation {
                       } else {
                         if (var7 == 1 && (this.field_w == 0 ||
                           this.field_w == 3) && this.field_n < 10) {
-                          param3[0] = b.bitwiseAnd(param3[0], -2);
+                          param3[0] = PlayerContextMenu.bitwiseAnd(param3[0], -2);
                         }
                       }
                     }
@@ -938,11 +938,11 @@ final class LevelSimulation {
                       if (this.field_w == 0) {
                         LobbyAndRasterUtilities.field_d.a(2, false);
                         lc.field_d = false;
-                        an.field_c = true;
+                        AnimatedMenuBackdrop.field_c = true;
                       } else {
                         if (LevelRenderer.field_b) {
                           if (lc.field_b == LevelRenderer.field_n) {
-                            MaskBlendTextureFilter.a((byte) 102, false, LevelRenderer.field_n, 15);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) 102, false, LevelRenderer.field_n, 15);
                           }
                         } else {
                           if (PacketBuffer.field_q) {
@@ -1239,7 +1239,7 @@ final class LevelSimulation {
           } else {
             stackIn_280_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_276_0), ((StringBuilder) (Object) stackIn_279_1).append(stackIn_280_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_276_0), ((StringBuilder) (Object) stackIn_279_1).append(stackIn_280_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -1359,7 +1359,7 @@ final class LevelSimulation {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -1467,7 +1467,7 @@ final class LevelSimulation {
           } else {
             stackIn_51_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -1714,7 +1714,7 @@ final class LevelSimulation {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -2285,7 +2285,7 @@ final class LevelSimulation {
           } else {
             stackIn_223_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_222_0), ((StringBuilder) (Object) stackIn_222_1).append(stackIn_223_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_222_0), ((StringBuilder) (Object) stackIn_222_1).append(stackIn_223_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -2603,7 +2603,7 @@ final class LevelSimulation {
           }
           for (var16 = param0; var16 < param4; var16++) {
             param11[var16].draw(param7, var15 - param12 / 2);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 115, -1, param1 + param7 + 10, param8[var16], var15);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 115, -1, param1 + param7 + 10, param8[var16], var15);
             param5.drawParagraph(param3[var16], param7 + param1 + 10, 6 + var15, 210, 200, 16777215, -1, 0, 0, param2);
             var15 = var15 + (var14Lifetime1 + 6 + param5.textHeight(param3[var16], 210, param2) - (-param5.field_z - param5.field_M));
           }
@@ -2636,7 +2636,7 @@ final class LevelSimulation {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param12).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param12).append(')').toString());
         }
     }
 
@@ -2685,7 +2685,7 @@ final class LevelSimulation {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

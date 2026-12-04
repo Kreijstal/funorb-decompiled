@@ -11,7 +11,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
     static String field_z;
     private int field_Q;
     private int field_C;
-    static ie field_H;
+    static VerticalScrollbar field_H;
     private int[][] field_O;
     private int field_G;
     private int field_J;
@@ -80,7 +80,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -203,7 +203,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         return var4;
     }
 
-    public static void h(int param0) {
+    public static void clearWidgetAndTextResources(int param0) {
         if (param0 <= 126) {
           BrickPatternTextureFilter.a(98, -118, 23, -57);
         }

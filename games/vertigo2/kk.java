@@ -99,7 +99,7 @@ final class kk {
         return var2.field_t;
     }
 
-    public static void a(boolean param0) {
+    public static void clearChatAndWidgetReferences(boolean param0) {
         if (!param0) {
           kk.b((byte) -122);
         }
@@ -157,7 +157,7 @@ final class kk {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

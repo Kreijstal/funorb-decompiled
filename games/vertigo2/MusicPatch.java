@@ -102,11 +102,11 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
-    public static void a(int param0) {
+    public static void clearTextAndIntegerTables(int param0) {
         field_y = null;
         field_A = null;
         if (param0 != -1216) {
@@ -376,7 +376,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(false);
             }
-            this.field_n[var23] = (short)(this.field_n[var23] + (b.bitwiseAnd(2, -1 + var22) << 14));
+            this.field_n[var23] = (short)(this.field_n[var23] + (PlayerContextMenu.bitwiseAnd(2, -1 + var22) << 14));
             var20Lifetime2--;
             this.field_u[var23] = var22;
           }
@@ -625,7 +625,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_209_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_208_0), ((StringBuilder) (Object) stackIn_208_1).append(stackIn_209_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_208_0), ((StringBuilder) (Object) stackIn_208_1).append(stackIn_209_2).append(')').toString());
         }
     }
 

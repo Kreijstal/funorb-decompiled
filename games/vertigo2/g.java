@@ -99,7 +99,7 @@ final class g {
           return;
         }
         if (MusicPatch.hasSelectedMenuIndex(lc.field_b, (byte) -94)) {
-          fh.field_y[lc.field_b].c(20);
+          StatusMessageDialogSupport.field_y[lc.field_b].clearLeaderboardDataOnLeave(20);
           SectorCacheStore.field_g = lc.field_d;
           vl.field_c = 0;
           lc.field_b = LevelRenderer.field_n;
@@ -165,9 +165,9 @@ final class g {
               }
             }
           }
-          if (an.field_c) {
+          if (AnimatedMenuBackdrop.field_c) {
             LobbyAndRasterUtilities.field_d = null;
-            an.field_c = false;
+            AnimatedMenuBackdrop.field_c = false;
             AccountCreationResultPanel.field_pb = null;
           }
           if (param0 != 7) {
@@ -211,9 +211,9 @@ final class g {
               if (var2 != 0) {
                 MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
-              if (an.field_c) {
+              if (AnimatedMenuBackdrop.field_c) {
                 LobbyAndRasterUtilities.field_d = null;
-                an.field_c = false;
+                AnimatedMenuBackdrop.field_c = false;
                 AccountCreationResultPanel.field_pb = null;
               }
               if (param0 != 7) {
@@ -231,17 +231,17 @@ final class g {
                 SectorCacheStore.field_f = false;
               }
               if (sk.field_g) {
-                ki.a((byte) -107);
+                RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
-                lh.a((byte) -22);
+                LobbyConnectionState.clearLobbySessionState((byte) -22);
                 sk.field_g = false;
               }
               return;
             }
             MidiPcmStream.a(false, 12, (byte) -128, op.field_d, true, 12);
-            if (an.field_c) {
+            if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
-              an.field_c = false;
+              AnimatedMenuBackdrop.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }
             if (param0 != 7) {
@@ -262,9 +262,9 @@ final class g {
                 if (!sk.field_g) {
                   return;
                 }
-                ki.a((byte) -107);
+                RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
-                lh.a((byte) -22);
+                LobbyConnectionState.clearLobbySessionState((byte) -22);
                 sk.field_g = false;
                 return;
               }
@@ -279,9 +279,9 @@ final class g {
               SectorCacheStore.field_f = false;
             }
             if (sk.field_g) {
-              ki.a((byte) -107);
+              RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
-              lh.a((byte) -22);
+              LobbyConnectionState.clearLobbySessionState((byte) -22);
               sk.field_g = false;
             }
             return;
@@ -300,9 +300,9 @@ final class g {
               if (var2 != 0) {
                 MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
-              if (an.field_c) {
+              if (AnimatedMenuBackdrop.field_c) {
                 LobbyAndRasterUtilities.field_d = null;
-                an.field_c = false;
+                AnimatedMenuBackdrop.field_c = false;
                 AccountCreationResultPanel.field_pb = null;
               }
               if (param0 != 7) {
@@ -320,9 +320,9 @@ final class g {
                 SectorCacheStore.field_f = false;
               }
               if (sk.field_g) {
-                ki.a((byte) -107);
+                RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
-                lh.a((byte) -22);
+                LobbyConnectionState.clearLobbySessionState((byte) -22);
                 sk.field_g = false;
               }
               return;
@@ -330,9 +330,9 @@ final class g {
           }
           if (var2 != 0) {
             MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
-            if (an.field_c) {
+            if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
-              an.field_c = false;
+              AnimatedMenuBackdrop.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }
             if (param0 != 7) {
@@ -350,9 +350,9 @@ final class g {
               SectorCacheStore.field_f = false;
             }
           } else {
-            if (an.field_c) {
+            if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
-              an.field_c = false;
+              AnimatedMenuBackdrop.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }
             if (param0 == 7) {
@@ -370,9 +370,9 @@ final class g {
               if (!sk.field_g) {
                 return;
               }
-              ki.a((byte) -107);
+              RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
-              lh.a((byte) -22);
+              LobbyConnectionState.clearLobbySessionState((byte) -22);
               sk.field_g = false;
               return;
             }
@@ -381,9 +381,9 @@ final class g {
               if (!sk.field_g) {
                 return;
               }
-              ki.a((byte) -107);
+              RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
-              lh.a((byte) -22);
+              LobbyConnectionState.clearLobbySessionState((byte) -22);
               sk.field_g = false;
               return;
             }
@@ -399,9 +399,9 @@ final class g {
           }
         }
         if (sk.field_g) {
-          ki.a((byte) -107);
+          RasterSpanAndClientResources.a((byte) -107);
           GzipDecompressor.clearMultiplayerSessionUi(false);
-          lh.a((byte) -22);
+          LobbyConnectionState.clearLobbySessionState((byte) -22);
           sk.field_g = false;
         }
     }

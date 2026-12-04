@@ -91,7 +91,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -578,9 +578,9 @@ final class IrregularBrickTextureFilter extends TextureOperator {
                 var19 = param0 - var17 - 1;
                 if (var19 >= var14) {
                   for (var20 = 0; var20 < var13_int; var20++) {
-                    dupTemp$1 = b.bitwiseAnd(TileTextureFilter.field_z, param6 + param5 - (var20 + 1));
+                    dupTemp$1 = PlayerContextMenu.bitwiseAnd(TileTextureFilter.field_z, param6 + param5 - (var20 + 1));
                     var18[dupTemp$1] = var8_int * var20 / var13_int;
-                    var18[b.bitwiseAnd(TileTextureFilter.field_z, param6 + var20)] = var8_int * var20 / var13_int;
+                    var18[PlayerContextMenu.bitwiseAnd(TileTextureFilter.field_z, param6 + var20)] = var8_int * var20 / var13_int;
                   }
                   if (StripedProgressWidget.field_M >= var15 + var16) {
                     ArrayBlockSupport.fillInts(var18, var15, var16, var8_int);
@@ -596,17 +596,17 @@ final class IrregularBrickTextureFilter extends TextureOperator {
                   if (this.field_z == 0) {
                     for (var21 = 0; var21 < var13_int; var21++) {
                       var22 = var8_int * var21 / var13_int;
-                      dupTemp$0 = b.bitwiseAnd(-1 + (-var21 + (param5 + param6)), TileTextureFilter.field_z);
+                      dupTemp$0 = PlayerContextMenu.bitwiseAnd(-1 + (-var21 + (param5 + param6)), TileTextureFilter.field_z);
                       var18[dupTemp$0] = var22 * var20 >> 12;
-                      var18[b.bitwiseAnd(var21 + param6, TileTextureFilter.field_z)] = var22 * var20 >> 12;
+                      var18[PlayerContextMenu.bitwiseAnd(var21 + param6, TileTextureFilter.field_z)] = var22 * var20 >> 12;
                     }
                   } else {
                     for (var21 = 0; var21 < var13_int; var21++) {
                       var22 = var8_int * var21 / var13_int;
                       stackIn_46_0 = var18;
-                      stackIn_46_1 = b.bitwiseAnd(var21 + param6, TileTextureFilter.field_z);
+                      stackIn_46_1 = PlayerContextMenu.bitwiseAnd(var21 + param6, TileTextureFilter.field_z);
                       stackIn_46_2 = var18;
-                      stackIn_46_3 = b.bitwiseAnd(TileTextureFilter.field_z, -1 + (-var21 + (param5 + param6)));
+                      stackIn_46_3 = PlayerContextMenu.bitwiseAnd(TileTextureFilter.field_z, -1 + (-var21 + (param5 + param6)));
                       if (var22 >= var20) {
                         stackIn_47_4 = var20;
                       } else {
@@ -629,17 +629,17 @@ final class IrregularBrickTextureFilter extends TextureOperator {
                 if (this.field_z == 0) {
                   for (var20 = 0; var13_int > var20; var20++) {
                     var21 = var8_int * var20 / var13_int;
-                    dupTemp$2 = b.bitwiseAnd(-1 + (-var20 + (param5 + param6)), TileTextureFilter.field_z);
+                    dupTemp$2 = PlayerContextMenu.bitwiseAnd(-1 + (-var20 + (param5 + param6)), TileTextureFilter.field_z);
                     var18[dupTemp$2] = var19 * var21 >> 12;
-                    var18[b.bitwiseAnd(param6 + var20, TileTextureFilter.field_z)] = var19 * var21 >> 12;
+                    var18[PlayerContextMenu.bitwiseAnd(param6 + var20, TileTextureFilter.field_z)] = var19 * var21 >> 12;
                   }
                 } else {
                   for (var20 = 0; var20 < var13_int; var20++) {
                     var21 = var8_int * var20 / var13_int;
                     stackIn_31_0 = var18;
-                    stackIn_31_1 = b.bitwiseAnd(TileTextureFilter.field_z, param6 + var20);
+                    stackIn_31_1 = PlayerContextMenu.bitwiseAnd(TileTextureFilter.field_z, param6 + var20);
                     stackIn_31_2 = var18;
-                    stackIn_31_3 = b.bitwiseAnd(-1 + (param5 + (param6 - var20)), TileTextureFilter.field_z);
+                    stackIn_31_3 = PlayerContextMenu.bitwiseAnd(-1 + (param5 + (param6 - var20)), TileTextureFilter.field_z);
                     if (var19 <= var21) {
                       stackIn_32_4 = var19;
                     } else {
@@ -677,7 +677,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

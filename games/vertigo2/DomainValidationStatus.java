@@ -12,7 +12,7 @@ final class DomainValidationStatus {
         throw new IllegalStateException();
     }
 
-    final static Sprite[] a(int param0, byte param1, int param2, int param3) {
+    final static Sprite[] getCachedSpriteFrames(int param0, byte param1, int param2, int param3) {
         if (param1 < 72) {
           return (Sprite[]) null;
         }
@@ -61,11 +61,11 @@ final class DomainValidationStatus {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int param0) {
+    final static void beginConnectionRecovery(int param0) {
         if (param0 == hn.field_w) {
           or.b(4);
           hn.field_w = 11;

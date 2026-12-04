@@ -236,7 +236,7 @@ class wm extends LobbyAndChatMessages {
         return '_';
     }
 
-    public static void b(int param0) {
+    public static void clearCacheAndIntegerTable(int param0) {
         field_k = null;
         if (param0 < 80) {
           wm.normalizeAccountNameCharacter(' ', (byte) 92);

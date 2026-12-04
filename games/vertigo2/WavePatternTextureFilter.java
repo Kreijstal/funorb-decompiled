@@ -88,7 +88,7 @@ final class WavePatternTextureFilter extends TextureOperator {
           var3.writeByte(0, 79);
           var3.writeByte(param2.field_r, 89);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ec.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ec.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class WavePatternTextureFilter extends TextureOperator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

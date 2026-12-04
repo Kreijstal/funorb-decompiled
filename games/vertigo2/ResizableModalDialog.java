@@ -79,7 +79,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -196,7 +196,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         ShapeDrawingTextureFilter.field_y.draw(-90 + (param1 + this.width), 10 + param2);
         FlipTextureFilter.a(1, this.width - 10, param1 + 5, LevelSimulation.field_a, param2 + 35);
-        FlipTextureFilter.a(1, this.width, param1, ki.field_b, -22 + (this.height + param2));
+        FlipTextureFilter.a(1, this.width, param1, RasterSpanAndClientResources.field_b, -22 + (this.height + param2));
         var4Lifetime2 = -79 + this.height;
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;

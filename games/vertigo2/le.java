@@ -71,7 +71,7 @@ final class le {
               var5 = var11.length << 2;
             }
             for (var7 = 0; var5 > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-11) << b.bitwiseAnd(768, var7 << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-11) << PlayerContextMenu.bitwiseAnd(768, var7 << 8));
             }
             var4.field_p = true;
             var4.unlink(2);
@@ -101,7 +101,7 @@ final class le {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "le.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "le.B(" + param0 + ')');
         }
     }
 

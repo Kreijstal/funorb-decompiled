@@ -84,8 +84,8 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         for (var8 = 0; var8 < MultiplayerLobbyState.field_d; var8++) {
           var9_ref_tn = RetryAndFullscreenState.field_l[var8];
           if (null != var9_ref_tn.field_e) {
-            LabeledWidgetContainer.field_R.field_Nb.b(var9_ref_tn.field_e, 127);
-            var9_ref_tn.field_e.a(73, var9_ref_tn.field_e.j(-21391), param3, var7Lifetime1, param0);
+            LabeledWidgetContainer.field_R.field_Nb.addChildWidget(var9_ref_tn.field_e, 127);
+            var9_ref_tn.field_e.setBoundsAndResetScroll(73, var9_ref_tn.field_e.measurePreferredWidth(-21391), param3, var7Lifetime1, param0);
             var7Lifetime1 = var7Lifetime1 + param3;
             if (var9_ref_tn.field_e.field_tb != 0) {
               var4 = var9_ref_tn;
@@ -119,7 +119,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         if (CrossPatternTextureFilter.field_z) {
           LabeledWidgetContainer.field_R.field_Nb.field_L = -LabeledWidgetContainer.field_R.field_Nb.field_N + var9Lifetime1;
         }
-        LabeledWidgetContainer.field_R.a(param3, true, -1, param2 * 2 * param3);
+        LabeledWidgetContainer.field_R.scrollContentByInput(param3, true, -1, param2 * 2 * param3);
         stackIn_48_0 = (LabeledWidgetContainer.field_R.field_Nb.field_L + LabeledWidgetContainer.field_R.field_Nb.field_N == var9Lifetime1);
         CrossPatternTextureFilter.field_z = stackIn_48_0;
         return (tn) (var4);

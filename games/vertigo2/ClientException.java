@@ -19,7 +19,7 @@ final class ClientException extends RuntimeException {
         UiPanel stackIn_21_0 = null;
         int stackIn_21_1 = 0;
         boolean stackIn_22_2 = false;
-        CachedNoisePermutation.i(202);
+        CachedNoisePermutation.layoutSlidingLobbyPanels(202);
         if (rp.field_a >= 0) {
           LoginFlowResources.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
         } else {
@@ -28,20 +28,20 @@ final class ClientException extends RuntimeException {
         stackIn_9_0 = ca.field_h;
         stackIn_9_1 = param0 ^ 0;
         stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == BezierTexturePrimitive.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
-        ((UiPanel) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
+        ((UiPanel) (Object) stackIn_9_0).layoutWidgetInRaster(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = QuickChatCategoryDefinition.field_A;
         stackIn_16_1 = 0;
         stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (BezierTexturePrimitive.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
-        ((UiPanel) (Object) stackIn_16_0).a(stackIn_16_1, stackIn_17_2);
+        ((UiPanel) (Object) stackIn_16_0).layoutWidgetInRaster(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = oc.field_v;
         stackIn_21_1 = 0;
         stackIn_22_2 = (param3) && (!param2) && (ce.field_c);
-        ((UiPanel) (Object) stackIn_21_0).a(stackIn_21_1, stackIn_22_2);
+        ((UiPanel) (Object) stackIn_21_0).layoutWidgetInRaster(stackIn_21_1, stackIn_22_2);
         ShapeDrawingTextureFilter.field_D.field_b.k(0);
         if (0 != DirectByteStorage.field_j.field_tb) {
           LevelCamera.field_v = true;
         }
-        if (0 != b.field_h.field_tb && (DirectByteStorage.field_g ||
+        if (0 != PlayerContextMenu.field_h.field_tb && (DirectByteStorage.field_g ||
           !(QuickChatPhraseDefinition.field_y <= 0) ||
           !(HashNoiseTextureFilter.field_z < 2) &&
           UiPanel.field_eb[12])) {
@@ -74,9 +74,9 @@ final class ClientException extends RuntimeException {
         field_c = null;
     }
 
-    final static void a(byte param0, od param1, boolean param2, int param3, int param4) {
+    final static void a(byte param0, ScrollableWidgetPane param1, boolean param2, int param3, int param4) {
         int var28_int = 0;
-        od stackIn_42_0;
+        ScrollableWidgetPane stackIn_42_0;
         int stackIn_42_1;
         int stackIn_42_2;
         boolean stackIn_42_3;
@@ -186,12 +186,12 @@ final class ClientException extends RuntimeException {
               }
             }
           }
-          stackIn_42_0 = (od) (param1);
+          stackIn_42_0 = (ScrollableWidgetPane) (param1);
           stackIn_42_1 = param3 * (Archive.field_f + 2) * 4;
           stackIn_42_2 = 2;
           stackIn_42_3 = param2;
           stackIn_43_4 = (AlphaWidgetContainer.field_M == param1);
-          stackIn_46_0 = (!((od) (Object) stackIn_42_0).a(stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4, -55, Archive.field_f * 2 + 4)) ? 0 : 1;
+          stackIn_46_0 = (!((ScrollableWidgetPane) (Object) stackIn_42_0).layoutContentAndPollScroll(stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4, -55, Archive.field_f * 2 + 4)) ? 0 : 1;
           var9Lifetime1 = stackIn_46_0;
           var12 = 58 % ((param0 + 19) / 46);
           var10 = param1.field_Nb.field_M;
@@ -201,19 +201,19 @@ final class ClientException extends RuntimeException {
             var14 = 0;
             if (null == var13.field_M) {
               var13.field_Sb = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var13.b(var13.field_Sb, 125);
+              var13.addChildWidget(var13.field_Sb, 125);
               var13.field_Nb = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
               if (MidiPcmStream.field_S) {
-                var13.b(var13.field_Nb, 120);
+                var13.addChildWidget(var13.field_Nb, 120);
               }
               var13.field_Nb.field_O = 2;
               var13.field_Qb = new UiPanel(0L, AccountRequestState.field_b);
-              var13.b(var13.field_Qb, 122);
-              var13.i(-2147483648);
+              var13.addChildWidget(var13.field_Qb, 122);
+              var13.inheritParentDrawStateInChildren(-2147483648);
               var13.field_Tb = new UiPanel(0L, YawTransformConfiguration.field_c);
-              var13.b(var13.field_Tb, 123);
+              var13.addChildWidget(var13.field_Tb, 123);
               var13.field_Lb = new UiPanel(0L, gh.field_b);
-              var13.b(var13.field_Lb, 122);
+              var13.addChildWidget(var13.field_Lb, 122);
               var14 = 1;
             }
             var13.field_Sb.field_S = null;
@@ -302,17 +302,17 @@ final class ClientException extends RuntimeException {
                 LevelCamera.isLocalPlayerLobbyHost(false) &&
                 RadialSelectorWidget.field_N != var13.field_Pb) {
                 if (var13.field_Tb.field_S != null) {
-                  var27 = var13.field_Tb.j(-21391) + NetworkArchiveRequest.field_G * 2;
-                  var13.field_Tb.a(113, var27, Archive.field_f, var20, var26_int);
+                  var27 = var13.field_Tb.measurePreferredWidth(-21391) + NetworkArchiveRequest.field_G * 2;
+                  var13.field_Tb.setBoundsAndResetScroll(113, var27, Archive.field_f, var20, var26_int);
                   var26_int = var26_int + var27;
                 }
                 if (var13.field_Lb.field_S != null) {
                   if (param1 != vd.field_d) {
-                    var27Lifetime2 = var13.field_Lb.j(-21391) + NetworkArchiveRequest.field_G * 2;
+                    var27Lifetime2 = var13.field_Lb.measurePreferredWidth(-21391) + NetworkArchiveRequest.field_G * 2;
                   } else {
                     var27Lifetime2 = 40;
                   }
-                  var13.field_Lb.a(106, var27Lifetime2, Archive.field_f, var20, var26_int);
+                  var13.field_Lb.setBoundsAndResetScroll(106, var27Lifetime2, Archive.field_f, var20, var26_int);
                   var26_int = var26_int + var27Lifetime2;
                 }
               }
@@ -323,9 +323,9 @@ final class ClientException extends RuntimeException {
               } else {
                 stackIn_94_2 = 42;
               }
-              ((UiPanel) (Object) stackIn_93_0).a(stackIn_93_1, -stackIn_94_2 + var13.field_Fb - var26_int, Archive.field_f, var20, var26_int);
+              ((UiPanel) (Object) stackIn_93_0).setBoundsAndResetScroll(stackIn_93_1, -stackIn_94_2 + var13.field_Fb - var26_int, Archive.field_f, var20, var26_int);
               var13.field_Nb.field_S = Integer.toString(var13.field_Rb);
-              var13.field_Nb.a(91, 40, Archive.field_f, var20, -40 + var13.field_Fb);
+              var13.field_Nb.setBoundsAndResetScroll(91, 40, Archive.field_f, var20, -40 + var13.field_Fb);
               var20 = var20 + Archive.field_f;
               if (var13.field_Sb.field_pb &&
                 var23 != 0) {
@@ -344,7 +344,7 @@ final class ClientException extends RuntimeException {
                 }
               }
             }
-            var24 = an.a((byte) -1, var21, var13.field_Hb);
+            var24 = AnimatedMenuBackdrop.formatLobbyGameClosureMessage((byte) -1, var21, var13.field_Hb);
             var25 = var24;
             var31 = var25;
             var26 = var31;
@@ -353,14 +353,14 @@ final class ClientException extends RuntimeException {
               var25_intLifetime1 = var13.field_Qb.field_z.lineCount(var24, var13.field_Fb + (-NetworkArchiveRequest.field_G - NetworkArchiveRequest.field_G));
               var13.field_Qb.field_U = var13.field_Ub * 256 / ConstantMonochromeTextureFilter.field_D;
               var13.field_Qb.field_S = var24;
-              var13.field_Qb.a(125, -(NetworkArchiveRequest.field_G * 2) + var13.field_Fb, Archive.field_f * var25_intLifetime1, var20, NetworkArchiveRequest.field_G);
+              var13.field_Qb.setBoundsAndResetScroll(125, -(NetworkArchiveRequest.field_G * 2) + var13.field_Fb, Archive.field_f * var25_intLifetime1, var20, NetworkArchiveRequest.field_G);
               var20 = var20 + Archive.field_f * var25_intLifetime1;
             }
             if (var9Lifetime1 == 0) {
               var13.field_kb = -var13.field_db + var20;
             }
             if (var14 != 0) {
-              param1.field_Nb.a((byte) 8, (UiPanel) (var11), var13, 2);
+              param1.field_Nb.positionWidgetBelow((byte) 8, (UiPanel) (var11), var13, 2);
             }
             if (0 != var13.field_tb &&
               !var13.k(15)) {
@@ -540,7 +540,7 @@ final class ClientException extends RuntimeException {
           } else {
             stackIn_219_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_218_0), ((StringBuilder) (Object) stackIn_218_1).append(stackIn_219_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_218_0), ((StringBuilder) (Object) stackIn_218_1).append(stackIn_219_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -48,7 +48,7 @@ final class QuickChatCategoryArchive {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
-        od stackIn_3_0;
+        ScrollableWidgetPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
         boolean stackIn_3_3;
@@ -151,7 +151,7 @@ final class QuickChatCategoryArchive {
           stackIn_3_2 = 2;
           stackIn_3_3 = param3;
           stackIn_4_4 = (AlphaWidgetContainer.field_M == CachedArchiveSource.field_v);
-          var7_int = ((od) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -56, (Archive.field_f + 2) * 2) ? 1 : 0;
+          var7_int = ((ScrollableWidgetPane) (Object) stackIn_3_0).layoutContentAndPollScroll(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -56, (Archive.field_f + 2) * 2) ? 1 : 0;
           var8 = CachedArchiveSource.field_v.field_Nb.field_M;
           var9 = gk.correctedCurrentTimeMillis(param6 + 109);
           var11 = null;
@@ -164,18 +164,18 @@ final class QuickChatCategoryArchive {
             if (null == var12.field_M) {
               var14 = param1 | param0;
               var12.field_rc = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
-              var12.b(var12.field_rc, param6 + 120);
+              var12.addChildWidget(var12.field_rc, param6 + 120);
               var12.field_rc.field_O = 1;
               var12.field_Vb = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var12.b(var12.field_Vb, 124);
+              var12.addChildWidget(var12.field_Vb, 124);
               var12.field_cc = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
-              var12.b(var12.field_cc, 124);
+              var12.addChildWidget(var12.field_cc, 124);
               var12.field_cc.field_R = 0;
               var12.field_ac = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
-              var12.b(var12.field_ac, param6 + 124);
+              var12.addChildWidget(var12.field_ac, param6 + 124);
               var12.field_ac.field_R = 0;
               var12.field_gc = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var12.b(var12.field_gc, 122);
+              var12.addChildWidget(var12.field_gc, 122);
               var12.field_gc.field_O = 2;
               stackIn_11_0 = var12;
               stackIn_11_1 = null;
@@ -191,23 +191,23 @@ final class QuickChatCategoryArchive {
                 stackIn_12_4 = IterableNodeHashTable.field_b;
               }
               stackIn_11_0.field_pc = new UiPanel(stackIn_11_3, stackIn_12_4);
-              var12.b(var12.field_pc, 124);
+              var12.addChildWidget(var12.field_pc, 124);
               var12.field_Zb = new UiPanel[BrickPatternTextureFilter.field_A];
               var12.field_jc = new UiPanel(0L, (UiPanel) null);
               if ((1 << DiskCacheWorker.field_b & var14) != 0) {
-                var12.field_pc.b(var12.field_jc, param6 + 124);
+                var12.field_pc.addChildWidget(var12.field_jc, param6 + 124);
               }
               var12.field_ec = new UiPanel(0L, (UiPanel) null);
               if ((var14 & 1 << QuickChatPhraseArchive.field_c) != 0) {
-                var12.field_pc.b(var12.field_ec, param6 + 118);
+                var12.field_pc.addChildWidget(var12.field_ec, param6 + 118);
               }
               var12.field_wc = new UiPanel(0L, (UiPanel) null);
               if (0 != (1 << pf.field_a & var14)) {
-                var12.field_pc.b(var12.field_wc, param6 ^ 126);
+                var12.field_pc.addChildWidget(var12.field_wc, param6 ^ 126);
               }
               var12.field_Kb = new UiPanel(0L, (UiPanel) null);
               if (0 != (var14 & 1 << RadialSelectorWidget.field_K)) {
-                var12.field_pc.b(var12.field_Kb, 127);
+                var12.field_pc.addChildWidget(var12.field_Kb, 127);
               }
               var45 = var12.field_jc;
               var44 = var12.field_Kb;
@@ -219,7 +219,7 @@ final class QuickChatCategoryArchive {
               for (var18_int = 0; BrickPatternTextureFilter.field_A > var18_int; var18_int++) {
                 var12.field_Zb[var18_int] = new UiPanel(0L, (UiPanel) null);
                 if ((1 << RectangleTexturePrimitive.field_n + var18_int & var14) != 0) {
-                  var12.field_pc.b(var12.field_Zb[var18_int], 121);
+                  var12.field_pc.addChildWidget(var12.field_Zb[var18_int], 121);
                 }
                 var12.field_Zb[var18_int].field_ab = 1;
               }
@@ -237,19 +237,19 @@ final class QuickChatCategoryArchive {
                 stackIn_29_4 = IterableNodeHashTable.field_b;
               }
               stackIn_28_0.field_Ob = new UiPanel(stackIn_28_3, stackIn_29_4);
-              var12.b(var12.field_Ob, 126);
+              var12.addChildWidget(var12.field_Ob, 126);
               var12.field_Ob.field_O = 2;
               var12.field_Jb = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var12.b(var12.field_Jb, param6 + 127);
+              var12.addChildWidget(var12.field_Jb, param6 + 127);
               var12.field_Ib = new UiPanel(0L, ja.field_e);
-              var12.b(var12.field_Ib, 121);
+              var12.addChildWidget(var12.field_Ib, 121);
               var12.field_bc = new UiPanel(0L, ja.field_e);
-              var12.b(var12.field_bc, 118);
+              var12.addChildWidget(var12.field_bc, 118);
               var12.field_Rb = new UiPanel(0L, AccountRequestState.field_b);
-              var12.b(var12.field_Rb, param6 + 125);
-              var12.i(-2147483648);
+              var12.addChildWidget(var12.field_Rb, param6 + 125);
+              var12.inheritParentDrawStateInChildren(-2147483648);
               var12.field_nc = new UiPanel(0L, YawTransformConfiguration.field_c);
-              var12.b(var12.field_nc, param6 ^ 122);
+              var12.addChildWidget(var12.field_nc, param6 ^ 122);
               var13 = 1;
             }
             stackIn_33_0 = (var12.field_kc) ? param0 : param1;
@@ -361,12 +361,12 @@ final class QuickChatCategoryArchive {
                 }
               }
               if (var12.field_nc.field_S == null) {
-                var12.field_rc.a(116, 68, Archive.field_f, var31, 0);
+                var12.field_rc.setBoundsAndResetScroll(116, 68, Archive.field_f, var31, 0);
               } else {
-                var12.field_nc.a(77, 68, Archive.field_f, var31, 0);
+                var12.field_nc.setBoundsAndResetScroll(77, 68, Archive.field_f, var31, 0);
               }
               var12.field_Vb.field_S = BitmapFont.truncateWithEllipsis(var12.field_Vb.field_z, var32, 78);
-              var12.field_Vb.a(77, 78, Archive.field_f, var31, 70);
+              var12.field_Vb.setBoundsAndResetScroll(77, 78, Archive.field_f, var31, 70);
               if (var12.field_Vb.field_pb &&
                 !var12.field_Vb.field_S.equals(var32)) {
                 NumericDateInputWidget.field_S = var32;
@@ -374,24 +374,24 @@ final class QuickChatCategoryArchive {
               var12.field_cc.field_S = Integer.toString(var12.field_Qb);
               if (!var12.field_vc) {
                 var12.field_cc.field_O = 1;
-                var12.field_cc.a(param6 ^ 111, 48, Archive.field_f, var31, 150);
+                var12.field_cc.setBoundsAndResetScroll(param6 ^ 111, 48, Archive.field_f, var31, 150);
               } else {
                 var12.field_ac.field_S = "/" + var12.field_uc;
                 var12.field_cc.field_O = 2;
                 var33_int = (-var12.field_ac.field_z.stringWidth("/") + 348) / 2;
-                var12.field_cc.a(param6 ^ 99, var33_int - 150, Archive.field_f, var31, 150);
-                var12.field_ac.a(118, 198 - var33_int, Archive.field_f, var31, var33_int);
+                var12.field_cc.setBoundsAndResetScroll(param6 ^ 99, var33_int - 150, Archive.field_f, var31, 150);
+                var12.field_ac.setBoundsAndResetScroll(118, 198 - var33_int, Archive.field_f, var31, var33_int);
               }
               var12.field_gc.field_S = Integer.toString(var12.field_tc);
-              var12.field_gc.a(param6 + 101, 48, Archive.field_f, var31, 200);
+              var12.field_gc.setBoundsAndResetScroll(param6 + 101, 48, Archive.field_f, var31, 200);
               stackIn_66_0 = (MidiPcmStream.field_S) ? 250 : 200;
               var33_intLifetime1 = stackIn_66_0;
-              var12.field_pc.a(83, -2 + (-var33_intLifetime1 + 365), Archive.field_f, var31, var33_intLifetime1);
+              var12.field_pc.setBoundsAndResetScroll(83, -2 + (-var33_intLifetime1 + 365), Archive.field_f, var31, var33_intLifetime1);
               var34_int = Archive.field_j;
               if ((var14Lifetime1 & 1 << DiskCacheWorker.field_b) != 0) {
                 var50_ref = SocketArchiveNetworkClient.field_r[var12.field_Ub];
                 var12.field_jc.field_Db = var50_ref;
-                var12.field_jc.a(92, var50_ref.field_x, var12.field_pc.field_db, 0, var34_int);
+                var12.field_jc.setBoundsAndResetScroll(92, var50_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (Archive.field_j + var50_ref.field_x);
               }
               if ((var14Lifetime1 & 1 << QuickChatPhraseArchive.field_c) != 0) {
@@ -409,13 +409,13 @@ final class QuickChatCategoryArchive {
                 }
                 var51_ref = stackIn_79_0[stackIn_80_1];
                 var12.field_ec.field_Db = var51_ref;
-                var12.field_ec.a(param6 ^ 90, var51_ref.field_x, var12.field_pc.field_db, 0, var34_int);
+                var12.field_ec.setBoundsAndResetScroll(param6 ^ 90, var51_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (Archive.field_j + var51_ref.field_x);
               }
               if ((var14Lifetime1 & 1 << pf.field_a) != 0) {
                 var52_ref = sf.field_a[-1 + var12.field_xc];
                 var12.field_wc.field_Db = var52_ref;
-                var12.field_wc.a(78, var52_ref.field_x, var12.field_pc.field_db, 0, var34_int);
+                var12.field_wc.setBoundsAndResetScroll(78, var52_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (var52_ref.field_x + Archive.field_j);
               }
               if ((var14Lifetime1 & 1 << RadialSelectorWidget.field_K) != 0) {
@@ -427,7 +427,7 @@ final class QuickChatCategoryArchive {
                 }
                 var53_ref = stackIn_87_0[stackIn_88_1];
                 var12.field_Kb.field_Db = var53_ref;
-                var12.field_Kb.a(84, var53_ref.field_x, var12.field_pc.field_db, 0, var34_int);
+                var12.field_Kb.setBoundsAndResetScroll(84, var53_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (Archive.field_j + var53_ref.field_x);
               }
               if (null != TextureDrawingPrimitive.field_c) {
@@ -437,7 +437,7 @@ final class QuickChatCategoryArchive {
                     var42 = TextureDrawingPrimitive.field_c[var36Lifetime1][255 & var12.field_fc[var36Lifetime1]];
                     var54 = var42;
                     var12.field_Zb[var36Lifetime1].field_Db = var42;
-                    var12.field_Zb[var36Lifetime1].a(90, var54.field_x, var12.field_pc.field_db, 0, var34_int);
+                    var12.field_Zb[var36Lifetime1].setBoundsAndResetScroll(90, var54.field_x, var12.field_pc.field_db, 0, var34_int);
                     var34_int = var34_int + (Archive.field_j + var54.field_x);
                   }
                 }
@@ -469,12 +469,12 @@ final class QuickChatCategoryArchive {
                   var12.field_Ob.field_S = var39 + ":" + var38_int / 10 + var38_int % 10;
                 }
               }
-              var12.field_Ob.a(124, var12.field_Fb - 365, Archive.field_f, var31, 365);
+              var12.field_Ob.setBoundsAndResetScroll(124, var12.field_Fb - 365, Archive.field_f, var31, 365);
               var31 = var31 + Archive.field_f;
               if (var12.field_Hb != null) {
                 var31 += 2;
                 var37 = new StringBuilder(64);
-                discarded$1 = var37.append(od.field_Ib);
+                discarded$1 = var37.append(ScrollableWidgetPane.field_Ib);
                 discarded$2 = var37.append(var12.field_Hb[0]);
                 for (var38_intLifetime1 = 1; var12.field_Qb > var38_intLifetime1; var38_intLifetime1++) {
                   discarded$3 = var37.append(", ");
@@ -483,17 +483,17 @@ final class QuickChatCategoryArchive {
                 var38 = var37.toString();
                 var12.field_Jb.field_S = var38;
                 var39Lifetime1 = var12.field_Jb.field_z.lineCount(var38, var12.field_Fb - var12.field_Jb.field_R * 2);
-                var12.field_Jb.a(param6 + 73, var12.field_Fb, Archive.field_f * var39Lifetime1, var31, 0);
+                var12.field_Jb.setBoundsAndResetScroll(param6 + 73, var12.field_Fb, Archive.field_f * var39Lifetime1, var31, 0);
                 var31 = var31 + Archive.field_f * var39Lifetime1;
               }
               if (var12.field_Sb) {
                 var12.field_Ib.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var32}, g.field_e, 111);
-                var12.field_Ib.a(101, var12.field_Fb - 2 * NetworkArchiveRequest.field_G, Archive.field_f, var31, NetworkArchiveRequest.field_G);
+                var12.field_Ib.setBoundsAndResetScroll(101, var12.field_Fb - 2 * NetworkArchiveRequest.field_G, Archive.field_f, var31, NetworkArchiveRequest.field_G);
                 var31 = var31 + Archive.field_f;
               }
               if (var12.field_qc) {
                 var12.field_bc.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var32}, FractalNoiseTextureFilter.field_I, 81);
-                var12.field_bc.a(117, -(NetworkArchiveRequest.field_G * 2) + var12.field_Fb, Archive.field_f, var31, NetworkArchiveRequest.field_G);
+                var12.field_bc.setBoundsAndResetScroll(117, -(NetworkArchiveRequest.field_G * 2) + var12.field_Fb, Archive.field_f, var31, NetworkArchiveRequest.field_G);
                 var31 = var31 + Archive.field_f;
               }
             }
@@ -502,24 +502,24 @@ final class QuickChatCategoryArchive {
               var34_intLifetime1 = var12.field_Rb.field_z.lineCount(var33, -NetworkArchiveRequest.field_G + var12.field_Fb - NetworkArchiveRequest.field_G);
               var12.field_Rb.field_U = 256 * var12.field_ic / ConstantMonochromeTextureFilter.field_D;
               var12.field_Rb.field_S = var33;
-              var12.field_Rb.a(param6 + 100, var12.field_Fb - NetworkArchiveRequest.field_G * 2, var34_intLifetime1 * Archive.field_f, var31, NetworkArchiveRequest.field_G);
+              var12.field_Rb.setBoundsAndResetScroll(param6 + 100, var12.field_Fb - NetworkArchiveRequest.field_G * 2, var34_intLifetime1 * Archive.field_f, var31, NetworkArchiveRequest.field_G);
               var31 = var31 + var34_intLifetime1 * Archive.field_f;
             }
             if (var7_int == 0) {
               var12.field_kb = var31 - var12.field_db;
             }
             if (var13 != 0) {
-              CachedArchiveSource.field_v.field_Nb.a((byte) 109, (UiPanel) (var11), var12, 2);
+              CachedArchiveSource.field_v.field_Nb.positionWidgetBelow((byte) 109, (UiPanel) (var11), var12, 2);
             }
             for (var34_intLifetime2 = 0; BrickPatternTextureFilter.field_A > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Zb[var34_intLifetime2].field_pb) {
-                if (an.field_f == null) {
+                if (AnimatedMenuBackdrop.field_f == null) {
                   var35 = null;
                 } else {
-                  if (an.field_f[var34_intLifetime2] == null) {
+                  if (AnimatedMenuBackdrop.field_f[var34_intLifetime2] == null) {
                     var35 = null;
                   } else {
-                    var35 = an.field_f[var34_intLifetime2][255 & var12.field_fc[var34_intLifetime2]];
+                    var35 = AnimatedMenuBackdrop.field_f[var34_intLifetime2][255 & var12.field_fc[var34_intLifetime2]];
                   }
                 }
                 if (var35 != null) {
@@ -549,7 +549,7 @@ final class QuickChatCategoryArchive {
               if (!var12.field_dc &&
                 !var12.field_Sb) {
                 if (var12.field_vc) {
-                  stackIn_162_0 = to.field_a;
+                  stackIn_162_0 = ServerReplyDispatcher.field_a;
                 } else {
                   stackIn_162_0 = NetworkArchiveRequest.field_E;
                 }
@@ -589,7 +589,7 @@ final class QuickChatCategoryArchive {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var7), "uo.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var7), "uo.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -653,7 +653,7 @@ final class QuickChatCategoryArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

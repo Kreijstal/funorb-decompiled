@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class UiPanel extends fh {
+class UiPanel extends StatusMessageDialogSupport {
     int field_K;
     private int field_zb;
     int field_ab;
@@ -63,7 +63,7 @@ class UiPanel extends fh {
     int field_Y;
     int field_ub;
 
-    final void a(byte param0, UiPanel param1, UiPanel param2, int param3) {
+    final void positionWidgetBelow(byte param0, UiPanel param1, UiPanel param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -73,7 +73,7 @@ class UiPanel extends fh {
         RuntimeException var5 = null;
         try {
           if (param0 <= 2) {
-            this.a(22, -78, 66, true);
+            this.layoutVerticalContentAndClampScroll(22, -78, 66, true);
           }
           if (param1 == null) {
             param2.field_N = 0;
@@ -99,11 +99,11 @@ class UiPanel extends fh {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void layoutVerticalContentAndClampScroll(int param0, int param1, int param2, boolean param3) {
         UiPanel var10_ref_cr = null;
         int var9 = 0;
         int var11 = Vertigo2.field_L ? 1 : 0;
@@ -279,11 +279,11 @@ class UiPanel extends fh {
           } else {
             stackIn_108_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_107_0), ((StringBuilder) (Object) stackIn_107_1).append(stackIn_108_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_107_0), ((StringBuilder) (Object) stackIn_107_1).append(stackIn_108_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    private final void a(boolean param0, int param1, boolean param2, int param3, int param4, boolean param5, int param6, boolean param7, boolean param8, int param9, boolean param10) {
+    private final void drawWidgetTree(boolean param0, int param1, boolean param2, int param3, int param4, boolean param5, int param6, boolean param7, boolean param8, int param9, boolean param10) {
         boolean stackIn_4_0 = false;
         int var12;
         int var13;
@@ -458,7 +458,7 @@ class UiPanel extends fh {
         if (null != this.field_M) {
           var24_ref = (UiPanel) (this.field_M.beginBackward((byte) 100));
           while (var24_ref != null) {
-            var24_ref.a(param0, this.field_Fb, param2, var20 + this.field_C, var19 + this.field_ob, param5, -102, param7, this.field_nb, this.field_db, param10);
+            var24_ref.drawWidgetTree(param0, this.field_Fb, param2, var20 + this.field_C, var19 + this.field_ob, param5, -102, param7, this.field_nb, this.field_db, param10);
             var24_ref = (UiPanel) (this.field_M.nextBackward(83));
           }
         }
@@ -469,13 +469,13 @@ class UiPanel extends fh {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final void b(boolean param0, int param1) {
-        this.a(false, SoftwareRasterizer.field_e, true, param1, 0, param0, 41, false, false, SoftwareRasterizer.field_j, false);
+    final void drawWidgetAtYOffset(boolean param0, int param1) {
+        this.drawWidgetTree(false, SoftwareRasterizer.field_e, true, param1, 0, param0, 41, false, false, SoftwareRasterizer.field_j, false);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void setBoundsAndResetScroll(int param0, int param1, int param2, int param3, int param4) {
         if (param0 <= 71) {
-          UiPanel.b(-45, 118, -102, 29, 12);
+          UiPanel.drawClippedVerticalSpan(-45, 118, -102, 29, 12);
         }
         this.field_L = 0;
         this.field_db = param2;
@@ -491,7 +491,7 @@ class UiPanel extends fh {
         this(param0, param1, 0, 0, 0, 0, param2);
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedVerticalSpan(int param0, int param1, int param2, int param3, int param4) {
         if (param2 != -1) {
           String var6 = (String) null;
           UiPanel.rejectNumericEmailDomainSuffix((String) null, 22);
@@ -514,13 +514,13 @@ class UiPanel extends fh {
         field_P = null;
     }
 
-    final void a(int param0, boolean param1) {
+    final void layoutWidgetInRaster(int param0, boolean param1) {
         gi.field_o = !param1 ? true : false;
         MultiplayerRejectionOverlayState.field_e = !param1 ? true : false;
-        this.a(param0 ^ 1074455266, param0, 0, SoftwareRasterizer.field_j, true, SoftwareRasterizer.field_e);
+        this.layoutWidgetTree(param0 ^ 1074455266, param0, 0, SoftwareRasterizer.field_j, true, SoftwareRasterizer.field_e);
     }
 
-    final int b(int param0, int param1) {
+    final int measureContentWidth(int param0, int param1) {
         UiPanel var4 = null;
         int var5 = 0;
         int var4_int = 0;
@@ -528,7 +528,7 @@ class UiPanel extends fh {
         int var4_intLifetime1;
         if (param0 != 2) {
           UiPanel var7 = (UiPanel) null;
-          this.a((byte) -126, (UiPanel) null, (UiPanel) null, 126);
+          this.positionWidgetBelow((byte) -126, (UiPanel) null, (UiPanel) null, 126);
         }
         int var3 = 0;
         if (this.field_S != null &&
@@ -557,12 +557,12 @@ class UiPanel extends fh {
         return var3;
     }
 
-    final int j(int param0) {
+    final int measurePreferredWidth(int param0) {
         if (param0 != -21391) {
           UiPanel var3 = (UiPanel) null;
           this.inheritDefinedStyleProperties((UiPanel) null, 10);
         }
-        return this.b(param0 + 21393, 2147483647);
+        return this.measureContentWidth(param0 + 21393, 2147483647);
     }
 
     final static DomainValidationStatus rejectNumericEmailDomainSuffix(String param0, int param1) {
@@ -608,11 +608,11 @@ class UiPanel extends fh {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final void b(UiPanel param0, int param1) {
+    final void addChildWidget(UiPanel param0, int param1) {
         try {
           if (null == this.field_M) {
             this.field_M = new IntrusiveDeque();
@@ -622,11 +622,11 @@ class UiPanel extends fh {
           }
           this.field_M.addFirst(param0, false);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "cr.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "cr.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, boolean param4, int param5) {
+    private final void layoutWidgetTree(int param0, int param1, int param2, int param3, boolean param4, int param5) {
         boolean stackIn_35_1 = false;
         boolean stackIn_40_1 = false;
         int var7;
@@ -662,7 +662,7 @@ class UiPanel extends fh {
         }
         this.field_Eb = this.field_Eb - var7Lifetime2;
         if (param0 != 1074455266) {
-          this.a(58, -12, 77, false);
+          this.layoutVerticalContentAndClampScroll(58, -12, 77, false);
         }
         this.field_Fb = this.field_Fb + var7Lifetime2;
         if (this.field_kb <= 0) {
@@ -709,7 +709,7 @@ class UiPanel extends fh {
         if (this.field_M != null) {
           var13 = (UiPanel) (this.field_M.beginForward((byte) -12));
           while (var13 != null) {
-            var13.a(1074455266, this.field_C, this.field_ob, this.field_db, param4, this.field_Fb);
+            var13.layoutWidgetTree(1074455266, this.field_C, this.field_ob, this.field_db, param4, this.field_Fb);
             var13 = (UiPanel) (this.field_M.nextForward(false));
           }
         }
@@ -743,14 +743,14 @@ class UiPanel extends fh {
         }
     }
 
-    final void i(int param0) {
+    final void inheritParentDrawStateInChildren(int param0) {
         UiPanel var4 = null;
         int var3 = Vertigo2.field_L ? 1 : 0;
         if (null != this.field_M) {
           var4 = (UiPanel) (this.field_M.beginForward((byte) -99));
           while (var4 != null) {
             var4.field_ib = true;
-            var4.i(-2147483648);
+            var4.inheritParentDrawStateInChildren(-2147483648);
             var4 = (UiPanel) (this.field_M.nextForward(false));
           }
         }
@@ -759,7 +759,7 @@ class UiPanel extends fh {
         }
     }
 
-    final static Sprite a(int param0, Archive param1, byte param2, int param3) {
+    final static Sprite loadFirstRgbSpriteById(int param0, Archive param1, byte param2, int param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         Object stackIn_4_0 = null;
@@ -771,7 +771,7 @@ class UiPanel extends fh {
         try {
           if (param2 > -85) {
             var5 = (Archive) null;
-            UiPanel.a(0, (Archive) null, (byte) 109, 59);
+            UiPanel.loadFirstRgbSpriteById(0, (Archive) null, (byte) 109, 59);
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param3, param0, param1)) {
             stackIn_6_0 = SavedLoginMethod.a((byte) 89);
@@ -789,7 +789,7 @@ class UiPanel extends fh {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -861,7 +861,7 @@ class UiPanel extends fh {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

@@ -31,7 +31,7 @@ final class cb extends UiPanel {
         try {
           var7 = new UiPanel((long)param4, param5, 0, param0, param3, 24, param2);
           param0 += 32;
-          param1.b(var7, param4 + 121);
+          param1.addChildWidget(var7, param4 + 121);
           stackIn_1_0 = param0;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -56,7 +56,7 @@ final class cb extends UiPanel {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -83,12 +83,12 @@ final class cb extends UiPanel {
         try {
           param3 += 8;
           var6_int = param2.field_z.textHeight(param2.field_S, param0 - 2 * param2.field_R, param2.field_qb);
-          param2.a(114, param0, var6_int, param3, 0);
+          param2.setBoundsAndResetScroll(114, param0, var6_int, param3, 0);
           if (param1 < 103) {
             stackIn_2_0 = -25;
             return stackIn_2_0;
           }
-          param4.b(param2, 125);
+          param4.addChildWidget(param2, 125);
           param3 = param3 + (0 + var6_int);
           stackIn_4_0 = param3;
           return stackIn_4_0;
@@ -108,7 +108,7 @@ final class cb extends UiPanel {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class cb extends UiPanel {
         boolean stackIn_17_1 = false;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
-        this.a(0, param1);
+        this.layoutWidgetInRaster(0, param1);
         if (null != this.field_Sb) {
           this.field_Sb.field_S = this.field_Mb.toString();
           this.field_Sb.field_wb = (this.field_Fb - this.field_Sb.field_z.stringWidth(this.field_Sb.field_S)) / 2;
@@ -250,23 +250,23 @@ final class cb extends UiPanel {
           this.field_Kb = param12;
           this.field_Hb = new UiPanel(0L, param6, BrickPatternTextureFilter.field_z.toUpperCase());
           this.field_Hb.field_O = 1;
-          this.b(this.field_Hb, 124);
+          this.addChildWidget(this.field_Hb, 124);
           this.field_Rb = new UiPanel(0L, param7);
-          this.field_Hb.b(this.field_Rb, 127);
+          this.field_Hb.addChildWidget(this.field_Rb, 127);
           this.field_Nb = new UiPanel(0L, (UiPanel) null);
-          this.b(this.field_Nb, 120);
+          this.addChildWidget(this.field_Nb, 120);
           if (param11 != null) {
             this.field_Lb = new UiPanel(0L, param8, WidgetWrapper.field_E);
             this.field_Lb.field_A = 11184810;
             this.field_Lb.field_O = 1;
-            this.field_Nb.b(this.field_Lb, 118);
+            this.field_Nb.addChildWidget(this.field_Lb, 118);
             this.field_Jb = new UiPanel(0L, param8, RulesHelpResources.field_a);
             this.field_Jb.field_O = 1;
             this.field_Jb.field_A = 11184810;
-            this.field_Nb.b(this.field_Jb, 125);
+            this.field_Nb.addChildWidget(this.field_Jb, 125);
             this.field_Sb = new UiPanel(0L, param8);
             this.field_Sb.field_A = 16764006;
-            this.field_Nb.b(this.field_Sb, 126);
+            this.field_Nb.addChildWidget(this.field_Sb, 126);
             this.field_Sb.field_J = "|";
             if (!(uh.field_oc < 5) ||
               !(HashNoiseTextureFilter.field_z < 2)) {
@@ -293,16 +293,16 @@ final class cb extends UiPanel {
                 stackIn_8_5 = ArchiveTextureSource.field_c;
               }
               this.field_Ob = new sm(stackIn_6_3, stackIn_6_4, stackIn_8_5);
-              this.field_Nb.b(this.field_Ob, 120);
+              this.field_Nb.addChildWidget(this.field_Ob, 120);
             }
             var28 = new UiPanel[3];
             var15 = var28;
             var28[0] = new UiPanel(0L, (UiPanel) null);
-            this.field_Nb.b(var28[0], 118);
+            this.field_Nb.addChildWidget(var28[0], 118);
             var28[1] = new UiPanel(0L, (UiPanel) null);
-            this.field_Nb.b(var28[1], 125);
+            this.field_Nb.addChildWidget(var28[1], 125);
             var28[2] = new UiPanel(0L, (UiPanel) null);
-            this.field_Nb.b(var28[2], 126);
+            this.field_Nb.addChildWidget(var28[2], 126);
             this.field_Qb = new UiPanel[kq.field_Jb];
             for (var16 = 0; var16 < kq.field_Jb; var16++) {
               if (AchievementLabelsAndKeyboardState.field_c[var16] != null) {
@@ -311,7 +311,7 @@ final class cb extends UiPanel {
                 stackIn_14_0 = this.field_Qb[var16];
                 stackIn_15_1 = (param11 != null);
                 stackIn_14_0.field_lb = stackIn_15_1;
-                this.field_Nb.b(this.field_Qb[var16], 120);
+                this.field_Nb.addChildWidget(this.field_Qb[var16], 120);
               }
             }
             this.field_Mb = new StringBuilder(12);
@@ -323,17 +323,17 @@ final class cb extends UiPanel {
             if (var17 > var16Lifetime2) {
               var16Lifetime2 = var17;
             }
-            var17Lifetime2 = param6.field_z.stringWidth(lh.field_e);
+            var17Lifetime2 = param6.field_z.stringWidth(LobbyConnectionState.field_e);
             if (var17Lifetime2 > var16Lifetime2) {
               var16Lifetime2 = var17Lifetime2;
             }
-            var17Lifetime3 = param6.field_z.stringWidth(hl.field_o);
+            var17Lifetime3 = param6.field_z.stringWidth(DelayedIncomingPacket.field_o);
             if (var17Lifetime3 > var16Lifetime2) {
               var16Lifetime2 = var17Lifetime3;
             }
             for (var17Lifetime4 = 0; kq.field_Jb > var17Lifetime4; var17Lifetime4++) {
               if (null != this.field_Qb[var17Lifetime4]) {
-                var18 = this.field_Qb[var17Lifetime4].j(-21391);
+                var18 = this.field_Qb[var17Lifetime4].measurePreferredWidth(-21391);
                 if (var18 > var16Lifetime2) {
                   var16Lifetime2 = var18;
                 }
@@ -356,7 +356,7 @@ final class cb extends UiPanel {
               var17Lifetime5 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
-            var18Lifetime4 = this.a(var18Lifetime4, var28[1], lh.field_e, var16Lifetime2, 0, param6);
+            var18Lifetime4 = this.a(var18Lifetime4, var28[1], LobbyConnectionState.field_e, var16Lifetime2, 0, param6);
             var18Lifetime4 = this.a(var16Lifetime2, 107, this.field_Qb[16], var18Lifetime4, var28[1]);
             var18Lifetime4 = this.a(var16Lifetime2, 122, this.field_Qb[17], var18Lifetime4, var28[1]);
             var18Lifetime4 = this.a(var16Lifetime2, 110, this.field_Qb[18], var18Lifetime4, var28[1]);
@@ -366,7 +366,7 @@ final class cb extends UiPanel {
               var17Lifetime5 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
-            var18Lifetime5 = this.a(var18Lifetime5, var28[2], hl.field_o, var16Lifetime2, 0, param6);
+            var18Lifetime5 = this.a(var18Lifetime5, var28[2], DelayedIncomingPacket.field_o, var16Lifetime2, 0, param6);
             var18Lifetime5 = this.a(var16Lifetime2, 114, this.field_Qb[13], var18Lifetime5, var28[2]);
             var18Lifetime5 = this.a(var16Lifetime2, 112, this.field_Qb[21], var18Lifetime5, var28[2]);
             var18Lifetime5 = this.a(var16Lifetime2, 107, this.field_Qb[11], var18Lifetime5, var28[2]);
@@ -374,7 +374,7 @@ final class cb extends UiPanel {
               var17Lifetime5 = var18Lifetime5;
             }
             var19 = 3 * var16Lifetime2 + 26;
-            var20 = this.field_Hb.j(-21391);
+            var20 = this.field_Hb.measurePreferredWidth(-21391);
             if (var19 < var20) {
               var19 = var20;
             }
@@ -384,49 +384,49 @@ final class cb extends UiPanel {
                 var19 = var20Lifetime2;
               }
             }
-            this.field_Hb.a(111, var19 + 26, 24, 0, 0);
-            this.field_Rb.a(97, 15, 15, 5, this.field_Hb.field_Fb - 20);
+            this.field_Hb.setBoundsAndResetScroll(111, var19 + 26, 24, 0, 0);
+            this.field_Rb.setBoundsAndResetScroll(97, 15, 15, 5, this.field_Hb.field_Fb - 20);
             var21 = 10;
-            this.field_Lb.a(114, var19, Archive.field_f * 2, var21, 13);
+            this.field_Lb.setBoundsAndResetScroll(114, var19, Archive.field_f * 2, var21, 13);
             var21 = var21 + Archive.field_f * 2;
-            this.field_Jb.a(84, var19, 2 * Archive.field_f, var21, 13);
+            this.field_Jb.setBoundsAndResetScroll(84, var19, 2 * Archive.field_f, var21, 13);
             var21 = var21 + (2 * Archive.field_f + 10);
-            this.field_Sb.a(101, 0, Archive.field_f, var21, 0);
+            this.field_Sb.setBoundsAndResetScroll(101, 0, Archive.field_f, var21, 0);
             var21 = var21 + (Archive.field_f + 10);
             if (this.field_Ob != null) {
               var20Lifetime3 = this.field_Ob.c(4, 0);
               this.field_Ob.a(var20Lifetime3, var21, Archive.field_f, -36, 4, 13 + (-var20Lifetime3 + var19) / 2);
               var21 = var21 + (Archive.field_f + 10);
             }
-            var28[0].a(78, var16Lifetime2, var17Lifetime5, var21, 13);
-            var28[1].a(91, var16Lifetime2, var17Lifetime5, var21, var16Lifetime2 + 13 + 13);
-            var28[2].a(94, var16Lifetime2, var17Lifetime5, var21, 39 + 2 * var16Lifetime2);
+            var28[0].setBoundsAndResetScroll(78, var16Lifetime2, var17Lifetime5, var21, 13);
+            var28[1].setBoundsAndResetScroll(91, var16Lifetime2, var17Lifetime5, var21, var16Lifetime2 + 13 + 13);
+            var28[2].setBoundsAndResetScroll(94, var16Lifetime2, var17Lifetime5, var21, 39 + 2 * var16Lifetime2);
             var22 = var21;
-            this.field_Nb.a(87, 13 - (-var19 - 13), 10 + var22 + var17Lifetime5, 24, 0);
+            this.field_Nb.setBoundsAndResetScroll(87, 13 - (-var19 - 13), 10 + var22 + var17Lifetime5, 24, 0);
             this.field_Nb.field_Bb = vl.a(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
             var23 = 13 + var19 + 13;
             var24 = var17Lifetime5 + (24 + var22) + 10;
             var25 = jf.a(var23, param2, param0, 1);
             var26 = dm.a(param3, 0, var24, param1);
-            this.a(92, var23, var24, var26, var25);
+            this.setBoundsAndResetScroll(92, var23, var24, var26, var25);
             return;
           }
           this.field_Lb = new UiPanel(0L, param8, ModalDialogHost.field_H);
           this.field_Lb.field_O = 1;
           this.field_Lb.field_A = 11184810;
-          this.field_Nb.b(this.field_Lb, 123);
+          this.field_Nb.addChildWidget(this.field_Lb, 123);
           var15_int = 226;
           var16Lifetime1 = 10;
           var17Lifetime1 = this.field_Lb.field_z.lineCount(this.field_Lb.field_S, var15_int);
-          this.field_Lb.a(115, var15_int, var17Lifetime1 * Archive.field_f, var16Lifetime1, 13);
+          this.field_Lb.setBoundsAndResetScroll(115, var15_int, var17Lifetime1 * Archive.field_f, var16Lifetime1, 13);
           var16Lifetime1 = var16Lifetime1 + Archive.field_f * var17Lifetime1;
-          this.field_Nb.a(109, 13 + (var15_int + 13), var16Lifetime1 + 10, 24, 0);
+          this.field_Nb.setBoundsAndResetScroll(109, 13 + (var15_int + 13), var16Lifetime1 + 10, 24, 0);
           this.field_Nb.field_Bb = vl.a(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
           var18Lifetime1 = 13 + (var15_int + 13);
           var19Lifetime1 = var16Lifetime1 + 34;
           var20Lifetime1 = jf.a(var18Lifetime1, param2, param0, 1);
           var21Lifetime1 = dm.a(param3, 0, var19Lifetime1, param1);
-          this.a(83, var18Lifetime1, var19Lifetime1, var21Lifetime1, var20Lifetime1);
+          this.setBoundsAndResetScroll(83, var18Lifetime1, var19Lifetime1, var21Lifetime1, var20Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -474,7 +474,7 @@ final class cb extends UiPanel {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param12).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param12).append(')').toString());
         }
     }
 

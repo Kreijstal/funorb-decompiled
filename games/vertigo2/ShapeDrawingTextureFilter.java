@@ -56,9 +56,9 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
             var13 = var31[2];
             for (var14 = 0; StripedProgressWidget.field_M > var14; var14++) {
               var15 = var32[var14];
-              var13[var14] = b.bitwiseAnd(var15, 255) << 4;
-              var12[var14] = b.bitwiseAnd(4080, var15 >> 4);
-              var11[var14] = b.bitwiseAnd(var15 >> 12, 4080);
+              var13[var14] = PlayerContextMenu.bitwiseAnd(var15, 255) << 4;
+              var12[var14] = PlayerContextMenu.bitwiseAnd(4080, var15 >> 4);
+              var11[var14] = PlayerContextMenu.bitwiseAnd(var15 >> 12, 4080);
             }
           }
         }
@@ -119,7 +119,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -187,7 +187,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 

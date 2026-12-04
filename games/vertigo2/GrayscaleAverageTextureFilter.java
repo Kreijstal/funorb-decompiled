@@ -28,7 +28,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
           var5_int = 0;
           var6 = param1;
           var7 = -param1;
-          ki.a(-126, -param1 + param4, vl.field_e[param0], param1 + param4, param3);
+          RasterSpanAndClientResources.fillRasterSpan(-126, -param1 + param4, vl.field_e[param0], param1 + param4, param3);
           if (param2 != -78) {
             GrayscaleAverageTextureFilter.h(-101);
           }
@@ -44,21 +44,21 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
               var10_ref_int__ = vl.field_e[param0 - var6];
               var11_int = param4 + var5_int;
               var12_int = -var5_int + param4;
-              ki.a(-107, var12_int, var9_ref_int__, var11_int, param3);
-              ki.a(param2 - 7, var12_int, var10_ref_int__, var11_int, param3);
+              RasterSpanAndClientResources.fillRasterSpan(-107, var12_int, var9_ref_int__, var11_int, param3);
+              RasterSpanAndClientResources.fillRasterSpan(param2 - 7, var12_int, var10_ref_int__, var11_int, param3);
             }
             var9 = var6 + param4;
             var10 = param4 - var6;
             var11 = vl.field_e[param0 + var5_int];
             var12 = vl.field_e[param0 - var5_int];
-            ki.a(-85, var10, var11, var9, param3);
-            ki.a(-100, var10, var12, var9, param3);
+            RasterSpanAndClientResources.fillRasterSpan(-85, var10, var11, var9, param3);
+            RasterSpanAndClientResources.fillRasterSpan(-100, var10, var12, var9, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var5), "m.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var5), "m.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
         super(1, true);
     }
 
-    public static void g(int param0) {
+    public static void clearArchiveAndTextResources(int param0) {
         field_y = null;
         field_z = null;
         if (param0 != 2) {
@@ -136,7 +136,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

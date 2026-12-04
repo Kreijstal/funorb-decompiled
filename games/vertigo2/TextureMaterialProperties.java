@@ -158,7 +158,7 @@ final class TextureMaterialProperties {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var9 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var9), "ui.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var9), "ui.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -175,11 +175,11 @@ final class TextureMaterialProperties {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "ui.E(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "ui.E(" + param0 + ')');
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedWidgetReferences(int param0) {
         if (param0 != 64) {
           return;
         }
@@ -187,7 +187,7 @@ final class TextureMaterialProperties {
           field_e = null;
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ui.C(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ui.C(" + param0 + ')');
         }
     }
 
@@ -211,7 +211,7 @@ final class TextureMaterialProperties {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ui.D(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ui.D(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -264,7 +264,7 @@ final class TextureMaterialProperties {
             ir.setChatHeaderText((String) null, MatchSession.field_p, (String) (var2), 0, 0);
           } else {
             var3 = ValidationStatusWidget.field_V;
-            var3 = jk.a(15709, var3);
+            var3 = jk.prefixChatRankIcon(15709, var3);
             var4 = "";
             var5 = "|";
             var6 = field_g;
@@ -290,7 +290,7 @@ final class TextureMaterialProperties {
                     decompiledSharedTail0 = (var10 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var4 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, param0 ^ 411) + "] ";
+                    var4 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, VerticalScrollbar.field_Rb, param0 ^ 411) + "] ";
                   }
                   var6 = 1;
                 }
@@ -345,7 +345,7 @@ final class TextureMaterialProperties {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) (var1), "ui.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) (var1), "ui.A(" + param0 + ')');
         }
     }
 

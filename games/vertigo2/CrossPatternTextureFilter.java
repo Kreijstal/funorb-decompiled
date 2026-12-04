@@ -22,7 +22,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           tn.a(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
           ViewportSizingController.setSceneViewportBounds(param1.field_M + param1.field_t, (byte) 92, param2.field_M + param2.field_t, param1.field_t, param2.field_t);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -209,7 +209,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 0) {
-              CrossPatternTextureFilter.g(127);
+              CrossPatternTextureFilter.clearClientDialogResources(127);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;
@@ -262,7 +262,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
               var3 = "[" + SpriteState.field_A + "] ";
             }
             if (param0.field_s == 1) {
-              var3 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{param0.field_k}, ie.field_Rb, -117) + "] ";
+              var3 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{param0.field_k}, VerticalScrollbar.field_Rb, -117) + "] ";
             }
             if (param0.field_s == 4 &&
               LoginCredentialRequest.field_a != null) {
@@ -296,7 +296,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) (stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) (stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -326,7 +326,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -340,7 +340,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         try {
           var4 = (hn) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
           while (var4 != null) {
-            lh.a(param0, var4, (byte) 81);
+            LobbyConnectionState.writePendingConnectionRequest(param0, var4, (byte) 81);
             var4 = (hn) (ShapeDrawingTextureFilter.field_B.nextBackward(45));
           }
           var2 = ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100);
@@ -355,7 +355,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2_ref), "nb.J(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2_ref), "nb.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -379,23 +379,23 @@ final class CrossPatternTextureFilter extends TextureOperator {
           }
           var8 = param5 - param4;
           for (var11 = param0; var7_int > var11; var11++) {
-            ki.a(-101, param6, vl.field_e[var11], param1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-101, param6, vl.field_e[var11], param1, param2);
           }
           var9 = param4 + param6;
           var10 = -param4 + param1;
           for (var11Lifetime1 = param5; var8 < var11Lifetime1; var11Lifetime1--) {
-            ki.a(-81, param6, vl.field_e[var11Lifetime1], param1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-81, param6, vl.field_e[var11Lifetime1], param1, param2);
           }
           for (var11Lifetime2 = var7_int; var8 >= var11Lifetime2; var11Lifetime2++) {
             var17 = vl.field_e[var11Lifetime2];
-            ki.a(-106, param6, var17, var9, param2);
-            ki.a(-128, var10, var17, param1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-106, param6, var17, var9, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-128, var10, var17, param1, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var7), "nb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var7), "nb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -404,7 +404,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         this.field_C = 585;
     }
 
-    public static void g(int param0) {
+    public static void clearClientDialogResources(int param0) {
         field_F = null;
         field_y = null;
         field_D = null;

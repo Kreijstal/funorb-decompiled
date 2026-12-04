@@ -17,10 +17,10 @@ final class hh {
           if (param0 >= -17) {
             hh.a(76, 115, true);
           }
-          BirthDateChatEnableForm.field_L.b(TextureOperator.field_n, 121);
+          BirthDateChatEnableForm.field_L.addChildWidget(TextureOperator.field_n, 121);
           BufferedSocket.field_a = true;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "hh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class hh {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

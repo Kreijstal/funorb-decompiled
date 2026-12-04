@@ -79,7 +79,7 @@ final class nf extends IntrusiveNode {
         field_q = (int[]) null;
     }
 
-    public static void a(byte param0) {
+    public static void clearInputAndCaptionTables(byte param0) {
         field_u = null;
         field_w = null;
         if (param0 < -63) {
@@ -133,7 +133,7 @@ final class nf extends IntrusiveNode {
 
     final static int a(int param0, int param1, int param2) {
         if (param0 < 73) {
-          nf.a((byte) -33);
+          nf.clearInputAndCaptionTables((byte) -33);
           if (param2 >= 2) {
             return 2;
           }

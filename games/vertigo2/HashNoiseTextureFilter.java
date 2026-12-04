@@ -34,7 +34,7 @@ final class HashNoiseTextureFilter extends TextureOperator {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -114,24 +114,24 @@ final class HashNoiseTextureFilter extends TextureOperator {
           var9 = param3 - param4;
           var8_int = param2 + param4;
           for (var12 = param2; var8_int > var12; var12++) {
-            ki.a(-75, param1, vl.field_e[var12], param0, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-75, param1, vl.field_e[var12], param0, param7);
           }
           var11 = param0 - param4;
           var10 = param1 + param4;
           for (var12Lifetime1 = param3; var12Lifetime1 > var9; var12Lifetime1--) {
-            ki.a(-83, param1, vl.field_e[var12Lifetime1], param0, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-83, param1, vl.field_e[var12Lifetime1], param0, param7);
           }
           for (var12Lifetime2 = var8_int; var9 >= var12Lifetime2; var12Lifetime2++) {
             var18 = vl.field_e[var12Lifetime2];
-            ki.a(-87, param1, var18, var10, param7);
-            ki.a(-90, var10, var18, var11, param6);
-            ki.a(-83, var11, var18, param0, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-87, param1, var18, var10, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-90, var10, var18, var11, param6);
+            RasterSpanAndClientResources.fillRasterSpan(-83, var11, var18, param0, param7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var8), "fn.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var8), "fn.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

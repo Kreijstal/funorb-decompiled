@@ -49,13 +49,13 @@ final class CurveTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "hr.J(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "hr.J(" + param0 + ',' + param1 + ')');
         }
     }
 
     final static String h(int param0) {
         if (LoginFlowResources.field_b == un.field_Hb) {
-          return wn.field_d;
+          return RasterTextOverlay.field_d;
         }
         if (ArrayWidgetContainer.field_F == LoginFlowResources.field_b) {
           return CachedArchiveSource.field_u;
@@ -156,7 +156,7 @@ final class CurveTextureFilter extends TextureOperator {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

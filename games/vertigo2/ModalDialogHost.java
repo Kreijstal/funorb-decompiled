@@ -103,7 +103,7 @@ final class ModalDialogHost extends WidgetWrapper {
           }
           var3.takeFocus((byte) 116, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "sd.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "sd.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -69,7 +69,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -99,13 +99,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     final static void a(int param0, nf param1, int param2) {
         try {
-          ki.field_a.addFirst(param1, false);
+          RasterSpanAndClientResources.field_a.addFirst(param1, false);
           jc.a(-14499, param2, param1);
           if (param0 < 3) {
             field_a = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "de.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "de.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -76,7 +76,7 @@ final class FullscreenAndNameEntrySupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2_ref), "cp.B(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2_ref), "cp.B(" + param0 + ',' + param1 + ')');
         }
     }
 

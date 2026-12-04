@@ -15,7 +15,7 @@ final class CanvasInputAndViewportState {
           param0.addKeyListener(kb.field_a);
           param0.addFocusListener(kb.field_a);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

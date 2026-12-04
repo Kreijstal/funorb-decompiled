@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class to {
+final class ServerReplyDispatcher {
     static String field_b;
     static int field_c;
     static String field_a;
@@ -9,7 +9,7 @@ final class to {
     static String field_f;
     static String field_d;
 
-    final static void a(byte param0) {
+    final static void dispatchServerReply(byte param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         j var3_ref_j = null;
@@ -72,7 +72,7 @@ final class to {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "to.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "to.A(" + param0 + ')');
         }
     }
 

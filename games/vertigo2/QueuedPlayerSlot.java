@@ -33,7 +33,7 @@ final class QueuedPlayerSlot extends IntrusiveNode {
         uh var7 = null;
         BitPacketBuffer var4 = null;
         if (param1 != ValidatedTextField.field_Q) {
-          var6 = (uh) (lh.field_b.get(3661, (long)ValidatedTextField.field_Q));
+          var6 = (uh) (LobbyConnectionState.field_b.get(3661, (long)ValidatedTextField.field_Q));
           var7 = var6;
           if (var7 != null) {
             var7.field_Hb = null;

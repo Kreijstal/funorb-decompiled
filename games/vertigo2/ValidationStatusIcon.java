@@ -24,7 +24,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_Q = this.field_Q + 1;
           super.updatePointer((byte) 114, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lr.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lr.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -75,7 +75,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -89,10 +89,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
           GameOverlayResources.field_b = param1;
           var5 = (CharSequence) ((Object) param1);
           sm.field_Kb = rc.a(var5, 320);
-          ie.field_Nb = param2;
+          VerticalScrollbar.field_Nb = param2;
           CrossPatternTextureFilter.h(-14829);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -268,7 +268,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -347,7 +347,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var10 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var10), "lr.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var10), "lr.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 
@@ -413,7 +413,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "lr.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "lr.B(" + param0 + ')');
         }
     }
 
@@ -421,7 +421,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_R = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lr.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lr.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

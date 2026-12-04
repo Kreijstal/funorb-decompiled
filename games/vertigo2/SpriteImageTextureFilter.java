@@ -37,7 +37,7 @@ class SpriteImageTextureFilter extends TextureOperator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -65,7 +65,7 @@ class SpriteImageTextureFilter extends TextureOperator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -113,18 +113,18 @@ class SpriteImageTextureFilter extends TextureOperator {
             for (var8 = 0; var8 < StripedProgressWidget.field_M; var8++) {
               var9 = var8 * this.field_z / StripedProgressWidget.field_M;
               var10 = this.field_y[var9 + var7];
-              var6[var8] = b.bitwiseAnd(var10, 255) << 4;
-              var5[var8] = b.bitwiseAnd(var10, 65280) >> 4;
-              var4[var8] = b.bitwiseAnd(16711680, var10) >> 12;
+              var6[var8] = PlayerContextMenu.bitwiseAnd(var10, 255) << 4;
+              var5[var8] = PlayerContextMenu.bitwiseAnd(var10, 65280) >> 4;
+              var4[var8] = PlayerContextMenu.bitwiseAnd(16711680, var10) >> 12;
             }
           } else {
             for (var8 = 0; var8 < StripedProgressWidget.field_M; var8++) {
               incrementValue$0 = var7;
               var7++;
               var9 = this.field_y[incrementValue$0];
-              var6[var8] = b.bitwiseAnd(4080, var9 << 4);
-              var5[var8] = b.bitwiseAnd(4080, var9 >> 4);
-              var4[var8] = b.bitwiseAnd(var9, 16711680) >> 12;
+              var6[var8] = PlayerContextMenu.bitwiseAnd(4080, var9 << 4);
+              var5[var8] = PlayerContextMenu.bitwiseAnd(4080, var9 >> 4);
+              var4[var8] = PlayerContextMenu.bitwiseAnd(var9, 16711680) >> 12;
             }
           }
         }
@@ -158,7 +158,7 @@ class SpriteImageTextureFilter extends TextureOperator {
           field_D = (MatchResultsRequest) null;
         }
         if (this.field_E >= 0) {
-          var2 = 0 > b.field_i ? AlphaIndexedSprite.loadFirstAlphaIndexedSprite(nk.field_Hb, this.field_E) : AlphaIndexedSprite.loadFirstAlphaIndexedSpriteByIds(nk.field_Hb, b.field_i, this.field_E);
+          var2 = 0 > PlayerContextMenu.field_i ? AlphaIndexedSprite.loadFirstAlphaIndexedSprite(nk.field_Hb, this.field_E) : AlphaIndexedSprite.loadFirstAlphaIndexedSpriteByIds(nk.field_Hb, PlayerContextMenu.field_i, this.field_E);
           var2.expandToCanvas();
           this.field_y = var2.toArgbPixels();
           this.field_z = var2.field_h;

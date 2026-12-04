@@ -133,7 +133,7 @@ final class ViewportSizingController {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 

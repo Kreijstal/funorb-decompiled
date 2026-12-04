@@ -75,7 +75,7 @@ final class rp implements TextureProvider {
             } else {
               stackIn_17_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -86,7 +86,7 @@ final class rp implements TextureProvider {
 
     public final int[] getTexturePixels(float param0, int param1, int param2) {
         if (param2 != 233) {
-          rp.a(1);
+          rp.clearAppletLinkResources(1);
           return this.field_h[param1].field_F;
         }
         return this.field_h[param1].field_F;
@@ -112,7 +112,7 @@ final class rp implements TextureProvider {
           this.field_g = (SoftwareModelMesh) (th.a(param0, var5, -27911));
           TriangleRasterizer.setTextureProvider(var4);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "rp.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "rp.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -165,11 +165,11 @@ final class rp implements TextureProvider {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAppletLinkResources(int param0) {
         field_b = null;
         field_e = null;
         if (param0 < -77) {
@@ -187,7 +187,7 @@ final class rp implements TextureProvider {
 
     public final int getTextureAlphaMode(int param0, int param1) {
         if (param0 != 212) {
-          rp.a(92);
+          rp.clearAppletLinkResources(92);
           return 0;
         }
         return 0;

@@ -43,7 +43,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               op.field_c = param5;
               lc.field_a = param5;
               ValidationStatusWidget.field_T = this;
-              to.field_e = 0;
+              ServerReplyDispatcher.field_e = 0;
               bk.field_f = 0;
               gh.field_a = param4;
               AccountNameAvailabilityValidator.field_m = param4;
@@ -81,7 +81,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackIn_24_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -124,7 +124,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.destroy()");
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.destroy()");
         }
     }
 
@@ -222,7 +222,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackIn_17_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -239,7 +239,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           HorizontalGradientTextureFilter.field_B = 0L;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.start()");
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.start()");
         }
     }
 
@@ -267,7 +267,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -298,7 +298,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.CA(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.CA(" + param0 + ')');
         }
     }
 
@@ -347,7 +347,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -396,12 +396,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DisplayNameSelectionPanel.field_F.setVisible(true);
           if (var2 == RetryAndFullscreenState.field_k) {
             var3 = RetryAndFullscreenState.field_k.getInsets();
-            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var3.left, var3.top + to.field_e);
+            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var3.left, var3.top + ServerReplyDispatcher.field_e);
             if (var4 != 0) {
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
             }
           } else {
-            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
+            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
           }
           DisplayNameSelectionPanel.field_F.addFocusListener((java.awt.event.FocusListener) (this));
           DisplayNameSelectionPanel.field_F.requestFocus();
@@ -414,7 +414,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) (var2), "og.EA(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) (var2), "og.EA(" + param0 + ')');
         }
     }
 
@@ -448,7 +448,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.stop()");
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.stop()");
         }
     }
 
@@ -465,7 +465,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var4), "og.BA(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var4), "og.BA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -488,7 +488,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -530,7 +530,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var19Lifetime1Lifetime1;
         var23 = Vertigo2.field_L ? 1 : 0;
         try {
-          jk.a(2, param4);
+          jk.ensureRasterScratchCapacity(2, param4);
           var7_int = 0;
           var8 = -param6 + param4;
           if (0 > var8) {
@@ -549,9 +549,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var17 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
             var18 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var8, CanvasInputAndMusicPatchSupport.field_e);
             var19 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var8, CanvasInputAndMusicPatchSupport.field_e);
-            ki.a(-99, var16, var15_ref_int__, var18, param0);
-            ki.a(param2 - 84, var18, var15_ref_int__, var19, param1);
-            ki.a(-125, var19, var15_ref_int__, var17, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-99, var16, var15_ref_int__, var18, param0);
+            RasterSpanAndClientResources.fillRasterSpan(param2 - 84, var18, var15_ref_int__, var19, param1);
+            RasterSpanAndClientResources.fillRasterSpan(-125, var19, var15_ref_int__, var17, param0);
           }
           while (var9 > var7_int) {
             var14 += 2;
@@ -583,24 +583,24 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var17Lifetime1 + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (WidgetContainer.field_D >= var16Lifetime1) {
                     var22 = vl.field_e[var16Lifetime1];
-                    ki.a(-102, var19Lifetime1, var22, var21, param0);
-                    ki.a(-98, var21, var22, var20, param1);
-                    ki.a(-106, var20, var22, var18Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-102, var19Lifetime1, var22, var21, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-98, var21, var22, var20, param1);
+                    RasterSpanAndClientResources.fillRasterSpan(-106, var20, var22, var18Lifetime1, param0);
                   }
                   if (var15 >= ua.field_e) {
                     var22Lifetime2 = vl.field_e[var15];
-                    ki.a(-75, var19Lifetime1, var22Lifetime2, var21, param0);
-                    ki.a(-104, var21, var22Lifetime2, var20, param1);
-                    ki.a(-79, var20, var22Lifetime2, var18Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-75, var19Lifetime1, var22Lifetime2, var21, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-104, var21, var22Lifetime2, var20, param1);
+                    RasterSpanAndClientResources.fillRasterSpan(-79, var20, var22Lifetime2, var18Lifetime1, param0);
                   }
                 } else {
                   var17Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1 <= WidgetContainer.field_D) {
-                    ki.a(param2 ^ 87, var18Lifetime1, vl.field_e[var16Lifetime1], var17Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(param2 ^ 87, var18Lifetime1, vl.field_e[var16Lifetime1], var17Lifetime1, param0);
                   }
                   if (var15 >= ua.field_e) {
-                    ki.a(-83, var18Lifetime1, vl.field_e[var15], var17Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-83, var18Lifetime1, vl.field_e[var15], var17Lifetime1, param0);
                   }
                 }
               }
@@ -618,10 +618,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 var18Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var18Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                 if (var8 <= var7_int) {
                   if (WidgetContainer.field_D >= var16Lifetime1Lifetime1) {
-                    ki.a(-91, var18Lifetime1Lifetime1, vl.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-91, var18Lifetime1Lifetime1, vl.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
                   }
                   if (!(var15Lifetime1 < ua.field_e)) {
-                    ki.a(-96, var18Lifetime1Lifetime1, vl.field_e[var15Lifetime1], var17Lifetime1Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-96, var18Lifetime1Lifetime1, vl.field_e[var15Lifetime1], var17Lifetime1Lifetime1, param0);
                   }
                   decompiledFrameRemainder0 = false;
                 }
@@ -636,15 +636,15 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   var21Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1Lifetime1 <= WidgetContainer.field_D) {
                     var22Lifetime1 = vl.field_e[var16Lifetime1Lifetime1];
-                    ki.a(-95, var18Lifetime1Lifetime1, var22Lifetime1, var21Lifetime1, param0);
-                    ki.a(param2 - 98, var21Lifetime1, var22Lifetime1, var20Lifetime1, param1);
-                    ki.a(-80, var20Lifetime1, var22Lifetime1, var17Lifetime1Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-95, var18Lifetime1Lifetime1, var22Lifetime1, var21Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(param2 - 98, var21Lifetime1, var22Lifetime1, var20Lifetime1, param1);
+                    RasterSpanAndClientResources.fillRasterSpan(-80, var20Lifetime1, var22Lifetime1, var17Lifetime1Lifetime1, param0);
                   }
                   if (ua.field_e <= var15Lifetime1) {
                     var22Lifetime1Lifetime1 = vl.field_e[var15Lifetime1];
-                    ki.a(-82, var18Lifetime1Lifetime1, var22Lifetime1Lifetime1, var21Lifetime1, param0);
-                    ki.a(param2 ^ 125, var21Lifetime1, var22Lifetime1Lifetime1, var20Lifetime1, param1);
-                    ki.a(-97, var20Lifetime1, var22Lifetime1Lifetime1, var17Lifetime1Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-82, var18Lifetime1Lifetime1, var22Lifetime1Lifetime1, var21Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(param2 ^ 125, var21Lifetime1, var22Lifetime1Lifetime1, var20Lifetime1, param1);
+                    RasterSpanAndClientResources.fillRasterSpan(-97, var20Lifetime1, var22Lifetime1Lifetime1, var17Lifetime1Lifetime1, param0);
                   }
                 }
               }
@@ -654,7 +654,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var7), "og.W(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var7), "og.W(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -677,11 +677,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearAppletStaticText(byte param0) {
         field_i = null;
         field_c = null;
         if (param0 != 26) {
@@ -690,7 +690,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           field_k = null;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.GA(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.GA(" + param0 + ')');
         }
     }
 
@@ -715,7 +715,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "og.getDocumentBase()");
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "og.getDocumentBase()");
         }
     }
 
@@ -738,7 +738,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -806,7 +806,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter4) {
           decompiledCaughtException = decompiledCaughtParameter4;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.AA(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.AA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -847,7 +847,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -882,12 +882,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (RetryAndFullscreenState.field_k != null &&
               null == lo.field_j) {
               var6 = RetryAndFullscreenState.field_k.getInsets();
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var6.left, var6.top + to.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var6.left, var6.top + ServerReplyDispatcher.field_e);
               if (Vertigo2.field_L) {
-                DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
+                DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
               }
             } else {
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
             }
           }
           this.renderClientFrame(param0 - 48);
@@ -895,7 +895,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.V(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "og.V(" + param0 + ')');
         }
     }
 
@@ -1056,7 +1056,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw wn.wrapClientException((Throwable) (var1), "og.run()");
+            throw RasterTextOverlay.wrapClientException((Throwable) (var1), "og.run()");
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -1086,7 +1086,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "og.getAppletContext()");
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "og.getAppletContext()");
         }
     }
 

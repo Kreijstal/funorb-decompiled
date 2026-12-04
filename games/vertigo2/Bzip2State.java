@@ -73,7 +73,7 @@ final class Bzip2State {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1_ref), "vq.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1_ref), "vq.B(" + param0 + ')');
         }
     }
 
@@ -131,7 +131,7 @@ final class Bzip2State {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

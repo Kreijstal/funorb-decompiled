@@ -52,7 +52,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           MusicPatchNode.a(var4, 97);
           mp.field_g = DiskArchiveRequest.createWidgetColorTheme(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
-          fo.field_c = DiskArchiveRequest.createWidgetColorTheme(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
+          GameMenuScreen.field_c = DiskArchiveRequest.createWidgetColorTheme(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
           DefaultTextWidgetRenderer.field_h = DiskArchiveRequest.createWidgetColorTheme(0, 16777215, 0, 0, 0, 0, 0, param0, 0, 0, 125, 0, 0);
           var5 = SoftwareRasterizer.field_e;
           var6 = SoftwareRasterizer.field_j;
@@ -63,7 +63,7 @@ final class MusicPatchPcmStream extends PcmStream {
             SoftwareRasterizer.drawVerticalLine(var8, 1 + var8, -(var8 << 1) + 14, 16777215);
           }
           SoftwareRasterizer.setRasterBuffer(var15, var5, var6);
-          ValidationStatusIcon.field_H = ProgressMessageDialog.a(DefaultTextWidgetRenderer.field_h, fo.field_c, var4, 10, mp.field_g);
+          ValidationStatusIcon.field_H = ProgressMessageDialog.a(DefaultTextWidgetRenderer.field_h, GameMenuScreen.field_c, var4, 10, mp.field_g);
           BirthDateChatEnableForm.field_L.field_M = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -82,7 +82,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -422,7 +422,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
         }
     }
 
@@ -485,7 +485,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -506,7 +506,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           this.field_s = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "rq.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "rq.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

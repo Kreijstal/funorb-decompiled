@@ -87,7 +87,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "pk.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "pk.A(" + param0 + ')');
         }
     }
 
@@ -129,7 +129,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "pk.B(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "pk.B(" + param0 + ',' + param1 + ')');
         }
     }
 

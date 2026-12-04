@@ -215,10 +215,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
             MovingLevelTile.field_z = new int[param14 + 100];
             HorizontalGradientTextureFilter.field_z = new int[param14 + 100];
           }
-          if (null == b.field_m ||
-            !(b.field_m.length >= param0)) {
+          if (null == PlayerContextMenu.field_m ||
+            !(PlayerContextMenu.field_m.length >= param0)) {
             vj.field_f = new int[param0 + 100];
-            b.field_m = new int[100 + param0];
+            PlayerContextMenu.field_m = new int[100 + param0];
             ChatPacketAndOverlaySupport.field_p = new int[100 + param0];
           }
           if (null != param9 && (null == ArithmeticCombineTextureFilter.field_y ||
@@ -598,10 +598,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 eb.field_b = var34;
                 var34 = TileTextureFilter.field_y;
                 MultiplayerLobbyState.field_b = var57;
-                if ((var59 + (param0 + var33 - 2)) > b.field_m.length) {
+                if ((var59 + (param0 + var33 - 2)) > PlayerContextMenu.field_m.length) {
                   var55Lifetime3 = new int[98 + (param0 + var33) + var59];
-                  ArrayBlockSupport.copyIntRange(b.field_m, 0, var55Lifetime3, 0, var34);
-                  b.field_m = var55Lifetime3;
+                  ArrayBlockSupport.copyIntRange(PlayerContextMenu.field_m, 0, var55Lifetime3, 0, var34);
+                  PlayerContextMenu.field_m = var55Lifetime3;
                   var55Lifetime3Lifetime1 = new int[param0 + var33 + (var59 + 98)];
                   ArrayBlockSupport.copyIntRange(ChatPacketAndOverlaySupport.field_p, 0, var55Lifetime3Lifetime1, 0, var34);
                   ChatPacketAndOverlaySupport.field_p = var55Lifetime3Lifetime1;
@@ -620,7 +620,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     PcmOutputWorker.field_f = var55Lifetime3Lifetime3;
                   }
                 }
-                b.field_m[var34] = var26[4];
+                PlayerContextMenu.field_m[var34] = var26[4];
                 ChatPacketAndOverlaySupport.field_p[var34] = var26[5];
                 vj.field_f[var34] = var26[6];
                 if (param9 != null) {
@@ -635,7 +635,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 var28[var34++] = var39;
                 if (var59 == 4) {
-                  b.field_m[var34] = var26[6];
+                  PlayerContextMenu.field_m[var34] = var26[6];
                   ChatPacketAndOverlaySupport.field_p[var34] = var26[7];
                   vj.field_f[var34] = var26[4];
                   if (param9 != null) {
@@ -666,7 +666,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   StandardContentDialog.field_hb[var35] = var44;
                   MovingLevelTile.field_z[var35] = var45;
                 }
-                b.field_m[var34] = var35;
+                PlayerContextMenu.field_m[var34] = var35;
                 var35 = var25[var41];
                 if (0 > var35) {
                   fieldTemp$22 = MultiplayerLobbyState.field_b;
@@ -1025,7 +1025,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_407_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_354_0), ((StringBuilder) (Object) stackIn_406_1).append(stackIn_407_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_354_0), ((StringBuilder) (Object) stackIn_406_1).append(stackIn_407_2).append(')').toString());
         }
     }
 
@@ -1047,7 +1047,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "nq.F(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "nq.F(" + param0 + ')');
         }
     }
 
@@ -1083,7 +1083,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
         }
     }
 
@@ -1103,7 +1103,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "nq.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "nq.B(" + param0 + ')');
         }
     }
 
@@ -1125,7 +1125,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "nq.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "nq.D(" + param0 + ')');
         }
     }
 

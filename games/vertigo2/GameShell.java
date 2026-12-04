@@ -65,7 +65,7 @@ abstract class GameShell extends GameApplet {
             !(PlayerAvatarRenderer.getMouseIdleTicks((byte) -122) <= var3)) {
             this.field_t = false;
             TileTextureFilter.b((byte) 85);
-            DomainValidationStatus.a(param1 + 16);
+            DomainValidationStatus.beginConnectionRecovery(param1 + 16);
             oq.a((byte) 102, ml.field_A, 2);
             FlipTextureFilter.g(1);
             ValidatedTextField.field_R = true;
@@ -95,7 +95,7 @@ abstract class GameShell extends GameApplet {
           0 != GameplayScreen.field_f) {
           if (10 <= qc.field_A) {
             if (hn.field_w >= 10) {
-              DomainValidationStatus.a(10);
+              DomainValidationStatus.beginConnectionRecovery(10);
               if (3 != GameplayScreen.field_f) {
                 if (GameplayScreen.field_f == 4) {
                   oq.a((byte) 102, WavePatternTextureFilter.field_E, 256);
@@ -198,7 +198,7 @@ abstract class GameShell extends GameApplet {
             stackIn_106_3 = !(pb.field_f);
             or.a(stackIn_102_0, stackIn_103_1, stackIn_105_2, stackIn_106_3);
           }
-          if (fo.field_d) {
+          if (GameMenuScreen.field_d) {
             AlphaWidgetContainer.i(0);
           }
           if (oq.field_E == null) {
@@ -262,7 +262,7 @@ abstract class GameShell extends GameApplet {
           int var4_int = 119 / ((55 - param1) / 45);
           this.readAppletParameters(480, param0, false, param2, 640);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kd.WA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kd.WA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -296,7 +296,7 @@ abstract class GameShell extends GameApplet {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5 = IntrusiveNodeHashTable.pollAccountDetailsValidation(RegistrationAndRespawnUi.getAccountFieldSubmission(false), ie.q(20), (byte) -126);
+            var5 = IntrusiveNodeHashTable.pollAccountDetailsValidation(RegistrationAndRespawnUi.getAccountFieldSubmission(false), VerticalScrollbar.q(20), (byte) -126);
             if (-1 != var5) {
               ClampTextureFilter.a(AgeValidator.field_m, nk.field_Kb, var5, 0);
               nk.field_Kb = null;
@@ -537,7 +537,7 @@ abstract class GameShell extends GameApplet {
                   le.b(-104);
                 } else {
                   if (var2 == 5) {
-                    to.a((byte) -99);
+                    ServerReplyDispatcher.dispatchServerReply((byte) -99);
                   } else {
                     if (var2 != 6) {
                       if (7 != var2) {
@@ -635,7 +635,7 @@ abstract class GameShell extends GameApplet {
             if (var9 != null) {
               this.field_v = Integer.parseInt(var9);
             }
-            fo.field_d = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
+            GameMenuScreen.field_d = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
             this.startApplet(32, 77, param1, this.field_w, param0, param4, param3);
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -655,7 +655,7 @@ abstract class GameShell extends GameApplet {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -665,7 +665,7 @@ abstract class GameShell extends GameApplet {
         int var4 = param0 + ca.field_b;
         byte[] var5 = new byte[var4];
         SoundCache.field_f.a((byte) 82, var4, var5, 0);
-        AppletNavigationSupport.a(ChatHistoryAndClientUi.decodeCp1252Bytes(0, var5), param0 + 16012, var3 != 0, LoginPanel.getActiveApplet((byte) 81));
+        AppletNavigationSupport.openAppletBrowserUrl(ChatHistoryAndClientUi.decodeCp1252Bytes(0, var5), param0 + 16012, var3 != 0, LoginPanel.getActiveApplet((byte) 81));
     }
 
     final int reconnectAndResendRequests(byte param0) {
@@ -760,7 +760,7 @@ abstract class GameShell extends GameApplet {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1_ref), "kd.BB(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1_ref), "kd.BB(" + param0 + ')');
         }
     }
 
@@ -838,7 +838,7 @@ abstract class GameShell extends GameApplet {
         if (param0 > -48) {
           this.field_v = -93;
         }
-        DomainValidationStatus.a(10);
+        DomainValidationStatus.beginConnectionRecovery(10);
         oq.a((byte) 102, nk.field_Kb, var2);
         ValidatedTextField.field_R = true;
         ProxySocketConnector.field_j = gk.correctedCurrentTimeMillis(74) + 15000L;

@@ -185,7 +185,7 @@ final class PlayerState {
         int var16;
         int var17;
         String var18;
-        wn var19;
+        RasterTextOverlay var19;
         String var20;
         String var21;
         int var11_intLifetime1;
@@ -200,13 +200,13 @@ final class PlayerState {
           var19 = DefaultTextWidgetRenderer.field_s;
           if (6 == this.field_J) {
             var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_t / 50)}, RegistrationAndRespawnUi.field_c, -18);
-            var19.a(var8_ref_String, 16777215, -1, 320, 240, 2);
+            var19.renderTextAlignedByWidthDivisor(var8_ref_String, 16777215, -1, 320, 240, 2);
             return;
           }
           if (2 != param0 &&
             3 != param0) {
             tn.field_i.draw(10, 10);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 75, -1, tn.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 75, -1, tn.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
           }
           var8 = td.field_c.field_C;
           var9 = 0;
@@ -232,13 +232,13 @@ final class PlayerState {
           if (this.field_g > 0) {
             var11_int = 25;
             be.field_n.draw(-5 + var11_int, 5 + (-be.field_n.field_B + (var8 - var9) - 20));
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 77, -1, 48, Integer.toString(this.field_g), 5 + (var8 + (-20 - var9) - (be.field_n.field_B - DefaultTextWidgetRenderer.field_s.field_k)));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 77, -1, 48, Integer.toString(this.field_g), 5 + (var8 + (-20 - var9) - (be.field_n.field_B - DefaultTextWidgetRenderer.field_s.field_k)));
             FullscreenFocusCanvas.a(false, var11_int, 25, var8 - 20 - (var9 + be.field_n.field_B));
           }
           if (this.field_U > 0) {
             var11_intLifetime1 = -60 - (var9 - var8) - RandomAccessCacheFile.field_j.field_B;
             RandomAccessCacheFile.field_j.draw(20, var11_intLifetime1 + 5);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 48, Integer.toString(this.field_U), 5 + DefaultTextWidgetRenderer.field_s.field_k + var11_intLifetime1);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 124, -1, 48, Integer.toString(this.field_U), 5 + DefaultTextWidgetRenderer.field_s.field_k + var11_intLifetime1);
             FullscreenFocusCanvas.a(false, 25, 25, var11_intLifetime1);
           }
           if (!this.field_x) {
@@ -264,18 +264,18 @@ final class PlayerState {
             }
           }
           if (param1 != param0) {
-            var12 = DefaultTextWidgetRenderer.field_s.a(param1 - 2, var11);
+            var12 = DefaultTextWidgetRenderer.field_s.measureTextWidth(param1 - 2, var11);
             FullscreenFocusCanvas.a(false, 620 - var12, var12, 10);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 109, -1, -var12 + 620, var11, -2 + DefaultTextWidgetRenderer.field_s.field_k + 16);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 109, -1, -var12 + 620, var11, -2 + DefaultTextWidgetRenderer.field_s.field_k + 16);
           }
           if (0 < this.field_H) {
             var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-126, true, false, this.field_H)}, mc.field_f, -114);
-            var13Lifetime1 = DefaultTextWidgetRenderer.field_s.a(1, var21);
+            var13Lifetime1 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var21);
             FullscreenFocusCanvas.a(false, -var13Lifetime1 + 620, var13Lifetime1, 10);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 61, -1, -var13Lifetime1 + 620, var21, DefaultTextWidgetRenderer.field_s.field_k + 16 - 2);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 61, -1, -var13Lifetime1 + 620, var21, DefaultTextWidgetRenderer.field_s.field_k + 16 - 2);
           }
           if (param4) {
-            var19.a(ProxySocketConnector.field_i, 16777215, -1, 320, 64, 2);
+            var19.renderTextAlignedByWidthDivisor(ProxySocketConnector.field_i, 16777215, -1, 320, 64, 2);
           }
           return;
         }
@@ -366,7 +366,7 @@ final class PlayerState {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -786,7 +786,7 @@ final class PlayerState {
           this.field_Q = param0.field_Q;
           this.field_D = param0.field_D;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wo.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wo.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

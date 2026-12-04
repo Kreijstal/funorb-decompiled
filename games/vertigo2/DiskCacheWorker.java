@@ -32,7 +32,7 @@ final class DiskCacheWorker implements Runnable {
             this.field_e.notifyAll();
           }
           if (param1 != 0) {
-            DiskCacheWorker.a(false);
+            DiskCacheWorker.clearFullscreenDialogAndText(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -45,11 +45,11 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearFullscreenDialogAndText(boolean param0) {
         if (param0) {
           Archive var2 = (Archive) null;
           DiskCacheWorker.a((PcmStreamMixer) null, 44, 108, (Archive) null);
@@ -180,7 +180,7 @@ final class DiskCacheWorker implements Runnable {
           if (lc.field_b == 9 &&
             TextureDrawingPrimitive.field_e == 0) {
             lc.field_b = 5;
-            MaskBlendTextureFilter.a((byte) -123, false, LevelRenderer.field_n, 5);
+            MaskBlendTextureFilter.requestGameMenuTransition((byte) -123, false, LevelRenderer.field_n, 5);
           }
         }
     }
@@ -198,7 +198,7 @@ final class DiskCacheWorker implements Runnable {
           }
           BumpLightingTextureFilter.field_F = -LobbyRosterAndAchievementLabels.field_e + 0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "t.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "t.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -263,7 +263,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -296,7 +296,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -693,7 +693,7 @@ final class DiskCacheWorker implements Runnable {
           lc.field_e.field_W = tn.a("downbutton_mouseover", param3, -77, "lobby");
           lc.field_e.field_Ab = tn.a("downbutton_mouseheld", param3, -114, "lobby");
           lc.field_e.field_I = tn.a("downbutton_disabled", param3, -99, "lobby");
-          BrickPatternTextureFilter.field_H = new ie(0L, MultiplayerStatusMessages.field_e, lc.field_e, ArchiveTextureSource.field_a, MultiplayerRejectionOverlayState.field_c);
+          BrickPatternTextureFilter.field_H = new VerticalScrollbar(0L, MultiplayerStatusMessages.field_e, lc.field_e, ArchiveTextureSource.field_a, MultiplayerRejectionOverlayState.field_c);
           pb.field_b = new dm(0L, (UiPanel) null, ua.field_c, BrickPatternTextureFilter.field_H, CachedArchiveSource.field_e, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -724,7 +724,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -767,7 +767,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -786,7 +786,7 @@ final class DiskCacheWorker implements Runnable {
           }
           this.field_h = (Thread) (var2.result);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "t.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "t.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

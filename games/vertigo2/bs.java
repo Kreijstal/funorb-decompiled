@@ -41,7 +41,7 @@ final class bs extends UiPanel {
           var6 = (CharSequence) ((Object) this.field_bc);
           rc.a(var6, 320);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -73,23 +73,23 @@ final class bs extends UiPanel {
           var7_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5 + param0, ua.field_e);
           var8 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3 - param0, ua.field_e);
           for (var15 = var11; var15 < var7_int; var15++) {
-            ki.a(-121, var13, vl.field_e[var15], var14, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-121, var13, vl.field_e[var15], var14, param2);
           }
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
-            ki.a(param6 - 126, var13, vl.field_e[var15Lifetime1], var14, param2);
+            RasterSpanAndClientResources.fillRasterSpan(param6 - 126, var13, vl.field_e[var15Lifetime1], var14, param2);
           }
           var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param0, CanvasInputAndMusicPatchSupport.field_e);
           var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
             var21 = vl.field_e[var15Lifetime2];
-            ki.a(param6 - 105, var13, var21, var9, param2);
-            ki.a(-84, var10, var21, var14, param2);
+            RasterSpanAndClientResources.fillRasterSpan(param6 - 105, var13, var21, var9, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-84, var10, var21, var14, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var7), "bs.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var7), "bs.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -142,11 +142,11 @@ final class bs extends UiPanel {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearSharedPanelAndLabels(byte param0) {
         field_Xb = null;
         if (param0 < 62) {
           bs.a((byte) 14);
@@ -162,7 +162,7 @@ final class bs extends UiPanel {
         int var4 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param0 != -12) {
-            bs.b((byte) 18);
+            bs.clearSharedPanelAndLabels((byte) 18);
           }
           var1 = new Sprite(540, 140);
           TextLineMetrics.bindSpriteAsRasterTarget(var1, (byte) -94);
@@ -179,7 +179,7 @@ final class bs extends UiPanel {
           var1.drawHalfSize(0, 0);
           LobbyAndRasterUtilities.restoreRasterState(-28558);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.D(" + param0 + ')');
         }
     }
 
@@ -197,11 +197,11 @@ final class bs extends UiPanel {
           LevelTile.field_q = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           DefaultTextWidgetRenderer.field_f = new UiPanel(0L, MouseInputHandler.field_a, BlastDebrisBatch.field_i);
           PlayerAvatarRenderer.field_k = new UiPanel(0L, ja.field_e);
-          EmailAndPasswordLoginRequest.field_g.b(IterableNodeHashTable.field_a, 118);
-          EmailAndPasswordLoginRequest.field_g.b(LevelTile.field_q, 127);
-          EmailAndPasswordLoginRequest.field_g.b(DefaultTextWidgetRenderer.field_f, 127);
-          EmailAndPasswordLoginRequest.field_g.b(ExternalTextureFilter.field_D, 118);
-          EmailAndPasswordLoginRequest.field_g.b(PlayerAvatarRenderer.field_k, 118);
+          EmailAndPasswordLoginRequest.field_g.addChildWidget(IterableNodeHashTable.field_a, 118);
+          EmailAndPasswordLoginRequest.field_g.addChildWidget(LevelTile.field_q, 127);
+          EmailAndPasswordLoginRequest.field_g.addChildWidget(DefaultTextWidgetRenderer.field_f, 127);
+          EmailAndPasswordLoginRequest.field_g.addChildWidget(ExternalTextureFilter.field_D, 118);
+          EmailAndPasswordLoginRequest.field_g.addChildWidget(PlayerAvatarRenderer.field_k, 118);
           ExternalTextureFilter.field_D.field_Lb.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, -34);
           ExternalTextureFilter.field_D.field_Lb.field_Lb.field_ab = 1;
           var3 = ExternalTextureFilter.field_D.field_Lb.field_Lb;
@@ -211,7 +211,7 @@ final class bs extends UiPanel {
           RadialSelectorWidget.field_O.field_Lb.field_Lb.field_ab = 1;
           var4.field_O = 1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -226,7 +226,7 @@ final class bs extends UiPanel {
           var5 = (CharSequence) ((Object) this.field_bc);
           rc.a(var5, 320);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

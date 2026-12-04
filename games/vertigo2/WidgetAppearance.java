@@ -38,7 +38,7 @@ final class WidgetAppearance {
           param0.field_k = this.field_k;
           param0.field_h = this.field_h;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "e.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "e.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -126,16 +126,16 @@ final class WidgetAppearance {
           SamplePlaybackEntry.field_o = new UiPanel(0L, param4);
           SharedPanelAndClientSettingsResources.field_d = new UiPanel(0L, param3);
           SharedPanelAndClientSettingsResources.field_d.field_z = GameKeyHandler.field_f;
-          SamplePlaybackEntry.field_o.b(SharedPanelAndClientSettingsResources.field_d, 125);
+          SamplePlaybackEntry.field_o.addChildWidget(SharedPanelAndClientSettingsResources.field_d, 125);
           TextureMaterialProperties.field_b = new UiPanel(0L, MaskBlendTextureFilter.field_z);
-          SamplePlaybackEntry.field_o.b(TextureMaterialProperties.field_b, 125);
+          SamplePlaybackEntry.field_o.addChildWidget(TextureMaterialProperties.field_b, 125);
           kk.field_a = new UiPanel(0L, np.field_Ib, AccountCreationResultPanel.field_rb);
           ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, np.field_Ib);
-          gk.field_c.b(PlayerAvatarRenderer.field_j, 127);
-          gk.field_c.b(IrregularBrickTextureFilter.field_F, 123);
-          IrregularBrickTextureFilter.field_F.b(SamplePlaybackEntry.field_o, param0 ^ 12824);
-          IrregularBrickTextureFilter.field_F.b(kk.field_a, param0 - 12774);
-          IrregularBrickTextureFilter.field_F.b(ConfirmedEmailAvailabilityValidator.field_s, 127);
+          gk.field_c.addChildWidget(PlayerAvatarRenderer.field_j, 127);
+          gk.field_c.addChildWidget(IrregularBrickTextureFilter.field_F, 123);
+          IrregularBrickTextureFilter.field_F.addChildWidget(SamplePlaybackEntry.field_o, param0 ^ 12824);
+          IrregularBrickTextureFilter.field_F.addChildWidget(kk.field_a, param0 - 12774);
+          IrregularBrickTextureFilter.field_F.addChildWidget(ConfirmedEmailAvailabilityValidator.field_s, 127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -165,7 +165,7 @@ final class WidgetAppearance {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -265,7 +265,7 @@ final class WidgetAppearance {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -311,12 +311,12 @@ final class WidgetAppearance {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
     final static void drawChatComposerPanel(boolean param0, byte param1) {
-        gk.field_c.b(param0, 0);
+        gk.field_c.drawWidgetAtYOffset(param0, 0);
         if (param1 > -124) {
           Object var3 = (Object) null;
           WidgetAppearance.postAwtWakeupEvent((PlatformTaskDispatcher) null, (Object) null, -43);
@@ -374,7 +374,7 @@ final class WidgetAppearance {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -440,7 +440,7 @@ final class WidgetAppearance {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -479,7 +479,7 @@ final class WidgetAppearance {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

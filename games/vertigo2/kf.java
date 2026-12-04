@@ -65,18 +65,18 @@ final class kf {
               if (null == IntrusiveNodeHashTable.field_g) {
                 stackIn_122_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_123_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-                ((UiPanel) (Object) stackIn_122_0).b(stackIn_123_1, 0);
+                ((UiPanel) (Object) stackIn_122_0).drawWidgetAtYOffset(stackIn_123_1, 0);
                 stackIn_126_0 = lb.field_c;
                 stackIn_127_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-                ((UiPanel) (Object) stackIn_126_0).b(stackIn_127_1, 0);
+                ((UiPanel) (Object) stackIn_126_0).drawWidgetAtYOffset(stackIn_127_1, 0);
               } else {
                 IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
                 stackIn_131_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_132_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-                ((UiPanel) (Object) stackIn_131_0).b(stackIn_132_1, 0);
+                ((UiPanel) (Object) stackIn_131_0).drawWidgetAtYOffset(stackIn_132_1, 0);
                 stackIn_135_0 = lb.field_c;
                 stackIn_136_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-                ((UiPanel) (Object) stackIn_135_0).b(stackIn_136_1, 0);
+                ((UiPanel) (Object) stackIn_135_0).drawWidgetAtYOffset(stackIn_136_1, 0);
               }
             }
           } else {
@@ -85,10 +85,10 @@ final class kf {
             }
             stackIn_85_0 = ca.field_h;
             stackIn_86_1 = (param1) && (!ce.field_c);
-            ((UiPanel) (Object) stackIn_85_0).b(stackIn_86_1, 0);
+            ((UiPanel) (Object) stackIn_85_0).drawWidgetAtYOffset(stackIn_86_1, 0);
             stackIn_89_0 = QuickChatCategoryDefinition.field_A;
             stackIn_90_1 = (param1) && (!ce.field_c);
-            ((UiPanel) (Object) stackIn_89_0).b(stackIn_90_1, 0);
+            ((UiPanel) (Object) stackIn_89_0).drawWidgetAtYOffset(stackIn_90_1, 0);
             if (0 >= NumericDateInputWidget.field_P &&
               0 >= mp.field_b) {
               LobbyAndRasterUtilities.restoreRasterState(-28558);
@@ -97,18 +97,18 @@ final class kf {
             if (null == IntrusiveNodeHashTable.field_g) {
               stackIn_97_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_98_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_97_0).b(stackIn_98_1, 0);
+              ((UiPanel) (Object) stackIn_97_0).drawWidgetAtYOffset(stackIn_98_1, 0);
               stackIn_101_0 = lb.field_c;
               stackIn_102_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_101_0).b(stackIn_102_1, 0);
+              ((UiPanel) (Object) stackIn_101_0).drawWidgetAtYOffset(stackIn_102_1, 0);
             } else {
               IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               stackIn_106_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_107_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_106_0).b(stackIn_107_1, 0);
+              ((UiPanel) (Object) stackIn_106_0).drawWidgetAtYOffset(stackIn_107_1, 0);
               stackIn_110_0 = lb.field_c;
               stackIn_111_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_110_0).b(stackIn_111_1, 0);
+              ((UiPanel) (Object) stackIn_110_0).drawWidgetAtYOffset(stackIn_111_1, 0);
             }
           }
           LobbyAndRasterUtilities.restoreRasterState(-28558);
@@ -120,10 +120,10 @@ final class kf {
           if (IntrusiveNodeHashTable.field_g == null) {
             stackIn_6_0 = ca.field_h;
             stackIn_7_1 = (param1) && (!ce.field_c);
-            ((UiPanel) (Object) stackIn_6_0).b(stackIn_7_1, 0);
+            ((UiPanel) (Object) stackIn_6_0).drawWidgetAtYOffset(stackIn_7_1, 0);
             stackIn_10_0 = QuickChatCategoryDefinition.field_A;
             stackIn_11_1 = (param1) && (!ce.field_c);
-            ((UiPanel) (Object) stackIn_10_0).b(stackIn_11_1, 0);
+            ((UiPanel) (Object) stackIn_10_0).drawWidgetAtYOffset(stackIn_11_1, 0);
             if (!(0 >= NumericDateInputWidget.field_P) ||
               !(0 >= mp.field_b)) {
               if (null != IntrusiveNodeHashTable.field_g) {
@@ -131,10 +131,10 @@ final class kf {
               }
               stackIn_19_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_20_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_19_0).b(stackIn_20_1, 0);
+              ((UiPanel) (Object) stackIn_19_0).drawWidgetAtYOffset(stackIn_20_1, 0);
               stackIn_23_0 = lb.field_c;
               stackIn_24_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_23_0).b(stackIn_24_1, 0);
+              ((UiPanel) (Object) stackIn_23_0).drawWidgetAtYOffset(stackIn_24_1, 0);
             }
             LobbyAndRasterUtilities.restoreRasterState(-28558);
             return;
@@ -142,45 +142,45 @@ final class kf {
           IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
           stackIn_29_0 = ca.field_h;
           stackIn_30_1 = (param1) && (!ce.field_c);
-          ((UiPanel) (Object) stackIn_29_0).b(stackIn_30_1, 0);
+          ((UiPanel) (Object) stackIn_29_0).drawWidgetAtYOffset(stackIn_30_1, 0);
           stackIn_33_0 = QuickChatCategoryDefinition.field_A;
           stackIn_34_1 = (param1) && (!ce.field_c);
-          ((UiPanel) (Object) stackIn_33_0).b(stackIn_34_1, 0);
+          ((UiPanel) (Object) stackIn_33_0).drawWidgetAtYOffset(stackIn_34_1, 0);
         }
         if (0 < NumericDateInputWidget.field_P) {
           if (null == IntrusiveNodeHashTable.field_g) {
             stackIn_40_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_41_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-            ((UiPanel) (Object) stackIn_40_0).b(stackIn_41_1, 0);
+            ((UiPanel) (Object) stackIn_40_0).drawWidgetAtYOffset(stackIn_41_1, 0);
             stackIn_44_0 = lb.field_c;
             stackIn_45_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-            ((UiPanel) (Object) stackIn_44_0).b(stackIn_45_1, 0);
+            ((UiPanel) (Object) stackIn_44_0).drawWidgetAtYOffset(stackIn_45_1, 0);
           } else {
             IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
             stackIn_49_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_50_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-            ((UiPanel) (Object) stackIn_49_0).b(stackIn_50_1, 0);
+            ((UiPanel) (Object) stackIn_49_0).drawWidgetAtYOffset(stackIn_50_1, 0);
             stackIn_53_0 = lb.field_c;
             stackIn_54_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-            ((UiPanel) (Object) stackIn_53_0).b(stackIn_54_1, 0);
+            ((UiPanel) (Object) stackIn_53_0).drawWidgetAtYOffset(stackIn_54_1, 0);
           }
         } else {
           if (0 < mp.field_b) {
             if (null == IntrusiveNodeHashTable.field_g) {
               stackIn_62_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_63_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_62_0).b(stackIn_63_1, 0);
+              ((UiPanel) (Object) stackIn_62_0).drawWidgetAtYOffset(stackIn_63_1, 0);
               stackIn_66_0 = lb.field_c;
               stackIn_67_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_66_0).b(stackIn_67_1, 0);
+              ((UiPanel) (Object) stackIn_66_0).drawWidgetAtYOffset(stackIn_67_1, 0);
             } else {
               IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               stackIn_71_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_72_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_71_0).b(stackIn_72_1, 0);
+              ((UiPanel) (Object) stackIn_71_0).drawWidgetAtYOffset(stackIn_72_1, 0);
               stackIn_75_0 = lb.field_c;
               stackIn_76_1 = (param1) && (!BufferedRandomAccessFile.field_g);
-              ((UiPanel) (Object) stackIn_75_0).b(stackIn_76_1, 0);
+              ((UiPanel) (Object) stackIn_75_0).drawWidgetAtYOffset(stackIn_76_1, 0);
             }
           }
         }
@@ -232,7 +232,7 @@ final class kf {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

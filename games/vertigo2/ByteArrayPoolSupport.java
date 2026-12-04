@@ -39,7 +39,7 @@ final class ByteArrayPoolSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "vc.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "vc.D(" + param0 + ')');
         }
     }
 
@@ -90,7 +90,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -151,7 +151,7 @@ final class ByteArrayPoolSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1_ref2), "vc.E(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1_ref2), "vc.E(" + param0 + ')');
         }
     }
 
@@ -178,11 +178,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&
-          ie.field_Kb > 0) {
-          fieldTemp$1 = ie.field_Kb - 1;
-          ie.field_Kb = ie.field_Kb - 1;
+          VerticalScrollbar.field_Kb > 0) {
+          fieldTemp$1 = VerticalScrollbar.field_Kb - 1;
+          VerticalScrollbar.field_Kb = VerticalScrollbar.field_Kb - 1;
           var2_ref_byte__Lifetime1 = LevelSimulation.field_g[fieldTemp$1];
-          LevelSimulation.field_g[ie.field_Kb] = null;
+          LevelSimulation.field_g[VerticalScrollbar.field_Kb] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
@@ -282,7 +282,7 @@ final class ByteArrayPoolSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var10 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var10), "vc.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var10), "vc.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

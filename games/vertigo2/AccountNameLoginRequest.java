@@ -34,7 +34,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -47,7 +47,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           }
           param0.writeBase38Name(param1 ^ 47, this.field_d);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "c.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "c.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -178,7 +178,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         BirthDateValidationStatus.field_g = hh.a(var5 * var2, var4 * var2, false);
     }
 
-    public static void b(int param0) {
+    public static void clearSharedClientText(int param0) {
         field_i = null;
         field_f = null;
         if (param0 < 113) {
@@ -240,7 +240,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           this.field_d = param1;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "c.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "c.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -367,7 +367,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "c.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "c.B(" + param0 + ')');
         }
     }
 

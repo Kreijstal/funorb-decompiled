@@ -57,7 +57,7 @@ final class RandomLineTextureFilter extends TextureOperator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class RandomLineTextureFilter extends TextureOperator {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -135,12 +135,12 @@ final class RandomLineTextureFilter extends TextureOperator {
             int[] var5 = var9;
             var6 = param1;
             var7 = param4;
-            var9[var6] = (b.bitwiseAnd(16711422, var9[var6]) >> 1) + var7;
+            var9[var6] = (PlayerContextMenu.bitwiseAnd(16711422, var9[var6]) >> 1) + var7;
             param1++;
           }
           int var5_int = 4 / ((param0 + 39) / 53);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "md.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "md.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

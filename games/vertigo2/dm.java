@@ -7,9 +7,9 @@ final class dm extends UiPanel {
     static String field_Ib;
     UiPanel field_Kb;
     UiPanel field_Mb;
-    od field_Lb;
+    ScrollableWidgetPane field_Lb;
 
-    public static void l(int param0) {
+    public static void clearSharedClientText(int param0) {
         if (param0 != -1) {
           dm.a(-82, 7, -96, 101, -2, -78);
         }
@@ -31,12 +31,12 @@ final class dm extends UiPanel {
     final void a(int param0, boolean param1, int param2, int param3) {
         int var5 = (param2 + this.field_Fb) / 2;
         int var6 = this.field_db - param3;
-        this.field_Lb.a(0, param2, param0, var6 - param2, 0, this.field_Fb, 3124);
+        this.field_Lb.setScrollPaneBounds(0, param2, param0, var6 - param2, 0, this.field_Fb, 3124);
         this.field_Hb.field_wb = 0;
         this.field_Hb.field_N = var6;
         this.field_Hb.field_Fb = var5 - param2;
         if (!param1) {
-          dm.l(-112);
+          dm.clearSharedClientText(-112);
         }
         this.field_Hb.field_db = param3;
         this.field_Kb.field_Fb = -var5 + this.field_Fb;
@@ -219,7 +219,7 @@ final class dm extends UiPanel {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "dm.G(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "dm.G(" + param0 + ')');
         }
     }
 
@@ -264,14 +264,14 @@ final class dm extends UiPanel {
             if (ua.field_e <= param2) {
               incrementValue$0 = param2;
               param2++;
-              ki.a(-93, param1, vl.field_e[incrementValue$0], param3, param4);
+              RasterSpanAndClientResources.fillRasterSpan(-93, param1, vl.field_e[incrementValue$0], param3, param4);
             } else {
               param2 = ua.field_e;
             }
             if (param5 <= WidgetContainer.field_D) {
               incrementValue$1 = param5;
               param5--;
-              ki.a(-116, param1, vl.field_e[incrementValue$1], param3, param4);
+              RasterSpanAndClientResources.fillRasterSpan(-116, param1, vl.field_e[incrementValue$1], param3, param4);
             } else {
               param5 = WidgetContainer.field_D;
             }
@@ -299,13 +299,13 @@ final class dm extends UiPanel {
             }
           }
           if (param0 != 0) {
-            dm.l(-21);
+            dm.clearSharedClientText(-21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var6), "dm.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var6), "dm.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -319,20 +319,20 @@ final class dm extends UiPanel {
         return SoftwareRasterizer.field_j - param2;
     }
 
-    dm(long param0, UiPanel param1, UiPanel param2, ie param3, UiPanel param4, String param5, String param6) {
+    dm(long param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, UiPanel param4, String param5, String param6) {
         super(param0, param1);
         try {
           this.field_Mb = new UiPanel(0L, (UiPanel) null);
-          this.field_Lb = new od(0L, this.field_Mb, param2, param3);
+          this.field_Lb = new ScrollableWidgetPane(0L, this.field_Mb, param2, param3);
           this.field_Hb = new UiPanel(0L, param4);
           this.field_Kb = new UiPanel(0L, param4);
           this.field_Hb.field_S = param5;
           this.field_Kb.field_S = param6;
-          this.b(this.field_Lb, 121);
-          this.b(this.field_Hb, 118);
-          this.b(this.field_Kb, 126);
+          this.addChildWidget(this.field_Lb, 121);
+          this.addChildWidget(this.field_Hb, 118);
+          this.addChildWidget(this.field_Kb, 126);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "dm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "dm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

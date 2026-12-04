@@ -33,7 +33,7 @@ final class AccountServiceResult {
             AccountServiceResult.setChatHuffmanCodec((HuffmanCodec) null, (byte) -110);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ch.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ch.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

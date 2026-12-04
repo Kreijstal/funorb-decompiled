@@ -51,7 +51,7 @@ final class DisplayMode {
         int var24Lifetime1;
         var25 = Vertigo2.field_L ? 1 : 0;
         try {
-          jk.a(2, param5);
+          jk.ensureRasterScratchCapacity(2, param5);
           var7_int = 0;
           var8 = param5 - param6;
           if (var8 < 0) {
@@ -65,13 +65,13 @@ final class DisplayMode {
           var14 = -1;
           var35 = vl.field_e[param3];
           var16 = param1 - var8;
-          ki.a(-90, -param5 + param1, var35, var16, param2);
+          RasterSpanAndClientResources.fillRasterSpan(-90, -param5 + param1, var35, var16, param2);
           if (param4 != -40) {
             return;
           }
           var17 = var8 + param1;
-          ki.a(param4 - 61, var16, var35, var17, param0);
-          ki.a(param4 - 76, var17, var35, param5 + param1, param2);
+          RasterSpanAndClientResources.fillRasterSpan(param4 - 61, var16, var35, var17, param0);
+          RasterSpanAndClientResources.fillRasterSpan(param4 - 76, var17, var35, param5 + param1, param2);
           while (var7_int < var9) {
             var14 += 2;
             var13 += 2;
@@ -94,19 +94,19 @@ final class DisplayMode {
                 var22 = param1 - var7_int;
                 var23 = var20 + param1;
                 var24 = param1 - var20;
-                ki.a(param4 - 70, var22, var29, var24, param2);
-                ki.a(param4 ^ 83, var24, var29, var23, param0);
-                ki.a(param4 ^ 89, var23, var29, var21, param2);
-                ki.a(-122, var22, var30, var24, param2);
-                ki.a(-114, var24, var30, var23, param0);
-                ki.a(-103, var23, var30, var21, param2);
+                RasterSpanAndClientResources.fillRasterSpan(param4 - 70, var22, var29, var24, param2);
+                RasterSpanAndClientResources.fillRasterSpan(param4 ^ 83, var24, var29, var23, param0);
+                RasterSpanAndClientResources.fillRasterSpan(param4 ^ 89, var23, var29, var21, param2);
+                RasterSpanAndClientResources.fillRasterSpan(-122, var22, var30, var24, param2);
+                RasterSpanAndClientResources.fillRasterSpan(-114, var24, var30, var23, param0);
+                RasterSpanAndClientResources.fillRasterSpan(-103, var23, var30, var21, param2);
               } else {
                 var27 = vl.field_e[var9 + param3];
                 var28 = vl.field_e[-var9 + param3];
                 var20 = param1 + var7_int;
                 var21 = param1 - var7_int;
-                ki.a(-81, var21, var27, var20, param2);
-                ki.a(-93, var21, var28, var20, param2);
+                RasterSpanAndClientResources.fillRasterSpan(-81, var21, var27, var20, param2);
+                RasterSpanAndClientResources.fillRasterSpan(-93, var21, var28, var20, param2);
               }
               var10 = var10 - (var9 << 1);
             }
@@ -115,8 +115,8 @@ final class DisplayMode {
             var20Lifetime1 = param1 + var9;
             var21Lifetime1 = -var9 + param1;
             if (var8 <= var7_int) {
-              ki.a(-86, var21Lifetime1, var31, var20Lifetime1, param2);
-              ki.a(param4 ^ 75, var21Lifetime1, var32, var20Lifetime1, param2);
+              RasterSpanAndClientResources.fillRasterSpan(-86, var21Lifetime1, var31, var20Lifetime1, param2);
+              RasterSpanAndClientResources.fillRasterSpan(param4 ^ 75, var21Lifetime1, var32, var20Lifetime1, param2);
               continue;
             }
             if (var7_int <= var11) {
@@ -127,18 +127,18 @@ final class DisplayMode {
             var22Lifetime1 = stackIn_22_0;
             var23Lifetime1 = param1 + var22Lifetime1;
             var24Lifetime1 = param1 - var22Lifetime1;
-            ki.a(-97, var21Lifetime1, var31, var24Lifetime1, param2);
-            ki.a(-111, var24Lifetime1, var31, var23Lifetime1, param0);
-            ki.a(-107, var23Lifetime1, var31, var20Lifetime1, param2);
-            ki.a(param4 - 68, var21Lifetime1, var32, var24Lifetime1, param2);
-            ki.a(-124, var24Lifetime1, var32, var23Lifetime1, param0);
-            ki.a(-125, var23Lifetime1, var32, var20Lifetime1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-97, var21Lifetime1, var31, var24Lifetime1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-111, var24Lifetime1, var31, var23Lifetime1, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-107, var23Lifetime1, var31, var20Lifetime1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(param4 - 68, var21Lifetime1, var32, var24Lifetime1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-124, var24Lifetime1, var32, var23Lifetime1, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-125, var23Lifetime1, var32, var20Lifetime1, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var7), "cl.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var7), "cl.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class DisplayMode {
           NameSuggestionsPanel.field_H[param6] = param1;
           NameSuggestionsPanel.field_Q[param6] = true;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ')');
         }
     }
 

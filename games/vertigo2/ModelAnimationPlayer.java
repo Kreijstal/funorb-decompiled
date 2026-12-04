@@ -22,7 +22,7 @@ final class ModelAnimationPlayer {
             this.applyCurrentAnimationFrame((Model) null, 64);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wg.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wg.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class ModelAnimationPlayer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -169,7 +169,7 @@ final class ModelAnimationPlayer {
           this.field_k = this.field_j.field_e[this.field_c];
           this.field_h = -1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -233,7 +233,7 @@ final class ModelAnimationPlayer {
             if (param0 >= 89) {
               return -1;
             }
-            ModelAnimationPlayer.d(66);
+            ModelAnimationPlayer.clearLobbyEntryQueue(66);
             return -1;
           }
           if ((long)param1 < 4096L) {
@@ -283,7 +283,7 @@ final class ModelAnimationPlayer {
           this.field_j = param0.field_j;
           this.field_k = param0.field_k;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -303,7 +303,7 @@ final class ModelAnimationPlayer {
         this.field_d = false;
     }
 
-    public static void d(int param0) {
+    public static void clearLobbyEntryQueue(int param0) {
         field_i = null;
         if (param0 != -900429434) {
           ModelAnimationPlayer.quinticNoiseFade(-112, -107);

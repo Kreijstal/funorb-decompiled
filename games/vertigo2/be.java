@@ -61,7 +61,7 @@ final class be extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param13).append(',').append(param14).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param13).append(',').append(param14).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class be extends IntrusiveNode {
         return mj.a(-109, ChatHistoryAndClientUi.field_b, param0);
     }
 
-    public static void a(int param0) {
+    public static void clearSharedCacheAndText(int param0) {
         field_n = null;
         field_s = null;
         if (param0 != -1) {
@@ -118,7 +118,7 @@ final class be extends IntrusiveNode {
             }
             op.updateBrowserNavigationLinks(~param1, param2);
           } catch (RuntimeException runtimeException) {
-            throw wn.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

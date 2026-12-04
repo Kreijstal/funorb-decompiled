@@ -19,7 +19,7 @@ final class CanvasInputAndMusicPatchSupport {
         try {
           CanvasInputAndViewportState.attachKeyboardListeners((java.awt.Component) ((Object) param0), 11631);
           if (param1 != -8228) {
-            CanvasInputAndMusicPatchSupport.a((byte) -14);
+            CanvasInputAndMusicPatchSupport.clearClientArtworkAndText((byte) -14);
           }
           AccountNameAvailabilityValidator.attachMouseListeners(3, (java.awt.Component) ((Object) param0));
           if (null == th.field_g) {
@@ -37,7 +37,7 @@ final class CanvasInputAndMusicPatchSupport {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -72,11 +72,11 @@ final class CanvasInputAndMusicPatchSupport {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearClientArtworkAndText(byte param0) {
         field_d = null;
         field_b = null;
         field_a = null;

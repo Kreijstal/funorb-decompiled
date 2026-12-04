@@ -37,7 +37,7 @@ final class SpriteSheetLoader extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -55,14 +55,14 @@ final class SpriteSheetLoader extends IntrusiveNode {
         int var4Lifetime1;
         if (param1 < -126) {
           var4 = var3 - param0 * param0;
-          AccountNameAvailabilityValidator.field_o.a(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4 * 199 / var3);
-          lb.field_c.a(118, 438, SoftwareRasterizer.field_j - 124, 0, var4 * 438 / var3 + (202 + var2));
+          AccountNameAvailabilityValidator.field_o.setBoundsAndResetScroll(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4 * 199 / var3);
+          lb.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4 * 438 / var3 + (202 + var2));
           return;
         }
         SpriteSheetLoader.resetStaticState(false);
         var4Lifetime1 = var3 - param0 * param0;
-        AccountNameAvailabilityValidator.field_o.a(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4Lifetime1 * 199 / var3);
-        lb.field_c.a(118, 438, SoftwareRasterizer.field_j - 124, 0, var4Lifetime1 * 438 / var3 + (202 + var2));
+        AccountNameAvailabilityValidator.field_o.setBoundsAndResetScroll(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4Lifetime1 * 199 / var3);
+        lb.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4Lifetime1 * 438 / var3 + (202 + var2));
     }
 
     SpriteSheetLoader() {
@@ -105,7 +105,7 @@ final class SpriteSheetLoader extends IntrusiveNode {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

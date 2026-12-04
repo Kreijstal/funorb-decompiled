@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class LobbyConnectionState {
     static String field_d;
     static String field_e;
     static SecondaryNodeHashTable field_b;
     static String field_a;
     static String[] field_c;
 
-    final static void a(int param0, hn param1, byte param2) {
+    final static void writePendingConnectionRequest(int param0, hn param1, byte param2) {
         int var4 = 0;
         BitPacketBuffer var5 = uh.field_Wb;
         var5.writeCipheredByte(param0, 120);
@@ -30,11 +30,11 @@ final class lh {
           param1.field_q = var5.readInt(true);
           var5.patchByteLength((byte) 20, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearLobbySessionState(byte param0) {
         DualLinkNode var1 = null;
         int var2 = Vertigo2.field_L ? 1 : 0;
         DualLinkNode var1Lifetime1;
@@ -59,7 +59,7 @@ final class lh {
           }
           BirthDateValidationStatus.field_d = 0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lh.C(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lh.C(" + param0 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class lh {
           field_c = null;
           return;
         }
-        lh.clearStaticReferences((byte) 70);
+        LobbyConnectionState.clearStaticReferences((byte) 70);
         field_a = null;
         field_e = null;
         field_b = null;

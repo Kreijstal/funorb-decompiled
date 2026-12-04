@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wn {
+final class RasterTextOverlay {
     int field_j;
     int field_k;
     int field_c;
     static String field_i;
     private Sprite field_h;
-    static an field_b;
+    static AnimatedMenuBackdrop field_b;
     BitmapFont field_f;
     static String field_d;
     private int[] field_a;
@@ -42,7 +42,7 @@ final class wn {
         ha.a((byte) 112);
     }
 
-    final void a(int param0, byte param1, int param2, int param3, String param4, int param5) {
+    final void renderTextToOverlay(int param0, byte param1, int param2, int param3, String param4, int param5) {
         int[] var7 = null;
         int var8 = 0;
         int var9 = 0;
@@ -78,11 +78,11 @@ final class wn {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param5).append(')').toString());
         }
     }
 
-    final void b(int param0) {
+    final void compositePendingTextOverlay(int param0) {
         int[] var2_ref_int__ = null;
         int var3 = 0;
         int var4 = 0;
@@ -92,7 +92,7 @@ final class wn {
           var4 = SoftwareRasterizer.field_j;
           SoftwareRasterizer.saveClip(this.field_a);
           this.field_h.bindAsRenderTarget();
-          an.a((byte) 41, 0, 640, 480, 0);
+          AnimatedMenuBackdrop.outlineOverlayTextRegion((byte) 41, 0, 640, 480, 0);
           SoftwareRasterizer.setRasterBuffer(var2_ref_int__, var3, var4);
           SoftwareRasterizer.restoreClip(this.field_a);
           this.field_h.draw(0, 0);
@@ -104,7 +104,7 @@ final class wn {
         int var2 = -117 % ((30 - param0) / 60);
     }
 
-    final static void a(String[] args, byte[] param1, int[] param2, String[][] param3, IndexedSprite[] param4, Archive param5, Archive param6, byte param7, Sprite[][] param8, String[][] param9, Archive param10, int param11, byte[] param12, Sprite[][] param13, int param14, int[] param15, boolean param16) {
+    final static void initializeLobbyInterface(String[] args, byte[] param1, int[] param2, String[][] param3, IndexedSprite[] param4, Archive param5, Archive param6, byte param7, Sprite[][] param8, String[][] param9, Archive param10, int param11, byte[] param12, Sprite[][] param13, int param14, int[] param15, boolean param16) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -141,7 +141,7 @@ final class wn {
           nk.a(param14, param9, param5, (byte) 58, param11, param1, param13, param3, args, param12, (String[]) null, param8, param10, param6, param2, 1, param16, param4, param15);
           if (param7 != -42) {
             var18 = (int[]) null;
-            wn.a((String[]) null, (byte[]) null, (int[]) null, (String[][]) null, (IndexedSprite[]) null, (Archive) null, (Archive) null, (byte) -38, (Sprite[][]) null, (String[][]) null, (Archive) null, 49, (byte[]) null, (Sprite[][]) null, 77, (int[]) null, true);
+            RasterTextOverlay.initializeLobbyInterface((String[]) null, (byte[]) null, (int[]) null, (String[][]) null, (IndexedSprite[]) null, (Archive) null, (Archive) null, (byte) -38, (Sprite[][]) null, (String[][]) null, (Archive) null, 49, (byte[]) null, (Sprite[][]) null, 77, (int[]) null, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -226,11 +226,11 @@ final class wn {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param16).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param16).append(')').toString());
         }
     }
 
-    final int a(int param0, String param1) {
+    final int measureTextWidth(int param0, String param1) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -255,23 +255,23 @@ final class wn {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, String param5) {
+    final void renderRightAlignedText(int param0, int param1, int param2, int param3, int param4, String param5) {
         try {
-          this.a(param2, (byte) 52, param4, param0 - this.field_f.stringWidth(param5), param5, param3);
+          this.renderTextToOverlay(param2, (byte) 52, param4, param0 - this.field_f.stringWidth(param5), param5, param3);
           if (param1 >= -7) {
             String var8 = (String) null;
-            this.a(123, 84, -103, 23, -80, (String) null);
+            this.renderRightAlignedText(123, 84, -103, 23, -80, (String) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wn.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, UiPanel param1, UiPanel param2) {
+    final static void initializeSocialListContainers(int param0, UiPanel param1, UiPanel param2) {
         try {
           if (param1.field_M == null) {
             param1.field_M = new IntrusiveDeque();
@@ -283,28 +283,28 @@ final class wn {
             SlopeMagnitudeTextureFilter.field_A = new SecondaryNodeHashTable(64);
           }
           if (param0 >= -43) {
-            wn.c(-19);
+            RasterTextOverlay.c(-19);
           }
           if (QuickChatPhraseArchive.field_g == null) {
             QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(64);
           }
           vj.field_d = param2.field_M;
           PlayerListAndMusicLoadingResources.field_a = param1.field_M;
-          lh.a((byte) -22);
+          LobbyConnectionState.clearLobbySessionState((byte) -22);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wn.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(String param0, int param1, int param2, int param3, int param4, int param5) {
+    final void renderTextAlignedByWidthDivisor(String param0, int param1, int param2, int param3, int param4, int param5) {
         try {
-          this.a(param1, (byte) 115, param2, param3 - this.field_f.stringWidth(param0) / param5, param0, param4);
+          this.renderTextToOverlay(param1, (byte) 115, param2, param3 - this.field_f.stringWidth(param0) / param5, param0, param4);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wn.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsCurrentPasswordIgnoringCase(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
@@ -330,11 +330,11 @@ final class wn {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void growOverlayTextOutline(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var9 = 0;
         param7--;
         while (param7 >= 0) {
@@ -590,11 +590,11 @@ final class wn {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(')').toString());
         }
     }
 
-    final void a(int param0, int param1, String param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final void renderWrappedTextToOverlay(int param0, int param1, String param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int[] var16 = SoftwareRasterizer.field_l;
         int[] var15 = var16;
         int[] var14 = var15;
@@ -613,11 +613,11 @@ final class wn {
           SoftwareRasterizer.restoreClip(this.field_a);
           this.field_e = true;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wn.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 
-    wn(BitmapFont param0) {
+    RasterTextOverlay(BitmapFont param0) {
         try {
           this.field_f = param0;
           this.field_h = new Sprite(640, 480);
@@ -628,7 +628,7 @@ final class wn {
           this.field_j = param0.field_z;
           this.field_e = false;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wn.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

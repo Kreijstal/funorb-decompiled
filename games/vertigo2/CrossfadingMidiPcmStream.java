@@ -57,7 +57,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "fk.K(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "fk.K(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -71,7 +71,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return (java.awt.Container) ((Object) LoginPanel.getActiveApplet((byte) 116));
     }
 
-    public static void e(int param0) {
+    public static void clearSharedClientLabels(int param0) {
         field_A = null;
         field_G = null;
         if (param0 != -257) {
@@ -84,7 +84,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           param2.setChannelGain(param1, param0, (byte) -61);
           param2.c((byte) 119, param3);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fk.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fk.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -211,7 +211,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_62_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_61_0), ((StringBuilder) (Object) stackIn_61_1).append(stackIn_62_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_61_0), ((StringBuilder) (Object) stackIn_61_1).append(stackIn_62_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -361,7 +361,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -378,7 +378,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           var4 = -1L;
           MusicPatchEnvelope.writeAppletCookie(-11, var4, param0, var3, var2);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fk.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fk.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -494,7 +494,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "fk.N(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "fk.N(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

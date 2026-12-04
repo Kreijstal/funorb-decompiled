@@ -45,12 +45,12 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           IrregularBrickTextureFilter.field_H = param3;
           or.field_f = param6;
           MatchingFieldValidator.field_l = param2;
-          od.field_Kb = param4;
+          ScrollableWidgetPane.field_Kb = param4;
           kb.field_e = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           CanvasInputAndMusicPatchSupport.field_a = new DiskCacheWorker(param6);
           pd.field_c = new ArchiveSourceManager(kb.field_e, CanvasInputAndMusicPatchSupport.field_a);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vi.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vi.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           this.field_v = param0;
           this.field_o = param6;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vi.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vi.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

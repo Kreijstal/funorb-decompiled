@@ -9,7 +9,7 @@ final class pb {
     static String field_d;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearMeshSupportResources(int param0) {
         field_b = null;
         if (param0 != 16711935) {
           pb.a((byte) -16, -56, 95, -50);
@@ -222,7 +222,7 @@ final class pb {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

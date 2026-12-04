@@ -28,15 +28,15 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        b var5 = null;
+        PlayerContextMenu var5 = null;
         String var6 = null;
-        b var7 = null;
+        PlayerContextMenu var7 = null;
         String var8 = null;
-        b var9 = null;
+        PlayerContextMenu var9 = null;
         String var10 = null;
-        b var11 = null;
+        PlayerContextMenu var11 = null;
         String var12 = null;
-        b var13 = null;
+        PlayerContextMenu var13 = null;
         try {
           stackIn_2_0 = null;
           stackIn_2_1 = param0.field_s;
@@ -46,7 +46,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           } else {
             stackIn_3_3 = param0.field_q;
           }
-          oq.a((od) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
+          oq.a((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
           if (param0.field_s == 0 &&
             !ja.a(param1 ^ -32193) &&
             BezierTexturePrimitive.field_j == null &&
@@ -76,11 +76,11 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           if (param1 != 32192) {
             return;
           }
-          un.field_Lb.a(2);
-          un.field_Lb.a(param1 - 32192, false);
-          un.field_Lb.a(param0.field_f, param0.field_s, (byte) -50);
-          un.field_Lb.c(-24634);
-          un.field_Lb.a(true, param0);
+          un.field_Lb.addLobbyRoomActions(2);
+          un.field_Lb.addPlayerRoomActions(param1 - 32192, false);
+          un.field_Lb.addPlayerContactActions(param0.field_f, param0.field_s, (byte) -50);
+          un.field_Lb.addReportPlayerAction(-24634);
+          un.field_Lb.addChatVisibilityActions(true, param0);
           var13 = un.field_Lb;
           var3 = ModalDialogHost.field_N;
           var4 = MultiplayerLobbyState.field_e;
@@ -96,7 +96,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 

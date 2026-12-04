@@ -25,7 +25,7 @@ final class gi extends ah {
         field_v = null;
     }
 
-    final static boolean a(CharSequence param0, char param1, byte param2) {
+    final static boolean canAppendAccountNameCharacter(CharSequence param0, char param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_22_0 = null;
@@ -63,7 +63,7 @@ final class gi extends ah {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -76,7 +76,7 @@ final class gi extends ah {
           return var2;
         }
         CharSequence var3 = (CharSequence) null;
-        gi.a((CharSequence) null, '￸', (byte) -37);
+        gi.canAppendAccountNameCharacter((CharSequence) null, '￸', (byte) -37);
         var2Lifetime1 = new AccountServiceResult(true);
         var2Lifetime1.field_i = param1 ? true : false;
         return var2Lifetime1;

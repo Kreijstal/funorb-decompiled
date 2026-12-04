@@ -98,7 +98,7 @@ final class mc {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class mc {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -195,9 +195,9 @@ final class mc {
           this.field_n = param0;
           this.field_l = 3;
           this.field_a = 3;
-          var4.createWidgetStateAppearance(0, 6216).setTextColor((byte) -59, 15658734).setFrameSprites(-115, DomainValidationStatus.a(10066329, (byte) 75, 7829367, 8947848));
-          var4.createWidgetStateAppearance(1, 6216).setFrameSprites(param1 - 115, DomainValidationStatus.a(10066329, (byte) 120, 13421772, 11184810));
-          var4.createWidgetStateAppearance(3, 6216).setFrameSprites(-121, DomainValidationStatus.a(7829367, (byte) 77, 10066329, 8947848)).setHorizontalContentOffset(param1 ^ 32350, 1).setVerticalContentOffset(97, 1);
+          var4.createWidgetStateAppearance(0, 6216).setTextColor((byte) -59, 15658734).setFrameSprites(-115, DomainValidationStatus.getCachedSpriteFrames(10066329, (byte) 75, 7829367, 8947848));
+          var4.createWidgetStateAppearance(1, 6216).setFrameSprites(param1 - 115, DomainValidationStatus.getCachedSpriteFrames(10066329, (byte) 120, 13421772, 11184810));
+          var4.createWidgetStateAppearance(3, 6216).setFrameSprites(-121, DomainValidationStatus.getCachedSpriteFrames(7829367, (byte) 77, 10066329, 8947848)).setHorizontalContentOffset(param1 ^ 32350, 1).setVerticalContentOffset(97, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -212,14 +212,14 @@ final class mc {
           var6.field_m = 0;
           var7 = new StatefulWidgetRenderer(var4, true);
           var7.field_m = 0;
-          var7.setFrameSpritesForAllStates(an.a(-105, 8947848), (byte) 62);
-          var7.createWidgetStateAppearance(1, 6216).setFrameSprites(-124, an.a(-115, 11184810)).setTextColor((byte) -105, 2236962);
+          var7.setFrameSpritesForAllStates(AnimatedMenuBackdrop.createSolidCenterNineSlice(-105, 8947848), (byte) 62);
+          var7.createWidgetStateAppearance(1, 6216).setFrameSprites(-124, AnimatedMenuBackdrop.createSolidCenterNineSlice(-115, 11184810)).setTextColor((byte) -105, 2236962);
           this.field_g = (WidgetListener) ((Object) new kn(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new td(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new jo(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(16777215, var8);
-          var8.createWidgetStateAppearance(0, param1 + 6218).setFrameSprites(param1 - 119, DomainValidationStatus.a(7829367, (byte) 118, 10066329, 15658734)).setTextColor((byte) -57, 1118481).setTextShadowColor(-1, -101);
+          var8.createWidgetStateAppearance(0, param1 + 6218).setFrameSprites(param1 - 119, DomainValidationStatus.getCachedSpriteFrames(7829367, (byte) 118, 10066329, 15658734)).setTextColor((byte) -57, 1118481).setTextShadowColor(-1, -101);
           var8.createWidgetStateAppearance(4, 6216).a(true, param1 - 91).setFrameSprites(-117, var5);
           this.field_c = (WidgetListener) ((Object) var8);
           var9 = new Sprite[9];
@@ -247,7 +247,7 @@ final class mc {
           var19 = new StatefulWidgetRenderer(var4, true);
           var19.setIconForAllWidgetStates((byte) 44, var13);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -300,7 +300,7 @@ final class mc {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

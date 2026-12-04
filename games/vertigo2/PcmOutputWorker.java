@@ -58,7 +58,7 @@ final class PcmOutputWorker implements Runnable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -96,10 +96,10 @@ final class PcmOutputWorker implements Runnable {
         RuntimeException var2_ref = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (nf) (ki.field_a.beginBackward((byte) 100));
+          var4 = (nf) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
           while (var4 != null) {
             jc.a(-14499, param0, var4);
-            var4 = (nf) (ki.field_a.nextBackward(71));
+            var4 = (nf) (RasterSpanAndClientResources.field_a.nextBackward(71));
           }
           var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);
           while (var2 != null) {
@@ -113,7 +113,7 @@ final class PcmOutputWorker implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2_ref), "jr.D(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2_ref), "jr.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -128,30 +128,30 @@ final class PcmOutputWorker implements Runnable {
     final static void layoutLobbyAndGamePanels(int param0) {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
         om.field_D = SoftwareRasterizer.field_j;
-        CachedNoisePermutation.i(202);
+        CachedNoisePermutation.layoutSlidingLobbyPanels(202);
         ShapeDrawingTextureFilter.field_D.a(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
-        LoginFlowResources.field_c.a(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
+        LoginFlowResources.field_c.setBoundsAndResetScroll(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
-        BufferedRandomAccessFile.field_j.a(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
+        BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
         PauseMenuResources.layoutPauseMenuPanels((byte) -52);
-        DirectByteStorage.field_j.a(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
-        qn.field_s.a(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
-        ja.field_b.a(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
-        PauseMenuResources.field_a.a(72, 68, 30, 5, 5);
-        mn.field_n.a(82, 78, 30, 5, 75);
-        QuickChatParameterType.field_f.a(73, 48, 30, 5, 155);
+        DirectByteStorage.field_j.setBoundsAndResetScroll(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
+        qn.field_s.setBoundsAndResetScroll(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
+        ja.field_b.setBoundsAndResetScroll(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
+        PauseMenuResources.field_a.setBoundsAndResetScroll(72, 68, 30, 5, 5);
+        mn.field_n.setBoundsAndResetScroll(82, 78, 30, 5, 75);
+        QuickChatParameterType.field_f.setBoundsAndResetScroll(73, 48, 30, 5, 155);
         int var2 = 52 / ((param0 - 27) / 42);
-        GamePanelPresentation.field_b.a(78, 48, 30, 5, 205);
+        GamePanelPresentation.field_b.setBoundsAndResetScroll(78, 48, 30, 5, 205);
         int var3 = !MidiPcmStream.field_S ? 200 : 250;
-        SocialListPlayerRow.field_Nb.a(98, 363 - var3, 30, 5, var3 + 5);
-        MouseInputHandler.field_b.a(72, -365 + (-5 + (QuickChatCategoryDefinition.field_A.field_Fb - 5)), 30, 5, 370);
-        CachedArchiveSource.field_v.a(37, 2, GrowableIntArray.field_k, -5 + (ja.field_b.field_db - 5 - 32), 5, ja.field_b.field_Fb - 10, 3124);
+        SocialListPlayerRow.field_Nb.setBoundsAndResetScroll(98, 363 - var3, 30, 5, var3 + 5);
+        MouseInputHandler.field_b.setBoundsAndResetScroll(72, -365 + (-5 + (QuickChatCategoryDefinition.field_A.field_Fb - 5)), 30, 5, 370);
+        CachedArchiveSource.field_v.setScrollPaneBounds(37, 2, GrowableIntArray.field_k, -5 + (ja.field_b.field_db - 5 - 32), 5, ja.field_b.field_Fb - 10, 3124);
         int var4 = (QuickChatCategoryDefinition.field_A.field_Fb + 2) / 2;
-        b.field_h.a(125, -2 + var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, 0);
+        PlayerContextMenu.field_h.setBoundsAndResetScroll(125, -2 + var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, 0);
         if (!MidiPcmStream.field_S) {
           var4 = 0;
         }
-        la.field_f.a(74, QuickChatCategoryDefinition.field_A.field_Fb - var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, var4);
+        la.field_f.setBoundsAndResetScroll(74, QuickChatCategoryDefinition.field_A.field_Fb - var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, var4);
     }
 
     PcmOutputWorker() {

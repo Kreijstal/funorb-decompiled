@@ -73,7 +73,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class StripedProgressWidget extends UiWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "we.G(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "we.G(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -162,7 +162,7 @@ final class StripedProgressWidget extends UiWidget {
           un.field_Hb = l.field_a;
           ArrayWidgetContainer.field_F = l.field_a;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "we.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "we.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -236,7 +236,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -325,7 +325,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9Lifetime1;
         try {
           LevelSimulation.field_a = gk.a(param1, "commonui", "frame_top", true);
-          ki.field_b = gk.a(param1, "commonui", "frame_bottom", true);
+          RasterSpanAndClientResources.field_b = gk.a(param1, "commonui", "frame_bottom", true);
           ShapeDrawingTextureFilter.field_y = tn.a("jagex_logo_grey", param1, param3 - 38, "commonui");
           QuickChatPhraseDefinition.field_z = gk.a(param1, "commonui", "button", true);
           QuickChatPhraseArchive.field_b = BitPacketBuffer.loadSpriteFramesByName("validation", param1, (byte) 34, "commonui");
@@ -377,7 +377,7 @@ final class StripedProgressWidget extends UiWidget {
           LobbyAndRasterUtilities.restoreRasterState(-28558);
           QuickChatPhraseDefinition.field_z = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "we.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "we.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

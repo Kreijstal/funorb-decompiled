@@ -24,7 +24,7 @@ final class SamplePlaybackEntry extends IntrusiveNode {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param0);
               var3 = ViewportSizingController.rewriteAppletNavigationUrl(param2, var3, 0);
-              AppletNavigationSupport.a(var3.toString(), 16011, param1, param2);
+              AppletNavigationSupport.openAppletBrowserUrl(var3.toString(), 16011, param1, param2);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -48,7 +48,7 @@ final class SamplePlaybackEntry extends IntrusiveNode {
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -73,7 +73,7 @@ final class SamplePlaybackEntry extends IntrusiveNode {
           this.field_q = param1;
           this.field_r.setVolume(DelegatingCanvas.field_e * this.field_p + 128 >> 8);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

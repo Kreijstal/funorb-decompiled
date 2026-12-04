@@ -15,7 +15,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         try {
           QuickChatPhraseArchive.a(param2, param4, param5, param2, param0, param4 + 17222, param1, param3);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nr.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -43,7 +43,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         try {
           ProxySocketConnector.a(param0, param1 + 22795, param2);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nr.N(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.N(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -138,7 +138,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         return ((CachedTextureMaterial) (Object) stackIn_5_0).getOrRenderPixels((TextureSource) (this), stackIn_5_2, stackIn_5_3, stackIn_7_4);
     }
 
-    public static void b(byte param0) {
+    public static void clearPromptAndCharacterTables(byte param0) {
         field_o = null;
         field_q = null;
         field_p = null;
@@ -202,7 +202,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -247,7 +247,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           this.field_l = param3;
           this.field_n = new la(this.field_l);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

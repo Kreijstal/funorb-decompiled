@@ -64,7 +64,7 @@ final class bk {
             if (0 <= var4) {
               var2 = var2 + vo.field_y;
               if (FractalNoiseTextureFilter.field_G.selectedIndex != var4) {
-                stackIn_18_0 = od.field_Jb;
+                stackIn_18_0 = ScrollableWidgetPane.field_Jb;
               } else {
                 stackIn_18_0 = td.field_a;
               }
@@ -86,7 +86,7 @@ final class bk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "bk.G(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "bk.G(" + param0 + ')');
         }
     }
 
@@ -128,7 +128,7 @@ final class bk {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class bk {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

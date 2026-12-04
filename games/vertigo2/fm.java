@@ -11,7 +11,7 @@ final class fm {
     static Sprite field_g;
     static String field_f;
 
-    public static void a(byte param0) {
+    public static void clearArtworkAndInterfaceReferences(byte param0) {
         field_h = null;
         if (param0 != 72) {
           return;
@@ -24,11 +24,11 @@ final class fm {
           field_e = null;
           field_f = null;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fm.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fm.A(" + param0 + ')');
         }
     }
 
-    final static void a(UiPanel param0, UiPanel param1, UiPanel param2, ie param3, int param4, BitmapFont param5, UiPanel param6, boolean param7, UiPanel param8, UiPanel param9, UiPanel param10, UiPanel param11) {
+    final static void a(UiPanel param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, int param4, BitmapFont param5, UiPanel param6, boolean param7, UiPanel param8, UiPanel param9, UiPanel param10, UiPanel param11) {
         String stackIn_16_0 = null;
         int stackIn_34_0 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -89,26 +89,26 @@ final class fm {
           var14[5] = 7368816;
           var16 = new Sprite[9];
           if (param4 != 12895) {
-            fm.a((UiPanel) null, (UiPanel) null, (UiPanel) null, (ie) null, -50, (BitmapFont) null, (UiPanel) null, false, (UiPanel) null, (UiPanel) null, (UiPanel) null, (UiPanel) null);
+            fm.a((UiPanel) null, (UiPanel) null, (UiPanel) null, (VerticalScrollbar) null, -50, (BitmapFont) null, (UiPanel) null, false, (UiPanel) null, (UiPanel) null, (UiPanel) null, (UiPanel) null);
           }
           var16[4] = var12;
           td.field_c = new UiPanel(0L, param6);
           MultiplayerStatusMessages.field_f = new UiPanel(0L, param0);
-          td.field_c.b(MultiplayerStatusMessages.field_f, param4 - 12771);
+          td.field_c.addChildWidget(MultiplayerStatusMessages.field_f, param4 - 12771);
           var17 = new UiPanel(0L, (UiPanel) null);
           var17.field_M = new IntrusiveDeque();
-          LabeledWidgetContainer.field_R = new od(0L, var17, param1, param3);
-          MultiplayerStatusMessages.field_f.b(LabeledWidgetContainer.field_R, 119);
+          LabeledWidgetContainer.field_R = new ScrollableWidgetPane(0L, var17, param1, param3);
+          MultiplayerStatusMessages.field_f.addChildWidget(LabeledWidgetContainer.field_R, 119);
           DisplacementTextureFilter.field_C = new UiPanel(0L, param11);
-          MultiplayerStatusMessages.field_f.b(DisplacementTextureFilter.field_C, 125);
+          MultiplayerStatusMessages.field_f.addChildWidget(DisplacementTextureFilter.field_C, 125);
           SharedPanelAndClientSettingsResources.field_d = new UiPanel(0L, param8);
           SharedPanelAndClientSettingsResources.field_d.field_z = GameKeyHandler.field_f;
-          DisplacementTextureFilter.field_C.b(SharedPanelAndClientSettingsResources.field_d, 120);
-          DisplacementTextureFilter.field_C.i(-2147483648);
+          DisplacementTextureFilter.field_C.addChildWidget(SharedPanelAndClientSettingsResources.field_d, 120);
+          DisplacementTextureFilter.field_C.inheritParentDrawStateInChildren(-2147483648);
           TextureMaterialProperties.field_b = new UiPanel(0L, (UiPanel) null);
           TextureMaterialProperties.field_b.field_Bb = var16;
-          DisplacementTextureFilter.field_C.b(TextureMaterialProperties.field_b, 121);
-          hl.field_q = new UiPanel[5];
+          DisplacementTextureFilter.field_C.addChildWidget(TextureMaterialProperties.field_b, 121);
+          DelayedIncomingPacket.field_q = new UiPanel[5];
           VerticalGradientTextureFilter.field_C = new UiPanel[5];
           gh.field_d = new UiPanel[5];
           LabeledWidgetContainer.field_M = new UiPanel[5];
@@ -135,17 +135,17 @@ final class fm {
                 var19 = or.field_k;
               }
               if (decompiledFrameRemainder0) {
-                hl.field_q[var18] = new UiPanel(0L, param2);
+                DelayedIncomingPacket.field_q[var18] = new UiPanel(0L, param2);
                 gh.field_d[var18] = new UiPanel(0L, np.field_Ib, var19);
                 VerticalGradientTextureFilter.field_C[var18] = new UiPanel(0L, (UiPanel) null);
                 VerticalGradientTextureFilter.field_C[var18].field_ab = 1;
                 LabeledWidgetContainer.field_M[var18] = new UiPanel(0L, np.field_Ib);
                 LabeledWidgetContainer.field_M[var18].field_ab = 1;
-                hl.field_q[var18].b(gh.field_d[var18], 125);
-                hl.field_q[var18].b(VerticalGradientTextureFilter.field_C[var18], param4 ^ 12837);
-                hl.field_q[var18].b(LabeledWidgetContainer.field_M[var18], 120);
-                hl.field_q[var18].i(-2147483648);
-                td.field_c.b(hl.field_q[var18], param4 ^ 12834);
+                DelayedIncomingPacket.field_q[var18].addChildWidget(gh.field_d[var18], 125);
+                DelayedIncomingPacket.field_q[var18].addChildWidget(VerticalGradientTextureFilter.field_C[var18], param4 ^ 12837);
+                DelayedIncomingPacket.field_q[var18].addChildWidget(LabeledWidgetContainer.field_M[var18], 120);
+                DelayedIncomingPacket.field_q[var18].inheritParentDrawStateInChildren(-2147483648);
+                td.field_c.addChildWidget(DelayedIncomingPacket.field_q[var18], param4 ^ 12834);
                 ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
               }
               var18++;
@@ -156,7 +156,7 @@ final class fm {
           if (decompiledNaturalLoopExit0) {
             GameOverlayResources.field_c = new UiPanel(0L, param10);
             GameOverlayResources.field_c.field_S = MultiplayerStatusMessages.field_c;
-            td.field_c.b(GameOverlayResources.field_c, param4 - 12774);
+            td.field_c.addChildWidget(GameOverlayResources.field_c, param4 - 12774);
             stackIn_34_0 = AccountCreationResultPanel.isGameConnectionInActiveState(76) ? 1 : 0;
           }
           if (stackIn_34_0 != 0 &&
@@ -229,7 +229,7 @@ final class fm {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 

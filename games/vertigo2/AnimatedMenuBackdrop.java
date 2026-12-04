@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class an {
+final class AnimatedMenuBackdrop {
     private int[] field_d;
     static boolean field_c;
     private or field_i;
@@ -154,7 +154,7 @@ final class an {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
         }
     }
 
@@ -199,8 +199,8 @@ final class an {
         try {
           SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
           if (MultiplayerRejectionOverlayState.field_d != null) {
-            fo.field_f.field_db = 0;
-            var15 = fo.field_f;
+            GameMenuScreen.field_f.field_db = 0;
+            var15 = GameMenuScreen.field_f;
             var17 = var15;
             var17.field_Fb = 0;
             var5 = hd.field_g;
@@ -211,8 +211,8 @@ final class an {
             var6.field_Fb = 0;
             QuickChatCategoryDefinition.field_x.field_S = SavedLoginMethod.field_d.toUpperCase();
             var7 = (lb.field_c.field_Fb + 2) / 2;
-            kk.field_f.a(110, var7 - 2, 40, lb.field_c.field_db - 40, 0);
-            hd.field_g.a(120, lb.field_c.field_Fb - var7, 40, -40 + lb.field_c.field_db, var7);
+            kk.field_f.setBoundsAndResetScroll(110, var7 - 2, 40, lb.field_c.field_db - 40, 0);
+            hd.field_g.setBoundsAndResetScroll(120, lb.field_c.field_Fb - var7, 40, -40 + lb.field_c.field_db, var7);
             if (rc.field_a.length == 1 &&
               2 == rc.field_a[0]) {
               var8 = 0;
@@ -339,15 +339,15 @@ final class an {
           stackIn_73_0 = AccountNameAvailabilityValidator.field_o;
           stackIn_73_1 = 0;
           stackIn_74_2 = (param2) && (!param0) && (!BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_73_0).a(stackIn_73_1, stackIn_74_2);
+          ((UiPanel) (Object) stackIn_73_0).layoutWidgetInRaster(stackIn_73_1, stackIn_74_2);
           stackIn_78_0 = lb.field_c;
           stackIn_78_1 = 0;
           stackIn_79_2 = (param2) && (!param0) && (!BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_78_0).a(stackIn_78_1, stackIn_79_2);
+          ((UiPanel) (Object) stackIn_78_0).layoutWidgetInRaster(stackIn_78_1, stackIn_79_2);
           stackIn_83_0 = PasswordValidator.field_m;
           stackIn_83_1 = 0;
           stackIn_84_2 = (param2) && (!param0) && (BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_83_0).a(stackIn_83_1, stackIn_84_2);
+          ((UiPanel) (Object) stackIn_83_0).layoutWidgetInRaster(stackIn_83_1, stackIn_84_2);
           IterableNodeHashTable.field_e.field_b.k(0);
           if (null != MultiplayerRejectionOverlayState.field_d) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
@@ -366,7 +366,7 @@ final class an {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var4), "an.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var4), "an.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -396,7 +396,7 @@ final class an {
           }
           if (param0 != 8315) {
             var8 = (Archive) null;
-            an.a(48, (Archive) null, 29, (byte) -55);
+            AnimatedMenuBackdrop.loadIndexedSpriteFramesById(48, (Archive) null, 29, (byte) -55);
           }
           var9 = param1.requestDisplayModes(-108);
           while (var9.status == 0) {
@@ -430,11 +430,11 @@ final class an {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createSolidCenterNineSlice(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         var3[4] = PacketBuffer.createSolidSquareSprite(param1, 64, false);
@@ -444,7 +444,7 @@ final class an {
         return var2;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingOverlayToCanvas(int param0, java.awt.Canvas param1) {
         String var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -459,7 +459,7 @@ final class an {
           ByteStorage.drawRasterToCanvas(0, (byte) -99, param1, 0);
           if (param0 != -1243) {
             var3 = (String) null;
-            an.a(75, (String) null);
+            AnimatedMenuBackdrop.setOptionalLoginPacketText(75, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -472,7 +472,7 @@ final class an {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -483,7 +483,7 @@ final class an {
           String var4 = null;
           if (param1) {
             var4 = (String) null;
-            an.a((byte) -113, (String) null, -32);
+            AnimatedMenuBackdrop.formatLobbyGameClosureMessage((byte) -113, (String) null, -32);
           }
           try {
             Thread.sleep(param0);
@@ -498,7 +498,7 @@ final class an {
         }
     }
 
-    final void a(int param0) {
+    final void drawAnimatedBackdrop(int param0) {
         int var11 = 0;
         int var12;
         ArgbSprite var2;
@@ -542,7 +542,7 @@ final class an {
         }
     }
 
-    final static String a(byte param0, String param1, int param2) {
+    final static String formatLobbyGameClosureMessage(byte param0, String param1, int param2) {
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
         String stackIn_10_0 = null;
@@ -621,22 +621,22 @@ final class an {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void setOptionalLoginPacketText(int param0, String param1) {
         try {
           if (param0 != 1) {
-            an.a((byte) 80, 40, -119, -127, -68);
+            AnimatedMenuBackdrop.outlineOverlayTextRegion((byte) 80, 40, -119, -127, -68);
           }
           go.field_g = param1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "an.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "an.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void outlineOverlayTextRegion(byte param0, int param1, int param2, int param3, int param4) {
         param2 -= 4;
         if (param0 != 41) {
           field_e = (String) null;
@@ -646,18 +646,18 @@ final class an {
         param4 += 2;
         int var5 = param4 * SoftwareRasterizer.field_e + param1;
         int var6 = SoftwareRasterizer.field_e - param2;
-        wn.a(SoftwareRasterizer.field_l, var5, 0, 0, 0, 0, param2, param3, var6);
+        RasterTextOverlay.growOverlayTextOutline(SoftwareRasterizer.field_l, var5, 0, 0, 0, 0, param2, param3, var6);
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedTextTables(boolean param0) {
         field_f = (String[][]) null;
         if (!param0) {
-          an.a((byte) -39, 103, 98, 0, 70);
+          AnimatedMenuBackdrop.outlineOverlayTextRegion((byte) -39, 103, 98, 0, 70);
         }
         field_e = null;
     }
 
-    an() {
+    AnimatedMenuBackdrop() {
         int var1 = 0;
         int var2 = 0;
         double var3 = 0.0;
@@ -706,7 +706,7 @@ final class an {
         this.field_d = new int[12];
     }
 
-    final void b(int param0) {
+    final void advanceBackdropRotation(int param0) {
         lc.field_g = lc.field_g + 0.000625;
         if (param0 != 8) {
           return;
@@ -714,7 +714,7 @@ final class an {
         IndexedSpriteState.field_j = IndexedSpriteState.field_j + 0.00125;
     }
 
-    final static IndexedSprite[] a(int param0, Archive param1, int param2, byte param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, Archive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         String var5 = null;
         Object stackIn_2_0 = null;
@@ -730,7 +730,7 @@ final class an {
           }
           if (param3 <= 72) {
             var5 = (String) null;
-            an.b(-122, (String) null);
+            AnimatedMenuBackdrop.b(-122, (String) null);
           }
           stackIn_6_0 = ArchiveSourceManager.a((byte) -116);
           return stackIn_6_0;
@@ -744,7 +744,7 @@ final class an {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

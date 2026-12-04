@@ -18,7 +18,7 @@ final class om extends ml {
         try {
           int var2_int = -48 / ((-83 - param1) / 39);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "om.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "om.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class om extends ml {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ final class om extends ml {
             var4_int = var4_int >>> 8 ^ hn.field_r[(param2[var5] ^ var4_int) & 255];
           }
           if (param3 != 255) {
-            om.c((byte) 93);
+            om.clearSharedCaption((byte) 93);
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -85,11 +85,11 @@ final class om extends ml {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearSharedCaption(byte param0) {
         if (param0 < 76) {
           String var2 = (String) null;
           om.a((String) null, (byte) -77);

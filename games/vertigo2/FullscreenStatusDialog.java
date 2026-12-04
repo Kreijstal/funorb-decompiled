@@ -15,7 +15,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           int var6_int = -23 % ((-63 - param2) / 51);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "gr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -31,14 +31,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (param1 != b.field_d) {
+          if (param1 != PlayerContextMenu.field_d) {
             if (ModalDialogHost.field_I != param1) {
               if (IterableNodeHashTable.field_d == param1) {
                 var3 = VerticalGradientTextureFilter.field_D;
                 this.height = this.height + 30;
               }
             } else {
-              var3 = lh.field_a;
+              var3 = LobbyConnectionState.field_a;
               this.height = this.height + 10;
               if (TextureMaterialProperties.c(-101)) {
                 this.height = this.height + 20;
@@ -73,7 +73,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2_ref), "gr.A(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2_ref), "gr.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -169,7 +169,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -227,7 +227,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

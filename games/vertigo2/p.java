@@ -53,7 +53,7 @@ final class p {
             return;
           }
           if (1 == var2) {
-            var11 = (nf) (ki.field_a.beginBackward((byte) 100));
+            var11 = (nf) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
             if (var11 == null) {
               TileTextureFilter.b((byte) 11);
               return;
@@ -79,7 +79,7 @@ final class p {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "p.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "p.B(" + param0 + ')');
         }
     }
 

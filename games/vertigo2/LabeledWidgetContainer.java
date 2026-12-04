@@ -15,7 +15,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
     static String field_T;
     static String field_L;
     static String field_G;
-    static od field_R;
+    static ScrollableWidgetPane field_R;
     static UiPanel[] field_M;
 
     LabeledWidgetContainer(int param0, int param1, int param2, int param3, UiWidget param4, boolean param5, int param6, int param7, BitmapFont param8, int param9, String param10) {
@@ -80,7 +80,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -108,7 +108,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           SoftwareRasterizer.clearRaster();
           mh.a(true, false);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mg.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mg.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -285,7 +285,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                         qc.field_w[var9] = (byte) 0;
                       }
                     } else {
-                      qc.field_w[var7 / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) qc.field_w[var7 / 8], 1 << b.bitwiseAnd(var7, 7));
+                      qc.field_w[var7 / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) qc.field_w[var7 / 8], 1 << PlayerContextMenu.bitwiseAnd(var7, 7));
                     }
                   }
                 } else {
@@ -371,10 +371,10 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               }
               if (var29.field_G &&
                 var6Lifetime3 > 0) {
-                if (lh.field_c == null) {
+                if (LobbyConnectionState.field_c == null) {
                   stackIn_142_0 = null;
                 } else {
-                  stackIn_142_0 = lh.field_c[var6Lifetime3 - 1];
+                  stackIn_142_0 = LobbyConnectionState.field_c[var6Lifetime3 - 1];
                 }
                 var8 = stackIn_142_0;
                 if (var8 != null) {
@@ -512,16 +512,16 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 } else {
                   if (var9 == -1) {
                     for (var18 = var6Lifetime4; var18 < var30.length + (var6Lifetime4 - 1); var18++) {
-                      SharedPanelAndClientSettingsResources.field_a[var18 / 8] = (byte)b.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[var18 / 8], ~(1 << b.bitwiseAnd(7, var18)));
+                      SharedPanelAndClientSettingsResources.field_a[var18 / 8] = (byte)PlayerContextMenu.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[var18 / 8], ~(1 << PlayerContextMenu.bitwiseAnd(7, var18)));
                     }
                   } else {
-                    SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8], 1 << b.bitwiseAnd(7, var9 + var6Lifetime4));
+                    SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8], 1 << PlayerContextMenu.bitwiseAnd(7, var9 + var6Lifetime4));
                   }
                 }
               }
               if (param2 &&
                 var16Lifetime1 != 0) {
-                SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8] = (byte)b.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8], ~(1 << b.bitwiseAnd(7, var6Lifetime4 + var9)));
+                SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8] = (byte)PlayerContextMenu.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8], ~(1 << PlayerContextMenu.bitwiseAnd(7, var6Lifetime4 + var9)));
               }
               if (var9 >= 0 &&
                 var17.field_G) {
@@ -534,11 +534,11 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 } else {
                   var18_ref = null;
                 }
-                if (an.field_f == null) {
+                if (AnimatedMenuBackdrop.field_f == null) {
                   var19 = null;
                 } else {
-                  if (null != an.field_f[var7]) {
-                    var19 = an.field_f[var7][var9];
+                  if (null != AnimatedMenuBackdrop.field_f[var7]) {
+                    var19 = AnimatedMenuBackdrop.field_f[var7][var9];
                   } else {
                     var19 = null;
                   }
@@ -683,7 +683,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           } else {
             stackIn_343_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_342_0), ((StringBuilder) (Object) stackIn_342_1).append(stackIn_343_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_342_0), ((StringBuilder) (Object) stackIn_342_1).append(stackIn_343_2).append(')').toString());
         }
     }
 

@@ -39,7 +39,7 @@ final class mr {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearFlagAndSignLinkReferences(boolean param0) {
         field_a = null;
         field_b = null;
         if (!param0) {
@@ -158,7 +158,7 @@ final class mr {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var5), "mr.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var5), "mr.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

@@ -455,7 +455,7 @@ final class AnimationFrameSet extends DualLinkNode {
           arrayValue$67[0] = dupTemp$65;
           arrayValue$66[1] = dupTemp$65;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ei.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ei.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

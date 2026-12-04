@@ -138,7 +138,7 @@ final class MatchSession {
           }
           this.field_r.endOverviewAfterSnapshot(-10);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lj.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lj.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -317,7 +317,7 @@ final class MatchSession {
             }
             if (this.field_j == 3) {
               ByteStorage.a(this.field_e, this.field_l[0].field_H, true);
-              MaskBlendTextureFilter.a((byte) 91, false, LevelRenderer.field_n, 20);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) 91, false, LevelRenderer.field_n, 20);
             } else {
               this.advanceOrReloadLevel(param1 + 30093, false);
             }
@@ -342,7 +342,7 @@ final class MatchSession {
           } else {
             stackIn_98_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_94_0), ((StringBuilder) (Object) stackIn_97_1).append(stackIn_98_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_94_0), ((StringBuilder) (Object) stackIn_97_1).append(stackIn_98_2).append(')').toString());
         }
     }
 
@@ -411,7 +411,7 @@ final class MatchSession {
             stackIn_8_1 = var9_int;
             stackIn_8_2 = null;
             stackIn_8_3 = null;
-            if (b.bitwiseAnd(1, var9_int) != 0) {
+            if (PlayerContextMenu.bitwiseAnd(1, var9_int) != 0) {
               stackIn_9_2 = null;
               stackIn_9_3 = null;
               stackIn_9_4 = 1;
@@ -456,7 +456,7 @@ final class MatchSession {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

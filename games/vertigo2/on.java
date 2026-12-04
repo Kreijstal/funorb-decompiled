@@ -13,10 +13,10 @@ final class on {
           return true;
         }
         if (param0 <= -68) {
-          return (to.field_c & 1 << param1) != 0 ? true : false;
+          return (ServerReplyDispatcher.field_c & 1 << param1) != 0 ? true : false;
         }
         on.a((byte) 50, 2);
-        return (to.field_c & 1 << param1) != 0 ? true : false;
+        return (ServerReplyDispatcher.field_c & 1 << param1) != 0 ? true : false;
     }
 
     final static void configureInterfaceTheme(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, mp param7, mp param8, int param9, byte param10, int param11, mp param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, int param19) {
@@ -79,11 +79,11 @@ final class on {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(')').toString());
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearThemeAndLobbyChatReferences(boolean param0) {
         field_e = null;
         field_b = (PcmSample[][]) null;
         if (param0) {

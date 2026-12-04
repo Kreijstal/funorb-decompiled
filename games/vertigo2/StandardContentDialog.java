@@ -12,16 +12,16 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static void a(int[] param0, int param1, int param2) {
+    final static void createGameMenuScreens(int[] param0, int param1, int param2) {
         try {
           NameSuggestionsPanel.field_O[param1] = param0;
           if (param2 <= 40) {
             int[] var4 = (int[]) null;
-            StandardContentDialog.a((int[]) null, -31, 97);
+            StandardContentDialog.createGameMenuScreens((int[]) null, -31, 97);
           }
-          fh.field_y[param1] = new fo(param1);
+          StatusMessageDialogSupport.field_y[param1] = new GameMenuScreen(param1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ga.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ga.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -33,7 +33,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           return;
         }
         int[] var2 = (int[]) null;
-        StandardContentDialog.a((int[]) null, 11, 116);
+        StandardContentDialog.createGameMenuScreens((int[]) null, 11, 116);
         field_hb = null;
     }
 
@@ -41,7 +41,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ga.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ga.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

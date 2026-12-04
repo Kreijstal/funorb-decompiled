@@ -143,7 +143,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         return var10;
     }
 
-    final static void a(byte param0, boolean param1, int param2, int param3) {
+    final static void requestGameMenuTransition(byte param0, boolean param1, int param2, int param3) {
         int var4;
         int var4Lifetime1;
         LevelRenderer.field_n = param3;
@@ -167,7 +167,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
           if (LevelRenderer.field_n == 7) {
             var4 = 1;
           }
-          fh.field_y[LevelRenderer.field_n].a(-121, param1, var4);
+          StatusMessageDialogSupport.field_y[LevelRenderer.field_n].restoreMenuSelection(-121, param1, var4);
         }
         var4Lifetime1 = 72 % ((-10 - param0) / 41);
     }
@@ -244,9 +244,9 @@ final class MaskBlendTextureFilter extends TextureOperator {
           if (null != BezierTexturePrimitive.field_j) {
             boolean decompiledFrameRemainder3 = true;
             DisplayNameSelectionPanel.field_G.field_lb = true;
-            var22 = fo.field_f;
+            var22 = GameMenuScreen.field_f;
             var27 = var22;
-            fo.field_f.field_db = 0;
+            GameMenuScreen.field_f.field_db = 0;
             var27.field_Fb = 0;
             hd.field_g.field_db = 0;
             var6 = hd.field_g;
@@ -256,28 +256,28 @@ final class MaskBlendTextureFilter extends TextureOperator {
             var7.field_Fb = 0;
             if (!LevelCamera.isLocalPlayerLobbyHost(false)) {
               var9_ref_String = BezierTexturePrimitive.field_j.field_Nb;
-              QuickChatCategoryDefinition.field_x.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ie.field_Rb, 20).toUpperCase();
-              kk.field_f.a(88, lb.field_c.field_Fb, 40, -40 + lb.field_c.field_db, 0);
-              kk.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, od.field_Ob, 78);
+              QuickChatCategoryDefinition.field_x.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, VerticalScrollbar.field_Rb, 20).toUpperCase();
+              kk.field_f.setBoundsAndResetScroll(88, lb.field_c.field_Fb, 40, -40 + lb.field_c.field_db, 0);
+              kk.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ScrollableWidgetPane.field_Ob, 78);
               var8 = kk.field_f;
               decompiledFrameRemainder3 = (var19 != 0);
             }
             if (decompiledFrameRemainder3) {
               QuickChatCategoryDefinition.field_x.field_S = IndexedSpriteState.field_a.toUpperCase();
               var9 = (2 + lb.field_c.field_Fb) / 2;
-              fo.field_f.a(93, var9 - 2, 40, lb.field_c.field_db - 40, 0);
+              GameMenuScreen.field_f.setBoundsAndResetScroll(93, var9 - 2, 40, lb.field_c.field_db - 40, 0);
               if (BezierTexturePrimitive.field_j.field_uc > BezierTexturePrimitive.field_j.field_Qb) {
-                fo.field_f.field_S = eh.field_g.toUpperCase();
-                fo.field_f.field_lb = true;
+                GameMenuScreen.field_f.field_S = eh.field_g.toUpperCase();
+                GameMenuScreen.field_f.field_lb = true;
                 if (var19 != 0) {
-                  fo.field_f.field_S = ProgressDialog.field_db.toUpperCase();
-                  fo.field_f.field_lb = false;
+                  GameMenuScreen.field_f.field_S = ProgressDialog.field_db.toUpperCase();
+                  GameMenuScreen.field_f.field_lb = false;
                 }
               } else {
-                fo.field_f.field_S = ProgressDialog.field_db.toUpperCase();
-                fo.field_f.field_lb = false;
+                GameMenuScreen.field_f.field_S = ProgressDialog.field_db.toUpperCase();
+                GameMenuScreen.field_f.field_lb = false;
               }
-              fo.field_f.field_Bb = SpriteState.field_u.field_Bb;
+              GameMenuScreen.field_f.field_Bb = SpriteState.field_u.field_Bb;
               if (kk.field_j > 0) {
                 boolean decompiledSharedTail1 = (1 != kk.field_j);
                 if (!decompiledSharedTail1) {
@@ -289,11 +289,11 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 }
                 if (0 == (lo.field_d & 16) &&
                   !BufferedRandomAccessFile.field_g) {
-                  fo.field_f.field_Bb = SpriteState.field_u.field_Q;
+                  GameMenuScreen.field_f.field_Bb = SpriteState.field_u.field_Q;
                 }
-                fo.field_f.field_S = fo.field_f.field_S + "<br>" + var10_ref_String;
+                GameMenuScreen.field_f.field_S = GameMenuScreen.field_f.field_S + "<br>" + var10_ref_String;
               }
-              hd.field_g.a(82, -var9 + lb.field_c.field_Fb, 40, lb.field_c.field_db - 40, var9);
+              hd.field_g.setBoundsAndResetScroll(82, -var9 + lb.field_c.field_Fb, 40, lb.field_c.field_db - 40, var9);
               hd.field_g.field_S = gm.field_a.toUpperCase();
               stackIn_21_0 = hd.field_g;
               stackIn_22_1 = (param0) && (Archive.field_h == 0L);
@@ -616,15 +616,15 @@ final class MaskBlendTextureFilter extends TextureOperator {
           stackIn_178_0 = AccountNameAvailabilityValidator.field_o;
           stackIn_178_1 = 0;
           stackIn_179_2 = (param4) && (!param2) && (!BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_178_0).a(stackIn_178_1, stackIn_179_2);
+          ((UiPanel) (Object) stackIn_178_0).layoutWidgetInRaster(stackIn_178_1, stackIn_179_2);
           stackIn_183_0 = lb.field_c;
           stackIn_183_1 = 0;
           stackIn_184_2 = (param4) && (!param2) && (!BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_183_0).a(stackIn_183_1, stackIn_184_2);
+          ((UiPanel) (Object) stackIn_183_0).layoutWidgetInRaster(stackIn_183_1, stackIn_184_2);
           stackIn_188_0 = PasswordValidator.field_m;
           stackIn_188_1 = param3;
           stackIn_189_2 = (param4) && (!param2) && (BufferedRandomAccessFile.field_g);
-          ((UiPanel) (Object) stackIn_188_0).a(stackIn_188_1, stackIn_189_2);
+          ((UiPanel) (Object) stackIn_188_0).layoutWidgetInRaster(stackIn_188_1, stackIn_189_2);
           IterableNodeHashTable.field_e.field_b.k(0);
           if (BezierTexturePrimitive.field_j != null) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
@@ -633,7 +633,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
             if (hd.field_g.field_tb != 0) {
               AgeValidator.field_p = true;
             }
-            if (fo.field_f.field_tb != 0) {
+            if (GameMenuScreen.field_f.field_tb != 0) {
               BufferedRandomAccessFile.field_g = true;
             }
             if (Vertigo2.field_M.field_tb != 0) {
@@ -645,7 +645,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var5), "gj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var5), "gj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -675,7 +675,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

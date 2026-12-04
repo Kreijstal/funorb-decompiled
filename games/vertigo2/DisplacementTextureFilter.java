@@ -26,7 +26,7 @@ final class DisplacementTextureFilter extends TextureOperator {
               uh.field_sc = false;
               var3_int = 1;
             }
-            tq.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, od.a((byte) -18));
+            tq.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
           } else {
             if (!NanoFrameTimer.a((byte) 107)) {
               SoftwareRasterizer.clearRaster();
@@ -34,7 +34,7 @@ final class DisplacementTextureFilter extends TextureOperator {
               ByteStorage.drawRasterToCanvas(0, (byte) -97, param2, 0);
             } else {
               if (hn.field_w != 0) {
-                an.a(-1243, param2);
+                AnimatedMenuBackdrop.drawLoadingOverlayToCanvas(-1243, param2);
               } else {
                 td.a(param1, false, (byte) -77);
                 ByteStorage.drawRasterToCanvas(0, (byte) -11, param2, 0);
@@ -57,7 +57,7 @@ final class DisplacementTextureFilter extends TextureOperator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class DisplacementTextureFilter extends TextureOperator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

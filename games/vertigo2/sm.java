@@ -13,24 +13,24 @@ final class sm extends UiPanel {
 
     final int c(int param0, int param1) {
         if (param1 == 0) {
-          return param0 + this.field_Hb.j(-21391) + this.field_Jb.j(-21391);
+          return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
         }
         sm.k(61);
-        return param0 + this.field_Hb.j(-21391) + this.field_Jb.j(-21391);
+        return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
     }
 
     private final void a(byte param0, int param1) {
         int var3 = 0;
         int var3Lifetime1;
-        this.field_Hb.a(79, this.field_Hb.j(-21391), this.field_db, 0, 0);
+        this.field_Hb.setBoundsAndResetScroll(79, this.field_Hb.measurePreferredWidth(-21391), this.field_db, 0, 0);
         if (param0 <= -63) {
           var3 = this.field_Hb.field_Fb + param1;
-          this.field_Jb.a(80, this.field_Fb - var3, this.field_db, 0, var3);
+          this.field_Jb.setBoundsAndResetScroll(80, this.field_Fb - var3, this.field_db, 0, var3);
           return;
         }
         field_Kb = (String) null;
         var3Lifetime1 = this.field_Hb.field_Fb + param1;
-        this.field_Jb.a(80, this.field_Fb - var3Lifetime1, this.field_db, 0, var3Lifetime1);
+        this.field_Jb.setBoundsAndResetScroll(80, this.field_Fb - var3Lifetime1, this.field_db, 0, var3Lifetime1);
     }
 
     private sm(long param0, UiPanel param1, UiPanel param2, String param3) {
@@ -39,11 +39,11 @@ final class sm extends UiPanel {
           this.field_Hb = new UiPanel(0L, param1);
           this.field_Jb = new UiPanel(0L, param2);
           this.field_Jb.field_S = param3;
-          this.b(this.field_Hb, 126);
-          this.b(this.field_Jb, 121);
-          this.i(-2147483648);
+          this.addChildWidget(this.field_Hb, 126);
+          this.addChildWidget(this.field_Jb, 121);
+          this.inheritParentDrawStateInChildren(-2147483648);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "sm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "sm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -51,7 +51,7 @@ final class sm extends UiPanel {
         if (param3 > -6) {
           return;
         }
-        this.a(119, param0, param2, param1, param5);
+        this.setBoundsAndResetScroll(119, param0, param2, param1, param5);
         this.a((byte) -101, param4);
     }
 
@@ -62,7 +62,7 @@ final class sm extends UiPanel {
           this.field_Hb.field_ab = param3;
           this.field_Hb.field_mb = param1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "sm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "sm.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 

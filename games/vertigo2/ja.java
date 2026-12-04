@@ -9,7 +9,7 @@ final class ja {
     static String field_g;
     static String field_c;
     static UiPanel field_e;
-    static od field_f;
+    static ScrollableWidgetPane field_f;
 
     final static boolean a(int param0) {
         if (!MouseWheelInput.field_a) {
@@ -21,7 +21,7 @@ final class ja {
         return true;
     }
 
-    final static String a(String param0, byte param1) {
+    final static String normalizeInitialCapitalization(String param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -61,7 +61,7 @@ final class ja {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 

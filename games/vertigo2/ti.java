@@ -25,7 +25,7 @@ final class ti {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "ti.G(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "ti.G(" + param0 + ')');
         }
     }
 
@@ -64,7 +64,7 @@ final class ti {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -88,7 +88,7 @@ final class ti {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "ti.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "ti.D(" + param0 + ')');
         }
     }
 
@@ -99,11 +99,11 @@ final class ti {
             field_b = (QuickChatParameterType) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ti.F(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ti.F(" + param0 + ')');
         }
     }
 
-    public static void a(int param0) {
+    public static void clearWidgetAndCaption(int param0) {
         field_a = null;
         if (param0 != 24260) {
           return;
@@ -111,7 +111,7 @@ final class ti {
         try {
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ti.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ti.B(" + param0 + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class ti {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "ti.C(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "ti.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -288,7 +288,7 @@ final class ti {
                 var25 = param6.field_l[var23];
                 var26 = param6.field_v[var23];
                 HslAdjustmentTextureFilter.field_H[var23] = var9 + (var26 * var18 + (var12 * var24 + var25 * var15) >> 16);
-                fh.field_u[var23] = var10 + (var24 * var13 - (-(var25 * var16) - var26 * var19) >> 16);
+                StatusMessageDialogSupport.field_u[var23] = var10 + (var24 * var13 - (-(var25 * var16) - var26 * var19) >> 16);
                 GrayscaleTintTextureFilter.field_y[var23] = (var20 * var26 + (var17 * var25 + var14 * var24) >> 16) + var11;
                 var24 = param6.field_f[var23];
                 var25 = param6.field_b[var23];
@@ -361,7 +361,7 @@ final class ti {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 

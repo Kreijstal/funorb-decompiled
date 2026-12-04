@@ -32,7 +32,7 @@ final class gh {
 
     final static boolean a(int param0, int param1, int param2, int param3) {
         if (un.field_Lb != null) {
-          if (un.field_Lb.d(2)) {
+          if (un.field_Lb.shouldDismissContextMenu(2)) {
             BirthDateChatEnableForm.i(-109);
             return true;
           }
@@ -87,33 +87,33 @@ final class gh {
     }
 
     final static void a(UiPanel param0, byte param1, int param2) {
-        b var9 = null;
+        PlayerContextMenu var9 = null;
         Sprite var11 = null;
         String var10 = null;
-        b var12 = null;
+        PlayerContextMenu var12 = null;
         Sprite var14 = null;
         String var13 = null;
-        b var15 = null;
+        PlayerContextMenu var15 = null;
         Sprite var17 = null;
         String var16 = null;
-        b var18 = null;
+        PlayerContextMenu var18 = null;
         String var19 = null;
-        b var21 = null;
+        PlayerContextMenu var21 = null;
         Sprite var23 = null;
         String var22 = null;
-        b var24 = null;
+        PlayerContextMenu var24 = null;
         Sprite var26 = null;
         String var25 = null;
-        b var27 = null;
+        PlayerContextMenu var27 = null;
         Sprite var29 = null;
         String var28 = null;
-        b var30 = null;
+        PlayerContextMenu var30 = null;
         Sprite var32 = null;
         String var31 = null;
-        b var33 = null;
+        PlayerContextMenu var33 = null;
         Sprite var35 = null;
         String var34 = null;
-        b var36 = null;
+        PlayerContextMenu var36 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -126,7 +126,7 @@ final class gh {
         Sprite var20Lifetime5;
         Sprite var20Lifetime6;
         try {
-          oq.a((od) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
+          oq.a((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
           if (param2 == 0) {
             var9 = un.field_Lb;
             var11 = kb.field_d[0];
@@ -185,7 +185,7 @@ final class gh {
           var7 = param0.field_db;
           var36.field_n.c(var7, var5, -1220, var4, var6);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "gh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -206,14 +206,14 @@ final class gh {
             var4_ref = MatchResultsRequest.field_r;
             synchronized (var4_ref) {
               qc.field_v.setChannelGain(param3, -1, (byte) -61);
-              if (param0 == fo.field_e) {
+              if (param0 == GameMenuScreen.field_e) {
                 return;
               }
               qc.field_v.stopPlayback(true);
               MatchResultsRequest.field_r.flushAndMarkDrainCheck();
-              fo.field_e = param0;
-              if (null != fo.field_e) {
-                qc.field_v.playTrack(-15, fo.field_e, param2);
+              GameMenuScreen.field_e = param0;
+              if (null != GameMenuScreen.field_e) {
+                qc.field_v.playTrack(-15, GameMenuScreen.field_e, param2);
               }
             }
           }
@@ -229,7 +229,7 @@ final class gh {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

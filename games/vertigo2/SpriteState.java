@@ -40,7 +40,7 @@ abstract class SpriteState extends DualLinkNode {
         return true;
     }
 
-    public static void a(byte param0) {
+    public static void clearChatAndInterfaceResources(byte param0) {
         field_v = null;
         field_D = null;
         field_A = null;

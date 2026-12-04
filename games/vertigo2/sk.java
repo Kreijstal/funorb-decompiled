@@ -31,7 +31,7 @@ final class sk {
             sk.a((String) null, -93, -32, -91, (String) null, (String) null, true);
           }
           var8 = new AccountFormValue(param5);
-          stackIn_3_0 = wn.a(false, param2, var7, param3, param0, param6, var8);
+          stackIn_3_0 = RasterTextOverlay.a(false, param2, var7, param3, param0, param6, var8);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,7 +55,7 @@ final class sk {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
         }
     }
 

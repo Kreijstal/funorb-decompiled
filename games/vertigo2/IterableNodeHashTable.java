@@ -63,24 +63,24 @@ final class IterableNodeHashTable implements Iterable {
           var8_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0 + param6, ua.field_e);
           var9 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, -param0 + param5, ua.field_e);
           for (var16 = var12; var16 < var8_int; var16++) {
-            ki.a(-111, var14, vl.field_e[var16], var15, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-111, var14, vl.field_e[var16], var15, param7);
           }
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
-            ki.a(-75, var14, vl.field_e[var16Lifetime1], var15, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-75, var14, vl.field_e[var16Lifetime1], var15, param7);
           }
           var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param3, CanvasInputAndMusicPatchSupport.field_e);
           var11 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param4, CanvasInputAndMusicPatchSupport.field_e);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
             var22 = vl.field_e[var16Lifetime2];
-            ki.a(-107, var14, var22, var10, param7);
-            ki.a(-81, var10, var22, var11, param2);
-            ki.a(-123, var11, var22, var15, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-107, var14, var22, var10, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-81, var10, var22, var11, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-123, var11, var22, var15, param7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var8), "el.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var8), "el.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -120,7 +120,7 @@ final class IterableNodeHashTable implements Iterable {
           param1.previous.next = param1;
           param1.key = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "el.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "el.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

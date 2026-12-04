@@ -23,7 +23,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        BirthDateChatEnableForm.field_L.a(88, param0, param3, param2, param6);
+        BirthDateChatEnableForm.field_L.setBoundsAndResetScroll(88, param0, param3, param2, param6);
         if (param4 == -4803) {
           if (TextureOperator.field_n != null) {
             TextureOperator.field_n.a(param3, param3, param1, param5, -FullscreenStatusDialog.field_Y + param5, -126);
@@ -41,7 +41,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }
         if (null != un.field_Lb) {
-          un.field_Lb.a(param1, -64);
+          un.field_Lb.drawContextMenu(param1, -64);
           BezierTexturePrimitive.a(3206, param1);
           if (WeaveTextureFilter.field_z == null) {
             CellularNoiseTextureFilter.a(param1, (byte) -110);
@@ -51,7 +51,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             field_g = (BufferedRandomAccessFile[]) null;
             return;
           }
-          WeaveTextureFilter.field_z.b(param1, 0);
+          WeaveTextureFilter.field_z.drawWidgetAtYOffset(param1, 0);
           CellularNoiseTextureFilter.a(param1, (byte) -110);
           if (param0 != 53) {
             field_g = (BufferedRandomAccessFile[]) null;
@@ -61,7 +61,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
         BezierTexturePrimitive.a(3206, param1);
         if (WeaveTextureFilter.field_z != null) {
-          WeaveTextureFilter.field_z.b(param1, 0);
+          WeaveTextureFilter.field_z.drawWidgetAtYOffset(param1, 0);
           CellularNoiseTextureFilter.a(param1, (byte) -110);
           if (param0 == 53) {
             return;

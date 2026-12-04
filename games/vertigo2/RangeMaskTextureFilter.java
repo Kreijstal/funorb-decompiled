@@ -67,7 +67,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -110,7 +110,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           }
           if (MouseWheelInput.field_a) {
             ca.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
-            gk.field_c.a(0, param7);
+            gk.field_c.layoutWidgetInRaster(0, param7);
             if (param7) {
               if (0 != kk.field_a.field_tb) {
                 MouseWheelInput.field_a = false;
@@ -133,7 +133,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -181,7 +181,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             if (MusicPatch.field_t == 2) {
               HashNoiseTextureFilter.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), or.field_f);
               var2 = new PacketBuffer(13);
-              jo.a(var2, od.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
+              jo.a(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
               var2.writeByte(15, param0 - 85);
               var2.writeInt(MatchingFieldValidator.field_q, 0);
               HashNoiseTextureFilter.field_y.enqueueWrite(0, 13, 127, var2.payload);
@@ -236,10 +236,10 @@ final class RangeMaskTextureFilter extends TextureOperator {
         try {
           incrementValue$0 = param3;
           param3++;
-          ki.a(-118, param1, vl.field_e[incrementValue$0], param0, param2);
+          RasterSpanAndClientResources.fillRasterSpan(-118, param1, vl.field_e[incrementValue$0], param0, param2);
           incrementValue$1 = param5;
           param5--;
-          ki.a(param4 - 84, param1, vl.field_e[incrementValue$1], param0, param2);
+          RasterSpanAndClientResources.fillRasterSpan(param4 - 84, param1, vl.field_e[incrementValue$1], param0, param2);
           if (param4 != -8) {
             return;
           }
@@ -252,7 +252,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var6), "f.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var6), "f.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -282,7 +282,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "f.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "f.A(" + param0 + ')');
         }
     }
 
@@ -318,7 +318,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

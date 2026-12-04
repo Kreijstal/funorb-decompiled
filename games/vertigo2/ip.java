@@ -13,7 +13,7 @@ final class ip {
           DiskCacheWorker.field_f = MultiplayerLobbyState.field_c;
           ConstantMonochromeTextureFilter.field_C = param2;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ip.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ip.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -98,9 +98,9 @@ final class ip {
           var37 = var30;
           var38 = var29 * (var12 - 1);
           var39 = vl.field_e[param6];
-          ki.a(param3 - 41, -param5 + param1, var39, param1 - var11, param0);
-          ki.a(-103, -var11 + param1, var39, param1 + var11, param4);
-          ki.a(-103, param1 + var11, var39, param1 + param5, param0);
+          RasterSpanAndClientResources.fillRasterSpan(param3 - 41, -param5 + param1, var39, param1 - var11, param0);
+          RasterSpanAndClientResources.fillRasterSpan(-103, -var11 + param1, var39, param1 + var11, param4);
+          RasterSpanAndClientResources.fillRasterSpan(-103, param1 + var11, var39, param1 + param5, param0);
           while (true) {
             if (var9 <= 0) {
               return;
@@ -155,23 +155,23 @@ final class ip {
             var43 = param1 + var8_int;
             var44 = param1 - var8_int;
             if (var40 == 0) {
-              ki.a(param3 ^ 88, var44, vl.field_e[var41], var43, param0);
-              ki.a(-103, var44, vl.field_e[var42], var43, param0);
+              RasterSpanAndClientResources.fillRasterSpan(param3 ^ 88, var44, vl.field_e[var41], var43, param0);
+              RasterSpanAndClientResources.fillRasterSpan(-103, var44, vl.field_e[var42], var43, param0);
               continue;
             }
             var45 = param1 + var10;
             var46 = -var10 + param1;
-            ki.a(-95, var44, vl.field_e[var41], var46, param0);
-            ki.a(-118, var46, vl.field_e[var41], var45, param4);
-            ki.a(param3 - 60, var45, vl.field_e[var41], var43, param0);
-            ki.a(-103, var44, vl.field_e[var42], var46, param0);
-            ki.a(-77, var46, vl.field_e[var42], var45, param4);
-            ki.a(-79, var45, vl.field_e[var42], var43, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-95, var44, vl.field_e[var41], var46, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-118, var46, vl.field_e[var41], var45, param4);
+            RasterSpanAndClientResources.fillRasterSpan(param3 - 60, var45, vl.field_e[var41], var43, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-103, var44, vl.field_e[var42], var46, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-77, var46, vl.field_e[var42], var45, param4);
+            RasterSpanAndClientResources.fillRasterSpan(-79, var45, vl.field_e[var42], var43, param0);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var8), "ip.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var8), "ip.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

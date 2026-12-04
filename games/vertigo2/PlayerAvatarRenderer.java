@@ -57,7 +57,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           nf.field_q[8] = 0;
           new SoftwareModelMesh(this.field_t, 110, 1560, 10, -10, -5).drawTransformed(param1, nf.field_q);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "hb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -65,7 +65,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         if (param0 != -1) {
           return;
         }
-        fh.field_t = null;
+        StatusMessageDialogSupport.field_t = null;
         FrameTimer.field_c = null;
     }
 
@@ -78,7 +78,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         try {
           this.field_z = param1.field_y;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "hb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -150,13 +150,13 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           var8 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5, CanvasInputAndMusicPatchSupport.field_e);
           var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0, CanvasInputAndMusicPatchSupport.field_e);
           for (var10 = var6_int; var7 >= var10; var10++) {
-            ki.a(-112, var8, vl.field_e[var10], var9, param3);
+            RasterSpanAndClientResources.fillRasterSpan(-112, var8, vl.field_e[var10], var9, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var6), "hb.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var6), "hb.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -647,7 +647,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           } else {
             stackIn_179_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_178_0), ((StringBuilder) (Object) stackIn_178_1).append(stackIn_179_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_178_0), ((StringBuilder) (Object) stackIn_178_1).append(stackIn_179_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -764,7 +764,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(')').toString());
         }
     }
 

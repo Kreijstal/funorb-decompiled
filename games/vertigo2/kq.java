@@ -45,7 +45,7 @@ final class kq extends UiPanel {
           this.field_Pb = param1;
           this.field_Yb = param7;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -62,7 +62,7 @@ final class kq extends UiPanel {
         if (this.field_Tb == 0) {
           this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Nb, (Sprite) null, CachedArchiveSource.field_y);
           this.field_Wb[this.field_Tb].field_ab = 1;
-          this.b(this.field_Wb[this.field_Tb], 125);
+          this.addChildWidget(this.field_Wb[this.field_Tb], 125);
           this.field_Mb[this.field_Tb] = -1;
           this.field_Tb = this.field_Tb + 1;
         }
@@ -77,7 +77,7 @@ final class kq extends UiPanel {
         var7Lifetime1 = this.field_Yb + (this.field_Hb * this.field_Tb + this.field_Yb);
         var8Lifetime1 = jf.a(var6, param4, param3, 1);
         var9 = dm.a(param0, param2 + 1220, var7Lifetime1, param1);
-        this.a(param2 + 1335, var6, var7Lifetime1, var9, var8Lifetime1);
+        this.setBoundsAndResetScroll(param2 + 1335, var6, var7Lifetime1, var9, var8Lifetime1);
         if (param2 != -1220) {
           field_Kb = (ArgbSprite) null;
         }
@@ -152,14 +152,14 @@ final class kq extends UiPanel {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
     final int a(boolean param0, boolean param1) {
         int var3 = 0;
         int var4 = Vertigo2.field_L ? 1 : 0;
-        this.a(0, param1);
+        this.layoutWidgetInRaster(0, param1);
         if (!param1) {
           return -2;
         }
@@ -186,15 +186,15 @@ final class kq extends UiPanel {
           this.field_Wb[this.field_Tb].field_Q = this.field_Pb;
           this.field_Wb[this.field_Tb].field_jb = true;
           this.field_Wb[this.field_Tb].field_ab = 1;
-          this.b(this.field_Wb[this.field_Tb], 119);
+          this.addChildWidget(this.field_Wb[this.field_Tb], 119);
           this.field_Mb[this.field_Tb] = param2;
           this.field_Tb = this.field_Tb + 1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kq.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kq.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    public static void k(int param0) {
+    public static void clearAccountAndClientResources(int param0) {
         field_Rb = null;
         field_Vb = null;
         field_Kb = null;
@@ -244,7 +244,7 @@ final class kq extends UiPanel {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -272,11 +272,11 @@ final class kq extends UiPanel {
           this.field_Wb[this.field_Tb].field_Q = this.field_Pb;
           this.field_Wb[this.field_Tb].field_jb = true;
           this.field_Wb[this.field_Tb].field_ab = 1;
-          this.b(this.field_Wb[this.field_Tb], 124);
+          this.addChildWidget(this.field_Wb[this.field_Tb], 124);
           this.field_Mb[this.field_Tb] = param1;
           this.field_Tb = this.field_Tb + 1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kq.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kq.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

@@ -17,7 +17,7 @@ final class SavedLoginMethod {
         byte[] var3 = SlopeMagnitudeTextureFilter.field_y[0];
         int[] var4 = new int[var2];
         for (var5_int = 0; var5_int < var2; var5_int++) {
-          var4[var5_int] = ChatHistoryAndClientUi.field_c[b.bitwiseAnd(255, (int) var3[var5_int])];
+          var4[var5_int] = ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd(255, (int) var3[var5_int])];
         }
         Sprite var5 = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var4);
         la.a((byte) 17);
@@ -37,7 +37,7 @@ final class SavedLoginMethod {
           int var3_int = 121 / ((-13 - param1) / 47);
           MusicPatchEnvelope.writeAppletCookie(-11, 31536000L, param0, this.field_a, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ej.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ej.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class SavedLoginMethod {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ej.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ej.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class SavedLoginMethod {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

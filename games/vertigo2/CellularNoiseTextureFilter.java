@@ -76,7 +76,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -274,11 +274,11 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         }
         if (IntrusiveDeque.field_b != null) {
           SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_d, SoftwareRasterizer.field_f, SoftwareRasterizer.field_i - SoftwareRasterizer.field_d, SoftwareRasterizer.field_c - SoftwareRasterizer.field_f);
-          IntrusiveDeque.field_b.b(param0, param1 + 110);
+          IntrusiveDeque.field_b.drawWidgetAtYOffset(param0, param1 + 110);
         }
     }
 
-    public static void g(int param0) {
+    public static void clearStaticInterfaceResources(int param0) {
         field_L = null;
         field_K = null;
         field_P = null;
@@ -409,7 +409,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 

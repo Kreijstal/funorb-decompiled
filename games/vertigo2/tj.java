@@ -43,7 +43,7 @@ final class tj {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -74,14 +74,14 @@ final class tj {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, od param2, bs param3, boolean param4, int param5, int param6) {
+    final static void a(int param0, int param1, ScrollableWidgetPane param2, bs param3, boolean param4, int param5, int param6) {
         RuntimeException var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
         bs var12 = null;
-        b var13 = null;
+        PlayerContextMenu var13 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -90,9 +90,9 @@ final class tj {
         RuntimeException decompiledCaughtException = null;
         try {
           oq.a(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
-          un.field_Lb.a(0, true);
-          un.field_Lb.a((int[]) null, 0, (byte) -79);
-          un.field_Lb.c(-24634);
+          un.field_Lb.addPlayerRoomActions(0, true);
+          un.field_Lb.addPlayerContactActions((int[]) null, 0, (byte) -79);
+          un.field_Lb.addReportPlayerAction(-24634);
           var13 = un.field_Lb;
           var8 = param0;
           var9 = param6;
@@ -103,7 +103,7 @@ final class tj {
             return;
           }
           var12 = (bs) null;
-          tj.a(57, -125, (od) null, (bs) null, true, 20, -118);
+          tj.a(57, -125, (ScrollableWidgetPane) null, (bs) null, true, 20, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -121,7 +121,7 @@ final class tj {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ final class tj {
           NameSuggestionsPanel.field_H[param5] = param2;
           NameSuggestionsPanel.field_Q[param5] = false;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

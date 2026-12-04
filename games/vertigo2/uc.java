@@ -18,7 +18,7 @@ final class uc {
     }
 
     final static void updateClientPanelStack(byte param0, boolean param1) {
-        ie.b(20983, param1);
+        VerticalScrollbar.b(20983, param1);
         if (param0 >= 97) {
           return;
         }
@@ -53,7 +53,7 @@ final class uc {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ final class uc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "uc.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "uc.B(" + param0 + ')');
         }
     }
 
@@ -98,7 +98,7 @@ final class uc {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void updateClientPanelStackWithIntGuard(int param0, boolean param1) {
-        ie.b(20983, param1);
+        VerticalScrollbar.b(20983, param1);
         if (param0 >= 97) {
           return;
         }

@@ -15,10 +15,10 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (kb.field_a != null) {
-            fh.field_w = -1;
+            StatusMessageDialogSupport.field_w = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "cg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "cg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -39,12 +39,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (fh.field_w >= 0 &&
+            if (StatusMessageDialogSupport.field_w >= 0 &&
               var2_int >= 0) {
-              NormalMapTextureFilter.field_D[fh.field_w] = ~var2_int;
-              fh.field_w = 127 & fh.field_w + 1;
-              if (WhirlpoolHasher.field_f == fh.field_w) {
-                fh.field_w = -1;
+              NormalMapTextureFilter.field_D[StatusMessageDialogSupport.field_w] = ~var2_int;
+              StatusMessageDialogSupport.field_w = 127 & StatusMessageDialogSupport.field_w + 1;
+              if (WhirlpoolHasher.field_f == StatusMessageDialogSupport.field_w) {
+                StatusMessageDialogSupport.field_w = -1;
               }
             }
           }
@@ -60,7 +60,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "cg.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "cg.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -121,12 +121,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           } else {
             var2_int = -1;
           }
-          if (fh.field_w >= 0 &&
+          if (StatusMessageDialogSupport.field_w >= 0 &&
             var2_int >= 0) {
-            NormalMapTextureFilter.field_D[fh.field_w] = var2_int;
-            fh.field_w = fh.field_w + 1 & 127;
-            if (fh.field_w == WhirlpoolHasher.field_f) {
-              fh.field_w = -1;
+            NormalMapTextureFilter.field_D[StatusMessageDialogSupport.field_w] = var2_int;
+            StatusMessageDialogSupport.field_w = StatusMessageDialogSupport.field_w + 1 & 127;
+            if (StatusMessageDialogSupport.field_w == WhirlpoolHasher.field_f) {
+              StatusMessageDialogSupport.field_w = -1;
             }
           }
           if (var2_int >= 0) {
@@ -161,7 +161,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

@@ -24,7 +24,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           int var5 = -101 % ((-16 - param0) / 58);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mq.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -77,7 +77,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             WidgetContainer.field_D >= param4) {
             var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + param3, CanvasInputAndMusicPatchSupport.field_e);
             var22 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param3 + param5, CanvasInputAndMusicPatchSupport.field_e);
-            ki.a(-86, var22, vl.field_e[param4], var21, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-86, var22, vl.field_e[param4], var21, param2);
           }
           while (true) {
             if (var7 <= 0) {
@@ -115,17 +115,17 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             var23 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + var6_int, CanvasInputAndMusicPatchSupport.field_e);
             var24 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 - var6_int, CanvasInputAndMusicPatchSupport.field_e);
             if (ua.field_e <= var21Lifetime1) {
-              ki.a(-85, var24, vl.field_e[var21Lifetime1], var23, param2);
+              RasterSpanAndClientResources.fillRasterSpan(-85, var24, vl.field_e[var21Lifetime1], var23, param2);
             }
             if (WidgetContainer.field_D < var22Lifetime1) {
               continue;
             }
-            ki.a(-76, var24, vl.field_e[var22Lifetime1], var23, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-76, var24, vl.field_e[var22Lifetime1], var23, param2);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var6), "mq.IA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var6), "mq.IA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -217,7 +217,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -247,7 +247,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           qp.a(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mq.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -263,7 +263,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           this.field_w[param0].field_m = param1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mq.JA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.JA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -302,7 +302,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -311,7 +311,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         try {
           param0.a((byte) 77, param1, this);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -391,7 +391,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -454,7 +454,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param20).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -509,7 +509,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

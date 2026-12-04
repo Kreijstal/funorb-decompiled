@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b {
+final class PlayerContextMenu {
     UiPanel field_l;
     private int field_c;
     private int[] field_g;
@@ -18,7 +18,7 @@ final class b {
     kq field_n;
     String field_k;
 
-    final void a(int[] param0, int param1, byte param2) {
+    final void addPlayerContactActions(int[] param0, int param1, byte param2) {
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -33,7 +33,7 @@ final class b {
           if (null != this.field_k && ((RadialSelectorWidget.field_N != this.field_o ||
             param1 == 2) &&
             2 == BirthDateValidationStatus.field_d)) {
-            var7 = this.a(true);
+            var7 = this.getTargetDisplayName(true);
             var4 = var7;
             var5 = vo.a(this.field_k, 0);
             var6 = UiWidget.b(this.field_k, 100) ? 1 : 0;
@@ -78,11 +78,11 @@ final class b {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
-    final void a(int param0) {
+    final void addLobbyRoomActions(int param0) {
         String var3 = null;
         int var4 = Vertigo2.field_L ? 1 : 0;
         if (null != BezierTexturePrimitive.field_j) {
@@ -202,11 +202,11 @@ final class b {
         }
     }
 
-    final void c(int param0) {
+    final void addReportPlayerAction(int param0) {
         String var3 = null;
         if (null != this.field_k &&
           this.field_o != RadialSelectorWidget.field_N) {
-          var3 = this.a(true);
+          var3 = this.getTargetDisplayName(true);
           String var2 = var3;
           this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, PlayerContextMenuResources.field_c, -121), 17, 0);
         }
@@ -216,7 +216,7 @@ final class b {
         field_f = (String) null;
     }
 
-    final void a(boolean param0, tn param1) {
+    final void addChatVisibilityActions(boolean param0, tn param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -260,11 +260,11 @@ final class b {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
-    private final boolean b(int param0, int param1, int param2) {
+    private final boolean handleReportPlayerAction(int param0, int param1, int param2) {
         int var4 = 92 % ((param0 + 53) / 50);
         if (param1 != 17) {
           return false;
@@ -273,7 +273,7 @@ final class b {
         return true;
     }
 
-    private final boolean b(int param0, int param1, byte param2) {
+    private final boolean dispatchChatContextAction(int param0, int param1, byte param2) {
         int var5;
         var5 = Vertigo2.field_L ? 1 : 0;
         if (param2 < 102) {
@@ -314,7 +314,7 @@ final class b {
         return true;
     }
 
-    private final String a(boolean param0) {
+    private final String getTargetDisplayName(boolean param0) {
         String var2 = null;
         if (!param0) {
           return (String) null;
@@ -331,15 +331,15 @@ final class b {
         return param0 & param1;
     }
 
-    final void a(boolean param0, int param1) {
-        this.field_n.b(param0, 0);
+    final void drawContextMenu(boolean param0, int param1) {
+        this.field_n.drawWidgetAtYOffset(param0, 0);
         if (param1 > -49) {
           int[] var4 = (int[]) null;
-          this.a((int[]) null, 63, (byte) 0);
+          this.addPlayerContactActions((int[]) null, 63, (byte) 0);
         }
     }
 
-    final boolean a(int param0, boolean param1, int param2, int param3, int param4) {
+    final boolean dispatchSelectedMenuAction(int param0, boolean param1, int param2, int param3, int param4) {
         boolean discarded$0 = false;
         boolean discarded$1 = false;
         boolean discarded$2 = false;
@@ -349,21 +349,21 @@ final class b {
           return false;
         }
         if (param4 == 2) {
-          discarded$0 = this.a(var6, param0, (byte) 41);
-          discarded$1 = this.a(param2, var6, 0);
-          discarded$2 = this.b(param2, var6, (byte) 110);
-          discarded$3 = this.b(59, var6, param3);
+          discarded$0 = this.dispatchPlayerRoomAction(var6, param0, (byte) 41);
+          discarded$1 = this.dispatchPlayerContactAction(param2, var6, 0);
+          discarded$2 = this.dispatchChatContextAction(param2, var6, (byte) 110);
+          discarded$3 = this.handleReportPlayerAction(59, var6, param3);
           return true;
         }
         this.field_n = (kq) null;
-        boolean discarded$4 = this.a(var6, param0, (byte) 41);
-        boolean discarded$5 = this.a(param2, var6, 0);
-        boolean discarded$6 = this.b(param2, var6, (byte) 110);
-        boolean discarded$7 = this.b(59, var6, param3);
+        boolean discarded$4 = this.dispatchPlayerRoomAction(var6, param0, (byte) 41);
+        boolean discarded$5 = this.dispatchPlayerContactAction(param2, var6, 0);
+        boolean discarded$6 = this.dispatchChatContextAction(param2, var6, (byte) 110);
+        boolean discarded$7 = this.handleReportPlayerAction(59, var6, param3);
         return true;
     }
 
-    final boolean d(int param0) {
+    final boolean shouldDismissContextMenu(int param0) {
         if (param0 != 2) {
           this.field_l = (UiPanel) null;
           if (this.field_n == null) {
@@ -383,7 +383,7 @@ final class b {
         return false;
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean dispatchPlayerContactAction(int param0, int param1, int param2) {
         boolean discarded$7 = false;
         boolean discarded$6 = false;
         boolean discarded$4 = false;
@@ -404,14 +404,14 @@ final class b {
             if (param2 == 0) {
               return true;
             }
-            discarded$7 = this.b(-26, 104, (byte) -5);
+            discarded$7 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
           ByteStorage.a((byte) -52, var5, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
-          discarded$6 = this.b(-26, 104, (byte) -5);
+          discarded$6 = this.dispatchChatContextAction(-26, 104, (byte) -5);
           return true;
         }
         if (param1 == 5) {
@@ -420,14 +420,14 @@ final class b {
             if (param2 == 0) {
               return true;
             }
-            discarded$4 = this.b(-26, 104, (byte) -5);
+            discarded$4 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
           ByteStorage.a((byte) -52, var9, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
-          discarded$5 = this.b(-26, 104, (byte) -5);
+          discarded$5 = this.dispatchChatContextAction(-26, 104, (byte) -5);
           return true;
         }
         if (param1 == 6) {
@@ -436,14 +436,14 @@ final class b {
             if (param2 == 0) {
               return true;
             }
-            discarded$2 = this.b(-26, 104, (byte) -5);
+            discarded$2 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
           ByteStorage.a((byte) -52, var13, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
-          discarded$3 = this.b(-26, 104, (byte) -5);
+          discarded$3 = this.dispatchChatContextAction(-26, 104, (byte) -5);
           return true;
         }
         if (param1 != 7) {
@@ -454,14 +454,14 @@ final class b {
           if (param2 == 0) {
             return true;
           }
-          discarded$0 = this.b(-26, 104, (byte) -5);
+          discarded$0 = this.dispatchChatContextAction(-26, 104, (byte) -5);
           return true;
         }
         ByteStorage.a((byte) -52, var14, 2, (String) null, 0, this.field_k);
         if (param2 == 0) {
           return true;
         }
-        discarded$1 = this.b(-26, 104, (byte) -5);
+        discarded$1 = this.dispatchChatContextAction(-26, 104, (byte) -5);
         return true;
     }
 
@@ -477,7 +477,7 @@ final class b {
         field_b = null;
     }
 
-    final void a(int param0, boolean param1) {
+    final void addPlayerRoomActions(int param0, boolean param1) {
         bs var4;
         String var5;
         int var6;
@@ -513,7 +513,7 @@ final class b {
         }
         var7 = LevelTile.findLobbyPlayerById(this.field_o, -119);
         var4 = ClampTextureFilter.findLobbyPlayerRowById(this.field_o, (byte) 84);
-        var5 = this.a(true);
+        var5 = this.getTargetDisplayName(true);
         if (var4 != null) {
           if (!BezierTexturePrimitive.field_j.field_kc) {
             this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
@@ -549,7 +549,7 @@ final class b {
         return;
     }
 
-    private final boolean a(int param0, int param1, byte param2) {
+    private final boolean dispatchPlayerRoomAction(int param0, int param1, byte param2) {
         int var5;
         var5 = Vertigo2.field_L ? 1 : 0;
         if (param2 < 19) {
@@ -586,7 +586,7 @@ final class b {
         return true;
     }
 
-    b(UiPanel param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
+    PlayerContextMenu(UiPanel param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
           this.field_n = new kq(ViewportSizingController.field_c);
           this.field_l = param0;
@@ -598,7 +598,7 @@ final class b {
           this.field_g = param6;
           this.field_k = param2;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

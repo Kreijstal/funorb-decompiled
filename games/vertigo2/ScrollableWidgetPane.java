@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od extends UiPanel {
+final class ScrollableWidgetPane extends UiPanel {
     UiPanel field_Lb;
     static int field_Mb;
     UiPanel field_Nb;
-    ie field_Hb;
+    VerticalScrollbar field_Hb;
     static String field_Ib;
     static int field_Kb;
     static String field_Ob;
@@ -24,15 +24,15 @@ final class od extends UiPanel {
         field_Ib = null;
     }
 
-    final boolean a(int param0, int param1, boolean param2, boolean param3, int param4, int param5) {
+    final boolean layoutContentAndPollScroll(int param0, int param1, boolean param2, boolean param3, int param4, int param5) {
         if (param4 >= 0) {
           field_Jb = (mp) null;
-          return this.a(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
+          return this.layoutScrollableContent(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
         }
-        return this.a(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
+        return this.layoutScrollableContent(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
     }
 
-    final static int a(byte param0) {
+    final static int getStartupLoadingPercent(byte param0) {
         if (qc.field_A < 2) {
           return 0;
         }
@@ -92,7 +92,7 @@ final class od extends UiPanel {
         return 100;
     }
 
-    private final boolean a(boolean param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    private final boolean layoutScrollableContent(boolean param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var8 = 0;
         int var8Lifetime1;
         int var8Lifetime2;
@@ -103,53 +103,53 @@ final class od extends UiPanel {
         if (!param0) {
           if (!this.field_pb) {
             var8 = 0;
-            this.field_Nb.a(this.field_Lb.field_db, 0, param3, var8 != 0);
-            this.a(false, true, param2, param6, param1);
+            this.field_Nb.layoutVerticalContentAndClampScroll(this.field_Lb.field_db, 0, param3, var8 != 0);
+            this.applyScrollbarInput(false, true, param2, param6, param1);
             return var8 != 0;
           }
           if (param4) {
             var8Lifetime2 = 0;
-            this.field_Nb.a(this.field_Lb.field_db, 0, param3, var8Lifetime2 != 0);
-            this.a(false, true, param2, param6, param1);
+            this.field_Nb.layoutVerticalContentAndClampScroll(this.field_Lb.field_db, 0, param3, var8Lifetime2 != 0);
+            this.applyScrollbarInput(false, true, param2, param6, param1);
             return var8Lifetime2 != 0;
           }
           var8Lifetime3 = 1;
-          this.field_Nb.a(this.field_Lb.field_db, 0, param3, var8Lifetime3 != 0);
-          this.a(false, true, param2, param6, param1);
+          this.field_Nb.layoutVerticalContentAndClampScroll(this.field_Lb.field_db, 0, param3, var8Lifetime3 != 0);
+          this.applyScrollbarInput(false, true, param2, param6, param1);
           return var8Lifetime3 != 0;
         }
         var8Lifetime1 = 1;
-        this.field_Nb.a(this.field_Lb.field_db, 0, param3, var8Lifetime1 != 0);
-        this.a(false, true, param2, param6, param1);
+        this.field_Nb.layoutVerticalContentAndClampScroll(this.field_Lb.field_db, 0, param3, var8Lifetime1 != 0);
+        this.applyScrollbarInput(false, true, param2, param6, param1);
         return var8Lifetime1 != 0;
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void layoutViewportAndScrollbar(int param0, int param1, int param2) {
         this.field_Nb.field_wb = 0;
         this.field_Lb.field_Fb = -param1 + this.field_Fb - param2;
         if (param0 != 1899) {
           field_Ob = (String) null;
           this.field_Lb.field_db = this.field_db;
           this.field_Nb.field_Fb = this.field_Fb - param1 - param2;
-          this.field_Hb.a(this.field_db, param1, 0, (byte) 102, -this.field_Nb.field_N, this.field_Nb.field_db, -param1 + this.field_Fb, this.field_Lb.field_db);
+          this.field_Hb.setScrollbarBoundsAndRange(this.field_db, param1, 0, (byte) 102, -this.field_Nb.field_N, this.field_Nb.field_db, -param1 + this.field_Fb, this.field_Lb.field_db);
           return;
         }
         this.field_Lb.field_db = this.field_db;
         this.field_Nb.field_Fb = this.field_Fb - param1 - param2;
-        this.field_Hb.a(this.field_db, param1, 0, (byte) 102, -this.field_Nb.field_N, this.field_Nb.field_db, -param1 + this.field_Fb, this.field_Lb.field_db);
+        this.field_Hb.setScrollbarBoundsAndRange(this.field_db, param1, 0, (byte) 102, -this.field_Nb.field_N, this.field_Nb.field_db, -param1 + this.field_Fb, this.field_Lb.field_db);
     }
 
-    private final void a(boolean param0, boolean param1, int param2, int param3, int param4) {
-        if (this.field_Hb.p(-109)) {
+    private final void applyScrollbarInput(boolean param0, boolean param1, int param2, int param3, int param4) {
+        if (this.field_Hb.pollLineUp(-109)) {
           this.field_Nb.field_L = this.field_Nb.field_L + param2;
         }
-        if (this.field_Hb.m(70)) {
+        if (this.field_Hb.pollLineDown(70)) {
           this.field_Nb.field_L = this.field_Nb.field_L - param2;
         }
-        if (this.field_Hb.l(-117)) {
+        if (this.field_Hb.pollPageUp(-117)) {
           this.field_Nb.field_L = this.field_Nb.field_L + param4;
         }
-        if (this.field_Hb.n(-22155)) {
+        if (this.field_Hb.pollPageDown(-22155)) {
           this.field_Nb.field_L = this.field_Nb.field_L - param4;
         }
         if (this.field_pb) {
@@ -173,42 +173,42 @@ final class od extends UiPanel {
             this.field_Nb.field_L = -this.field_Nb.field_N - (-this.field_Lb.field_db + (this.field_Nb.field_db + this.field_Nb.field_kb));
           }
         }
-        if (this.field_Hb.k(0)) {
-          this.field_Nb.field_N = -this.field_Hb.a(this.field_Nb.field_db, true, param0, this.field_Lb.field_db);
+        if (this.field_Hb.isScrollThumbHeld(0)) {
+          this.field_Nb.field_N = -this.field_Hb.getContentOffsetFromThumb(this.field_Nb.field_db, true, param0, this.field_Lb.field_db);
           this.field_Nb.field_L = 0;
         }
-        this.field_Hb.a(this.field_Nb.field_db, -this.field_Nb.field_N, (byte) -87, this.field_Lb.field_db);
+        this.field_Hb.layoutScrollbarControls(this.field_Nb.field_db, -this.field_Nb.field_N, (byte) -87, this.field_Lb.field_db);
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void scrollContentByInput(int param0, boolean param1, int param2, int param3) {
         if (param2 != -1) {
           return;
         }
-        this.a(param1, true, param0, param3, this.field_Lb.field_db);
+        this.applyScrollbarInput(param1, true, param0, param3, this.field_Lb.field_db);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void setScrollPaneBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.field_wb = param4;
         this.field_db = param3;
         this.field_Fb = param5;
         this.field_N = param0;
-        this.a(1899, param2, param1);
+        this.layoutViewportAndScrollbar(1899, param2, param1);
         if (param6 != 3124) {
           field_Ib = (String) null;
         }
     }
 
-    od(long param0, UiPanel param1, UiPanel param2, ie param3) {
+    ScrollableWidgetPane(long param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3) {
         super(param0, (UiPanel) null);
         try {
           this.field_Lb = new UiPanel(0L, param2);
-          this.field_Hb = new ie(0L, param3);
-          this.b(this.field_Lb, 125);
-          this.b(this.field_Hb, 124);
+          this.field_Hb = new VerticalScrollbar(0L, param3);
+          this.addChildWidget(this.field_Lb, 125);
+          this.addChildWidget(this.field_Hb, 124);
           this.field_Nb = param1;
-          this.field_Lb.b(param1, 124);
+          this.field_Lb.addChildWidget(param1, 124);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "od.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "od.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -48,16 +48,16 @@ final class LobbyAndRasterUtilities {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "ln.E(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "ln.E(" + param0 + ')');
         }
     }
 
     final static uh findLobbyGameById(int param0, int param1) {
         if (param0 == 0) {
-          return null != lh.field_b ? (uh) (lh.field_b.get(param0 + 3661, (long)param1)) : null;
+          return null != LobbyConnectionState.field_b ? (uh) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
         }
         LobbyAndRasterUtilities.restoreRasterState(29);
-        return null != lh.field_b ? (uh) (lh.field_b.get(param0 + 3661, (long)param1)) : null;
+        return null != LobbyConnectionState.field_b ? (uh) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
     }
 
     final static void restoreRasterState(int param0) {

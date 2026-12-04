@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie extends UiPanel {
+final class VerticalScrollbar extends UiPanel {
     static String field_Rb;
     static ArgbSprite field_Hb;
     private UiPanel field_Mb;
@@ -15,21 +15,21 @@ final class ie extends UiPanel {
     private UiPanel field_Pb;
     private int field_Jb;
 
-    final void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
+    final void setScrollbarBoundsAndRange(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         this.field_Fb = param1;
         this.field_db = param0;
         this.field_N = param2;
         if (param3 >= 99) {
           this.field_wb = param6;
-          this.a(param5, param4, (byte) -52, param7);
+          this.layoutScrollbarControls(param5, param4, (byte) -52, param7);
           return;
         }
         this.field_Lb = (UiPanel) null;
         this.field_wb = param6;
-        this.a(param5, param4, (byte) -52, param7);
+        this.layoutScrollbarControls(param5, param4, (byte) -52, param7);
     }
 
-    ie(long param0, ie param1) {
+    VerticalScrollbar(long param0, VerticalScrollbar param1) {
         this(param0, param1.field_Lb, param1.field_Qb, param1.field_Ib, param1.field_Pb);
     }
 
@@ -42,7 +42,7 @@ final class ie extends UiPanel {
         field_Rb = null;
     }
 
-    final boolean p(int param0) {
+    final boolean pollLineUp(int param0) {
         if (this.field_Lb.field_tb != 0) {
           this.field_Jb = 20;
           return true;
@@ -51,7 +51,7 @@ final class ie extends UiPanel {
           if (param0 < -42) {
             return false;
           }
-          this.m(13);
+          this.pollLineDown(13);
           return false;
         }
         if (0 < this.field_Jb) {
@@ -64,18 +64,18 @@ final class ie extends UiPanel {
         if (param0 < -42) {
           return false;
         }
-        this.m(13);
+        this.pollLineDown(13);
         return false;
     }
 
-    final boolean k(int param0) {
+    final boolean isScrollThumbHeld(int param0) {
         if (param0 != 0) {
           return false;
         }
         return this.field_Pb.field_xb != 0 ? true : false;
     }
 
-    final int a(int param0, boolean param1, boolean param2, int param3) {
+    final int getContentOffsetFromThumb(int param0, boolean param1, boolean param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -109,7 +109,7 @@ final class ie extends UiPanel {
         return var5;
     }
 
-    final void a(int param0, int param1, byte param2, int param3) {
+    final void layoutScrollbarControls(int param0, int param1, byte param2, int param3) {
         int var6 = 0;
         int var5 = 0;
         int var8 = 0;
@@ -164,7 +164,7 @@ final class ie extends UiPanel {
         }
         int var7 = var6 - var5;
         if (param2 >= -43) {
-          this.l(109);
+          this.pollPageUp(109);
           var8 = var7;
           if (0 < param0) {
             var8 = var8 * param3 / param0;
@@ -355,7 +355,7 @@ final class ie extends UiPanel {
         if (param0 == 20) {
           return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
         }
-        ie.clearStaticReferences(-87);
+        VerticalScrollbar.clearStaticReferences(-87);
         return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
     }
 
@@ -369,7 +369,7 @@ final class ie extends UiPanel {
         }
     }
 
-    final boolean m(int param0) {
+    final boolean pollLineDown(int param0) {
         if (0 != this.field_Qb.field_tb) {
           this.field_Jb = 20;
           return true;
@@ -382,7 +382,7 @@ final class ie extends UiPanel {
               return true;
             }
             if (param0 < 20) {
-              this.l(30);
+              this.pollPageUp(30);
               return false;
             }
             return false;
@@ -392,7 +392,7 @@ final class ie extends UiPanel {
             return true;
           }
           if (param0 < 20) {
-            this.l(30);
+            this.pollPageUp(30);
             return false;
           }
           return false;
@@ -400,11 +400,11 @@ final class ie extends UiPanel {
         if (param0 >= 20) {
           return false;
         }
-        this.l(30);
+        this.pollPageUp(30);
         return false;
     }
 
-    ie(long param0, UiPanel param1, UiPanel param2, UiPanel param3, UiPanel param4) {
+    VerticalScrollbar(long param0, UiPanel param1, UiPanel param2, UiPanel param3, UiPanel param4) {
         super(param0, (UiPanel) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -422,21 +422,21 @@ final class ie extends UiPanel {
         try {
           this.field_Lb = new UiPanel(0L, param1);
           this.field_Qb = new UiPanel(0L, param2);
-          this.b(this.field_Lb, 126);
-          this.b(this.field_Qb, 125);
+          this.addChildWidget(this.field_Lb, 126);
+          this.addChildWidget(this.field_Qb, 125);
           this.field_Mb = new UiPanel(0L, (UiPanel) null);
-          this.b(this.field_Mb, 125);
+          this.addChildWidget(this.field_Mb, 125);
           this.field_Ib = new UiPanel(0L, param3);
           this.field_Ob = new UiPanel(0L, param3);
           var9 = this.field_Ib;
           var10 = var9;
           this.field_Ob.field_jb = true;
           var10.field_jb = true;
-          this.field_Mb.b(this.field_Ib, 123);
-          this.field_Mb.b(this.field_Ob, 118);
+          this.field_Mb.addChildWidget(this.field_Ib, 123);
+          this.field_Mb.addChildWidget(this.field_Ob, 118);
           this.field_Pb = new UiPanel(0L, param4);
           this.field_Pb.field_X = true;
-          this.field_Mb.b(this.field_Pb, 122);
+          this.field_Mb.addChildWidget(this.field_Pb, 122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -466,13 +466,13 @@ final class ie extends UiPanel {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
-    final boolean n(int param0) {
+    final boolean pollPageDown(int param0) {
         if (param0 != -22155) {
-          ie.q(-71);
+          VerticalScrollbar.q(-71);
         }
         if (this.field_Ob.field_tb != 0) {
           this.field_Jb = 20;
@@ -494,7 +494,7 @@ final class ie extends UiPanel {
         return true;
     }
 
-    final boolean l(int param0) {
+    final boolean pollPageUp(int param0) {
         if (this.field_Ib.field_tb != 0) {
           this.field_Jb = 20;
           return true;

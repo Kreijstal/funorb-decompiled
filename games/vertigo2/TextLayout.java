@@ -161,7 +161,7 @@ abstract class TextLayout {
         RichTextLayout.field_q[15] = NormalMapTextureFilter.field_G[1];
         RichTextLayout.field_q[18] = BirthDateValidator.field_n[1];
         RichTextLayout.field_q[28] = gm.field_a;
-        RichTextLayout.field_q[36] = ja.a(GrayscaleTintTextureFilter.field_C, (byte) -44);
+        RichTextLayout.field_q[36] = ja.normalizeInitialCapitalization(GrayscaleTintTextureFilter.field_C, (byte) -44);
         AnimationSkeleton.field_q = new String[23];
         AnimationSkeleton.field_q[7] = AccountCreationResultPanel.field_vb.toLowerCase();
         AnimationSkeleton.field_q[17] = RichTextLayout.field_q[29].toLowerCase();
@@ -195,14 +195,14 @@ abstract class TextLayout {
         td.field_l[7] = MusicPatchNode.field_t;
         ValidationStatusWidget.field_U[0] = SamplePlaybackEntry.field_s;
         ValidationStatusWidget.field_U[5] = kf.field_a;
-        ValidationStatusWidget.field_U[7] = b.field_b;
+        ValidationStatusWidget.field_U[7] = PlayerContextMenu.field_b;
         ValidationStatusWidget.field_U[8] = pb.field_d;
         ValidationStatusWidget.field_U[2] = HslAdjustmentTextureFilter.field_L;
         ValidationStatusWidget.field_U[4] = GameApplet.field_c;
-        ValidationStatusWidget.field_U[1] = an.field_e;
-        ValidationStatusWidget.field_U[6] = b.field_a;
+        ValidationStatusWidget.field_U[1] = AnimatedMenuBackdrop.field_e;
+        ValidationStatusWidget.field_U[6] = PlayerContextMenu.field_a;
         ValidationStatusWidget.field_U[3] = le.field_e;
-        ValidationStatusWidget.field_U[9] = to.field_d;
+        ValidationStatusWidget.field_U[9] = ServerReplyDispatcher.field_d;
     }
 
     final int getLineIndexForTextOffset(int param0, int param1) {
@@ -274,7 +274,7 @@ abstract class TextLayout {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

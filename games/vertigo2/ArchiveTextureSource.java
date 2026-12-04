@@ -243,7 +243,7 @@ class ArchiveTextureSource implements TextureSource {
           } else {
             stackIn_120_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_113_0), ((StringBuilder) (Object) stackIn_119_1).append(stackIn_120_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_113_0), ((StringBuilder) (Object) stackIn_119_1).append(stackIn_120_2).append(')').toString());
         }
     }
 

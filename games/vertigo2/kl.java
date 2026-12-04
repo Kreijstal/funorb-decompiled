@@ -32,11 +32,11 @@ final class kl extends UiPanel {
           var8 = (java.applet.Applet) null;
           kl.getCookieValue((byte) -49, (String) null, (java.applet.Applet) null);
         }
-        this.field_Hb.a(param0 ^ -12414, this.field_Fb, this.field_db - param1, param1, 0);
+        this.field_Hb.setBoundsAndResetScroll(param0 ^ -12414, this.field_Fb, this.field_db - param1, param1, 0);
         var9 = 0;
         var4Lifetime1 = var9;
         while (this.field_Lb.length > var9) {
-          this.field_Lb[var9].a(121, -(2 * param2) + this.field_Hb.field_Fb, -(param2 * 2) + this.field_Hb.field_db, param2, param2);
+          this.field_Lb[var9].setBoundsAndResetScroll(121, -(2 * param2) + this.field_Hb.field_Fb, -(param2 * 2) + this.field_Hb.field_db, param2, param2);
           if (var9 != this.field_Kb) {
             dupTemp$0 = this.field_Lb[var9];
             dupTemp$0.field_wb = dupTemp$0.field_wb + 10000;
@@ -102,7 +102,7 @@ final class kl extends UiPanel {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -156,13 +156,13 @@ final class kl extends UiPanel {
             var9 = new UiPanel(0L, param1);
             var9.field_S = param2[var8_int];
             this.field_Mb[var8_int] = var9;
-            this.b(var9, 119);
+            this.addChildWidget(var9, 119);
           }
-          this.b(this.field_Hb, 122);
+          this.addChildWidget(this.field_Hb, 122);
           var11 = 0;
           var8_intLifetime1 = var11;
           while (var11 < param4.length) {
-            this.field_Hb.b(param4[var11], 122);
+            this.field_Hb.addChildWidget(param4[var11], 122);
             var11++;
           }
           this.field_Kb = param5;
@@ -196,7 +196,7 @@ final class kl extends UiPanel {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param5).append(')').toString());
         }
     }
 

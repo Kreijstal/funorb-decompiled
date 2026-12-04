@@ -6,7 +6,7 @@ final class mf {
     static int field_b;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearFontAndCaption(int param0) {
         if (param0 != 9000) {
           mf.b(-34);
           field_a = null;
@@ -47,7 +47,7 @@ final class mf {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

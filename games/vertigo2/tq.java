@@ -38,7 +38,7 @@ final class tq {
           var8 = -1;
           var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
           var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - param1, CanvasInputAndMusicPatchSupport.field_e);
-          ki.a(-110, var10, vl.field_e[param2], var9, param3);
+          RasterSpanAndClientResources.fillRasterSpan(-110, var10, vl.field_e[param2], var9, param3);
           while (var6 > var5_int) {
             var8 += 2;
             var7 = var7 + var8;
@@ -52,10 +52,10 @@ final class tq {
                 var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + var5_int, CanvasInputAndMusicPatchSupport.field_e);
                 var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - var5_int, CanvasInputAndMusicPatchSupport.field_e);
                 if (var12 <= WidgetContainer.field_D) {
-                  ki.a(-123, var14, vl.field_e[var12], var13, param3);
+                  RasterSpanAndClientResources.fillRasterSpan(-123, var14, vl.field_e[var12], var13, param3);
                 }
                 if (ua.field_e <= var11) {
-                  ki.a(-86, var14, vl.field_e[var11], var13, param3);
+                  RasterSpanAndClientResources.fillRasterSpan(-86, var14, vl.field_e[var11], var13, param3);
                 }
               }
             }
@@ -71,18 +71,18 @@ final class tq {
             var13Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
             var14Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
             if (WidgetContainer.field_D >= var12Lifetime1) {
-              ki.a(-88, var14Lifetime1, vl.field_e[var12Lifetime1], var13Lifetime1, param3);
+              RasterSpanAndClientResources.fillRasterSpan(-88, var14Lifetime1, vl.field_e[var12Lifetime1], var13Lifetime1, param3);
             }
             if (var11Lifetime1 < ua.field_e) {
               continue;
             }
-            ki.a(-97, var14Lifetime1, vl.field_e[var11Lifetime1], var13Lifetime1, param3);
+            RasterSpanAndClientResources.fillRasterSpan(-97, var14Lifetime1, vl.field_e[var11Lifetime1], var13Lifetime1, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var5), "tq.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var5), "tq.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -221,10 +221,10 @@ final class tq {
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-              var4 = (uh) (lh.field_b.get(3661, (long)var3));
+              var4 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3));
               if (var4 == null) {
                 var4 = new uh(BrickPatternTextureFilter.field_A);
-                lh.field_b.put(var4, (long)var3, 45);
+                LobbyConnectionState.field_b.put(var4, (long)var3, 45);
               }
               MidiNoteMask.a(var4, true, var1, true);
               ce.a(true, var4);
@@ -233,7 +233,7 @@ final class tq {
             if (9 == var2) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
               var4_int = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-              var32 = (uh) (lh.field_b.get(3661, (long)var3Lifetime4));
+              var32 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime4));
               if (var32 == null) {
                 return;
               }
@@ -260,7 +260,7 @@ final class tq {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
                 var4_intLifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-                var15 = (uh) (lh.field_b.get(3661, (long)var3Lifetime5));
+                var15 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime5));
                 if (var15 == null) {
                   return;
                 }
@@ -380,7 +380,7 @@ final class tq {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-            var18_ref = (uh) (lh.field_b.get(param0 ^ -3597, (long)var3Lifetime6));
+            var18_ref = (uh) (LobbyConnectionState.field_b.get(param0 ^ -3597, (long)var3Lifetime6));
             var24 = var18_ref;
             if (var24 != null) {
               if (var2 != 11) {
@@ -449,7 +449,7 @@ final class tq {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1_ref), "tq.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1_ref), "tq.D(" + param0 + ')');
         }
     }
 
@@ -489,8 +489,8 @@ final class tq {
         try {
           try {
             var9 = DisplayNameSelectionPanel.field_F.getGraphics();
-            if (null == fh.field_t) {
-              fh.field_t = new java.awt.Font("Helvetica", 1, 13);
+            if (null == StatusMessageDialogSupport.field_t) {
+              StatusMessageDialogSupport.field_t = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
@@ -510,7 +510,7 @@ final class tq {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + 3 * param4, 2, -(param4 * 3) + 300, 30);
-              var10.setFont(fh.field_t);
+              var10.setFont(StatusMessageDialogSupport.field_t);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - param2.length() * 6) / 2, 22);
               var9.drawImage(FrameTimer.field_c, -152 + op.field_c / 2, -18 + gh.field_a / 2, (java.awt.image.ImageObserver) null);
@@ -525,7 +525,7 @@ final class tq {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(1 + var7, var8 + 1, 301, 31);
               var9.fillRect(2 + var7 + param4 * 3, 2 + var8, 300 - param4 * 3, 30);
-              var9.setFont(fh.field_t);
+              var9.setFont(StatusMessageDialogSupport.field_t);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, var7 + (304 - param2.length() * 6) / 2, 22 + var8);
             }
@@ -533,7 +533,7 @@ final class tq {
               field_c = (String) null;
             }
             if (op.field_a != null) {
-              var9.setFont(fh.field_t);
+              var9.setFont(StatusMessageDialogSupport.field_t);
               var9.setColor(java.awt.Color.white);
               var9.drawString(op.field_a, op.field_c / 2 - 6 * op.field_a.length() / 2, -26 + gh.field_a / 2);
             }
@@ -559,7 +559,7 @@ final class tq {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -601,7 +601,7 @@ final class tq {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

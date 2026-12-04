@@ -9,7 +9,7 @@ final class un extends UiPanel {
     static AccountRequestState field_Hb;
     private UiPanel field_Jb;
     private int field_Ob;
-    static b field_Lb;
+    static PlayerContextMenu field_Lb;
 
     private final boolean l(int param0) {
         StringBuilder discarded$15 = null;
@@ -362,7 +362,7 @@ final class un extends UiPanel {
         StringBuilder discarded$3 = null;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
-        this.a(0, param0);
+        this.layoutWidgetInRaster(0, param0);
         if (param1 <= 69) {
           return -110;
         }
@@ -389,7 +389,7 @@ final class un extends UiPanel {
             this.field_Kb.length() > 0) {
             VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
           }
-          if (gi.a((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
+          if (gi.canAppendAccountNameCharacter((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
             discarded$0 = this.field_Kb.append(TextureOperator.field_r);
           } else {
             if (0 == this.field_Kb.length() &&
@@ -442,20 +442,20 @@ final class un extends UiPanel {
         this.field_Ob = 0;
         try {
           this.field_Nb = new UiPanel(0L, param6, param4);
-          this.b(this.field_Nb, 127);
+          this.addChildWidget(this.field_Nb, 127);
           this.field_Jb = new UiPanel(0L, param7);
           this.field_Jb.field_A = 16764006;
-          this.b(this.field_Jb, 123);
+          this.addChildWidget(this.field_Jb, 123);
           this.field_Jb.field_J = "|";
           this.field_Kb = new StringBuilder(12);
-          var9_int = this.field_Nb.j(-21391);
-          this.field_Nb.a(80, var9_int, Archive.field_f, 3, 5);
-          this.field_Jb.a(81, var9_int, Archive.field_f, Archive.field_f + 3, 5);
+          var9_int = this.field_Nb.measurePreferredWidth(-21391);
+          this.field_Nb.setBoundsAndResetScroll(80, var9_int, Archive.field_f, 3, 5);
+          this.field_Jb.setBoundsAndResetScroll(81, var9_int, Archive.field_f, Archive.field_f + 3, 5);
           var10 = 5 + var9_int + 5;
           var11 = 3 + (3 + 2 * Archive.field_f);
           var12 = jf.a(var10, param2, param0, 1);
           var13 = dm.a(param3, 0, var11, param1);
-          this.a(123, var10, var11, var13, var12);
+          this.setBoundsAndResetScroll(123, var10, var11, var13, var12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -485,7 +485,7 @@ final class un extends UiPanel {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

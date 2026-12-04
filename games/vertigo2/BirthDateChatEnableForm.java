@@ -35,7 +35,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           CachedMaterialTextureSource.a((byte) 115, this.field_I.getYear(false), this.field_I.getDay(-32410), this.field_I.getMonthIndex(0));
           int var6_int = -75 / ((-63 - param2) / 51);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ql.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ql.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -67,7 +67,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     }
 
     final static void a(boolean param0, int param1, int param2) {
-        od stackIn_3_0;
+        ScrollableWidgetPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
         boolean stackIn_3_3;
@@ -90,8 +90,8 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;
-        b var16 = null;
-        b var17 = null;
+        PlayerContextMenu var16 = null;
+        PlayerContextMenu var17 = null;
         var15 = Vertigo2.field_L ? 1 : 0;
         try {
           stackIn_3_0 = RadialSelectorWidget.field_O.field_Lb;
@@ -99,7 +99,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           stackIn_3_2 = 2;
           stackIn_3_3 = param0;
           stackIn_4_4 = (RadialSelectorWidget.field_O.field_Lb == AlphaWidgetContainer.field_M);
-          var3_int = ((od) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -83, Archive.field_f + 2) ? 1 : 0;
+          var3_int = ((ScrollableWidgetPane) (Object) stackIn_3_0).layoutContentAndPollScroll(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -83, Archive.field_f + 2) ? 1 : 0;
           if (param1 >= -126) {
             return;
           }
@@ -119,20 +119,20 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             var7 = 0;
             if (var6.field_M == null) {
               var6.field_Jb = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var6.b(var6.field_Jb, 123);
+              var6.addChildWidget(var6.field_Jb, 123);
               var6.field_Ob = new UiPanel(0L, IterableNodeHashTable.field_b);
-              var6.b(var6.field_Ob, 122);
+              var6.addChildWidget(var6.field_Ob, 122);
               var7 = 1;
-              var6.i(-2147483648);
+              var6.inheritParentDrawStateInChildren(-2147483648);
             }
             var6.field_Fb = RadialSelectorWidget.field_O.field_Mb.field_Fb;
-            var6.field_Jb.a(85, var6.field_Fb, Archive.field_f, 0, 0);
+            var6.field_Jb.setBoundsAndResetScroll(85, var6.field_Fb, Archive.field_f, 0, 0);
             var8 = 0;
             if (null != var6.field_Ib &&
               !var6.field_Ib.equals("")) {
               var6.field_Ob.field_B = 16737894;
               var6.field_Ob.field_Db = RectangleTexturePrimitive.field_q;
-              var6.field_Ob.a(126, RectangleTexturePrimitive.field_q.field_x + 3, Archive.field_f, 0, 0);
+              var6.field_Ob.setBoundsAndResetScroll(126, RectangleTexturePrimitive.field_q.field_x + 3, Archive.field_f, 0, 0);
               var8 = 1;
             }
             var9 = 0;
@@ -150,12 +150,12 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             stackIn_20_0.field_S = stackIn_21_1;
             stackIn_24_0 = (var6.field_Jb.field_S.equals(var6.field_Mb)) ? 0 : 1;
             var11 = stackIn_24_0;
-            var6.field_Jb.a(104, var10, Archive.field_f, 0, var9);
+            var6.field_Jb.setBoundsAndResetScroll(104, var10, Archive.field_f, 0, var9);
             if (var3_int == 0) {
               var6.field_kb = Archive.field_f - var6.field_db;
             }
             if (var7 != 0) {
-              RadialSelectorWidget.field_O.field_Mb.a((byte) 84, (UiPanel) (var5), var6, 2);
+              RadialSelectorWidget.field_O.field_Mb.positionWidgetBelow((byte) 84, (UiPanel) (var5), var6, 2);
             }
             if (null != var6.field_Ob &&
               var6.field_Ob.field_pb) {
@@ -192,7 +192,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "ql.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "ql.A(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -223,7 +223,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

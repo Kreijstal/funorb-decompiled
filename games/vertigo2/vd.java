@@ -5,7 +5,7 @@ final class vd {
     static String field_c;
     static int field_a;
     static AccountRegistrationPanel field_b;
-    static od field_d;
+    static ScrollableWidgetPane field_d;
 
     final static void a(int param0, mp param1, int param2, int param3, int param4, mp param5) {
         try {
@@ -18,7 +18,7 @@ final class vd {
             field_a = -77;
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -45,11 +45,11 @@ final class vd {
           DisplacementTextureFilter.field_z = DisplacementTextureFilter.field_z + (var2_intLifetime2 >> 1);
           EditableTextField.field_P = EditableTextField.field_P + param0.readUnsignedShort((byte) -11);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static Sprite[] a(byte param0) {
+    final static Sprite[] createRgbSpritesFromDecodedSheet(byte param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -63,7 +63,7 @@ final class vd {
             var4 = SlopeMagnitudeTextureFilter.field_y[var2];
             var5 = new int[var3];
             for (var6 = 0; var3 > var6; var6++) {
-              var5[var6] = ChatHistoryAndClientUi.field_c[b.bitwiseAnd((int) var4[var6], 255)];
+              var5[var6] = ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd((int) var4[var6], 255)];
             }
             var1[var2] = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], var5);
           }

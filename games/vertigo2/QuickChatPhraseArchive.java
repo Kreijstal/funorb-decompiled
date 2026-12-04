@@ -50,17 +50,17 @@ final class QuickChatPhraseArchive {
           param0.next.previous = param0;
           param0.previous.next = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "jn.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "jn.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
     final static void a(int param0) {
-        StandardContentDialog.a(NanoFrameTimer.field_e, param0, param0 ^ 82);
-        StandardContentDialog.a(DiskArchiveRequest.field_G, 6, 86);
-        StandardContentDialog.a(ir.field_e, 8, param0 ^ 126);
-        StandardContentDialog.a(aa.field_Jb, 13, 80);
+        StandardContentDialog.createGameMenuScreens(NanoFrameTimer.field_e, param0, param0 ^ 82);
+        StandardContentDialog.createGameMenuScreens(DiskArchiveRequest.field_G, 6, 86);
+        StandardContentDialog.createGameMenuScreens(ir.field_e, 8, param0 ^ 126);
+        StandardContentDialog.createGameMenuScreens(aa.field_Jb, 13, 80);
         if (!mm.b(-12942)) {
-          StandardContentDialog.a(PauseMenuResources.field_c, 18, 127);
+          StandardContentDialog.createGameMenuScreens(PauseMenuResources.field_c, 18, 127);
         }
     }
 
@@ -117,7 +117,7 @@ final class QuickChatPhraseArchive {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class QuickChatPhraseArchive {
           }
           MatchResultsRequest.field_r.setRootStream(qc.field_v);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "jn.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "jn.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -195,7 +195,7 @@ final class QuickChatPhraseArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

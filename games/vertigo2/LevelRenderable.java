@@ -42,7 +42,7 @@ abstract class LevelRenderable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ abstract class LevelRenderable {
           un.field_Hb = LoginFlowResources.field_b;
           DateInputWidget.field_H = param4;
           GameOverlayResources.field_e = param1;
-          wn.field_d = param0;
+          RasterTextOverlay.field_d = param0;
           ArchiveProvider.field_b = param3;
           mp.field_f = null;
           AccountRegistrationPanel.field_S = param2;
@@ -120,7 +120,7 @@ abstract class LevelRenderable {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -136,13 +136,13 @@ abstract class LevelRenderable {
         try {
           var6_int = 39 % ((param1 + 35) / 40);
           for (var7 = param3; param5 >= var7; var7++) {
-            ki.a(-123, param4, vl.field_e[var7], param2, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-123, param4, vl.field_e[var7], param2, param0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var6), "bg.S(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var6), "bg.S(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

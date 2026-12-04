@@ -59,7 +59,7 @@ final class InvertTextureFilter extends TextureOperator {
           }
           CachedMaterialTextureSource.field_p = param4.field_M;
           CachedMaterialTextureSource.field_p.clear(0);
-          lh.field_b = new SecondaryNodeHashTable(param3);
+          LobbyConnectionState.field_b = new SecondaryNodeHashTable(param3);
           if (null == param0.field_M) {
             param0.field_M = new IntrusiveDeque();
           }
@@ -97,7 +97,7 @@ final class InvertTextureFilter extends TextureOperator {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -160,7 +160,7 @@ final class InvertTextureFilter extends TextureOperator {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

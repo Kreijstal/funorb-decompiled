@@ -64,7 +64,7 @@ final class ChatHistoryAndClientUi {
         kk.field_f.field_R = RichTextWidget.field_N.field_R;
         kk.field_f.field_O = 1;
         if (NumericDateInputWidget.field_P > 0) {
-          an.a(param9, -86, param3, param5);
+          AnimatedMenuBackdrop.a(param9, -86, param3, param5);
         }
         if (mp.field_b > 0) {
           MaskBlendTextureFilter.a(param0, param5, param9, param8 ^ -66, param3);
@@ -108,7 +108,7 @@ final class ChatHistoryAndClientUi {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "in.C(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "in.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class ChatHistoryAndClientUi {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ final class ChatHistoryAndClientUi {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -225,7 +225,7 @@ final class ChatHistoryAndClientUi {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "in.B(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "in.B(" + param0 + ',' + param1 + ')');
         }
     }
 

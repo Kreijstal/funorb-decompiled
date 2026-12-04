@@ -24,12 +24,12 @@ final class NormalMapTextureFilter extends TextureOperator {
 
     final static void a(aa param0, int param1) {
         try {
-          BirthDateChatEnableForm.field_L.b(param0, param1 ^ -120);
+          BirthDateChatEnableForm.field_L.addChildWidget(param0, param1 ^ -120);
           if (param1 != -1) {
             NormalMapTextureFilter.clearStaticReferences(-18);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bq.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bq.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -213,7 +213,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "bq.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "bq.A(" + param0 + ')');
         }
     }
 
@@ -251,7 +251,7 @@ final class NormalMapTextureFilter extends TextureOperator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

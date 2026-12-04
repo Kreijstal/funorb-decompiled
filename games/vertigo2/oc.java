@@ -80,7 +80,7 @@ final class oc extends IntrusiveNode {
             return null;
           }
           if (param1 == 0) {
-            var10 = an.enumerateDisplayModes(8315, param3);
+            var10 = AnimatedMenuBackdrop.enumerateDisplayModes(8315, param3);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -128,7 +128,7 @@ final class oc extends IntrusiveNode {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

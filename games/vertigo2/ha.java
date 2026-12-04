@@ -64,13 +64,13 @@ final class ha {
         try {
           VerticalGradientTextureFilter.field_z = param2;
           MusicPatchEnvelope.field_p = param5;
-          lh.field_c = param11;
+          LobbyConnectionState.field_c = param11;
           TextureDrawingPrimitive.field_c = param4;
           oq.field_G = param12;
           RandomLineTextureFilter.field_C = param6;
           MatchingFieldValidator.field_m = param3;
           LobbyPreviewResources.field_d = param1;
-          an.field_f = param8;
+          AnimatedMenuBackdrop.field_f = param8;
           rc.field_a = param10;
           SecondaryNodeHashTable.field_c = param13;
           ResizableModalDialog.field_O = param0;
@@ -80,19 +80,19 @@ final class ha {
           sf.field_a = gk.a(param14, "lobby", "allowspectators", true);
           gm.field_c = new String[5];
           gm.field_c[1] = DiskCacheWorker.field_k;
-          gm.field_c[0] = fh.field_x;
+          gm.field_c[0] = StatusMessageDialogSupport.field_x;
           gm.field_c[2] = QueuedPlayerSlot.field_q;
           gm.field_c[4] = IntHashTable.field_g;
           gm.field_c[3] = QuickChatParameterType.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
           CurveTextureFilter.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
-          ja.field_f = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
-          BufferedRandomAccessFile.field_j.b(CurveTextureFilter.field_C, 118);
+          ja.field_f = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          BufferedRandomAccessFile.field_j.addChildWidget(CurveTextureFilter.field_C, 118);
           if (MidiPcmStream.field_S) {
-            BufferedRandomAccessFile.field_j.b(ArchiveRequest.field_v, 121);
+            BufferedRandomAccessFile.field_j.addChildWidget(ArchiveRequest.field_v, 121);
           }
-          BufferedRandomAccessFile.field_j.b(ja.field_f, 123);
+          BufferedRandomAccessFile.field_j.addChildWidget(ja.field_f, 123);
           ja.field_f.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, param9 - 27);
           ja.field_f.field_Lb.field_ab = 1;
           var23 = ja.field_f.field_Lb;
@@ -109,9 +109,9 @@ final class ha {
           GamePanelPresentation.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
           SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, ClampTextureFilter.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
-          CachedArchiveSource.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
-          b.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
-          b.field_h.field_lb = MidiPcmStream.field_S;
+          CachedArchiveSource.field_v = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          PlayerContextMenu.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
+          PlayerContextMenu.field_h.field_lb = MidiPcmStream.field_S;
           stackIn_6_0 = null;
           stackIn_6_1 = null;
           stackIn_6_2 = 0L;
@@ -127,28 +127,28 @@ final class ha {
           }
           la.field_f = new UiPanel(stackIn_6_2, stackIn_6_3, ((String) (Object) stackIn_7_4).toUpperCase());
           QuickChatCategoryDefinition.field_A = new UiPanel(0L, (UiPanel) null);
-          QuickChatCategoryDefinition.field_A.b(qn.field_s, 123);
-          QuickChatCategoryDefinition.field_A.b(ja.field_b, 125);
-          ja.field_b.b(PauseMenuResources.field_a, param9 + 124);
-          ja.field_b.b(mn.field_n, 120);
-          ja.field_b.b(QuickChatParameterType.field_f, param9 ^ 121);
+          QuickChatCategoryDefinition.field_A.addChildWidget(qn.field_s, 123);
+          QuickChatCategoryDefinition.field_A.addChildWidget(ja.field_b, 125);
+          ja.field_b.addChildWidget(PauseMenuResources.field_a, param9 + 124);
+          ja.field_b.addChildWidget(mn.field_n, 120);
+          ja.field_b.addChildWidget(QuickChatParameterType.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
-            ja.field_b.b(GamePanelPresentation.field_b, 125);
+            ja.field_b.addChildWidget(GamePanelPresentation.field_b, 125);
           }
-          ja.field_b.b(SocialListPlayerRow.field_Nb, 122);
-          ja.field_b.b(MouseInputHandler.field_b, 120);
-          ja.field_b.b(CachedArchiveSource.field_v, 123);
+          ja.field_b.addChildWidget(SocialListPlayerRow.field_Nb, 122);
+          ja.field_b.addChildWidget(MouseInputHandler.field_b, 120);
+          ja.field_b.addChildWidget(CachedArchiveSource.field_v, 123);
           if (MidiPcmStream.field_S) {
-            QuickChatCategoryDefinition.field_A.b(b.field_h, 118);
+            QuickChatCategoryDefinition.field_A.addChildWidget(PlayerContextMenu.field_h, 118);
           }
-          QuickChatCategoryDefinition.field_A.b(la.field_f, param9 + 123);
+          QuickChatCategoryDefinition.field_A.addChildWidget(la.field_f, param9 + 123);
           DialogMessagePane.field_I = new UiPanel(0L, AccountRequestState.field_b);
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
           gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, LinearRemapTextureFilter.field_y.toUpperCase());
           oc.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
-          oc.field_v.b(DialogMessagePane.field_I, 118);
-          oc.field_v.b(gb.field_c, 119);
+          oc.field_v.addChildWidget(DialogMessagePane.field_I, 118);
+          oc.field_v.addChildWidget(gb.field_c, 119);
           ViewportAndTextDrawing.field_a = new UiPanel(0L, ua.field_c);
           ViewportAndTextDrawing.field_a.inheritDefinedStyleProperties(AccountRequestState.field_b, -83);
           var16 = ViewportAndTextDrawing.field_a;
@@ -159,13 +159,13 @@ final class ha {
           CrossPatternTextureFilter.field_D.field_O = 1;
           uc.field_a = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ClampTextureFilter.field_z = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
-          vd.field_d = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
-          DebouncedFieldValidator.field_g.b(CrossPatternTextureFilter.field_D, 118);
-          DebouncedFieldValidator.field_g.b(uc.field_a, param9 + 125);
+          vd.field_d = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          DebouncedFieldValidator.field_g.addChildWidget(CrossPatternTextureFilter.field_D, 118);
+          DebouncedFieldValidator.field_g.addChildWidget(uc.field_a, param9 + 125);
           if (MidiPcmStream.field_S) {
-            DebouncedFieldValidator.field_g.b(ClampTextureFilter.field_z, 119);
+            DebouncedFieldValidator.field_g.addChildWidget(ClampTextureFilter.field_z, 119);
           }
-          DebouncedFieldValidator.field_g.b(vd.field_d, 124);
+          DebouncedFieldValidator.field_g.addChildWidget(vd.field_d, 124);
           DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, pb.field_a.toUpperCase());
           QuickChatCategoryDefinition.field_x = new UiPanel(0L, j.field_q);
           PixelCacheSlot.field_s = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
@@ -199,7 +199,7 @@ final class ha {
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param7; var17_intLifetime3++) {
             IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, fm.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
-            array$2 = new nk[b.bitwiseAnd((int) oq.field_G[var17_intLifetime3], 255) + 1];
+            array$2 = new nk[PlayerContextMenu.bitwiseAnd((int) oq.field_G[var17_intLifetime3], 255) + 1];
             LabeledWidgetContainer.field_S[var17_intLifetime3 + 4] = array$2;
             LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r);
             for (var18 = 0; (255 & oq.field_G[var17_intLifetime3]) > var18; var18++) {
@@ -237,7 +237,7 @@ final class ha {
               }
             }
           }
-          fo.field_f = new UiPanel(0L, SpriteState.field_u);
+          GameMenuScreen.field_f = new UiPanel(0L, SpriteState.field_u);
           hd.field_g = new UiPanel(0L, SpriteState.field_u);
           kk.field_f = new UiPanel(0L, RichTextWidget.field_N);
           kk.field_f.inheritDefinedStyleProperties(AccountRequestState.field_b, -86);
@@ -245,24 +245,24 @@ final class ha {
           kk.field_f.field_ab = 1;
           var17.field_O = 1;
           lb.field_c = new UiPanel(0L, (UiPanel) null);
-          lb.field_c.b(QuickChatCategoryDefinition.field_x, 120);
-          lb.field_c.b(PixelCacheSlot.field_s, 118);
-          PixelCacheSlot.field_s.b(pc.field_b, 121);
+          lb.field_c.addChildWidget(QuickChatCategoryDefinition.field_x, 120);
+          lb.field_c.addChildWidget(PixelCacheSlot.field_s, 118);
+          PixelCacheSlot.field_s.addChildWidget(pc.field_b, 121);
           for (var18Lifetime2 = 0; 4 + param7 > var18Lifetime2; var18Lifetime2++) {
             if ((1 != var18Lifetime2 ||
               !(rc.field_a.length < 2)) && (var18Lifetime2 != 3 ||
               !(ResizableModalDialog.field_O <= 1))) {
-              PixelCacheSlot.field_s.b(IterableNodeHashTable.field_h[var18Lifetime2], param9 + 121);
+              PixelCacheSlot.field_s.addChildWidget(IterableNodeHashTable.field_h[var18Lifetime2], param9 + 121);
               for (var19 = 0; LabeledWidgetContainer.field_S[var18Lifetime2].length > var19; var19++) {
                 if (LabeledWidgetContainer.field_S[var18Lifetime2][var19] != null) {
-                  PixelCacheSlot.field_s.b(LabeledWidgetContainer.field_S[var18Lifetime2][var19], 123);
+                  PixelCacheSlot.field_s.addChildWidget(LabeledWidgetContainer.field_S[var18Lifetime2][var19], 123);
                 }
               }
             }
           }
-          lb.field_c.b(fo.field_f, 119);
-          lb.field_c.b(hd.field_g, 123);
-          lb.field_c.b(kk.field_f, 118);
+          lb.field_c.addChildWidget(GameMenuScreen.field_f, 119);
+          lb.field_c.addChildWidget(hd.field_g, 123);
+          lb.field_c.addChildWidget(kk.field_f, 118);
           ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
           Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
           return;
@@ -336,7 +336,7 @@ final class ha {
           } else {
             stackIn_106_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_105_1).append(stackIn_106_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_105_1).append(stackIn_106_2).append(')').toString());
         }
     }
 
@@ -355,7 +355,7 @@ final class ha {
           }
         }
         if (ArchiveRequest.field_y > 0) {
-          CachedNoisePermutation.i(202);
+          CachedNoisePermutation.layoutSlidingLobbyPanels(202);
         }
         if (NumericDateInputWidget.field_P > 0) {
           SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
@@ -460,7 +460,7 @@ final class ha {
         MidiPcmStream.a(param2, param3, param0, 0, param4);
         TextLayout.field_g.setAsRasterTarget(-60);
         for (var10Lifetime2 = 0; this.field_e.field_F.length > var10Lifetime2; var10Lifetime2++) {
-          this.field_e.field_F[var10Lifetime2] = b.bitwiseAnd(this.field_e.field_F[var10Lifetime2], this.field_c.field_F[var10Lifetime2]);
+          this.field_e.field_F[var10Lifetime2] = PlayerContextMenu.bitwiseAnd(this.field_e.field_F[var10Lifetime2], this.field_c.field_F[var10Lifetime2]);
         }
         this.field_e.draw(var8, var9);
         return;

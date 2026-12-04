@@ -28,7 +28,7 @@ final class GzipDecompressor {
             CachedMaterialTextureSource.field_p.clear(0);
             CachedMaterialTextureSource.field_p = null;
           }
-          lh.field_b = null;
+          LobbyConnectionState.field_b = null;
           if (null != kq.field_Rb) {
             kq.field_Rb.clear(0);
             kq.field_Rb = null;
@@ -47,7 +47,7 @@ final class GzipDecompressor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "k.B(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "k.B(" + param0 + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class GzipDecompressor {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

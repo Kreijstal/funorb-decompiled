@@ -74,13 +74,13 @@ final class GameplayScreen {
           TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e | var4_int;
           LevelRenderable.field_b.addFirst(new QueuedPlayerSlot(param1), false);
           if (!this.field_c) {
-            ProgressDialog.field_eb.addFirst(new nf(param1, param2, RectangleTexturePrimitive.field_j, sk.field_b, GrowableIntArray.field_j, ki.field_c), false);
+            ProgressDialog.field_eb.addFirst(new nf(param1, param2, RectangleTexturePrimitive.field_j, sk.field_b, GrowableIntArray.field_j, RasterSpanAndClientResources.field_c), false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.M(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tr.M(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ final class GameplayScreen {
           uh.field_Wb.writeInt(ChatPanelTransitionState.field_b, param1 ^ -24066);
           uh.field_Wb.writeInt(MatchSession.field_k, 0);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.J(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tr.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.N(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.N(" + param0 + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.P(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.P(" + param0 + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class GameplayScreen {
         try {
           field_e = null;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.L(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tr.L(" + param0 + ')');
         }
     }
 
@@ -230,30 +230,30 @@ final class GameplayScreen {
                   break;
                 case 4:
                   GrowableIntArray.field_j = GrowableIntArray.field_j - 1;
-                  sk.field_b = sk.field_b - ki.field_c;
+                  sk.field_b = sk.field_b - RasterSpanAndClientResources.field_c;
                   if (var12 == 0) {
                     break;
                   }
                 case 3:
                   GrowableIntArray.field_j = GrowableIntArray.field_j + 1;
-                  sk.field_b = sk.field_b + ki.field_c;
+                  sk.field_b = sk.field_b + RasterSpanAndClientResources.field_c;
                   if (var12 == 0) {
                     break;
                   }
                 case 2:
-                  ki.field_c = ki.field_c - 1;
+                  RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c - 1;
                   sk.field_b = sk.field_b - GrowableIntArray.field_j;
                   if (var12 == 0) {
                     break;
                   }
                 case 1:
                   sk.field_b = sk.field_b + GrowableIntArray.field_j;
-                  ki.field_c = ki.field_c + 1;
+                  RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c + 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 0:
-                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | ki.field_c + sk.field_b << 17;
+                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | RasterSpanAndClientResources.field_c + sk.field_b << 17;
                   break;
               }
               var5 = (gi.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
@@ -360,7 +360,7 @@ final class GameplayScreen {
             LinearRemapTextureFilter.a(MatchingFieldValidator.field_o, false, 4);
           }
           var3_int = this.field_D.getLevelIndex(-6133);
-          if (null == fo.field_e &&
+          if (null == GameMenuScreen.field_e &&
             this.field_D.field_r.getSimulationPhase(9979) == 1) {
             LinearRemapTextureFilter.a(WeaveTextureFilter.field_B[var3_int % WeaveTextureFilter.field_B.length], false, 4);
           }
@@ -501,25 +501,25 @@ final class GameplayScreen {
                 var7 = (LobbyAndRasterUtilities.field_d.field_s ^ var6 + DebouncedFieldValidator.field_f) % 5;
                 switch (var7) {
                   case 0:
-                    RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | sk.field_b + ki.field_c << 17;
+                    RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | sk.field_b + RasterSpanAndClientResources.field_c << 17;
                     break;
                   case 2:
                     sk.field_b = sk.field_b - GrowableIntArray.field_j;
-                    ki.field_c = ki.field_c - 1;
+                    RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c - 1;
                     break;
                   case 3:
-                    sk.field_b = sk.field_b + ki.field_c;
+                    sk.field_b = sk.field_b + RasterSpanAndClientResources.field_c;
                     GrowableIntArray.field_j = GrowableIntArray.field_j + 1;
                   default:
                     break;
                   case 4:
-                    sk.field_b = sk.field_b - ki.field_c;
+                    sk.field_b = sk.field_b - RasterSpanAndClientResources.field_c;
                     GrowableIntArray.field_j = GrowableIntArray.field_j - 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 1:
-                    ki.field_c = ki.field_c + 1;
+                    RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c + 1;
                     sk.field_b = sk.field_b + GrowableIntArray.field_j;
                     break;
                 }
@@ -629,7 +629,7 @@ final class GameplayScreen {
                   var5 = var5 | ConstantMonochromeTextureFilter.field_B[(var6 + 0) % 4];
                 }
                 if (UiPanel.field_eb[StandardContentDialog.field_gb] ||
-                  UiPanel.field_eb[od.field_Mb]) {
+                  UiPanel.field_eb[ScrollableWidgetPane.field_Mb]) {
                   var5 = var5 | ConstantMonochromeTextureFilter.field_B[(var6 + 2) % 4];
                 }
                 if (UiPanel.field_eb[QuickChatPhraseDefinition.field_u] ||
@@ -648,7 +648,7 @@ final class GameplayScreen {
                 var5 = var5 | ConstantMonochromeTextureFilter.field_B[(var6 + 0) % 4];
               }
               if (UiPanel.field_eb[StandardContentDialog.field_gb] ||
-                UiPanel.field_eb[od.field_Mb]) {
+                UiPanel.field_eb[ScrollableWidgetPane.field_Mb]) {
                 var5 = var5 | ConstantMonochromeTextureFilter.field_B[(var6 + 2) % 4];
               }
               if (UiPanel.field_eb[QuickChatPhraseDefinition.field_u] ||
@@ -721,12 +721,12 @@ final class GameplayScreen {
               if (this.field_D.field_j != 3) {
                 LobbyAndRasterUtilities.field_d.a(2, false);
                 lc.field_d = false;
-                an.field_c = true;
+                AnimatedMenuBackdrop.field_c = true;
                 if (var12 != 0) {
-                  MaskBlendTextureFilter.a((byte) -78, true, LevelRenderer.field_n, 20);
+                  MaskBlendTextureFilter.requestGameMenuTransition((byte) -78, true, LevelRenderer.field_n, 20);
                 }
               } else {
-                MaskBlendTextureFilter.a((byte) -78, true, LevelRenderer.field_n, 20);
+                MaskBlendTextureFilter.requestGameMenuTransition((byte) -78, true, LevelRenderer.field_n, 20);
               }
             }
             decompiledFrameRemainder0 = (var12 != 0);
@@ -811,7 +811,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "tr.B(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "tr.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -844,8 +844,8 @@ final class GameplayScreen {
               if (this.field_D.field_r.field_n >= 100 &&
                 1 == this.field_D.field_r.getSimulationPhase(9979)) {
                 var8 += 5;
-                var4Lifetime1 = DefaultTextWidgetRenderer.field_s.a(1, LevelRenderable.field_a);
-                DefaultTextWidgetRenderer.field_s.a(LevelRenderable.field_a, 16777215, -1, 320, var8 + DefaultTextWidgetRenderer.field_s.field_k, 2);
+                var4Lifetime1 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, LevelRenderable.field_a);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(LevelRenderable.field_a, 16777215, -1, 320, var8 + DefaultTextWidgetRenderer.field_s.field_k, 2);
               }
             }
             if (this.field_D.field_r.getSimulationPhase(9979) == 1) {
@@ -859,7 +859,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.A(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.A(" + param0 + ')');
         }
     }
 
@@ -877,7 +877,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.O(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.O(" + param0 + ')');
         }
     }
 
@@ -888,7 +888,7 @@ final class GameplayScreen {
             this.field_C = 108;
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tr.D(" + param0 + ')');
         }
     }
 
@@ -911,7 +911,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.E(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.E(" + param0 + ')');
         }
     }
 
@@ -922,7 +922,7 @@ final class GameplayScreen {
         try {
           this.field_r = param1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.K(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "tr.K(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -947,26 +947,26 @@ final class GameplayScreen {
               if (TextureDrawingPrimitive.field_e == 0) {
                 if (uh.field_Xb != null) {
                   var3_int = param1 ? 1 : 0;
-                  MaskBlendTextureFilter.a((byte) -113, var3_int != 0, LevelRenderer.field_n, 5);
+                  MaskBlendTextureFilter.requestGameMenuTransition((byte) -113, var3_int != 0, LevelRenderer.field_n, 5);
                   if (var4 == 0) {
                     return;
                   }
                 }
                 if (j.field_n == null) {
                   var3_int = param1 ? 1 : 0;
-                  MaskBlendTextureFilter.a((byte) -85, var3_int != 0, LevelRenderer.field_n, 0);
+                  MaskBlendTextureFilter.requestGameMenuTransition((byte) -85, var3_int != 0, LevelRenderer.field_n, 0);
                   if (var4 == 0) {
                     return;
                   }
                 }
                 var3_int = param1 ? 1 : 0;
-                MaskBlendTextureFilter.a((byte) -100, var3_int != 0, LevelRenderer.field_n, 19);
+                MaskBlendTextureFilter.requestGameMenuTransition((byte) -100, var3_int != 0, LevelRenderer.field_n, 19);
                 if (var4 == 0) {
                   return;
                 }
               }
               var3_intLifetime3 = param1 ? 1 : 0;
-              MaskBlendTextureFilter.a((byte) -53, var3_intLifetime3 != 0, LevelRenderer.field_n, 9);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) -53, var3_intLifetime3 != 0, LevelRenderer.field_n, 9);
               if (var4 == 0) {
                 return;
               }
@@ -976,19 +976,19 @@ final class GameplayScreen {
               AnimationSkeleton.field_y != null ||
               null != j.field_n) {
               var3_intLifetime1 = param1 ? 1 : 0;
-              MaskBlendTextureFilter.a((byte) 100, var3_intLifetime1 != 0, LevelRenderer.field_n, 10);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) 100, var3_intLifetime1 != 0, LevelRenderer.field_n, 10);
               if (var4 == 0) {
                 return;
               }
             }
             var3_intLifetime2 = param1 ? 1 : 0;
-            MaskBlendTextureFilter.a((byte) 121, var3_intLifetime2 != 0, LevelRenderer.field_n, 0);
+            MaskBlendTextureFilter.requestGameMenuTransition((byte) 121, var3_intLifetime2 != 0, LevelRenderer.field_n, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "tr.G(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "tr.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1086,7 +1086,7 @@ final class GameplayScreen {
           } else {
             stackIn_66_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_65_1).append(stackIn_66_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_65_1).append(stackIn_66_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1111,7 +1111,7 @@ final class GameplayScreen {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1191,25 +1191,25 @@ final class GameplayScreen {
               switch (var4) {
                 case 1:
                   sk.field_b = sk.field_b + GrowableIntArray.field_j;
-                  ki.field_c = ki.field_c + 1;
+                  RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c + 1;
                   break;
                 case 2:
                   sk.field_b = sk.field_b - GrowableIntArray.field_j;
-                  ki.field_c = ki.field_c - 1;
+                  RasterSpanAndClientResources.field_c = RasterSpanAndClientResources.field_c - 1;
                   break;
                 case 3:
-                  sk.field_b = sk.field_b + ki.field_c;
+                  sk.field_b = sk.field_b + RasterSpanAndClientResources.field_c;
                   GrowableIntArray.field_j = GrowableIntArray.field_j + 1;
                 default:
                   break;
                 case 4:
                   GrowableIntArray.field_j = GrowableIntArray.field_j - 1;
-                  sk.field_b = sk.field_b - ki.field_c;
+                  sk.field_b = sk.field_b - RasterSpanAndClientResources.field_c;
                   if (var8 == 0) {
                     break;
                   }
                 case 0:
-                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | ki.field_c + sk.field_b << 17;
+                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | RasterSpanAndClientResources.field_c + sk.field_b << 17;
                   break;
               }
               var4 = (gi.field_u + ProxySocketConnector.field_e * DebouncedFieldValidator.field_f) % 8;
@@ -1352,7 +1352,7 @@ final class GameplayScreen {
             }
             if (var2_int != 0) {
               var4 = var3;
-              MaskBlendTextureFilter.a((byte) 36, false, LevelRenderer.field_n, var4);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) 36, false, LevelRenderer.field_n, var4);
               return;
             }
           }
@@ -1431,7 +1431,7 @@ final class GameplayScreen {
                 this.field_G.startFocusTransition((byte) -17, var2_int, this.field_n);
                 if ((var8 != 0) && ((StandardContentDialog.field_gb == DebouncedFieldValidator.field_f &&
                   !RetryAndFullscreenState.field_o ||
-                  DebouncedFieldValidator.field_f == od.field_Mb) && !this.field_G.isFocusTransitionActive(true))) {
+                  DebouncedFieldValidator.field_f == ScrollableWidgetPane.field_Mb) && !this.field_G.isFocusTransitionActive(true))) {
                   var2_int = this.field_n;
                   this.field_n = this.field_n + 1;
                   if (this.field_n >= this.field_D.field_l.length) {
@@ -1443,7 +1443,7 @@ final class GameplayScreen {
             } else {
               if ((StandardContentDialog.field_gb == DebouncedFieldValidator.field_f &&
                 !RetryAndFullscreenState.field_o ||
-                DebouncedFieldValidator.field_f == od.field_Mb) && !this.field_G.isFocusTransitionActive(true)) {
+                DebouncedFieldValidator.field_f == ScrollableWidgetPane.field_Mb) && !this.field_G.isFocusTransitionActive(true)) {
                 var2_int = this.field_n;
                 this.field_n = this.field_n + 1;
                 if (this.field_n >= this.field_D.field_l.length) {
@@ -1503,7 +1503,7 @@ final class GameplayScreen {
             MatchSession.field_k = 0;
             RichTextLayout.field_l = 0;
             ByteStorage.a(this.field_D.field_e, this.field_D.field_l[0].field_H, true);
-            MaskBlendTextureFilter.a((byte) -66, false, LevelRenderer.field_n, 20);
+            MaskBlendTextureFilter.requestGameMenuTransition((byte) -66, false, LevelRenderer.field_n, 20);
           }
           if (this.field_A) {
             regionExit3: {
@@ -1610,7 +1610,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var2), "tr.I(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var2), "tr.I(" + param0 + ')');
         }
     }
 
@@ -1637,7 +1637,7 @@ final class GameplayScreen {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1665,7 +1665,7 @@ final class GameplayScreen {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -1885,7 +1885,7 @@ final class GameplayScreen {
                   var8_ref_String = ResignationAndConnectionState.field_c;
                 }
                 if (decompiledFrameRemainder4) {
-                  DefaultTextWidgetRenderer.field_s.a(616, param1 ^ 65, 16777215, var7_intLifetime1 * 14 + 140, -1, var8_ref_String);
+                  DefaultTextWidgetRenderer.field_s.renderRightAlignedText(616, param1 ^ 65, 16777215, var7_intLifetime1 * 14 + 140, -1, var8_ref_String);
                 }
                 var7_intLifetime1++;
               }
@@ -1922,11 +1922,11 @@ final class GameplayScreen {
               var8Lifetime1 = 15;
               var9 = var8Lifetime1 * 2 + (int)np.field_Nb;
               var10 = var8Lifetime1 * 2 + ArchiveNetworkClient.field_c.field_z;
-              DefaultTextWidgetRenderer.field_s.b(93);
+              DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(93);
               FullscreenFocusCanvas.a(false, 25, var9, 3 + td.field_c.field_C - var10);
               stackIn_171_0 = (var7_intLifetime1Lifetime1 != 0) ? 14586368 : 16777215;
               var11_intLifetime1 = stackIn_171_0;
-              DefaultTextWidgetRenderer.field_s.a(j.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)np.field_Nb / 2 + 25), td.field_c.field_C - var8Lifetime1, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(j.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)np.field_Nb / 2 + 25), td.field_c.field_C - var8Lifetime1, 2);
             }
             var7 = this.field_D.field_l[this.field_n];
             if (null != DefaultTextWidgetRenderer.field_s &&
@@ -2017,7 +2017,7 @@ final class GameplayScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3_ref), "tr.Q(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3_ref), "tr.Q(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2060,7 +2060,7 @@ final class GameplayScreen {
           RectangleTexturePrimitive.field_j = 0;
           hj.field_c = 2035;
           RangeMaskTextureFilter.field_B = 43310;
-          ki.field_c = 126;
+          RasterSpanAndClientResources.field_c = 126;
           GrowableIntArray.field_j = 8522;
           sk.field_b = 42354;
           MatchSession.field_k = 1986;
@@ -2169,7 +2169,7 @@ final class GameplayScreen {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

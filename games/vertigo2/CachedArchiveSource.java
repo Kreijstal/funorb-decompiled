@@ -5,7 +5,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private int field_A;
     private byte[] field_g;
     static Sprite[] field_r;
-    static od field_v;
+    static ScrollableWidgetPane field_v;
     private int field_z;
     private DiskCacheWorker field_p;
     private ArchiveRequest field_s;
@@ -45,7 +45,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           var1_intLifetime1 = -28 / ((param0 + 6) / 43);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "uk.D(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "uk.D(" + param0 + ')');
         }
     }
 
@@ -538,7 +538,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           oc.field_r = param0;
           hd.field_b = param1;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "uk.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "uk.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -627,7 +627,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

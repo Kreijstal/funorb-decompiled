@@ -13,7 +13,7 @@ abstract class ByteStorage {
         if (param0 != 127) {
           field_a = (String) null;
         }
-        return TileTextureFilter.a((byte) -125, ie.field_Nb, sm.field_Kb);
+        return TileTextureFilter.a((byte) -125, VerticalScrollbar.field_Nb, sm.field_Kb);
     }
 
     abstract byte[] getBytes(int param0);
@@ -73,7 +73,7 @@ abstract class ByteStorage {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ abstract class ByteStorage {
           var6 = new tn(param2, param5, param4, param3, param1);
           ChatHistoryAndClientUi.appendBoundedChatHistory(var6, 640);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -320,7 +320,7 @@ abstract class ByteStorage {
             } else {
               stackIn_113_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_109_0), ((StringBuilder) (Object) stackIn_112_1).append(stackIn_113_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_109_0), ((StringBuilder) (Object) stackIn_112_1).append(stackIn_113_2).append(',').append(param4).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

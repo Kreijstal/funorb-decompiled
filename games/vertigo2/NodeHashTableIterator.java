@@ -190,7 +190,7 @@ final class NodeHashTableIterator implements Iterator {
               SpriteState.h(0);
             } else {
               var4_ref_String = SpriteState.field_D.toString();
-              if (!wn.a(var4_ref_String, 0)) {
+              if (!RasterTextOverlay.containsCurrentPasswordIgnoringCase(var4_ref_String, 0)) {
                 var5 = TextureMaterialProperties.field_g;
                 if (var5 == 0 &&
                   BezierTexturePrimitive.field_j != null) {
@@ -241,7 +241,7 @@ final class NodeHashTableIterator implements Iterator {
         discarded$0 = SpriteState.field_D.append((char) var4);
         var5Lifetime1 = 485;
         var17 = ValidationStatusWidget.field_V;
-        var16 = jk.a(15709, var17);
+        var16 = jk.prefixChatRankIcon(15709, var17);
         var19 = var16;
         if (TextureMaterialProperties.field_g != 2) {
           var7 = "";
@@ -264,7 +264,7 @@ final class NodeHashTableIterator implements Iterator {
                 return true;
               }
               if (!ViewportSizingController.field_t) {
-                var31 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+                var31 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, VerticalScrollbar.field_Rb, -112) + "] ";
                 var32 = var31 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var32);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -273,7 +273,7 @@ final class NodeHashTableIterator implements Iterator {
                 return true;
               }
               if (null == LoginCredentialRequest.field_a) {
-                var29 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+                var29 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, VerticalScrollbar.field_Rb, -112) + "] ";
                 var30 = var29 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var30);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -293,7 +293,7 @@ final class NodeHashTableIterator implements Iterator {
           }
           if (BezierTexturePrimitive.field_j != null) {
             if (!ViewportSizingController.field_t) {
-              var36 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+              var36 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, VerticalScrollbar.field_Rb, -112) + "] ";
               var37 = var36 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var37);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -302,7 +302,7 @@ final class NodeHashTableIterator implements Iterator {
               return true;
             }
             if (null == LoginCredentialRequest.field_a) {
-              var34 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+              var34 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, VerticalScrollbar.field_Rb, -112) + "] ";
               var35 = var34 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var35);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -349,7 +349,7 @@ final class NodeHashTableIterator implements Iterator {
           this.field_a = param0;
           this.reset(-120);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "gf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

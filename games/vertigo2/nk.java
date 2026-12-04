@@ -28,10 +28,10 @@ final class nk extends UiPanel {
         var4 = -param0;
         var5 = -param0;
         if (null != this.field_Lb) {
-          var4 = this.field_Lb.j(-21391);
+          var4 = this.field_Lb.measurePreferredWidth(-21391);
         }
         if (this.field_Jb != null) {
-          var5 = this.field_Jb.b(2, -param0 + (-param2 + this.field_Fb - var4) - param2);
+          var5 = this.field_Jb.measureContentWidth(2, -param0 + (-param2 + this.field_Fb - var4) - param2);
         }
         var6 = param2 + var5 + (param2 + var4) + param0;
         if (param1 != 29138) {
@@ -48,13 +48,13 @@ final class nk extends UiPanel {
           param2 = param2 + (-var6 + this.field_Fb);
         }
         if (this.field_Lb != null) {
-          this.field_Lb.a(123, var4, this.field_db, 0, param2);
+          this.field_Lb.setBoundsAndResetScroll(123, var4, this.field_db, 0, param2);
           this.field_Lb.field_ab = this.field_ab;
         }
         if (this.field_Jb == null) {
           return;
         }
-        this.field_Jb.a(79, var5, this.field_db, 0, param0 + (param2 + var4));
+        this.field_Jb.setBoundsAndResetScroll(79, var5, this.field_db, 0, param0 + (param2 + var4));
         if (this.field_Lb != null) {
           this.field_Jb.field_O = 0;
         } else {
@@ -64,7 +64,7 @@ final class nk extends UiPanel {
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        this.a(86, param1, param3, param0, param6);
+        this.setBoundsAndResetScroll(86, param1, param3, param0, param6);
         if (param5 == 1) {
           this.a(param2, 29138, param4);
           return;
@@ -200,7 +200,7 @@ final class nk extends UiPanel {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 
@@ -214,21 +214,21 @@ final class nk extends UiPanel {
           nk.a(-81, (String[][]) null, (Archive) null, (byte) -46, -84, (byte[]) null, (Sprite[][]) null, (String[][]) null, (String[]) null, (byte[]) null, (String[]) null, (Sprite[][]) null, (Archive) null, (Archive) null, (int[]) null, 45, true, (IndexedSprite[]) null, (int[]) null);
           var4 = -param1;
           if (this.field_Lb != null) {
-            var4 = this.field_Lb.j(-21391);
+            var4 = this.field_Lb.measurePreferredWidth(-21391);
           }
           var5 = -param1;
           if (null != this.field_Jb) {
-            var5 = this.field_Jb.j(-21391);
+            var5 = this.field_Jb.measurePreferredWidth(-21391);
           }
           return param0 + (var4 + param1) - (-var5 - param0);
         }
         var4Lifetime1 = -param1;
         if (this.field_Lb != null) {
-          var4Lifetime1 = this.field_Lb.j(-21391);
+          var4Lifetime1 = this.field_Lb.measurePreferredWidth(-21391);
         }
         var5Lifetime1 = -param1;
         if (null != this.field_Jb) {
-          var5Lifetime1 = this.field_Jb.j(-21391);
+          var5Lifetime1 = this.field_Jb.measurePreferredWidth(-21391);
         }
         return param0 + (var4Lifetime1 + param1) - (-var5Lifetime1 - param0);
     }
@@ -252,14 +252,14 @@ final class nk extends UiPanel {
           if (param4 != null) {
             this.field_Lb = new UiPanel(0L, param2);
             this.field_Lb.field_Db = param4;
-            this.b(this.field_Lb, 119);
+            this.addChildWidget(this.field_Lb, 119);
           }
           if (param5 != null) {
             this.field_Jb = new UiPanel(0L, param3, param5);
-            this.b(this.field_Jb, 122);
-            this.i(-2147483648);
+            this.addChildWidget(this.field_Jb, 122);
+            this.inheritParentDrawStateInChildren(-2147483648);
           } else {
-            this.i(-2147483648);
+            this.inheritParentDrawStateInChildren(-2147483648);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -296,7 +296,7 @@ final class nk extends UiPanel {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 

@@ -115,7 +115,7 @@ final class mh {
         try {
           var17 = (IndexedSprite[]) null;
           var16 = (int[]) null;
-          wn.a(param8, param13, param7, param9, (IndexedSprite[]) null, param5, param4, (byte) -42, param10, param12, param14, param3, param2, param1, param11, (int[]) null, param6);
+          RasterTextOverlay.initializeLobbyInterface(param8, param13, param7, param9, (IndexedSprite[]) null, param5, param4, (byte) -42, param10, param12, param14, param3, param2, param1, param11, (int[]) null, param6);
           if (!param0) {
             field_a = true;
           }
@@ -190,7 +190,7 @@ final class mh {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 

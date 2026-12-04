@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl extends IntrusiveNode {
+final class DelayedIncomingPacket extends IntrusiveNode {
     byte[] field_n;
     static UiPanel[] field_q;
     static String field_o;
@@ -49,17 +49,17 @@ final class hl extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
-    hl(long param0, int param1, byte[] param2) {
+    DelayedIncomingPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_n = param2;
           this.field_r = param1;
           this.field_p = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hl.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "hl.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

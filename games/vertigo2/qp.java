@@ -100,7 +100,7 @@ final class qp {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class qp {
         return param0 + 1;
     }
 
-    public static void a(int param0) {
+    public static void clearSharedCacheAndText(int param0) {
         field_g = null;
         field_c = null;
         if (param0 != -19721) {

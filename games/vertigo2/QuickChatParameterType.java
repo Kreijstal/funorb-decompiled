@@ -48,7 +48,7 @@ final class QuickChatParameterType {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -66,13 +66,13 @@ final class QuickChatParameterType {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        b var8 = null;
+        PlayerContextMenu var8 = null;
         String var9 = null;
-        b var10 = null;
+        PlayerContextMenu var10 = null;
         String var11 = null;
-        b var12 = null;
+        PlayerContextMenu var12 = null;
         String var13 = null;
-        b var14 = null;
+        PlayerContextMenu var14 = null;
         try {
           oq.a(CachedArchiveSource.field_v, -1, 4462, param1.a((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
           if (param1.field_kc && (param1.field_xc == 2 ||
@@ -81,7 +81,7 @@ final class QuickChatParameterType {
             var9 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, AccountServiceResult.field_g, param0 - 243);
             var8.field_n.a(var9, 10, param0 - 117);
           }
-          un.field_Lb.a(param0 ^ 119);
+          un.field_Lb.addLobbyRoomActions(param0 ^ 119);
           if (param3) {
             if (ValidatedTextField.field_Q == un.field_Lb.field_j) {
               var12 = un.field_Lb;
@@ -117,7 +117,7 @@ final class QuickChatParameterType {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ final class QuickChatParameterType {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 45)) {
           BrickPatternTextureFilter.a(param1, param4, param6, 74);
           if (un.field_Lb != null &&
-            un.field_Lb.a(param2, param4, param6, param5, 2)) {
+            un.field_Lb.dispatchSelectedMenuAction(param2, param4, param6, param5, 2)) {
             param4 = false;
             BirthDateChatEnableForm.i(113);
           }

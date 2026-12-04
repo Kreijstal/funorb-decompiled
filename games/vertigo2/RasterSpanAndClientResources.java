@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class RasterSpanAndClientResources {
     static Sprite[] field_b;
     static IntrusiveDeque field_a;
     static int field_c;
@@ -31,7 +31,7 @@ final class ki {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4) {
+    final static void fillRasterSpan(int param0, int param1, int[] param2, int param3, int param4) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -81,7 +81,7 @@ final class ki {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

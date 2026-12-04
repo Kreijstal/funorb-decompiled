@@ -45,7 +45,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -61,7 +61,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var3 = var2 - TextFieldValidator.field_i * TextFieldValidator.field_i;
           param1 = param1 + (-param1 + ce.field_b) * var3 / var2;
         }
-        td.field_c.a(91, 640, 120, param1, ml.field_w);
+        td.field_c.setBoundsAndResetScroll(91, 640, 120, param1, ml.field_w);
         ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, -24 + ce.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
     }
 
@@ -95,7 +95,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           this.addChild((byte) 77, this.field_P);
           this.setBounds(false, 0, 0, var5 + (55 + var3), 300);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ue.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ue.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -138,7 +138,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -176,7 +176,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

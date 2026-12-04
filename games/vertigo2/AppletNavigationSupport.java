@@ -14,11 +14,11 @@ final class AppletNavigationSupport {
           return;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        AppletNavigationSupport.a((String) null, -33, true, (java.applet.Applet) null);
+        AppletNavigationSupport.openAppletBrowserUrl((String) null, -33, true, (java.applet.Applet) null);
         var2.writeByte(1, -90);
     }
 
-    final static void a(String param0, int param1, boolean param2, java.applet.Applet param3) {
+    final static void openAppletBrowserUrl(String param0, int param1, boolean param2, java.applet.Applet param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -37,7 +37,7 @@ final class AppletNavigationSupport {
             try {
               if (param1 != 16011) {
                 var5 = (java.applet.Applet) null;
-                AppletNavigationSupport.a((String) null, -87, false, (java.applet.Applet) null);
+                AppletNavigationSupport.openAppletBrowserUrl((String) null, -87, false, (java.applet.Applet) null);
               }
               param3.getAppletContext().showDocument(new java.net.URL(param0), "_blank");
               return;
@@ -63,7 +63,7 @@ final class AppletNavigationSupport {
             } else {
               stackIn_15_2 = "{...}";
             }
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+            throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

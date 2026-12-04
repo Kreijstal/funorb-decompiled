@@ -22,7 +22,7 @@ final class YawTransformConfiguration {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedDialogAndTextResources(int param0) {
         field_b = null;
         field_c = null;
         field_a = null;

@@ -15,7 +15,7 @@ final class oq extends qc {
         try {
           this.field_J = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "oq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "oq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -27,15 +27,15 @@ final class oq extends qc {
         }
     }
 
-    final static void a(od param0, int param1, int param2, int param3, String param4, int[] param5, UiPanel param6, long param7, String param8) {
+    final static void a(ScrollableWidgetPane param0, int param1, int param2, int param3, String param4, int[] param5, UiPanel param6, long param7, String param8) {
         try {
           if (param2 != 4462) {
             oq.a(-92, 42, (byte) 11, 8, -120);
           }
           AlphaWidgetContainer.field_M = param0;
-          un.field_Lb = new b(param6, param7, param8, param4, param3, param1, param5);
+          un.field_Lb = new PlayerContextMenu(param6, param7, param8, param4, param3, param1, param5);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "oq.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "oq.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -65,20 +65,20 @@ final class oq extends qc {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
     final static void a(int param0, int param1, byte param2, int param3, int param4) {
         if (param0 >= param1) {
-          ki.a(-82, param1, vl.field_e[param3], param0, param4);
+          RasterSpanAndClientResources.fillRasterSpan(-82, param1, vl.field_e[param3], param0, param4);
           if (param2 >= -40) {
             field_H = (String) null;
             return;
           }
           return;
         }
-        ki.a(-110, param0, vl.field_e[param3], param1, param4);
+        RasterSpanAndClientResources.fillRasterSpan(-110, param0, vl.field_e[param3], param1, param4);
         if (param2 >= -40) {
           field_H = (String) null;
           return;
@@ -108,7 +108,7 @@ final class oq extends qc {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -164,7 +164,7 @@ final class oq extends qc {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "oq.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "oq.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

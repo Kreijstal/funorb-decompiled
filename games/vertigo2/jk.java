@@ -6,7 +6,7 @@ final class jk {
     static SoundCache field_b;
     static String field_a;
 
-    final static String a(int param0, String param1) {
+    final static String prefixChatRankIcon(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -22,7 +22,7 @@ final class jk {
           }
           if (param0 != 15709) {
             var3 = (String) null;
-            jk.a(-43, (String) null);
+            jk.prefixChatRankIcon(-43, (String) null);
           }
           if (var2_int == 2) {
             param1 = "<img=1>" + param1;
@@ -39,11 +39,11 @@ final class jk {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void ensureRasterScratchCapacity(int param0, int param1) {
         if (jo.field_h == null) {
           jo.field_h = new int[param1];
         } else {
@@ -66,7 +66,7 @@ final class jk {
           }
           ProceduralTextureGraph.a(param0, param2, param1 ^ -27055);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "jk.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "jk.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

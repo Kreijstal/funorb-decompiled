@@ -69,7 +69,7 @@ final class AccountRequestState {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ final class AccountRequestState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1), "ee.G(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1), "ee.G(" + param0 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class AccountRequestState {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -238,7 +238,7 @@ final class AccountRequestState {
         kf.a(-7393, param1);
         if (LevelRenderable.field_c) {
           SoftwareRasterizer.darkenRectangleHalf(IterableNodeHashTable.field_e.field_b.field_wb, IterableNodeHashTable.field_e.field_b.field_N, IterableNodeHashTable.field_e.field_b.field_Fb, IterableNodeHashTable.field_e.field_b.field_db);
-          IterableNodeHashTable.field_e.field_b.b(param1, param0 ^ 8);
+          IterableNodeHashTable.field_e.field_b.drawWidgetAtYOffset(param1, param0 ^ 8);
         }
         ImageProducerRasterBuffer.a(param1, 78);
     }
@@ -257,7 +257,7 @@ final class AccountRequestState {
           param0.removeFocusListener(PlayerContextMenuResources.field_b);
           DisplayMode.field_f = 0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ee.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ee.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

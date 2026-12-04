@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fo {
+final class GameMenuScreen {
     static UiPanel field_f;
     private int field_b;
     static boolean field_d;
@@ -9,7 +9,7 @@ final class fo {
     private MenuSelectionCursor field_a;
     static UiPanel field_c;
 
-    final void c(int param0) {
+    final void clearLeaderboardDataOnLeave(int param0) {
         if (this.field_b == 19) {
           RegistrationAgreementPane.field_J = null;
         }
@@ -24,7 +24,7 @@ final class fo {
         }
     }
 
-    private final void a(int param0, MatchSession param1, int param2) {
+    private final void drawMatchOutcomeCaption(int param0, MatchSession param1, int param2) {
         int var5 = 0;
         Object var4 = null;
         int var6 = 0;
@@ -48,7 +48,7 @@ final class fo {
             field_d = false;
           }
           if (var4 != null) {
-            DefaultTextWidgetRenderer.field_s.a((String) (var4), 16777215, -1, 320, 380, 2);
+            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor((String) (var4), 16777215, -1, 320, 380, 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -61,11 +61,11 @@ final class fo {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) (stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) (stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final void e(byte param0) {
+    final void processMenuInputAndUpdates(byte param0) {
         int var3 = 0;
         boolean[] stackIn_57_0 = null;
         int stackIn_57_1 = 0;
@@ -82,11 +82,11 @@ final class fo {
           !FlipTextureFilter.field_C) {
           while (NodeHashTableIterator.a(false)) {
             if (DebouncedFieldValidator.field_f != 13) {
-              this.d((byte) 106);
+              this.applyMenuKeyEvent((byte) 106);
               if (-1 == this.field_a.selectedIndex) {
                 continue;
               }
-              this.b(this.field_a.selectedIndex, false, 404);
+              this.dispatchMenuOptionInput(this.field_a.selectedIndex, false, 404);
               continue;
             }
             if (this.field_b == 0) {
@@ -125,32 +125,32 @@ final class fo {
                     if (4 == RegistrationAgreementPane.field_O) {
                       continue;
                     }
-                    MaskBlendTextureFilter.a((byte) 116, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) 116, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
                     continue;
                   }
-                  MaskBlendTextureFilter.a((byte) -65, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
+                  MaskBlendTextureFilter.requestGameMenuTransition((byte) -65, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
                   continue;
                 }
-                this.a(true, (byte) -66, false, 0);
+                this.handleMenuAction(true, (byte) -66, false, 0);
                 continue;
               }
               if (this.field_b == 11) {
-                an.field_c = true;
+                AnimatedMenuBackdrop.field_c = true;
                 lc.field_d = false;
               }
-              MaskBlendTextureFilter.a((byte) 116, false, LevelRenderer.field_n, 0);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) 116, false, LevelRenderer.field_n, 0);
               continue;
             }
-            MaskBlendTextureFilter.a((byte) 116, false, LevelRenderer.field_n, -1);
+            MaskBlendTextureFilter.requestGameMenuTransition((byte) 116, false, LevelRenderer.field_n, -1);
           }
-          this.field_a.updatePointerSelection((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
+          this.field_a.updatePointerSelection((byte) -29, this.findMenuOptionAtPointer(31, PacketBuffer.field_n, gb.field_d), this.findMenuOptionAtPointer(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
           if (this.field_a.selectedIndex != -1) {
-            this.b(this.field_a.selectedIndex, true, 404);
+            this.dispatchMenuOptionInput(this.field_a.selectedIndex, true, 404);
           }
         }
         boolean decompiledFrameRemainder0 = true;
         if (this.field_b == 8) {
-          this.a(false, (byte) -116);
+          this.updateAchievementSelection(false, (byte) -116);
         } else {
           if (this.field_b != 9 &&
             this.field_b != 10) {
@@ -180,7 +180,7 @@ final class fo {
               }
               FullscreenFocusCanvas.field_d.b(false);
               if (!(!FullscreenFocusCanvas.field_d.c(-71))) {
-                this.a(true, (byte) -120, true, 1);
+                this.handleMenuAction(true, (byte) -120, true, 1);
               }
             } else {
               if ((this.field_b == 19)) {
@@ -216,23 +216,23 @@ final class fo {
                 }
                 CanvasInputAndMusicPatchSupport.field_d.b(false);
                 if (!(!CanvasInputAndMusicPatchSupport.field_d.c(85))) {
-                  this.a(true, (byte) -74, true, 1);
+                  this.handleMenuAction(true, (byte) -74, true, 1);
                 }
               }
             }
             decompiledFrameRemainder0 = false;
           }
           else {
-            this.a(true, (byte) 60);
+            this.updateAchievementSelection(true, (byte) 60);
           }
         }
         if (param0 > -120) {
           var5 = (String) null;
-          this.a(30, 11, -49, (byte) -91, -84, -65, (String) null, -36, 99);
+          this.drawMatchRankingRow(30, 11, -49, (byte) -91, -84, -65, (String) null, -36, 99);
         }
     }
 
-    private final void f(int param0) {
+    private final void drawCampaignProgressSummary(int param0) {
         int var4 = Vertigo2.field_L ? 1 : 0;
         if (!LevelRenderer.field_b &&
           !PacketBuffer.field_q) {
@@ -245,45 +245,45 @@ final class fo {
         MatchSession var2 = var5;
         int var3 = LevelRenderer.field_b ? LobbyAndRasterUtilities.field_d.field_B : -1;
         if (var5.getWinningPlayerIndex((byte) 115) < 0) {
-          DefaultTextWidgetRenderer.field_s.a(go.field_d, 16777215, -1, 320, 350, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(go.field_d, 16777215, -1, 320, 350, 2);
         } else {
           if (var5.getLevelIndex(-6133) >= kn.field_h[1].length - 1) {
-            DefaultTextWidgetRenderer.field_s.a(NetworkArchiveRequest.field_I, 16777215, -1, 320, 380, param0 ^ 382);
+            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(NetworkArchiveRequest.field_I, 16777215, -1, 320, 380, param0 ^ 382);
           } else {
-            DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, uh.field_lc, 105), 16777215, -1, 320, 380, 2);
+            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, uh.field_lc, 105), 16777215, -1, 320, 380, 2);
           }
         }
-        this.a(var3, var5, 27670);
-        this.a((byte) 7, var5);
+        this.drawMatchOutcomeCaption(var3, var5, 27670);
+        this.drawMatchStatistics((byte) 7, var5);
     }
 
-    private final void c(byte param0) {
+    private final void drawMatchLeaderboardWithProgress(byte param0) {
         if (param0 < 102) {
-          this.a(false);
+          this.drawMatchLeaderboard(false);
         }
     }
 
-    private final int a(int param0, int param1) {
+    private final int getMenuOptionRightEdge(int param0, int param1) {
         int var3 = -115 / ((63 - param1) / 62);
         if (NameSuggestionsPanel.field_Q[this.field_b]) {
           if ((this.field_b == 5 || this.field_b == 6) &&
             2 == this.field_a.itemCount) {
             if (param0 == 0) {
-              return 24 + (320 + DefaultTextWidgetRenderer.field_s.a(1, ResizableModalDialog.field_Q) / 2);
+              return 24 + (320 + DefaultTextWidgetRenderer.field_s.measureTextWidth(1, ResizableModalDialog.field_Q) / 2);
             }
-            return this.b(param0, 26) + 160;
+            return this.getMenuOptionLeftEdge(param0, 26) + 160;
           }
-          return this.b(param0, 31) + NameSuggestionsPanel.field_H[this.field_b];
+          return this.getMenuOptionLeftEdge(param0, 31) + NameSuggestionsPanel.field_H[this.field_b];
         }
         return NameSuggestionsPanel.field_I[this.field_b];
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void updateAchievementSelection(boolean param0, byte param1) {
         int var4 = 0;
         int var3 = 54 % ((param1 + 46) / 59);
-        ConfirmedEmailAvailabilityValidator.field_q = this.a(param0, PacketBuffer.field_n, (byte) 121, gb.field_d);
+        ConfirmedEmailAvailabilityValidator.field_q = this.findAchievementAtPointer(param0, PacketBuffer.field_n, (byte) 121, gb.field_d);
         if (kf.field_c == 1) {
-          var4 = this.a(param0, ModalDialogHost.field_N, (byte) 119, MultiplayerLobbyState.field_e);
+          var4 = this.findAchievementAtPointer(param0, ModalDialogHost.field_N, (byte) 119, MultiplayerLobbyState.field_e);
           if (qc.field_t == var4) {
             qc.field_t = -1;
           } else {
@@ -294,22 +294,22 @@ final class fo {
         }
     }
 
-    private final void d(int param0) {
+    private final void drawHighscoresScreen(int param0) {
         TextureDrawingPrimitive.a(92, 20, 110, 360, 310);
         if (!QuickChatMenuBuilder.b(49)) {
-          this.g(2);
+          this.drawCampaignHighscoreTable(2);
         } else {
-          this.c((byte) 109);
+          this.drawMatchLeaderboardWithProgress((byte) 109);
         }
         String var2 = !QuickChatMenuBuilder.b(49) ? GameplayScreen.field_O : BitmapFontAndDateSupport.field_b;
-        MusicPatchPcmStream.a(36, 32 + DefaultTextWidgetRenderer.field_s.a(param0 - 11058, var2), 425, -(DefaultTextWidgetRenderer.field_s.a(param0 - 11058, var2) / 2) - 16 + 320, 73, 100);
-        DefaultTextWidgetRenderer.field_s.a(var2, 16777215, -1, 320, 450, 2);
+        MusicPatchPcmStream.a(36, 32 + DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2), 425, -(DefaultTextWidgetRenderer.field_s.measureTextWidth(param0 - 11058, var2) / 2) - 16 + 320, 73, 100);
+        DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var2, 16777215, -1, 320, 450, 2);
         if (param0 != 11059) {
           this.field_b = -90;
         }
     }
 
-    private final void a(byte param0) {
+    private final void drawLevelTimeComparison(byte param0) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -322,10 +322,10 @@ final class fo {
         }
         boolean decompiledFrameRemainder0 = true;
         if (fm.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, QueuedPlayerSlot.field_r, -123), 210);
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, QueuedPlayerSlot.field_r, -123), 210);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, ServerReplyDispatcher.field_f, -120), 460, 280, 65280, -1);
           if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < fm.field_d) {
             if (fm.field_d <= sf.field_e[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
@@ -364,7 +364,7 @@ final class fo {
             }
           }
         } else {
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, ProceduralTextureGraph.field_t, 62), 460, 260, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
@@ -387,7 +387,7 @@ final class fo {
 
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void drawAchievementGrid(int param0, boolean param1) {
         int incrementValue$0 = 0;
         int var18 = 0;
         int stackIn_3_0 = 0;
@@ -470,18 +470,18 @@ final class fo {
         var7Lifetime1 = stackIn_32_0;
         if (QuickChatMenuBuilder.b(49)) {
           var8 = 240 + NameSuggestionsPanel.field_F[this.field_b] >> 1;
-          DefaultTextWidgetRenderer.field_s.a(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, var8, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, var8, 2);
         }
         if (var7Lifetime1 != -1) {
           if (!QuickChatMenuBuilder.b(49)) {
             var8Lifetime1 = DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_g;
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 115, -1, 250, BlastDebrisModel.field_i[var7Lifetime1], 240);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 115, -1, 250, BlastDebrisModel.field_i[var7Lifetime1], 240);
             stackIn_40_0 = ((1 << var7Lifetime1 & var5) == 0) ? 0 : 1;
             var9 = stackIn_40_0;
             if (var9 != 0) {
-              DefaultTextWidgetRenderer.field_s.a(16725760, (byte) 84, -1, 250, AchievementLabelsAndKeyboardState.field_a, 10 + var8Lifetime1 + 240);
+              DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16725760, (byte) 84, -1, 250, AchievementLabelsAndKeyboardState.field_a, 10 + var8Lifetime1 + 240);
             } else {
-              DefaultTextWidgetRenderer.field_s.a(16725760, (byte) 91, -1, 250, UiPanel.field_Z, 240 + var8Lifetime1 + 10);
+              DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16725760, (byte) 91, -1, 250, UiPanel.field_Z, 240 + var8Lifetime1 + 10);
             }
             var10 = 240;
             if (var9 == 0) {
@@ -515,12 +515,12 @@ final class fo {
           }
         } else {
           if (!QuickChatMenuBuilder.b(49)) {
-            DefaultTextWidgetRenderer.field_s.a(ProgressMessageDialog.field_hb, 16777215, -1, 320, 240, 2);
+            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(ProgressMessageDialog.field_hb, 16777215, -1, 320, 240, 2);
           }
         }
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4, int param5, String param6, int param7, int param8) {
+    private final void drawMatchRankingRow(int param0, int param1, int param2, byte param3, int param4, int param5, String param6, int param7, int param8) {
         String var15 = null;
         String var16 = null;
         String var17 = null;
@@ -551,11 +551,11 @@ final class fo {
           var17 = param0 + "%";
           ArchiveNetworkClient.field_c.drawCentred(var17, RichTextWidget.field_K[4], param1, param7, -1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fo.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fo.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    private final void a(byte param0, MatchSession param1) {
+    private final void drawMatchStatistics(byte param0, MatchSession param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -570,37 +570,37 @@ final class fo {
           var5 = 190;
           var6 = 180;
           var7 = var6;
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 64, -1, var4, CrossfadingMidiPcmStream.field_G, var6);
-          DefaultTextWidgetRenderer.field_s.a(var4 + var5, -43, 16777215, var6, -1, Integer.toString(1 + param1.field_e));
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 64, -1, var4, CrossfadingMidiPcmStream.field_G, var6);
+          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var4 + var5, -43, 16777215, var6, -1, Integer.toString(1 + param1.field_e));
           var6 += 20;
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 62, -1, var4, le.field_a, var6);
-          DefaultTextWidgetRenderer.field_s.a(var5 + var4, -40, 16777215, var6, -1, Integer.toString(kn.field_h[param1.field_j].length > param1.field_e + param1.field_c ? param1.field_c + param1.field_e : kn.field_h[param1.field_j].length));
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 62, -1, var4, le.field_a, var6);
+          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, -40, 16777215, var6, -1, Integer.toString(kn.field_h[param1.field_j].length > param1.field_e + param1.field_c ? param1.field_c + param1.field_e : kn.field_h[param1.field_j].length));
           var6 += 20;
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 103, -1, var4, StripedProgressWidget.field_H, var6);
-          DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -27, 16777215, var6, -1, Integer.toString(1 + param1.getLevelIndex(-6133)));
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 103, -1, var4, StripedProgressWidget.field_H, var6);
+          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -27, 16777215, var6, -1, Integer.toString(1 + param1.getLevelIndex(-6133)));
           var6 += 20;
           if (!PacketBuffer.field_q) {
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 103, -1, var4, VerticalGradientTextureFilter.field_B, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 - 25, 16777215, var6, -1, Integer.toString(param1.field_h));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 103, -1, var4, VerticalGradientTextureFilter.field_B, var6);
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 - 25, 16777215, var6, -1, Integer.toString(param1.field_h));
             var6 += 20;
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 74, -1, var4, sg.field_c, var6);
-            DefaultTextWidgetRenderer.field_s.a(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 74, -1, var4, sg.field_c, var6);
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 90, -1, var4, CachedNoisePermutation.field_u, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 90, -1, var4, CachedNoisePermutation.field_u, var6);
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
             var6 += 20;
           } else {
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 67, -1, var4, bs.field_Vb, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, tn.field_g, -117));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 67, -1, var4, bs.field_Vb, var6);
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, tn.field_g, -117));
             var6 += 20;
           }
           MusicPatchPcmStream.a(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fo.BA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fo.BA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final void d(byte param0) {
+    private final void applyMenuKeyEvent(byte param0) {
         int discarded$0 = 0;
         int var3;
         bl stackIn_7_0 = null;
@@ -620,12 +620,12 @@ final class fo {
           }
         }
         if (param0 <= 105) {
-          discarded$0 = this.a(-63, 122);
+          discarded$0 = this.getMenuOptionRightEdge(-63, 122);
         }
         if (NameSuggestionsPanel.field_Q[this.field_b]) {
           this.field_a.handleArrowNavigation(1, true);
           if (this.field_a.selectedIndex > -1 &&
-            !this.b(this.field_a.selectedIndex, (byte) 58)) {
+            !this.isMenuOptionEnabled(this.field_a.selectedIndex, (byte) 58)) {
             if (this.field_a.isRightPressed(-98)) {
               this.field_a.selectedIndex = this.field_a.selectedIndex + 1;
             } else {
@@ -641,9 +641,9 @@ final class fo {
 
     }
 
-    private final boolean b(int param0, byte param1) {
+    private final boolean isMenuOptionEnabled(int param0, byte param1) {
         if (param1 < 46) {
-          this.g((byte) -76);
+          this.drawMatchResultSummary((byte) -76);
         }
         if (7 == this.field_b) {
           if (param0 == 0 &&
@@ -665,42 +665,42 @@ final class fo {
         return true;
     }
 
-    private final void a(int param0) {
+    private final void drawCenteredMenuIllustration(int param0) {
         if (param0 != 3767) {
           field_c = (UiPanel) null;
         }
-        ie.field_Hb.draw(-(ie.field_Hb.field_y / 2) + 320, 240 - ie.field_Hb.field_t / 2);
+        VerticalScrollbar.field_Hb.draw(-(VerticalScrollbar.field_Hb.field_y / 2) + 320, 240 - VerticalScrollbar.field_Hb.field_t / 2);
     }
 
-    private final void b(int param0) {
-        DefaultTextWidgetRenderer.field_s.a(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, 220 + (DefaultTextWidgetRenderer.field_s.field_j + 120), 2);
+    private final void drawAccountRequiredNotice(int param0) {
+        DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, 220 + (DefaultTextWidgetRenderer.field_s.field_j + 120), 2);
         if (param0 < 106) {
-          this.d((byte) 58);
+          this.applyMenuKeyEvent((byte) 58);
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findMenuOptionAtPointer(int param0, int param1, int param2) {
         int var4 = 0;
         int var5;
         int var6;
         var6 = Vertigo2.field_L ? 1 : 0;
         if (param0 < 25) {
-          this.a(true, (byte) 118, false, -99);
+          this.handleMenuAction(true, (byte) 118, false, -99);
         }
         for (var4 = 0; NameSuggestionsPanel.field_O[this.field_b].length > var4; var4++) {
-          var5 = this.a(var4, (byte) -80);
-          if (this.b(var4, (byte) 54) &&
-            this.b(var4, 121) <= param1 &&
-            this.a(var4, 127) > param1 &&
+          var5 = this.getMenuOptionTopEdge(var4, (byte) -80);
+          if (this.isMenuOptionEnabled(var4, (byte) 54) &&
+            this.getMenuOptionLeftEdge(var4, 121) <= param1 &&
+            this.getMenuOptionRightEdge(var4, 127) > param1 &&
             var5 <= param2 &&
-            param2 < this.c(var4, (byte) -116) + var5) {
+            param2 < this.getMenuOptionHeight(var4, (byte) -116) + var5) {
             return var4;
           }
         }
         return -1;
     }
 
-    private final void c(int param0, boolean param1, int param2) {
+    private final void drawMenuOption(int param0, boolean param1, int param2) {
         int stackIn_58_0 = 0;
         int stackIn_64_0 = 0;
         int stackIn_66_0;
@@ -733,7 +733,7 @@ final class fo {
         String var21;
         int var17Lifetime1;
         var20 = Vertigo2.field_L ? 1 : 0;
-        if (!this.b(param0, (byte) 98)) {
+        if (!this.isMenuOptionEnabled(param0, (byte) 98)) {
           return;
         }
         boolean decompiledFrameRemainder0 = true;
@@ -776,10 +776,10 @@ final class fo {
             var5 = var21 + ConstantColorTextureFilter.field_H[GrayscaleAverageTextureFilter.field_B];
           }
         }
-        var6 = DefaultTextWidgetRenderer.field_s.a(1, var5);
-        var7 = this.b(param0, 26);
-        var8 = this.a(param0, -55);
-        var9 = this.a(param0, (byte) -80) + this.c(param0, (byte) -116) / 2;
+        var6 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var5);
+        var7 = this.getMenuOptionLeftEdge(param0, 26);
+        var8 = this.getMenuOptionRightEdge(param0, -55);
+        var9 = this.getMenuOptionTopEdge(param0, (byte) -80) + this.getMenuOptionHeight(param0, (byte) -116) / 2;
         if (var4 == 20 ||
           21 == var4) {
           var6 = GameShell.field_x + 120;
@@ -790,7 +790,7 @@ final class fo {
         if (param1) {
           var12 = LobbyAndRasterUtilities.field_b;
         }
-        if (!this.b(param0, (byte) 111) ||
+        if (!this.isMenuOptionEnabled(param0, (byte) 111) ||
           (14 == var4 &&
           nf.field_v == 0 ||
           var4 == 15 &&
@@ -818,13 +818,13 @@ final class fo {
         }
         var12[2].draw(var16, var15);
         if (param1 &&
-          this.b(param0, (byte) 68)) {
+          this.isMenuOptionEnabled(param0, (byte) 68)) {
           stackIn_58_0 = 15637810;
         } else {
           stackIn_58_0 = 16777215;
         }
         var17Lifetime1 = stackIn_58_0;
-        DefaultTextWidgetRenderer.field_s.a(var17Lifetime1, (byte) 112, -1, var10, var5, var9 + (-DefaultTextWidgetRenderer.field_s.field_c - (DefaultTextWidgetRenderer.field_s.field_g - var12[1].field_t)) / 2);
+        DefaultTextWidgetRenderer.field_s.renderTextToOverlay(var17Lifetime1, (byte) 112, -1, var10, var5, var9 + (-DefaultTextWidgetRenderer.field_s.field_c - (DefaultTextWidgetRenderer.field_s.field_g - var12[1].field_t)) / 2);
         if (var4 != 20 &&
           var4 != 21) {
           return;
@@ -865,14 +865,14 @@ final class fo {
         return;
     }
 
-    private final void b(int param0, boolean param1, int param2) {
+    private final void dispatchMenuOptionInput(int param0, boolean param1, int param2) {
         if (param2 != 404) {
           return;
         }
-        this.a(false, (byte) -95, param1, param0);
+        this.handleMenuAction(false, (byte) -95, param1, param0);
     }
 
-    private final void e(int param0) {
+    private final void drawLevelPreviewHighscores(int param0) {
         int var8 = 0;
         int var2;
         String var3;
@@ -897,8 +897,8 @@ final class fo {
         var4Lifetime1 = var3;
         var3Lifetime1 = var4Lifetime1;
         TextureDrawingPrimitive.a(63, 332, 270, 274, 150);
-        DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 76, -1, 348, QuickChatAndAccountResources.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
-        DefaultTextWidgetRenderer.field_s.a(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
+        DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 76, -1, 348, QuickChatAndAccountResources.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
+        DefaultTextWidgetRenderer.field_s.renderRightAlignedText(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
         if (RegistrationAgreementPane.field_J.field_s) {
           if (RegistrationAgreementPane.field_J.field_x != null) {
             var3Lifetime2 = ValidationStatusWidget.field_V;
@@ -924,7 +924,7 @@ final class fo {
             var3Lifetime2 = ModalDialogHost.field_G;
           }
         } else {
-          var3Lifetime2 = b.field_f;
+          var3Lifetime2 = PlayerContextMenu.field_f;
         }
         var5 = 35 + (280 + ArchiveNetworkClient.field_c.field_z);
         if (param0 != -14189) {
@@ -934,7 +934,7 @@ final class fo {
         ArchiveNetworkClient.field_c.drawRightAligned(var4Lifetime1, 590, var5, 16777215, -1);
     }
 
-    private final int b(int param0, int param1) {
+    private final int getMenuOptionLeftEdge(int param0, int param1) {
         if (param1 < 1) {
           field_e = (MusicTrack) null;
         }
@@ -958,12 +958,12 @@ final class fo {
           this.field_b == 6) &&
           (this.field_a.itemCount == 2 &&
           param0 == 0)) {
-          return -24 - DefaultTextWidgetRenderer.field_s.a(1, ResizableModalDialog.field_Q) / 2 + 320;
+          return -24 - DefaultTextWidgetRenderer.field_s.measureTextWidth(1, ResizableModalDialog.field_Q) / 2 + 320;
         }
         return param0 * NameSuggestionsPanel.field_H[this.field_b] + NameSuggestionsPanel.field_M[this.field_b];
     }
 
-    private final void g(byte param0) {
+    private final void drawMatchResultSummary(byte param0) {
         MatchSession stackIn_6_0 = null;
         int stackIn_9_0 = 0;
         MatchSession var2;
@@ -1006,12 +1006,12 @@ final class fo {
             var4 = var7.field_w[0];
             var5 = var7.field_w[1];
             if (var7.getWinningPlayerIndex((byte) 106) == 0) {
-              DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var4}, Vertigo2.field_D, param0 ^ -124), 16777215, -1, 320, 340, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{var4}, Vertigo2.field_D, param0 ^ -124), 16777215, -1, 320, 340, 2);
             } else {
               if (var7.getWinningPlayerIndex((byte) 115) == 1) {
-                DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, Vertigo2.field_D, 1), 16777215, -1, 320, 340, 2);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, Vertigo2.field_D, 1), 16777215, -1, 320, 340, 2);
               } else {
-                DefaultTextWidgetRenderer.field_s.a(1, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{var4, var5}, jp.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
+                DefaultTextWidgetRenderer.field_s.renderWrappedTextToOverlay(1, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{var4, var5}, jp.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
               }
             }
           } else {
@@ -1026,15 +1026,15 @@ final class fo {
             }
           }
         }
-        this.a(var3, var7, param0 ^ 27767);
+        this.drawMatchOutcomeCaption(var3, var7, param0 ^ 27767);
         if (param0 != 97) {
           field_e = (MusicTrack) null;
         }
-        DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var7.field_f), Integer.toString(var7.field_g)}, hd.field_c, -127), 16777215, -1, 320, 140, param0 - 95);
-        this.a((byte) 7, var7);
+        DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var7.field_f), Integer.toString(var7.field_g)}, hd.field_c, -127), 16777215, -1, 320, 140, param0 - 95);
+        this.drawMatchStatistics((byte) 7, var7);
     }
 
-    private final int a(boolean param0, int param1, byte param2, int param3) {
+    private final int findAchievementAtPointer(boolean param0, int param1, byte param2, int param3) {
         int var9 = 0;
         int incrementValue$0 = 0;
         int var5;
@@ -1084,15 +1084,15 @@ final class fo {
         return -1;
     }
 
-    fo(int param0) {
+    GameMenuScreen(int param0) {
         this.field_b = param0;
         this.field_a = new MenuSelectionCursor(NameSuggestionsPanel.field_O[this.field_b].length);
     }
 
-    private final void g(int param0) {
+    private final void drawCampaignHighscoreTable(int param0) {
         int stackIn_3_0 = 0;
         LeaderboardRequest stackIn_15_0 = null;
-        wn stackIn_22_0;
+        RasterTextOverlay stackIn_22_0;
         int stackIn_22_1;
         int stackIn_22_2;
         int stackIn_22_3;
@@ -1144,10 +1144,10 @@ final class fo {
         }
         regionExit1: {
           if (!var4.field_s) {
-            var2 = b.field_f;
+            var2 = PlayerContextMenu.field_f;
           } else {
             if (null != var4.field_x) {
-              DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 95, -1, 48, QuickChatAndAccountResources.field_c, 120 + DefaultTextWidgetRenderer.field_s.field_j);
+              DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 95, -1, 48, QuickChatAndAccountResources.field_c, 120 + DefaultTextWidgetRenderer.field_s.field_j);
               stackIn_22_0 = DefaultTextWidgetRenderer.field_s;
               stackIn_22_1 = 360;
               stackIn_22_2 = -19;
@@ -1159,7 +1159,7 @@ final class fo {
               } else {
                 stackIn_23_6 = dl.field_a;
               }
-              ((wn) (Object) stackIn_22_0).a(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_22_4, stackIn_22_5, stackIn_23_6);
+              ((RasterTextOverlay) (Object) stackIn_22_0).renderRightAlignedText(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_22_4, stackIn_22_5, stackIn_23_6);
               var2 = SavedLoginMethod.field_b;
               var13 = var2;
               var13Lifetime1 = var2;
@@ -1199,12 +1199,12 @@ final class fo {
           }
         }
         var6 = DefaultTextWidgetRenderer.field_s.field_j + 225;
-        DefaultTextWidgetRenderer.field_s.a(var2, 16777215, -1, 210, var6, param0);
+        DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var2, 16777215, -1, 210, var6, param0);
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getMenuOptionTopEdge(int param0, byte param1) {
         if (param1 != -80) {
-          this.d(-72);
+          this.drawHighscoresScreen(-72);
         }
         if (!NameSuggestionsPanel.field_Q[this.field_b]) {
           if (this.field_a.itemCount - 1 == param0) {
@@ -1229,14 +1229,14 @@ final class fo {
         return NameSuggestionsPanel.field_F[this.field_b];
     }
 
-    private final int c(int param0, byte param1) {
+    private final int getMenuOptionHeight(int param0, byte param1) {
         if (param1 != -116) {
           this.field_b = -4;
         }
         return 30;
     }
 
-    private final void a(boolean param0, byte param1, boolean param2, int param3) {
+    private final void handleMenuAction(boolean param0, byte param1, boolean param2, int param3) {
         int stackIn_11_0 = 0;
         int stackIn_81_0 = 0;
         GameplayScreen stackIn_201_0 = null;
@@ -1278,13 +1278,13 @@ final class fo {
               if (var8 == 28) {
                 if (this.field_a.isActivationRequested(84)) {
                   var8 = param2 ? 1 : 0;
-                  MaskBlendTextureFilter.a((byte) 79, var8 != 0, LevelRenderer.field_n, -3);
+                  MaskBlendTextureFilter.requestGameMenuTransition((byte) 79, var8 != 0, LevelRenderer.field_n, -3);
                 }
               } else {
                 if (35 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    MaskBlendTextureFilter.a((byte) -60, var8 != 0, LevelRenderer.field_n, -7);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) -60, var8 != 0, LevelRenderer.field_n, -7);
                   }
                   break regionExit1;
                 }
@@ -1311,7 +1311,7 @@ final class fo {
                       ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{var9_ref_String});
                       mh.field_a = false;
                       var10 = param2 ? 1 : 0;
-                      MaskBlendTextureFilter.a((byte) 55, var10 != 0, LevelRenderer.field_n, 19);
+                      MaskBlendTextureFilter.requestGameMenuTransition((byte) 55, var10 != 0, LevelRenderer.field_n, 19);
                     }
                   }
                   break regionExit1;
@@ -1319,7 +1319,7 @@ final class fo {
                 if (33 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    MaskBlendTextureFilter.a((byte) -51, var8 != 0, LevelRenderer.field_n, -6);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) -51, var8 != 0, LevelRenderer.field_n, -6);
                   }
                   break regionExit1;
                 }
@@ -1327,7 +1327,7 @@ final class fo {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     if (!QuickChatMenuBuilder.b(49)) {
                       var8 = param2 ? 1 : 0;
-                      MaskBlendTextureFilter.a((byte) 124, var8 != 0, LevelRenderer.field_n, 21);
+                      MaskBlendTextureFilter.requestGameMenuTransition((byte) 124, var8 != 0, LevelRenderer.field_n, 21);
                     } else {
                       ColorGradientTextureFilter.field_E = new PlayerState[1];
                       ColorGradientTextureFilter.field_E[0] = new PlayerState(0, false, 0, false, false, false);
@@ -1340,7 +1340,7 @@ final class fo {
                       }
                       ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{var8_ref_String});
                       var9 = param2 ? 1 : 0;
-                      MaskBlendTextureFilter.a((byte) -87, var9 != 0, LevelRenderer.field_n, 13);
+                      MaskBlendTextureFilter.requestGameMenuTransition((byte) -87, var9 != 0, LevelRenderer.field_n, 13);
                     }
                   }
                   break regionExit1;
@@ -1352,7 +1352,7 @@ final class fo {
                       MusicPatchPcmStream.a(true, (byte) 127, var8, param2, HuffmanCodec.field_g);
                     } else {
                       var8 = param2 ? 1 : 0;
-                      MaskBlendTextureFilter.a((byte) 70, var8 != 0, LevelRenderer.field_n, -4);
+                      MaskBlendTextureFilter.requestGameMenuTransition((byte) 70, var8 != 0, LevelRenderer.field_n, -4);
                     }
                   }
                   break regionExit1;
@@ -1360,7 +1360,7 @@ final class fo {
                 if (var8 == 2) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    MaskBlendTextureFilter.a((byte) -90, var8 != 0, LevelRenderer.field_n, -1);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) -90, var8 != 0, LevelRenderer.field_n, -1);
                   }
                   break regionExit1;
                 }
@@ -1368,18 +1368,18 @@ final class fo {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     if (this.field_b == 11) {
                       MouseWheelInput.field_a = false;
-                      an.field_c = true;
+                      AnimatedMenuBackdrop.field_c = true;
                       lc.field_d = false;
                     }
                     var8 = param2 ? 1 : 0;
-                    MaskBlendTextureFilter.a((byte) -74, var8 != 0, LevelRenderer.field_n, 0);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) -74, var8 != 0, LevelRenderer.field_n, 0);
                   }
                   break regionExit1;
                 }
                 if (var8 == 24) {
                   if (this.field_a.isActivationRequested(84)) {
                     var8 = param2 ? 1 : 0;
-                    MaskBlendTextureFilter.a((byte) 114, var8 != 0, LevelRenderer.field_n, 0);
+                    MaskBlendTextureFilter.requestGameMenuTransition((byte) 114, var8 != 0, LevelRenderer.field_n, 0);
                     SectorCacheStore.field_f = true;
                   }
                 } else {
@@ -1388,7 +1388,7 @@ final class fo {
                       if (!(!this.field_a.isActivationRequested(84))) {
                         TextureDrawingPrimitive.field_b = 0;
                         var8 = param2 ? 1 : 0;
-                        MaskBlendTextureFilter.a((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
+                        MaskBlendTextureFilter.requestGameMenuTransition((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
                       }
                       break regionExit1;
                     }
@@ -1396,13 +1396,13 @@ final class fo {
                       if (this.field_a.isActivationRequested(84)) {
                         var8 = RegistrationAgreementPane.field_O;
                         var9Lifetime1 = param2 ? 1 : 0;
-                        MaskBlendTextureFilter.a((byte) 46, var9Lifetime1 != 0, LevelRenderer.field_n, var8);
+                        MaskBlendTextureFilter.requestGameMenuTransition((byte) 46, var9Lifetime1 != 0, LevelRenderer.field_n, var8);
                       }
                     } else {
                       if (var8 == 4) {
                         if (!(!this.field_a.isActivationRequested(84))) {
                           var8 = param2 ? 1 : 0;
-                          MaskBlendTextureFilter.a((byte) -90, var8 != 0, LevelRenderer.field_n, 6);
+                          MaskBlendTextureFilter.requestGameMenuTransition((byte) -90, var8 != 0, LevelRenderer.field_n, 6);
                         }
                         break regionExit1;
                       }
@@ -1410,10 +1410,10 @@ final class fo {
                         if (!(!this.field_a.isActivationRequested(84))) {
                           if (9 != this.field_b) {
                             var8 = param2 ? 1 : 0;
-                            MaskBlendTextureFilter.a((byte) -127, var8 != 0, LevelRenderer.field_n, 5);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) -127, var8 != 0, LevelRenderer.field_n, 5);
                           } else {
                             var8 = param2 ? 1 : 0;
-                            MaskBlendTextureFilter.a((byte) 92, var8 != 0, LevelRenderer.field_n, 5);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) 92, var8 != 0, LevelRenderer.field_n, 5);
                           }
                         }
                         break regionExit1;
@@ -1431,7 +1431,7 @@ final class fo {
                           TextHotspotBounds.b(31, 256);
                         }
                         if (this.field_a.isPointerHeld((byte) 85)) {
-                          var8 = this.b(param3, 26) - (-this.a(param3, 127) - GameShell.field_x) - 120 >> 1;
+                          var8 = this.getMenuOptionLeftEdge(param3, 26) - (-this.getMenuOptionRightEdge(param3, 127) - GameShell.field_x) - 120 >> 1;
                           var9Lifetime1 = PacketBuffer.field_n - var8;
                           var10Lifetime1 = var9Lifetime1 * 256 / 120;
                           var7 = 1;
@@ -1473,7 +1473,7 @@ final class fo {
                           hj.a(128, (byte) 124);
                         }
                         if (this.field_a.isPointerHeld((byte) 85)) {
-                          var8 = -120 + (this.b(param3, 49) + this.a(param3, 127)) + GameShell.field_x >> 1;
+                          var8 = -120 + (this.getMenuOptionLeftEdge(param3, 49) + this.getMenuOptionRightEdge(param3, 127)) + GameShell.field_x >> 1;
                           var9Lifetime1 = -var8 + PacketBuffer.field_n;
                           var10Lifetime1Lifetime1 = var9Lifetime1 * 128 / 120;
                           if (0 >= var10Lifetime1Lifetime1) {
@@ -1526,7 +1526,7 @@ final class fo {
                           if (!(!this.field_a.isActivationRequested(84))) {
                             LobbyAndRasterUtilities.field_d.a(-101);
                             var8 = param2 ? 1 : 0;
-                            MaskBlendTextureFilter.a((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
                           }
                           break regionExit1;
                         }
@@ -1544,7 +1544,7 @@ final class fo {
                                 var8_ref_tr = var13;
                                 if (var13.field_D.field_j == 0) {
                                   var13.a(2, param2);
-                                  an.field_c = true;
+                                  AnimatedMenuBackdrop.field_c = true;
                                   lc.field_d = false;
                                   break regionExit1;
                                 }
@@ -1552,9 +1552,9 @@ final class fo {
                                   mh.field_a = false;
                                   var13.a(2, param2);
                                   lc.field_d = false;
-                                  an.field_c = true;
+                                  AnimatedMenuBackdrop.field_c = true;
                                   var9Lifetime1 = param2 ? 1 : 0;
-                                  MaskBlendTextureFilter.a((byte) -124, var9Lifetime1 != 0, LevelRenderer.field_n, 19);
+                                  MaskBlendTextureFilter.requestGameMenuTransition((byte) -124, var9Lifetime1 != 0, LevelRenderer.field_n, 19);
                                 }
                               }
                             } else {
@@ -1622,7 +1622,7 @@ final class fo {
                                   if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
-                                  if (!this.b(param3, (byte) 72)) {
+                                  if (!this.isMenuOptionEnabled(param3, (byte) 72)) {
                                     break regionExit2;
                                   }
                                   TextureDrawingPrimitive.field_b = TextureDrawingPrimitive.field_b - 1;
@@ -1632,7 +1632,7 @@ final class fo {
                                   if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
-                                  if (!this.b(param3, (byte) 111)) {
+                                  if (!this.isMenuOptionEnabled(param3, (byte) 111)) {
                                     break regionExit2;
                                   }
                                   TextureDrawingPrimitive.field_b = TextureDrawingPrimitive.field_b + 1;
@@ -1647,7 +1647,7 @@ final class fo {
                                 if (var8 == 29) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
                                     var8 = param2 ? 1 : 0;
-                                    MaskBlendTextureFilter.a((byte) 54, var8 != 0, LevelRenderer.field_n, 17);
+                                    MaskBlendTextureFilter.requestGameMenuTransition((byte) 54, var8 != 0, LevelRenderer.field_n, 17);
                                   }
                                   break regionExit1;
                                 }
@@ -1658,7 +1658,7 @@ final class fo {
                                   break regionExit1;
                                 }
                                 var8 = param2 ? 1 : 0;
-                                MaskBlendTextureFilter.a((byte) -98, var8 != 0, LevelRenderer.field_n, 18);
+                                MaskBlendTextureFilter.requestGameMenuTransition((byte) -98, var8 != 0, LevelRenderer.field_n, 18);
                                 break regionExit2;
                               }
                             }
@@ -1666,7 +1666,7 @@ final class fo {
                               param0)) {
                               if (LevelRenderer.field_b) {
                                 var8 = param2 ? 1 : 0;
-                                MaskBlendTextureFilter.a((byte) 92, var8 != 0, LevelRenderer.field_n, -5);
+                                MaskBlendTextureFilter.requestGameMenuTransition((byte) 92, var8 != 0, LevelRenderer.field_n, -5);
                               }
                               if (!(!PacketBuffer.field_q)) {
                                 bs.a(11, (byte) -47, 0);
@@ -1677,19 +1677,19 @@ final class fo {
                           if (this.field_a.isActivationRequested(84)) {
                             LobbyAndRasterUtilities.field_d.b(-27588);
                             var8 = param2 ? 1 : 0;
-                            MaskBlendTextureFilter.a((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         } else {
                           if (this.field_a.isActivationRequested(84)) {
                             LobbyAndRasterUtilities.field_d.b(true);
                             var8 = param2 ? 1 : 0;
-                            MaskBlendTextureFilter.a((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.requestGameMenuTransition((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         }
                       } else {
                         if (this.field_a.isActivationRequested(84)) {
                           LobbyAndRasterUtilities.field_d.a(2, param2);
-                          an.field_c = true;
+                          AnimatedMenuBackdrop.field_c = true;
                           lc.field_d = false;
                         }
                       }
@@ -1697,7 +1697,7 @@ final class fo {
                   } else {
                     if (this.field_a.isActivationRequested(84)) {
                       var8 = param2 ? 1 : 0;
-                      MaskBlendTextureFilter.a((byte) -84, var8 != 0, LevelRenderer.field_n, 8);
+                      MaskBlendTextureFilter.requestGameMenuTransition((byte) -84, var8 != 0, LevelRenderer.field_n, 8);
                     }
                   }
                 }
@@ -1711,34 +1711,34 @@ final class fo {
               lb.field_d.loadLevel((byte) 91, var6, kn.field_h[0][var6]);
               ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{ValidationStatusWidget.field_V});
               var8 = param2 ? 1 : 0;
-              MaskBlendTextureFilter.a((byte) 74, var8 != 0, LevelRenderer.field_n, 13);
+              MaskBlendTextureFilter.requestGameMenuTransition((byte) 74, var8 != 0, LevelRenderer.field_n, 13);
             }
           }
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void restoreMenuSelection(int param0, boolean param1, int param2) {
         if (param0 > -78) {
-          this.c(67, true, -90);
+          this.drawMenuOption(67, true, -90);
         }
         if (0 < this.field_a.selectedIndex) {
           param2 = this.field_a.selectedIndex;
         }
-        this.field_a.initializeSelection(param1, this.a(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
+        this.field_a.initializeSelection(param1, this.findMenuOptionAtPointer(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
         qc.field_t = -1;
         CellularNoiseTextureFilter.field_O = ProxyAuthenticationRequiredException.field_f;
         ConfirmedEmailAvailabilityValidator.field_q = -1;
     }
 
-    final void b(byte param0) {
+    final void drawMenuScreen(byte param0) {
         int discarded$0 = 0;
-        wn stackIn_32_0 = null;
+        RasterTextOverlay stackIn_32_0 = null;
         boolean stackIn_32_1 = false;
         boolean stackIn_33_2 = false;
-        wn stackIn_35_0 = null;
+        RasterTextOverlay stackIn_35_0 = null;
         int stackIn_35_1 = 0;
         boolean stackIn_36_2 = false;
-        wn stackIn_38_0 = null;
+        RasterTextOverlay stackIn_38_0 = null;
         boolean stackIn_39_1 = false;
         int stackIn_70_1 = 0;
         boolean stackIn_71_2 = false;
@@ -1755,7 +1755,7 @@ final class fo {
           if (this.field_b == 0) {
             uq.field_a.draw(-70, 480 - (uq.field_a.field_t + 20));
             ClampTextureFilter.field_F.draw(50, 10);
-            MusicPatchPcmStream.a(this.a(this.field_a.itemCount - 1, (byte) -80) + (this.c(-1 + this.field_a.itemCount, (byte) -116) - (this.a(0, (byte) -80) - 2 * IntrusiveNode.field_f)), this.a(0, -99) + (-this.b(0, 24) + 2 * IntrusiveNode.field_f), this.a(0, (byte) -80) - IntrusiveNode.field_f, this.b(0, param0 ^ -17) - IntrusiveNode.field_f, -101, 150);
+            MusicPatchPcmStream.a(this.getMenuOptionTopEdge(this.field_a.itemCount - 1, (byte) -80) + (this.getMenuOptionHeight(-1 + this.field_a.itemCount, (byte) -116) - (this.getMenuOptionTopEdge(0, (byte) -80) - 2 * IntrusiveNode.field_f)), this.getMenuOptionRightEdge(0, -99) + (-this.getMenuOptionLeftEdge(0, 24) + 2 * IntrusiveNode.field_f), this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, param0 ^ -17) - IntrusiveNode.field_f, -101, 150);
           } else {
             if (this.field_b != 17 &&
               this.field_b != 18 &&
@@ -1799,38 +1799,38 @@ final class fo {
                       hh.field_a.drawScaled(350, 210, 28, 26);
                       ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-88, false, false, DisplacementTextureFilter.field_E[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 230, 16777215, -1);
                     }
-                    this.e(-14189);
+                    this.drawLevelPreviewHighscores(-14189);
                   } else {
                     if (10 != this.field_b) {
                       if (this.field_b == 5) {
-                        this.d(11059);
+                        this.drawHighscoresScreen(11059);
                       } else {
                         if (this.field_b == 7) {
                           rc.a(-32163);
                         } else {
                           if (this.field_b == 8) {
-                            this.a(-1, false);
+                            this.drawAchievementGrid(-1, false);
                           } else {
                             if (this.field_b == 9) {
-                              this.a(-1, true);
+                              this.drawAchievementGrid(-1, true);
                             } else {
                               if (this.field_b == 14) {
-                                this.a(3767);
+                                this.drawCenteredMenuIllustration(3767);
                               } else {
                                 if (this.field_b == 20) {
-                                  this.a((byte) 122);
+                                  this.drawLevelTimeComparison((byte) 122);
                                 } else {
                                   if (this.field_b == 15) {
-                                    this.f(380);
+                                    this.drawCampaignProgressSummary(380);
                                   } else {
                                     if (this.field_b == 16) {
-                                      this.g((byte) 97);
+                                      this.drawMatchResultSummary((byte) 97);
                                     } else {
                                       if (this.field_b == 6) {
-                                        this.a(true);
+                                        this.drawMatchLeaderboard(true);
                                       } else {
                                         if ((11 == this.field_b)) {
-                                          DefaultTextWidgetRenderer.field_s.a(1, -1, HuffmanCodec.field_i, 480, 0, 100, 1, 440, 1, 16777215);
+                                          DefaultTextWidgetRenderer.field_s.renderWrappedTextToOverlay(1, -1, HuffmanCodec.field_i, 480, 0, 100, 1, 440, 1, 16777215);
                                         }
                                       }
                                     }
@@ -1842,33 +1842,33 @@ final class fo {
                         }
                       }
                     } else {
-                      var2 = this.a(0, (byte) -80) - 95;
+                      var2 = this.getMenuOptionTopEdge(0, (byte) -80) - 95;
                       MusicPatchPcmStream.a(280, 490, var2, 75, param0 ^ -10, 150);
                       var2 += 40;
-                      DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_f, 16777215, -1, 320, var2, 2);
+                      DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IntrusiveNodeHashTable.field_f, 16777215, -1, 320, var2, 2);
                       var2 += 40;
                       stackIn_32_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_32_1 = true;
                       stackIn_33_2 = (TextureDrawingPrimitive.field_e != 0);
-                      ((wn) (Object) stackIn_32_0).a(eb.a(stackIn_32_1, stackIn_33_2, 6337, true), 16777215, -1, 320, var2, 2);
+                      ((RasterTextOverlay) (Object) stackIn_32_0).renderTextAlignedByWidthDivisor(eb.a(stackIn_32_1, stackIn_33_2, 6337, true), 16777215, -1, 320, var2, 2);
                       var2 += 100;
                       stackIn_35_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_35_1 = 116;
                       stackIn_36_2 = (0 != TextureDrawingPrimitive.field_e);
-                      ((wn) (Object) stackIn_35_0).a(CampaignScoreSubmission.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_35_1, stackIn_36_2, true, true), 16777215, -1, 320, var2, 2);
+                      ((RasterTextOverlay) (Object) stackIn_35_0).renderTextAlignedByWidthDivisor(CampaignScoreSubmission.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_35_1, stackIn_36_2, true, true), 16777215, -1, 320, var2, 2);
                       var2 += 80;
                       stackIn_38_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_39_1 = (TextureDrawingPrimitive.field_e != 0);
-                      ((wn) (Object) stackIn_38_0).a(SoundCache.a(stackIn_39_1, 1342181375, true, true), 16777215, -1, 320, var2, 2);
+                      ((RasterTextOverlay) (Object) stackIn_38_0).renderTextAlignedByWidthDivisor(SoundCache.a(stackIn_39_1, 1342181375, true, true), 16777215, -1, 320, var2, 2);
                     }
                   }
                 }
               } else {
-                MusicPatchPcmStream.a(this.a(-1 + this.field_a.itemCount, (byte) -80) + this.c(this.field_a.itemCount - 1, (byte) -116) - this.a(0, (byte) -80) + IntrusiveNode.field_f * 2, this.a(0, 127) - this.b(0, 89) + 2 * IntrusiveNode.field_f, this.a(0, (byte) -80) - IntrusiveNode.field_f, this.b(0, 25) - IntrusiveNode.field_f, -72, 150);
+                MusicPatchPcmStream.a(this.getMenuOptionTopEdge(-1 + this.field_a.itemCount, (byte) -80) + this.getMenuOptionHeight(this.field_a.itemCount - 1, (byte) -116) - this.getMenuOptionTopEdge(0, (byte) -80) + IntrusiveNode.field_f * 2, this.getMenuOptionRightEdge(0, 127) - this.getMenuOptionLeftEdge(0, 89) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 25) - IntrusiveNode.field_f, -72, 150);
               }
               break regionExit1;
             }
-            MusicPatchPcmStream.a(this.a(-2 + this.field_a.itemCount, (byte) -80) - (-this.c(this.field_a.itemCount - 2, (byte) -116) + this.a(0, (byte) -80)) + 2 * IntrusiveNode.field_f, this.a(0, param0 + 239) - this.b(0, 119) + 2 * IntrusiveNode.field_f, this.a(0, (byte) -80) - IntrusiveNode.field_f, this.b(0, 17) - IntrusiveNode.field_f, param0 + 51, 150);
+            MusicPatchPcmStream.a(this.getMenuOptionTopEdge(-2 + this.field_a.itemCount, (byte) -80) - (-this.getMenuOptionHeight(this.field_a.itemCount - 2, (byte) -116) + this.getMenuOptionTopEdge(0, (byte) -80)) + 2 * IntrusiveNode.field_f, this.getMenuOptionRightEdge(0, param0 + 239) - this.getMenuOptionLeftEdge(0, 119) + 2 * IntrusiveNode.field_f, this.getMenuOptionTopEdge(0, (byte) -80) - IntrusiveNode.field_f, this.getMenuOptionLeftEdge(0, 17) - IntrusiveNode.field_f, param0 + 51, 150);
           }
         }
         if (0 <= this.field_b &&
@@ -1880,15 +1880,15 @@ final class fo {
         for (var2 = 0; var2 < this.field_a.itemCount; var2++) {
           stackIn_70_1 = var2;
           stackIn_71_2 = (~var2 == ~this.field_a.selectedIndex);
-          this.c(stackIn_70_1, stackIn_71_2, 1);
+          this.drawMenuOption(stackIn_70_1, stackIn_71_2, 1);
         }
-        DefaultTextWidgetRenderer.field_s.b(param0 ^ 72);
+        DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(param0 ^ 72);
         if (param0 != -114) {
           stackIn_74_0 = this;
           stackIn_74_1 = 98;
           stackIn_74_2 = -113;
           stackIn_74_3 = 89;
-          discarded$0 = this.a(stackIn_74_1, stackIn_74_2, stackIn_74_3);
+          discarded$0 = this.findMenuOptionAtPointer(stackIn_74_1, stackIn_74_2, stackIn_74_3);
         }
     }
 
@@ -1899,7 +1899,7 @@ final class fo {
         field_c = null;
     }
 
-    private final void a(boolean param0) {
+    private final void drawMatchLeaderboard(boolean param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -1914,7 +1914,7 @@ final class fo {
         var9 = Vertigo2.field_L ? 1 : 0;
         TextureDrawingPrimitive.a(78, 20, 100, 600, 320);
         if (QuickChatMenuBuilder.b(49)) {
-          this.b(126);
+          this.drawAccountRequiredNotice(126);
           return;
         }
         if (SpriteImageTextureFilter.field_D == null) {
@@ -1922,19 +1922,19 @@ final class fo {
         }
         var2 = 120 + DefaultTextWidgetRenderer.field_s.field_j;
         if (!param0) {
-          this.f(1);
+          this.drawCampaignProgressSummary(1);
         }
         regionExit1: {
           var3 = 16777215;
-          DefaultTextWidgetRenderer.field_s.a(var3, (byte) 123, -1, 48, QuickChatAndAccountResources.field_c, var2 - 10);
-          DefaultTextWidgetRenderer.field_s.a(SavedLoginMethod.field_e, var3, -1, RichTextWidget.field_K[0], var2 - 10, 2);
-          DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
-          DefaultTextWidgetRenderer.field_s.a(oq.field_D, var3, -1, RichTextWidget.field_K[2], var2 - 10, 2);
-          DefaultTextWidgetRenderer.field_s.a(to.field_b, var3, -1, RichTextWidget.field_K[3], -10 + var2, 2);
-          DefaultTextWidgetRenderer.field_s.a(YawTransformConfiguration.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(var3, (byte) 123, -1, 48, QuickChatAndAccountResources.field_c, var2 - 10);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(SavedLoginMethod.field_e, var3, -1, RichTextWidget.field_K[0], var2 - 10, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IntrusiveNodeHashTable.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(oq.field_D, var3, -1, RichTextWidget.field_K[2], var2 - 10, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(ServerReplyDispatcher.field_b, var3, -1, RichTextWidget.field_K[3], -10 + var2, 2);
+          DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(YawTransformConfiguration.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);
           var2 = 150 + ArchiveNetworkClient.field_c.field_z;
           if (!SpriteImageTextureFilter.field_D.field_v) {
-            var4 = b.field_f;
+            var4 = PlayerContextMenu.field_f;
           } else {
             if (SpriteImageTextureFilter.field_D.field_t != null) {
               var4 = LobbyRosterAndAchievementLabels.field_d;
@@ -1948,14 +1948,14 @@ final class fo {
                     var7 = 1;
                     var3Lifetime1 = 15637810;
                   }
-                  this.a(var6[var8 * 4 + 2], var2, var6[4 * var8 + 3], (byte) 28, var6[var8 * 4], var8, var5[var8], var3Lifetime1, var6[var8 * 4 + 1]);
+                  this.drawMatchRankingRow(var6[var8 * 4 + 2], var2, var6[4 * var8 + 3], (byte) 28, var6[var8 * 4], var8, var5[var8], var3Lifetime1, var6[var8 * 4 + 1]);
                   var4 = "";
                 }
                 var2 += 20;
               }
               if ((var7 == 0)) {
                 var3Lifetime1Lifetime1 = 16777215;
-                this.a(SpriteImageTextureFilter.field_D.field_u, var2, SpriteImageTextureFilter.field_D.field_p, (byte) 30, SpriteImageTextureFilter.field_D.field_y, -1, ValidationStatusWidget.field_V, var3Lifetime1Lifetime1, SpriteImageTextureFilter.field_D.field_s);
+                this.drawMatchRankingRow(SpriteImageTextureFilter.field_D.field_u, var2, SpriteImageTextureFilter.field_D.field_p, (byte) 30, SpriteImageTextureFilter.field_D.field_y, -1, ValidationStatusWidget.field_V, var3Lifetime1Lifetime1, SpriteImageTextureFilter.field_D.field_s);
               }
               break regionExit1;
             }
@@ -1963,7 +1963,7 @@ final class fo {
           }
         }
         var2Lifetime1 = DefaultTextWidgetRenderer.field_s.field_j + 365;
-        DefaultTextWidgetRenderer.field_s.a(var4, 16777215, -1, 335, var2Lifetime1, 2);
+        DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var4, 16777215, -1, 335, var2Lifetime1, 2);
         return;
     }
 

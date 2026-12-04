@@ -74,7 +74,7 @@ final class td implements WidgetListener {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -103,7 +103,7 @@ final class td implements WidgetListener {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ final class td implements WidgetListener {
         if (!vl.field_j[0]) {
           var8 = new int[var1];
           for (var5_int = 0; var5_int < var1; var5_int++) {
-            var8[var5_int] = ChatHistoryAndClientUi.field_c[b.bitwiseAnd((int) var16[var5_int], 255)];
+            var8[var5_int] = ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd((int) var16[var5_int], 255)];
           }
           var3 = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var8);
         } else {
@@ -146,7 +146,7 @@ final class td implements WidgetListener {
           var11 = var13;
           var5 = var11;
           for (var6 = 0; var1 > var6; var6++) {
-            var5[var6] = om.bitwiseOr(b.bitwiseAnd((int) var17[var6], 255) << 24, ChatHistoryAndClientUi.field_c[b.bitwiseAnd(255, (int) var16[var6])]);
+            var5[var6] = om.bitwiseOr(PlayerContextMenu.bitwiseAnd((int) var17[var6], 255) << 24, ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd(255, (int) var16[var6])]);
           }
           var3 = new ArgbSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var13);
         }
@@ -177,7 +177,7 @@ final class td implements WidgetListener {
           this.field_d = param0;
           this.field_h = param7;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

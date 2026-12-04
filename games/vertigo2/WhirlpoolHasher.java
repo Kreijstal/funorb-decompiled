@@ -30,7 +30,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Vertigo2.field_L ? 1 : 0;
         try {
-          this.field_a[this.field_m] = (byte)om.bitwiseOr((int) this.field_a[this.field_m], 128 >>> b.bitwiseAnd(this.field_i, 7));
+          this.field_a[this.field_m] = (byte)om.bitwiseOr((int) this.field_a[this.field_m], 128 >>> PlayerContextMenu.bitwiseAnd(this.field_i, 7));
           this.field_m = this.field_m + 1;
           if (this.field_m > 32) {
             while (this.field_m < 64) {
@@ -77,7 +77,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -152,7 +152,7 @@ final class WhirlpoolHasher {
                 this.field_i = 0;
                 this.field_m = 0;
               }
-              this.field_a[this.field_m] = (byte)b.bitwiseAnd(255, var8 << 8 - var7);
+              this.field_a[this.field_m] = (byte)PlayerContextMenu.bitwiseAnd(255, var8 << 8 - var7);
               param1 = param1 - 8L;
               this.field_i = this.field_i + var7;
               var5_int++;
@@ -180,7 +180,7 @@ final class WhirlpoolHasher {
               this.field_i = 0;
               this.field_m = 0;
             }
-            this.field_a[this.field_m] = (byte)b.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_a[this.field_m] = (byte)PlayerContextMenu.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_i = this.field_i + (int)param1;
           }
           return;
@@ -194,7 +194,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -236,7 +236,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_b[var3Lifetime1] = GameApplet.bitXorLong(this.field_b[var3Lifetime1], TextLayout.field_h[var4][b.bitwiseAnd(255, (int)(this.field_h[b.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
+              this.field_b[var3Lifetime1] = GameApplet.bitXorLong(this.field_b[var3Lifetime1], TextLayout.field_h[var4][PlayerContextMenu.bitwiseAnd(255, (int)(this.field_h[PlayerContextMenu.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -251,7 +251,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_b[var3Lifetime1Lifetime2] = GameApplet.bitXorLong(this.field_b[var3Lifetime1Lifetime2], TextLayout.field_h[var7][b.bitwiseAnd(255, (int)(this.field_k[b.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
+              this.field_b[var3Lifetime1Lifetime2] = GameApplet.bitXorLong(this.field_b[var3Lifetime1Lifetime2], TextLayout.field_h[var7][PlayerContextMenu.bitwiseAnd(255, (int)(this.field_k[PlayerContextMenu.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }

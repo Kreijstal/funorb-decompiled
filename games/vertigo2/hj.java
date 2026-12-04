@@ -136,7 +136,7 @@ final class hj {
         LevelCamera.field_v = false;
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedResourceReferences(byte param0) {
         field_a = null;
         field_e = null;
         field_f = null;

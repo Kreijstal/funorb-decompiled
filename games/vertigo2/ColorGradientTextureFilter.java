@@ -52,9 +52,9 @@ final class ColorGradientTextureFilter extends TextureOperator {
             var4 = 256;
           }
           var4 = this.field_z[var4];
-          var6[var9] = b.bitwiseAnd(16711680, var4) >> 12;
-          var7[var9] = b.bitwiseAnd(var4 >> 4, 4080);
-          var8[var9] = b.bitwiseAnd(255, var4) << 4;
+          var6[var9] = PlayerContextMenu.bitwiseAnd(16711680, var4) >> 12;
+          var7[var9] = PlayerContextMenu.bitwiseAnd(var4 >> 4, 4080);
+          var8[var9] = PlayerContextMenu.bitwiseAnd(255, var4) << 4;
         }
         if (param0 == -3780) {
           return var11;
@@ -347,7 +347,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -571,7 +571,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

@@ -10,7 +10,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
     static String field_L;
     static Calendar field_K;
     static boolean field_H;
-    static od field_M;
+    static ScrollableWidgetPane field_M;
 
     final void drawWidget(boolean param0, int param1, int param2, int param3) {
         if (param1 != 0) {
@@ -45,7 +45,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
           this.field_J = 256;
           this.field_C = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wq.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "wq.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

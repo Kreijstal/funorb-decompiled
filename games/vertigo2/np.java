@@ -12,7 +12,7 @@ final class np extends UiPanel {
     static String field_Jb;
 
     final boolean a(byte param0, boolean param1) {
-        this.a(param0 ^ -51, true);
+        this.layoutWidgetInRaster(param0 ^ -51, true);
         if (param0 != -51) {
           field_Ob = 28;
           if (kf.field_c == 0) {
@@ -82,26 +82,26 @@ final class np extends UiPanel {
             var13 = new UiPanel(0L, param3, RectangleTexturePrimitive.field_k[var12]);
             var14 = new UiPanel(0L, param3, ModalDialogHost.field_M[var12]);
             var15 = param3.field_z.stringWidth(ModalDialogHost.field_M[var12]);
-            var13.a(115, 65, 15, var10, 20);
+            var13.setBoundsAndResetScroll(115, 65, 15, var10, 20);
             if (var11 < var15) {
               var11 = var15;
             }
-            var14.a(85, 640, 15, var10, 90);
-            var8.b(var13, 121);
-            var8.b(var14, 125);
+            var14.setBoundsAndResetScroll(85, 640, 15, var10, 90);
+            var8.addChildWidget(var13, 121);
+            var8.addChildWidget(var14, 125);
             var10 += 30;
           }
           var10 += 15;
-          var17.a(126, 90 + (var11 + 20), 24, 0, 0);
-          this.a(95, var17.field_Fb, var17.field_db + var10, 100, 100);
-          this.field_Hb.a(84, 15, 15, 5, var17.field_Fb - 20);
-          var8.a(87, this.field_Fb, this.field_db - var17.field_db, var17.field_db, 0);
-          var9.a(83, this.field_Fb, 15, 20, 0);
+          var17.setBoundsAndResetScroll(126, 90 + (var11 + 20), 24, 0, 0);
+          this.setBoundsAndResetScroll(95, var17.field_Fb, var17.field_db + var10, 100, 100);
+          this.field_Hb.setBoundsAndResetScroll(84, 15, 15, 5, var17.field_Fb - 20);
+          var8.setBoundsAndResetScroll(87, this.field_Fb, this.field_db - var17.field_db, var17.field_db, 0);
+          var9.setBoundsAndResetScroll(83, this.field_Fb, 15, 20, 0);
           var8.field_Bb = vl.a(var8.field_db, 3, 0, 2105376, 11579568, 8421504);
-          var17.b(this.field_Hb, 124);
-          var8.b(var9, 127);
-          this.b(var17, 121);
-          this.b(var8, 118);
+          var17.addChildWidget(this.field_Hb, 124);
+          var8.addChildWidget(var9, 127);
+          this.addChildWidget(var17, 121);
+          this.addChildWidget(var8, 118);
           var10Lifetime1 = -(this.field_db >> 1) + 240;
           this.field_wb = -(this.field_Fb >> 1) + 320;
           return;
@@ -145,7 +145,7 @@ final class np extends UiPanel {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 

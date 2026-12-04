@@ -196,7 +196,7 @@ final class LevelRenderer {
           } else {
             stackIn_99_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -464,7 +464,7 @@ final class LevelRenderer {
           } else {
             stackIn_112_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_111_0), ((StringBuilder) (Object) stackIn_111_1).append(stackIn_112_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_111_0), ((StringBuilder) (Object) stackIn_111_1).append(stackIn_112_2).append(')').toString());
         }
     }
 
@@ -592,7 +592,7 @@ final class LevelRenderer {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -764,7 +764,7 @@ final class LevelRenderer {
               var14 = 255;
             }
             if (0 < var14) {
-              QuickChatPhraseArchive.a(this.field_s.field_e, 3000, ie.field_Hb, 1300, var14, (ie.field_Hb.field_B << 3) + 2000, 4000, 10, 2000 + (ie.field_Hb.field_x << 3));
+              QuickChatPhraseArchive.a(this.field_s.field_e, 3000, VerticalScrollbar.field_Hb, 1300, var14, (VerticalScrollbar.field_Hb.field_B << 3) + 2000, 4000, 10, 2000 + (VerticalScrollbar.field_Hb.field_x << 3));
             }
           }
           var14Lifetime1 = this.field_s.field_e[0];
@@ -1056,7 +1056,7 @@ final class LevelRenderer {
           var27_int = var13Lifetime1;
           if (var27_int == 0) {
             if (param4.field_w == 0) {
-              DefaultTextWidgetRenderer.field_s.a(620, -45, 16777215, 30, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param7 + 1)}, bl.field_o, -121));
+              DefaultTextWidgetRenderer.field_s.renderRightAlignedText(620, -45, 16777215, 30, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param7 + 1)}, bl.field_o, -121));
               return;
             }
             if (param4.field_w == 1) {
@@ -1064,27 +1064,27 @@ final class LevelRenderer {
               var27 = var38;
               var27[0] = NormalMapTextureFilter.field_H;
               var27[1] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -118);
-              var27[2] = lh.field_d;
+              var27[2] = LobbyConnectionState.field_d;
               var27[3] = DebouncedFieldValidator.field_c;
               var28 = 1;
               for (var29 = 0; var38.length > var29; var29++) {
-                var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.a(1, var38[var29]));
+                var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var38[var29]));
               }
               var28 += 20;
               var29 = -(var28 / 2) + 610;
               FullscreenFocusCanvas.a(!param3, var29 - var28 / 2, var28, 5);
-              DefaultTextWidgetRenderer.field_s.a(var38[0], 16777215, -1, var29, 30, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var38[0], 16777215, -1, var29, 30, 2);
               FullscreenFocusCanvas.a(false, -(var28 / 2) + var29, var28, 55);
-              DefaultTextWidgetRenderer.field_s.a(var38[1], 16777215, -1, var29, 80, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var38[1], 16777215, -1, var29, 80, 2);
               if (param0 < 0) {
                 return;
               }
               FullscreenFocusCanvas.a(false, -(var28 / 2) + var29, var28, 105);
               if (param8 != 0) {
-                DefaultTextWidgetRenderer.field_s.a(var38[3], 2479095, -1, var29, 130, 2);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var38[3], 2479095, -1, var29, 130, 2);
                 return;
               }
-              DefaultTextWidgetRenderer.field_s.a(var38[2], 16131600, -1, var29, 130, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var38[2], 16131600, -1, var29, 130, 2);
               return;
             }
             if (param4.field_w == 2) {
@@ -1093,26 +1093,26 @@ final class LevelRenderer {
               var27[0] = AccountNameAvailabilityValidator.field_r;
               var27[1] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -126);
               var27[3] = DebouncedFieldValidator.field_c;
-              var27[2] = lh.field_d;
+              var27[2] = LobbyConnectionState.field_d;
               var28 = 1;
               for (var29 = 0; var39.length > var29; var29++) {
-                var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.a(1, var39[var29]));
+                var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var39[var29]));
               }
               var28 += 20;
               var29 = 610 - var28 / 2;
               FullscreenFocusCanvas.a(false, -(var28 / 2) + var29, var28, 5);
-              DefaultTextWidgetRenderer.field_s.a(var39[0], 16777215, -1, var29, 30, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var39[0], 16777215, -1, var29, 30, 2);
               FullscreenFocusCanvas.a(false, -(var28 / 2) + var29, var28, 55);
-              DefaultTextWidgetRenderer.field_s.a(var39[1], 16777215, -1, var29, 80, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var39[1], 16777215, -1, var29, 80, 2);
               if (0 > param0) {
                 return;
               }
               FullscreenFocusCanvas.a(!param3, var29 - var28 / 2, var28, 105);
               if (param8 == 0) {
-                DefaultTextWidgetRenderer.field_s.a(lh.field_d, 16131600, -1, var29, 130, 2);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(LobbyConnectionState.field_d, 16131600, -1, var29, 130, 2);
                 return;
               }
-              DefaultTextWidgetRenderer.field_s.a(DebouncedFieldValidator.field_c, 2479095, -1, var29, 130, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(DebouncedFieldValidator.field_c, 2479095, -1, var29, 130, 2);
               return;
             }
           } else {
@@ -1142,12 +1142,12 @@ final class LevelRenderer {
             }
             if (var27_int == 3) {
               GameOverlayResources.field_d[0].draw(320 - GameOverlayResources.field_d[0].field_x / 2, 70);
-              DefaultTextWidgetRenderer.field_s.a(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
               return;
             }
             if (4 == var27_int) {
               GameOverlayResources.field_d[6].draw(-(GameOverlayResources.field_d[6].field_x / 2) + 320, -20);
-              DefaultTextWidgetRenderer.field_s.a(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
               return;
             }
             if (var27_int == 6) {
@@ -1155,14 +1155,14 @@ final class LevelRenderer {
                 GameOverlayResources.field_d[1].draw(320 - GameOverlayResources.field_d[1].field_x / 2, 70);
               }
               if (0 == param4.field_w) {
-                DefaultTextWidgetRenderer.field_s.a(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(RandomLineTextureFilter.field_y, 16777215, -1, 320, 420, 2);
                 return;
               }
               var27_int = (-var22Lifetime5 + 250) / 50;
               if (var27_int < 0) {
                 var27_int = 0;
               }
-              DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var27_int)}, ValidationStatusIcon.field_T, -114), 16777215, -1, 320, 420, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var27_int)}, ValidationStatusIcon.field_T, -114), 16777215, -1, 320, 420, 2);
               if (param4.field_w == 2) {
                 var28 = param4.field_E;
                 if (param0 >= 0) {
@@ -1200,7 +1200,7 @@ final class LevelRenderer {
                     GameOverlayResources.field_d[9].draw(320 - GameOverlayResources.field_d[9].field_x / 2, 70);
                   }
                 }
-                DefaultTextWidgetRenderer.field_s.a(var29_ref_String, 16777215, -1, 320, 200, 2);
+                DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(var29_ref_String, 16777215, -1, 320, 200, 2);
               }
               return;
             }
@@ -1213,26 +1213,26 @@ final class LevelRenderer {
               this.field_f.a(200, true, 220, 28, 14);
               if (param4.field_w != 2) {
                 if (1 == param4.field_w) {
-                  FullscreenFocusCanvas.a(!param3, 20, DefaultTextWidgetRenderer.field_s.a(1, ConstantMonochromeTextureFilter.field_A), 55);
-                  DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 104, -1, 20, ConstantMonochromeTextureFilter.field_A, 80);
+                  FullscreenFocusCanvas.a(!param3, 20, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, ConstantMonochromeTextureFilter.field_A), 55);
+                  DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 104, -1, 20, ConstantMonochromeTextureFilter.field_A, 80);
                 }
               } else {
                 var27_int = param4.field_I / 50;
-                FullscreenFocusCanvas.a(false, 20, DefaultTextWidgetRenderer.field_s.a(1, GameplayScreen.field_e), 10);
+                FullscreenFocusCanvas.a(false, 20, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, GameplayScreen.field_e), 10);
                 if (var27_int < 0) {
                   var27_int = 0;
                 }
-                DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 52, -1, 20, GameplayScreen.field_e, 35);
+                DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 52, -1, 20, GameplayScreen.field_e, 35);
                 if (param4.field_I > 0) {
                   var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-121, true, false, param4.field_I)}, mc.field_f, -3);
-                  var29 = DefaultTextWidgetRenderer.field_s.a(1, var40);
+                  var29 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var40);
                   FullscreenFocusCanvas.a(false, -20 - var29 + 640, var29, 60);
                   var30 = 16777215;
                   if (var27_int < 10) {
                     var31 = (int)(100.0 * (Math.sin((double)param4.field_I / 8.0) + 1.0)) + 55;
                     var30 = var31 + (var31 << 8) + 16711680;
                   }
-                  DefaultTextWidgetRenderer.field_s.a(var30, (byte) 108, -1, 640 - (var29 + 20), var40, 66 + DefaultTextWidgetRenderer.field_s.field_k);
+                  DefaultTextWidgetRenderer.field_s.renderTextToOverlay(var30, (byte) 108, -1, 640 - (var29 + 20), var40, 66 + DefaultTextWidgetRenderer.field_s.field_k);
                 }
               }
               if (param8 >= 0 &&
@@ -1256,7 +1256,7 @@ final class LevelRenderer {
               var28 = 1;
               for (var29 = 0; var29 < var41.length; var29++) {
                 if (param0 != var29) {
-                  var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.a(1, var41[var29]));
+                  var28 = Math.max(var28, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var41[var29]));
                 }
               }
               var29 = 20;
@@ -1266,12 +1266,12 @@ final class LevelRenderer {
               }
               if (param0 != 0) {
                 FullscreenFocusCanvas.a(false, var29, var28, 5 + (-30 + var30Lifetime1));
-                DefaultTextWidgetRenderer.field_s.a(16131600, (byte) 89, -1, var29, var41[0], var30Lifetime1);
+                DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16131600, (byte) 89, -1, var29, var41[0], var30Lifetime1);
                 var30Lifetime1 += 50;
               }
               if (param0 != 1) {
                 FullscreenFocusCanvas.a(false, var29, var28, -30 + var30Lifetime1 + 5);
-                DefaultTextWidgetRenderer.field_s.a(2479095, (byte) 98, -1, var29, var41[1], var30Lifetime1);
+                DefaultTextWidgetRenderer.field_s.renderTextToOverlay(2479095, (byte) 98, -1, var29, var41[1], var30Lifetime1);
                 return;
               }
             }
@@ -1287,7 +1287,7 @@ final class LevelRenderer {
           } else {
             stackIn_360_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_359_0), ((StringBuilder) (Object) stackIn_359_1).append(stackIn_360_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_359_0), ((StringBuilder) (Object) stackIn_359_1).append(stackIn_360_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -1630,7 +1630,7 @@ final class LevelRenderer {
           } else {
             stackIn_115_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_114_0), ((StringBuilder) (Object) stackIn_114_1).append(stackIn_115_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_114_0), ((StringBuilder) (Object) stackIn_114_1).append(stackIn_115_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1715,7 +1715,7 @@ final class LevelRenderer {
           this.field_p = 1.100000023841858f;
           this.field_f = new ha(0, 100, 0);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

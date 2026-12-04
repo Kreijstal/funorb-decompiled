@@ -49,18 +49,18 @@ final class ExternalTextureFilter extends TextureOperator {
             for (var8 = 0; var8 < StripedProgressWidget.field_M; var8++) {
               var9 = var8 * this.field_B / StripedProgressWidget.field_M;
               var10 = this.field_z[var9 + var4];
-              var7[var8] = b.bitwiseAnd(var10, 255) << 4;
-              var6[var8] = b.bitwiseAnd(var10, 65280) >> 4;
-              var5[var8] = b.bitwiseAnd(4080, var10 >> 12);
+              var7[var8] = PlayerContextMenu.bitwiseAnd(var10, 255) << 4;
+              var6[var8] = PlayerContextMenu.bitwiseAnd(var10, 65280) >> 4;
+              var5[var8] = PlayerContextMenu.bitwiseAnd(4080, var10 >> 12);
             }
           } else {
             for (var8 = 0; var8 < StripedProgressWidget.field_M; var8++) {
               incrementValue$0 = var4;
               var4++;
               var9 = this.field_z[incrementValue$0];
-              var7[var8] = b.bitwiseAnd(4080, var9 << 4);
-              var6[var8] = b.bitwiseAnd(var9, 65280) >> 4;
-              var5[var8] = b.bitwiseAnd(var9 >> 12, 4080);
+              var7[var8] = PlayerContextMenu.bitwiseAnd(4080, var9 << 4);
+              var6[var8] = PlayerContextMenu.bitwiseAnd(var9, 65280) >> 4;
+              var5[var8] = PlayerContextMenu.bitwiseAnd(var9 >> 12, 4080);
             }
           }
         }
@@ -138,7 +138,7 @@ final class ExternalTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var5), "h.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var5), "h.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class ExternalTextureFilter extends TextureOperator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

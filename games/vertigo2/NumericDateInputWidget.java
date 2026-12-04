@@ -85,7 +85,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           this.field_T.field_v = (WidgetEventListener) ((Object) param1);
           this.field_R.field_v = (WidgetEventListener) ((Object) param1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ko.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ko.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -156,7 +156,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             return;
           }
           FractalNoiseTextureFilter.c((byte) 77);
-          td.field_c.a(0, param0);
+          td.field_c.layoutWidgetInRaster(0, param0);
           if (TextLineMetrics.field_a != null) {
             if (MusicPatchNode.field_r) {
               TextLineMetrics.field_a.processPointerInput(td.field_c.field_C, param0, (byte) 82, td.field_c.field_ob);
@@ -165,7 +165,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             }
           }
           for (var4_int = 0; var4_int < 5; var4_int++) {
-            var5 = hl.field_q[var4_int];
+            var5 = DelayedIncomingPacket.field_q[var4_int];
             if (var5 != null) {
               if (var5.field_tb != 0) {
                 gh.a(var5, (byte) 42, var4_int);
@@ -194,7 +194,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var4), "ko.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var4), "ko.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -203,7 +203,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         try {
           this.setBounds(false, param2, param3, param5, param4);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ko.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ko.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -226,7 +226,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           }
           this.addChild((byte) 77, this.field_R);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ko.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ko.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -266,7 +266,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           }
           bl.field_N.drawCentred(param4, (param3.width >> 1) + param2 + param3.x, -5 + (param3.y + param0), 16777215, -1);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ko.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ko.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

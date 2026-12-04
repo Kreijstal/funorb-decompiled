@@ -12,7 +12,7 @@ final class ArchiveSourceManager {
     static byte[] field_c;
     private java.math.BigInteger field_h;
 
-    public static void c(int param0) {
+    public static void clearPacketAndSignLinkReferences(int param0) {
         field_c = null;
         if (param0 != 5) {
           String var2 = (String) null;
@@ -98,19 +98,19 @@ final class ArchiveSourceManager {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
     final static void a(String param0, byte param1) {
-        an.a(1, param0);
+        AnimatedMenuBackdrop.setOptionalLoginPacketText(1, param0);
         if (param1 > -3) {
           return;
         }
         try {
           SecondaryNodeHashTable.showLoginProgressDialog(31820, false, LobbyAndLoginResources.field_a);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kr.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kr.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -129,8 +129,8 @@ final class ArchiveSourceManager {
     }
 
     final static void a(int param0) {
-        GameShell.field_x = DefaultTextWidgetRenderer.field_s.a(1, RichTextLayout.field_q[20]);
-        int var1 = DefaultTextWidgetRenderer.field_s.a(1, RichTextLayout.field_q[21]);
+        GameShell.field_x = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, RichTextLayout.field_q[20]);
+        int var1 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, RichTextLayout.field_q[21]);
         if (!(GameShell.field_x >= var1)) {
           GameShell.field_x = var1;
         }
@@ -153,7 +153,7 @@ final class ArchiveSourceManager {
             this.field_e = this.field_f.enqueueRequest(255, 255, true, (byte) 0, false);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

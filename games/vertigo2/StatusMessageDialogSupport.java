@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class fh extends DualLinkNode {
+class StatusMessageDialogSupport extends DualLinkNode {
     static String field_v;
     static java.awt.Font field_t;
     static int field_w;
     static int[] field_u;
     static String field_x;
-    static fo[] field_y;
+    static GameMenuScreen[] field_y;
 
-    fh() {
+    StatusMessageDialogSupport() {
     }
 
-    final static void a(String param0, int param1) {
+    final static void showStatusMessageDialog(String param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -24,15 +24,15 @@ class fh extends DualLinkNode {
           var3 = TextLayout.field_g.field_d;
           var4 = DialogMessagePane.field_I.field_z.textHeight(param0, 272, DialogMessagePane.field_I.field_qb);
           if (param1 != -19615) {
-            fh.discardDeclaredStaticReferences(-30);
+            StatusMessageDialogSupport.discardDeclaredStaticReferences(-30);
           }
           var5 = -(var4 / 2) + 7 + (-110 + var3 / 2);
-          oc.field_v.a(77, 320, -120 + var3 - var5 * 2, var5, (-320 + var2_int) / 2);
+          oc.field_v.setBoundsAndResetScroll(77, 320, -120 + var3 - var5 * 2, var5, (-320 + var2_int) / 2);
           oc.field_v.field_Bb = vl.a(oc.field_v.field_db, 3, 0, 2105376, 11579568, 8421504);
-          DialogMessagePane.field_I.a(125, -48 + oc.field_v.field_Fb, -20 + (oc.field_v.field_db - 24), 16, 24);
-          gb.field_c.a(79, 80, 24, -44 + oc.field_v.field_db, 120);
+          DialogMessagePane.field_I.setBoundsAndResetScroll(125, -48 + oc.field_v.field_Fb, -20 + (oc.field_v.field_db - 24), 16, 24);
+          gb.field_c.setBoundsAndResetScroll(79, 80, 24, -44 + oc.field_v.field_db, 120);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ class fh extends DualLinkNode {
         field_w = 0;
         field_v = "<col=ee9d32>Items - Blocks 2/2</col>";
         field_x = "Invite only";
-        field_y = new fo[23];
+        field_y = new GameMenuScreen[23];
         field_u = new int[8192];
     }
 }

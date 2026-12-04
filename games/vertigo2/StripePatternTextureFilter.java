@@ -46,7 +46,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -225,7 +225,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -274,16 +274,16 @@ final class StripePatternTextureFilter extends TextureOperator {
           synchronized (var1) {
             mm.field_a = mm.field_a + 1;
             MusicPatchPcmStream.field_B = ah.field_l;
-            if (fh.field_w < 0) {
+            if (StatusMessageDialogSupport.field_w < 0) {
               var5 = 0;
               var2 = var5;
               while (var5 < 112) {
                 UiPanel.field_eb[var5] = false;
                 var5++;
               }
-              fh.field_w = WhirlpoolHasher.field_f;
+              StatusMessageDialogSupport.field_w = WhirlpoolHasher.field_f;
             } else {
-              while (WhirlpoolHasher.field_f != fh.field_w) {
+              while (WhirlpoolHasher.field_f != StatusMessageDialogSupport.field_w) {
                 var2 = NormalMapTextureFilter.field_D[WhirlpoolHasher.field_f];
                 WhirlpoolHasher.field_f = 127 & WhirlpoolHasher.field_f + 1;
                 if (var2 >= 0) {
@@ -302,7 +302,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var1_ref), "dp.F(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var1_ref), "dp.F(" + param0 + ')');
         }
     }
 
@@ -348,7 +348,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

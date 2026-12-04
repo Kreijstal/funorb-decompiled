@@ -81,7 +81,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -300,7 +300,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
           } else {
             stackIn_98_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_97_1).append(stackIn_98_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_97_1).append(stackIn_98_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -355,7 +355,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -368,7 +368,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         if (null != CachedMaterialTextureSource.field_q) {
           var3 = CachedMaterialTextureSource.field_q;
           String var1 = var3;
-          fh.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ua.field_b, 92), -19615);
+          StatusMessageDialogSupport.showStatusMessageDialog(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ua.field_b, 92), -19615);
           CachedMaterialTextureSource.field_q = null;
         }
     }
@@ -390,7 +390,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         var16 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param4 < 19) {
-            BumpLightingTextureFilter.b(false);
+            BumpLightingTextureFilter.clearBenefitsAndRegistrationResources(false);
           }
           while (true) {
             param3--;
@@ -404,7 +404,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
             var13 = param2;
             var14 = param6;
             var15 = var17[var11] >> 1 & 8355711;
-            var10[var11] = (b.bitwiseAnd(33423531, var13) >> 9) + ((b.bitwiseAnd(var12, 33423360) >> 1) + b.bitwiseAnd(var14 >> 17, 255) + var15);
+            var10[var11] = (PlayerContextMenu.bitwiseAnd(33423531, var13) >> 9) + ((PlayerContextMenu.bitwiseAnd(var12, 33423360) >> 1) + PlayerContextMenu.bitwiseAnd(var14 >> 17, 255) + var15);
             param6 = param6 + param0;
             param5 = param5 + param9;
             param8++;
@@ -420,7 +420,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -434,7 +434,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         var2.writeByte(2, 78);
     }
 
-    public static void b(boolean param0) {
+    public static void clearBenefitsAndRegistrationResources(boolean param0) {
         field_z = null;
         field_H = null;
         if (!param0) {

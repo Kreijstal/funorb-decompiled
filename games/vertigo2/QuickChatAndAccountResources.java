@@ -20,13 +20,13 @@ final class QuickChatAndAccountResources {
           td.field_a = param5;
           vo.field_y = param2;
           AppletNavigationSupport.field_a = param3;
-          od.field_Jb = param4;
+          ScrollableWidgetPane.field_Jb = param4;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static DefaultTextWidgetRenderer a(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultButtonTextStyle(boolean param0) {
         if (!param0) {
           if (GrayscaleTintTextureFilter.field_F == null) {
             GrayscaleTintTextureFilter.field_F = new DefaultTextWidgetRenderer(bl.field_N, 20, 0, 0, 0, 11579568, -1, 0, 0, bl.field_N.field_z, -1, 2147483647, true);

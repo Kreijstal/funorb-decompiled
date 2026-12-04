@@ -19,7 +19,7 @@ final class sg {
         ProxySocketConnector.replaceLoginPanel((String) null, AccountRegistrationPanel.field_S, (byte) 33);
     }
 
-    public static void a(byte param0) {
+    public static void clearFontAndCaption(byte param0) {
         if (param0 >= -35) {
           sg.a(-77, -124, -40, (byte) 98, 38, -120, -51, -96);
         }
@@ -120,9 +120,9 @@ final class sg {
             var41 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param2 + param4, CanvasInputAndMusicPatchSupport.field_e);
             var42 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 - var11, CanvasInputAndMusicPatchSupport.field_e);
             var43 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var11 + param4, CanvasInputAndMusicPatchSupport.field_e);
-            ki.a(param3 - 144, var40, var57, var42, param5);
-            ki.a(-97, var42, var57, var43, param7);
-            ki.a(-75, var43, var57, var41, param5);
+            RasterSpanAndClientResources.fillRasterSpan(param3 - 144, var40, var57, var42, param5);
+            RasterSpanAndClientResources.fillRasterSpan(-97, var42, var57, var43, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-75, var43, var57, var41, param5);
           }
           while (true) {
             if (var9 <= 0) {
@@ -185,34 +185,34 @@ final class sg {
             var43Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var8_int + param4, CanvasInputAndMusicPatchSupport.field_e);
             if (var39 == 0) {
               if (ua.field_e <= var40Lifetime1) {
-                ki.a(-95, var43Lifetime1, vl.field_e[var40Lifetime1], var42Lifetime1, param5);
+                RasterSpanAndClientResources.fillRasterSpan(-95, var43Lifetime1, vl.field_e[var40Lifetime1], var42Lifetime1, param5);
               }
               if (WidgetContainer.field_D < var41Lifetime1) {
                 continue;
               }
-              ki.a(-98, var43Lifetime1, vl.field_e[var41Lifetime1], var42Lifetime1, param5);
+              RasterSpanAndClientResources.fillRasterSpan(-98, var43Lifetime1, vl.field_e[var41Lifetime1], var42Lifetime1, param5);
               continue;
             }
             var44 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + var10, CanvasInputAndMusicPatchSupport.field_e);
             var45 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 - var10, CanvasInputAndMusicPatchSupport.field_e);
             if (var40Lifetime1 >= ua.field_e) {
               var58 = vl.field_e[var40Lifetime1];
-              ki.a(param3 ^ -86, var43Lifetime1, var58, var45, param5);
-              ki.a(-113, var45, var58, var44, param7);
-              ki.a(-90, var44, var58, var42Lifetime1, param5);
+              RasterSpanAndClientResources.fillRasterSpan(param3 ^ -86, var43Lifetime1, var58, var45, param5);
+              RasterSpanAndClientResources.fillRasterSpan(-113, var45, var58, var44, param7);
+              RasterSpanAndClientResources.fillRasterSpan(-90, var44, var58, var42Lifetime1, param5);
             }
             if (var41Lifetime1 > WidgetContainer.field_D) {
               continue;
             }
             var59 = vl.field_e[var41Lifetime1];
-            ki.a(-86, var43Lifetime1, var59, var45, param5);
-            ki.a(param3 - 162, var45, var59, var44, param7);
-            ki.a(-98, var44, var59, var42Lifetime1, param5);
+            RasterSpanAndClientResources.fillRasterSpan(-86, var43Lifetime1, var59, var45, param5);
+            RasterSpanAndClientResources.fillRasterSpan(param3 - 162, var45, var59, var44, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-98, var44, var59, var42Lifetime1, param5);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var8), "sg.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var8), "sg.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

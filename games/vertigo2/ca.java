@@ -28,21 +28,21 @@ final class ca {
           }
           var9_int = 495;
           var10 = 5;
-          SamplePlaybackEntry.field_o.a(88, -10 + var9_int, param3, var10, 5);
-          SharedPanelAndClientSettingsResources.field_d.a(97, -TextureMaterialProperties.field_b.field_Fb + SamplePlaybackEntry.field_o.field_Fb, param3, 0, 0);
+          SamplePlaybackEntry.field_o.setBoundsAndResetScroll(88, -10 + var9_int, param3, var10, 5);
+          SharedPanelAndClientSettingsResources.field_d.setBoundsAndResetScroll(97, -TextureMaterialProperties.field_b.field_Fb + SamplePlaybackEntry.field_o.field_Fb, param3, 0, 0);
           var10 = var10 + (param8 + param3);
-          TextureMaterialProperties.field_b.a(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, SharedPanelAndClientSettingsResources.field_d.field_Fb);
-          kk.field_a.a(94, kk.field_a.j(-21391), param1, var10, 5);
-          var11 = ConfirmedEmailAvailabilityValidator.field_s.j(-21391);
-          ConfirmedEmailAvailabilityValidator.field_s.a(120, var11, param1, var10, -5 + var9_int - var11);
-          PlayerAvatarRenderer.field_j.a(121, var9_int, param4, 0, 0);
+          TextureMaterialProperties.field_b.setBoundsAndResetScroll(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, SharedPanelAndClientSettingsResources.field_d.field_Fb);
+          kk.field_a.setBoundsAndResetScroll(94, kk.field_a.measurePreferredWidth(-21391), param1, var10, 5);
+          var11 = ConfirmedEmailAvailabilityValidator.field_s.measurePreferredWidth(-21391);
+          ConfirmedEmailAvailabilityValidator.field_s.setBoundsAndResetScroll(120, var11, param1, var10, -5 + var9_int - var11);
+          PlayerAvatarRenderer.field_j.setBoundsAndResetScroll(121, var9_int, param4, 0, 0);
           var12 = 5 + var10 + param1;
-          IrregularBrickTextureFilter.field_F.a(120, var9_int, var12, param4, 0);
+          IrregularBrickTextureFilter.field_F.setBoundsAndResetScroll(120, var9_int, var12, param4, 0);
           IrregularBrickTextureFilter.field_F.field_Bb = vl.a(IrregularBrickTextureFilter.field_F.field_db, 3, 0, 2105376, 11579568, 8421504);
           var12 = var12 + param4;
-          gk.field_c.a(72, var9_int, var12, param0 - var12 / 2, -(var9_int / 2) + param5);
+          gk.field_c.setBoundsAndResetScroll(72, var9_int, var12, param0 - var12 / 2, -(var9_int / 2) + param5);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ca.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ca.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -90,7 +90,7 @@ final class ca {
           return;
         }
         if (null == AccountCreationResultPanel.field_pb) {
-          DefaultTextWidgetRenderer.field_s.b(119);
+          DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(119);
           if (SectorCacheStore.field_g) {
             if (!lc.field_d) {
               return;
@@ -113,7 +113,7 @@ final class ca {
           return;
         }
         AccountCreationResultPanel.field_pb.advancePredictedSimulation(param0, (byte) -28);
-        DefaultTextWidgetRenderer.field_s.b(119);
+        DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(119);
         if (!SectorCacheStore.field_g) {
           return;
         }

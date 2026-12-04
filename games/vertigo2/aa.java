@@ -106,7 +106,7 @@ final class aa extends UiPanel {
               var14 = fm.field_g;
             }
             this.field_Lb[var13] = new nk(0L, param2, (UiPanel) null, param3, (Sprite) (var14), param6[var13]);
-            this.b(this.field_Lb[var13], 118);
+            this.addChildWidget(this.field_Lb[var13], 118);
             var15 = var17.stringWidth(param6[var13]);
             if (var15 > this.field_Nb) {
               this.field_Nb = var15;
@@ -161,7 +161,7 @@ final class aa extends UiPanel {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class aa extends UiPanel {
         var10 = Vertigo2.field_L ? 1 : 0;
         var7 = 22 % ((-86 - param5) / 40);
         this.field_Qb = param3 * 2 + this.field_Nb;
-        this.a(107, this.field_Qb, this.field_Rb, param0 - this.field_Rb, param4);
+        this.setBoundsAndResetScroll(107, this.field_Qb, this.field_Rb, param0 - this.field_Rb, param4);
         if (param1 != this.field_Kb) {
           this.field_Kb = param1;
           this.c(0, this.field_Pb);
@@ -264,7 +264,7 @@ final class aa extends UiPanel {
               }
               var8 = (String) null;
               ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, 47, (String) null, param1, var5);
-              FrameTimer.a(TextureMaterialProperties.field_g, param2 - 32771, var5, ie.field_Nb, GameOverlayResources.field_b);
+              FrameTimer.a(TextureMaterialProperties.field_g, param2 - 32771, var5, VerticalScrollbar.field_Nb, GameOverlayResources.field_b);
               LinearRemapTextureFilter.g(param2 - 32768);
               kk.a((byte) 43);
             }

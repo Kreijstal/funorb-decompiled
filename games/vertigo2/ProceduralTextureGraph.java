@@ -146,7 +146,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           var5.appendCrc32(var4, 85);
           var5.patchByteLength((byte) 53, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "he.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "he.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -206,9 +206,9 @@ final class ProceduralTextureGraph extends DualLinkNode {
         int var4_intLifetime1;
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (b.field_i >= 0) {
+          if (PlayerContextMenu.field_i >= 0) {
             for (var4_int = 0; var4_int < this.field_y.length; var4_int++) {
-              if (!param0.tryLoadFile(param2 ^ 0, b.field_i, this.field_y[var4_int])) {
+              if (!param0.tryLoadFile(param2 ^ 0, PlayerContextMenu.field_i, this.field_y[var4_int])) {
                 return false;
               }
             }
@@ -247,7 +247,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -340,7 +340,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

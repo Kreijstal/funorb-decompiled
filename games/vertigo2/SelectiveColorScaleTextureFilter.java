@@ -144,9 +144,9 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
                 } else {
                   if (var5 == 4) {
                     var4_int = param2.readUnsignedMedium(0);
-                    this.field_z[2] = b.bitwiseAnd(var4_int >> 12, 0);
-                    this.field_z[1] = b.bitwiseAnd(var4_int >> 4, 4080);
-                    this.field_z[0] = b.bitwiseAnd(16711680, var4_int) << 4;
+                    this.field_z[2] = PlayerContextMenu.bitwiseAnd(var4_int >> 12, 0);
+                    this.field_z[1] = PlayerContextMenu.bitwiseAnd(var4_int >> 4, 4080);
+                    this.field_z[0] = PlayerContextMenu.bitwiseAnd(16711680, var4_int) << 4;
                   }
                 }
               } else {
@@ -168,7 +168,7 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -220,7 +220,7 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
         try {
           ChatHistoryAndClientUi.appendBoundedChatHistory(param1, 640);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

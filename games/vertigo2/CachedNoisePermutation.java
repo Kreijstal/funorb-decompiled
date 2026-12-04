@@ -8,7 +8,7 @@ final class CachedNoisePermutation extends DualLinkNode {
     static String[] field_w;
     static String field_v;
 
-    final static void a(String param0, boolean param1, boolean param2, String param3) {
+    final static void configureLoginEndpoint(String param0, boolean param1, boolean param2, String param3) {
         try {
           ArchiveIndex.field_u = param3;
           SecondaryNodeHashTable.field_e = param0;
@@ -17,7 +17,7 @@ final class CachedNoisePermutation extends DualLinkNode {
             CachedNoisePermutation.clearLoginAndPlayTimeResources(-35);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "km.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "km.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -25,7 +25,7 @@ final class CachedNoisePermutation extends DualLinkNode {
         field_w = null;
         field_u = null;
         if (param0 < 7) {
-          CachedNoisePermutation.i(119);
+          CachedNoisePermutation.layoutSlidingLobbyPanels(119);
           field_v = null;
           return;
         }
@@ -36,16 +36,16 @@ final class CachedNoisePermutation extends DualLinkNode {
         try {
           this.field_t = param0;
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "km.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "km.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void i(int param0) {
+    final static void layoutSlidingLobbyPanels(int param0) {
         int var1 = (DraggableWidgetContainer.field_G - 640) / 2;
         int var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var3 = var2 - ArchiveRequest.field_y * ArchiveRequest.field_y;
-        ca.field_h.a(param0 - 100, 199, SoftwareRasterizer.field_j - 214, 90, -(var3 * 199 / var2) + var1);
-        QuickChatCategoryDefinition.field_A.a(80, 438, -124 + SoftwareRasterizer.field_j, 0, 438 * var3 / var2 + (var1 + param0));
+        ca.field_h.setBoundsAndResetScroll(param0 - 100, 199, SoftwareRasterizer.field_j - 214, 90, -(var3 * 199 / var2) + var1);
+        QuickChatCategoryDefinition.field_A.setBoundsAndResetScroll(80, 438, -124 + SoftwareRasterizer.field_j, 0, 438 * var3 / var2 + (var1 + param0));
     }
 
     static {

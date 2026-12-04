@@ -35,7 +35,7 @@ final class lb {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -66,9 +66,9 @@ final class lb {
           var6 = 24;
           var7 = 5;
           this.field_b.a(var7, 12318, param3, param2, var6, param4, param0);
-          IterableNodeHashTable.field_a.a(94, EmailAndPasswordLoginRequest.field_g.field_Fb, Archive.field_f, 0, 0);
-          LevelTile.field_q.a(114, -4 + (-GrowableIntArray.field_k + EmailAndPasswordLoginRequest.field_g.field_Fb - 80), 18, Archive.field_f + 2, 0);
-          DefaultTextWidgetRenderer.field_f.a(param1 ^ 14013, 82 + GrowableIntArray.field_k, 18, 2 + Archive.field_f, -82 + (EmailAndPasswordLoginRequest.field_g.field_Fb - GrowableIntArray.field_k));
+          IterableNodeHashTable.field_a.setBoundsAndResetScroll(94, EmailAndPasswordLoginRequest.field_g.field_Fb, Archive.field_f, 0, 0);
+          LevelTile.field_q.setBoundsAndResetScroll(114, -4 + (-GrowableIntArray.field_k + EmailAndPasswordLoginRequest.field_g.field_Fb - 80), 18, Archive.field_f + 2, 0);
+          DefaultTextWidgetRenderer.field_f.setBoundsAndResetScroll(param1 ^ 14013, 82 + GrowableIntArray.field_k, 18, 2 + Archive.field_f, -82 + (EmailAndPasswordLoginRequest.field_g.field_Fb - GrowableIntArray.field_k));
           ExternalTextureFilter.field_D.a(-Archive.field_f + (EmailAndPasswordLoginRequest.field_g.field_db - 2 - 20), 20, EmailAndPasswordLoginRequest.field_g.field_Fb, 2, 1, 0, GrowableIntArray.field_k, 2 + Archive.field_f + 20);
           RadialSelectorWidget.field_O.a(GrowableIntArray.field_k, true, 2, 20);
           return;
@@ -83,7 +83,7 @@ final class lb {
           rp.writeAppletSessionCookie(param0, param1 ^ -2160, "");
           pd.reloadAppletPage(param0, param1 + 999920);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class lb {
           var4 = new UiPanel[]{param1, EmailAndPasswordLoginRequest.field_g, (UiPanel) ((Object) RadialSelectorWidget.field_O)};
           this.field_b = new kl(0L, RectangleTexturePrimitive.field_m, var3, ArchiveProvider.field_d, var4, 0);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

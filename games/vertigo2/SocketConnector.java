@@ -116,7 +116,7 @@ abstract class SocketConnector {
         RangeMaskTextureFilter.a(param4, param5, 115, param3, param6, var7, param1, param0);
     }
 
-    public static void a(int param0) {
+    public static void clearConnectorSupportResources(int param0) {
         if (param0 != -1) {
           SocketConnector.a(60, false);
           field_c = null;
@@ -158,7 +158,7 @@ abstract class SocketConnector {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ abstract class SocketConnector {
         if (param0 == -39) {
           return new java.net.Socket(this.host, this.port);
         }
-        SocketConnector.a(29);
+        SocketConnector.clearConnectorSupportResources(29);
         return new java.net.Socket(this.host, this.port);
     }
 

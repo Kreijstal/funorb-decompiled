@@ -23,7 +23,7 @@ final class NanoFrameTimer extends FrameTimer {
             field_k = -9;
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param1, param0, param2)) {
-            return vd.a((byte) 76);
+            return vd.createRgbSpritesFromDecodedSheet((byte) 76);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -36,7 +36,7 @@ final class NanoFrameTimer extends FrameTimer {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 

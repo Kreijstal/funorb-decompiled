@@ -12,7 +12,7 @@ final class bl extends l {
     private int field_L;
     private int field_E;
     private boolean field_v;
-    private wn field_l;
+    private RasterTextOverlay field_l;
     static int field_C;
     int field_t;
     private int field_p;
@@ -158,7 +158,7 @@ final class bl extends l {
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
               gi.field_n[0] = 5;
             } else if (TextFieldValidator.field_j == 4) {
-              var3_int = CellularNoiseTextureFilter.a(bc.field_c, lh.field_a, (byte) 50, MovingLevelTile.field_w, mf.field_c);
+              var3_int = CellularNoiseTextureFilter.a(bc.field_c, LobbyConnectionState.field_a, (byte) 50, MovingLevelTile.field_w, mf.field_c);
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
               mn.field_q = new String[var4];
@@ -254,7 +254,7 @@ final class bl extends l {
             BezierTexturePrimitive.field_s[3] = 1;
             gi.field_n[1] = 2;
             gi.field_n[0] = 5;
-            mn.field_q[3] = wn.field_i;
+            mn.field_q[3] = RasterTextOverlay.field_i;
             mn.field_q[2] = HorizontalGradientTextureFilter.field_E;
             mn.field_q[5] = "";
             mn.field_q[4] = CellularNoiseTextureFilter.field_K;
@@ -358,7 +358,7 @@ final class bl extends l {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw wn.wrapClientException((Throwable) ((Object) var3), "bl.I(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) var3), "bl.I(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -435,7 +435,7 @@ final class bl extends l {
               SoftwareRasterizer.fillRoundedRectangle(var3 + 2, this.field_E + var4 + 4, -4 + this.field_E, -8 + (-this.field_l.field_k + this.field_j - 2 * this.field_M.field_t), 3, 5921370);
               this.field_A.draw(-(this.field_A.field_x / 2) + this.field_E / 2 + var3, -(this.field_A.field_t / 2) + var8 + var4);
             }
-            this.field_l.b(param0 ^ 109);
+            this.field_l.compositePendingTextOverlay(param0 ^ 109);
             if (this.field_n) {
               SoftwareRasterizer.drawHorizontalLine(this.field_g, this.field_c + 2, this.field_f, this.field_m);
               SoftwareRasterizer.drawHorizontalLine(this.field_g, 3 + this.field_c, this.field_f, this.field_m);
@@ -468,7 +468,7 @@ final class bl extends l {
               }
             }
             var5_int = stackIn_20_0;
-            var6Lifetime1 = this.field_l.a(1, var4_ref_String);
+            var6Lifetime1 = this.field_l.measureTextWidth(1, var4_ref_String);
             var7_ref_er__ = mn.field_o;
             if (var3 != this.field_t) {
               if (!this.field_y[var3]) {
@@ -489,7 +489,7 @@ final class bl extends l {
               var11 = var11 + var7_ref_er__[1].field_y;
             }
             var7_ref_er__[2].draw(var11, var10_int);
-            this.field_l.a(var5_int, (byte) 78, -1, -10 + (this.field_g + this.field_f / 2 - var6Lifetime1 / 2), var4_ref_String, (-this.field_l.field_c + (-this.field_l.field_g + var7_ref_er__[1].field_t)) / 2 + var10_int + var7_ref_er__[0].field_t / 2);
+            this.field_l.renderTextToOverlay(var5_int, (byte) 78, -1, -10 + (this.field_g + this.field_f / 2 - var6Lifetime1 / 2), var4_ref_String, (-this.field_l.field_c + (-this.field_l.field_g + var7_ref_er__[1].field_t)) / 2 + var10_int + var7_ref_er__[0].field_t / 2);
             if (SocketConnector.field_c != null &&
               this.field_u) {
               if (ConstantColorTextureFilter.field_B[var3] >= SocketConnector.field_c[var3]) {
@@ -728,7 +728,7 @@ final class bl extends l {
         }
     }
 
-    bl(int param0, int param1, int param2, int param3, wn param4, Sprite param5, Sprite param6, Sprite param7, Sprite param8) {
+    bl(int param0, int param1, int param2, int param3, RasterTextOverlay param4, Sprite param5, Sprite param6, Sprite param7, Sprite param8) {
         int stackIn_4_1 = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -812,7 +812,7 @@ final class bl extends l {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

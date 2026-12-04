@@ -56,7 +56,7 @@ final class eh {
         }
         if (0 == var6) {
           if (var7 != 0) {
-            UiPanel.b(param3, param0, param2 ^ 3, param5, param4);
+            UiPanel.drawClippedVerticalSpan(param3, param0, param2 ^ 3, param5, param4);
           }
           return;
         }
@@ -254,7 +254,7 @@ final class eh {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw wn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 

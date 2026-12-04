@@ -8,7 +8,7 @@ final class LobbyRosterAndAchievementLabels {
     static String field_d;
     static int field_b;
 
-    public static void a(int param0) {
+    public static void clearSpriteFramesAndCaption(int param0) {
         field_d = null;
         if (param0 != 26371) {
           LobbyRosterAndAchievementLabels.a((byte) 120);
@@ -32,7 +32,7 @@ final class LobbyRosterAndAchievementLabels {
         AchievementLabelsAndKeyboardState.field_c[19] = DropTargetWidgetContainer.field_M;
         AchievementLabelsAndKeyboardState.field_c[6] = BumpLightingTextureFilter.field_B;
         AchievementLabelsAndKeyboardState.field_c[18] = PlayerInputBatch.field_p;
-        AchievementLabelsAndKeyboardState.field_c[11] = ie.field_Sb;
+        AchievementLabelsAndKeyboardState.field_c[11] = VerticalScrollbar.field_Sb;
         AchievementLabelsAndKeyboardState.field_c[5] = TextLayout.field_a;
         AchievementLabelsAndKeyboardState.field_c[7] = EmailFormatValidator.field_l;
         AchievementLabelsAndKeyboardState.field_c[param0] = jp.field_j;

@@ -16,19 +16,19 @@ class ah extends LobbyAndChatMessages {
           var2.writeByte(1, param0 - 46);
           var2.writeByte(0, -100);
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ah.D(" + param0 + ',' + param1 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ah.D(" + param0 + ',' + param1 + ')');
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedClientText(byte param0) {
         try {
           field_j = null;
           field_k = null;
           if (param0 >= -124) {
-            ah.a((byte) 82);
+            ah.clearSharedClientText((byte) 82);
           }
         } catch (RuntimeException runtimeException) {
-          throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ah.F(" + param0 + ')');
+          throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ah.F(" + param0 + ')');
         }
     }
 
@@ -537,7 +537,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -96, "INTRO_MULTIPLAYER_PLAYERIS_RED");
                 if (null != var2) {
-                  lh.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyConnectionState.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -111, "INTRO_MULTIPLAYER_PLAYERIS_BLUE");
                 if (var2 != null) {
@@ -549,7 +549,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -7, "T_1");
                 if (var2 != null) {
-                  an.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  AnimatedMenuBackdrop.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -117, "T_2");
                 if (var2 != null) {
@@ -569,11 +569,11 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -57, "T_6");
                 if (var2 != null) {
-                  b.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  PlayerContextMenu.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -37, "T_7");
                 if (null != var2) {
-                  b.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  PlayerContextMenu.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -41, "T_8");
                 if (null != var2) {
@@ -581,7 +581,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -80, "T_9");
                 if (null != var2) {
-                  to.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ServerReplyDispatcher.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -32, "TUTORIALTIP,0,0");
                 if (var2 != null) {
@@ -1188,7 +1188,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -8, "BLOCKS_2");
                 if (null != var2) {
-                  fh.field_v = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  StatusMessageDialogSupport.field_v = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -42, "ITEMS_1");
                 if (null != var2) {
@@ -1424,7 +1424,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -14, "TIMEATTACK_MINUS");
                 if (null != var2) {
-                  to.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ServerReplyDispatcher.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -42, "TIMEATTACK_NEWMEDAL");
                 if (null != var2) {
@@ -1488,7 +1488,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -9, "keycode_right_classic");
                 if (var2 != null) {
-                  od.field_Mb = 255 & var2[0];
+                  ScrollableWidgetPane.field_Mb = 255 & var2[0];
                 }
                 var2 = en.readNamedGameTextResource((byte) -91, "keycode_left_classic");
                 if (var2 != null) {
@@ -1545,7 +1545,7 @@ class ah extends LobbyAndChatMessages {
                   } else {
                     stackIn_1293_2 = "{...}";
                   }
-                  throw wn.wrapClientException((Throwable) ((Object) stackIn_1292_0), ((StringBuilder) (Object) stackIn_1292_1).append(stackIn_1293_2).append(')').toString());
+                  throw RasterTextOverlay.wrapClientException((Throwable) ((Object) stackIn_1292_0), ((StringBuilder) (Object) stackIn_1292_1).append(stackIn_1293_2).append(')').toString());
                 }
                 if (GameApplet.field_a != 0) {
                   Vertigo2.field_L = (var4 == 0);
