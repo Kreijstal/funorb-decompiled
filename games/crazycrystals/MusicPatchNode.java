@@ -66,7 +66,7 @@ final class MusicPatchNode extends IntrusiveNode {
           }
           if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
             SoftwareRasterizer.clearRaster();
-            AwtRasterBuffer.a(240, param2 ^ -72, 320);
+            AwtRasterBuffer.drawStartupLogoAnimation(240, param2 ^ -72, 320);
             EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
             return;
           }
@@ -74,7 +74,7 @@ final class MusicPatchNode extends IntrusiveNode {
             LoadingScreenState.drawLoadingFrameToCanvas(0, param1);
             return;
           }
-          AccountRegistrationPanel.a(param0, (byte) 107, false);
+          AccountRegistrationPanel.drawAccountOverlayLayers(param0, (byte) 107, false);
           EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

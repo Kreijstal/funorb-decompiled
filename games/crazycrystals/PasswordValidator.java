@@ -81,7 +81,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    private final static boolean a(byte param0, String param1, String param2) {
+    private final static boolean passesAccountPasswordRestrictions(byte param0, String param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_28_0 = null;
@@ -243,7 +243,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = AccountDialogActions.field_c;
             return stackIn_4_0;
           }
-          if (!PasswordValidator.a((byte) 112, var3, var4)) {
+          if (!PasswordValidator.passesAccountPasswordRestrictions((byte) 112, var3, var4)) {
             stackIn_8_0 = AccountDialogActions.field_c;
             return stackIn_8_0;
           }

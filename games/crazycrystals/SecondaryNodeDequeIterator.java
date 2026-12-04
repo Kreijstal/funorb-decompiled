@@ -17,7 +17,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
           String var2 = (String) null;
-          SecondaryNodeDequeIterator.a((String) null, true, (String) null, false);
+          SecondaryNodeDequeIterator.showLoginProgressForCredentials((String) null, true, (String) null, false);
           field_c = null;
           return;
         }
@@ -32,14 +32,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static void a(String param0, boolean param1, String param2, boolean param3) {
+    final static void showLoginProgressForCredentials(String param0, boolean param1, String param2, boolean param3) {
         try {
           DialogMessagePane.field_G = param0;
           ExplosionTileOverlay.field_p = param2;
           FrameTimer.showAccountProgressDialog(AccountNameAvailabilityValidator.field_i, param1, -13);
           if (param3) {
             String var5 = (String) null;
-            SecondaryNodeDequeIterator.a((String) null, true, (String) null, true);
+            SecondaryNodeDequeIterator.showLoginProgressForCredentials((String) null, true, (String) null, true);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "wk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

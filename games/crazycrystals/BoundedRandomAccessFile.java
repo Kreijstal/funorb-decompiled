@@ -37,7 +37,7 @@ final class BoundedRandomAccessFile {
             return false;
           }
           if (!field_c) {
-            return !CheckboxWidget.a(param0 + 11) ? true : false;
+            return !CheckboxWidget.isGameSocketLoggedIn(param0 + 11) ? true : false;
           }
           return false;
         }
@@ -45,7 +45,7 @@ final class BoundedRandomAccessFile {
           return false;
         }
         if (!field_c) {
-          return !CheckboxWidget.a(param0 + 11) ? true : false;
+          return !CheckboxWidget.isGameSocketLoggedIn(param0 + 11) ? true : false;
         }
         return false;
     }

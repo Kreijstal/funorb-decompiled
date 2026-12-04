@@ -10,7 +10,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_m.sentinel) {
-            RichTextWidget.a(param0, param1, 47);
+            RichTextWidget.insertNodeBefore(param0, param1, 47);
             this.field_j = ((PcmMixerListener) (this.field_m.sentinel.field_b)).field_f;
             return;
           }
@@ -20,7 +20,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        RichTextWidget.a(param0, param1, 47);
+        RichTextWidget.insertNodeBefore(param0, param1, 47);
         this.field_j = ((PcmMixerListener) (this.field_m.sentinel.field_b)).field_f;
         return;
     }

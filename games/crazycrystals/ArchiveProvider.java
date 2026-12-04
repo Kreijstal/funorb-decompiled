@@ -75,7 +75,7 @@ abstract class ArchiveProvider {
 
     abstract ArchiveIndex loadIndex(int param0);
 
-    final static boolean b(int param0) {
+    final static boolean isDisplayNameLookupPending(int param0) {
         if (param0 != 6) {
           return true;
         }

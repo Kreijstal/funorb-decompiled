@@ -90,7 +90,7 @@ final class FirstCrystalCountStep extends FirstCrystalTallyStep {
           }
           var7 = (int)(100.0 * Math.pow(2.0, (double)var6_int / 12.0));
           TextLayout.field_d.playSampleWithPan(ServiceAcknowledgment.field_i, var7, 48 * KeyTile.field_m, param3);
-          RegistrationAgreementPane.a(10, (byte) 107, param1, param4);
+          RegistrationAgreementPane.addTallyScoreAndFloatingLabel(10, (byte) 107, param1, param4);
           stackIn_4_0 = IsaacRandom.field_g;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

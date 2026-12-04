@@ -61,7 +61,7 @@ final class GameCanvas extends java.awt.Canvas {
           RadialSelectorRenderer.field_e = AccountCreationAndBoardSupport.createNameAvailabilityCheck("", (byte) 51);
           RadialSelectorRenderer.field_e.completeNameAvailabilityCheck(106, false);
           NameAvailabilityCheck.loadCommonInterfaceAssets(4, param1, param4, param3);
-          MeshMaterial.a(-3121);
+          MeshMaterial.initializeAccountDialogHost(-3121);
           AccountNameCheckStatus.field_b = SocketConnector.field_e;
           AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
         } catch (RuntimeException runtimeException) {

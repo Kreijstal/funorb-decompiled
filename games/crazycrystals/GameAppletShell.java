@@ -147,7 +147,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 AccountCreationAndBoardSupport.recordMaximumHeapMegabytes(24536);
-                this.b(-42);
+                this.recreateGameCanvas(-42);
                 MusicPatch.field_o = DraggableWidgetContainer.createComponentRasterBuffer(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), AccountFormValue.field_f);
                 this.initializeClient((byte) -82);
                 MouseWheelInput.field_h = ClientTextEncoding.createNanoFrameTimer(27801);
@@ -446,7 +446,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         return true;
     }
 
-    final synchronized void b(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;

@@ -34,7 +34,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     final void writeLoginCredentials(PacketBuffer param0, byte param1) {
         try {
           if (param1 < 94) {
-            EmailLoginCredentials.a((byte) -15);
+            EmailLoginCredentials.flushQueuedScoreAchievementAndProgressUpdates((byte) -15);
           }
           param0.writePrefixedString(this.field_j, (byte) -105);
           param0.writeBase38String(-16614, this.field_k);
@@ -80,7 +80,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(byte param0) {
+    final static void flushQueuedScoreAchievementAndProgressUpdates(byte param0) {
         int var2 = 0;
         AchievementSubmission var3 = null;
         RuntimeException decompiledCaughtException = null;

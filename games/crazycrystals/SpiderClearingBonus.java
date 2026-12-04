@@ -8,7 +8,7 @@ final class SpiderClearingBonus extends ScoreModifier {
     static String field_i;
     static int[] field_k;
 
-    final static void a(boolean param0) {
+    final static void initializeLogoSpecularTable(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

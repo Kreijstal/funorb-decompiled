@@ -938,7 +938,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           var2 = BombCountStep.getActiveGameCanvas(128);
           if (TallyExplosionOverlay.shouldDrawStartupScreen((byte) 114)) {
-            MusicPatchNode.a(DisplayMode.a((byte) 2), var2, (byte) -59);
+            MusicPatchNode.a(DisplayMode.useFullscreenStartupLayout((byte) 2), var2, (byte) -59);
             return;
           }
           if (!DualLinkNode.field_i) {
@@ -978,7 +978,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                 } else {
                   stackIn_43_0 = true;
                 }
-                LevelLostExitPhase.a(stackIn_43_0, 7923);
+                LevelLostExitPhase.drawAccountOverlayForGame(stackIn_43_0, 7923);
                 decompiledFrameRemainder0 = (var10 != 0);
               }
             }
@@ -1000,7 +1000,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               } else {
                 stackIn_60_0 = true;
               }
-              LevelLostExitPhase.a(stackIn_60_0, 7923);
+              LevelLostExitPhase.drawAccountOverlayForGame(stackIn_60_0, 7923);
               decompiledFrameRemainder0 = (var10 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -1053,8 +1053,8 @@ public final class CrazyCrystals extends NetworkGameClient {
           LoginCredentials.field_c = LevelProgressUpdate.openAssetArchive(true, (byte) -70, true, true, 3);
           LoginCredentials.field_g = LevelProgressUpdate.openAssetArchive(true, (byte) -124, true, true, 5);
           BombClearingBonus.field_k = LevelProgressUpdate.openAssetArchive(true, (byte) -46, true, true, 0);
-          ValidationStatusWidget.a(4096, ClientClockSupport.field_a, InheritableUiStyle.field_ab);
-          StrongCacheEntry.a(-91, 60);
+          ValidationStatusWidget.setMembershipAssetArchives(4096, ClientClockSupport.field_a, InheritableUiStyle.field_ab);
+          StrongCacheEntry.setScaledAnimationTiming(-91, 60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1202,7 +1202,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           AccountRegistrationPanel.getOrLoadNamedMusicTrack(true, "menu", (byte) -106);
           if (null == ByteArrayPoolSupport.field_d) {
-            BombClearingBonus.b((byte) 126);
+            BombClearingBonus.refreshAccountOverlay((byte) 126);
             StartupProgressState.setStartupLoadingStatus(28.0f, FieldValidationState.field_b, false);
             this.renderClientFrame(-124);
             ByteArrayPoolSupport.field_d = FullscreenNoticeType.loadNamedRgbSprites(-1, "buttonframe", "", ResultScenePhase.field_d);
@@ -1878,7 +1878,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     }
                     var4 = TextLayout.a(true);
                     if (3 == var4) {
-                      MarkedValueWidget.a(-32056, true);
+                      MarkedValueWidget.requestFullscreenMode(-32056, true);
                     }
                     if (var4 == 2) {
                       PlayerResultState.exitFullscreenMode(false);
@@ -1893,7 +1893,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     if (HighScoreNameEntry.field_e) {
                       HighScoreNameEntry.field_e = false;
                       NanoFrameTimer.field_l = false;
-                      MarkedValueWidget.a(-32056, true);
+                      MarkedValueWidget.requestFullscreenMode(-32056, true);
                       if (var5 != 0) {
                         CheckboxWidget.returnFromOfflinePlayToLogin((byte) -76);
                         HighScoreNameEntry.field_e = true;

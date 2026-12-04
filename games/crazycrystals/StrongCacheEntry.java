@@ -14,14 +14,14 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setScaledAnimationTiming(int param0, int param1) {
         ByteArrayPoolSupport.field_c = 400 * param1 / 150;
         ByteArrayPoolSupport.field_a = (param1 << 16) / 150;
         if (param0 < -71) {
           ByteArrayPoolSupport.field_b = 100 * param1 / 150;
           return;
         }
-        StrongCacheEntry.a(-106, -80);
+        StrongCacheEntry.setScaledAnimationTiming(-106, -80);
         ByteArrayPoolSupport.field_b = 100 * param1 / 150;
     }
 

@@ -29,7 +29,7 @@ final class TextMenuButton extends MenuControl {
           if (param0 != 1) {
             TextMenuButton.resetStaticState(-13);
           }
-          SecondaryNodeDequeIterator.a(param1, false, param2, false);
+          SecondaryNodeDequeIterator.showLoginProgressForCredentials(param1, false, param2, false);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

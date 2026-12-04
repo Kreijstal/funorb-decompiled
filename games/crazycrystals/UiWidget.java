@@ -37,7 +37,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = SpriteGeometry.a((byte) 6);
+        var5 = SpriteGeometry.getActiveTooltipText((byte) 6);
         if (var5 != null) {
           ReflectionCheckRequest.field_j.drawTooltip(var5, 3370, DiskCacheWorker.field_b, RichTextWidget.field_G);
         }

@@ -12,7 +12,7 @@ final class MeshMaterial {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -2) {
-          MeshMaterial.a(102);
+          MeshMaterial.initializeAccountDialogHost(102);
           field_c = null;
           field_a = null;
           return;
@@ -21,7 +21,7 @@ final class MeshMaterial {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void initializeAccountDialogHost(int param0) {
         ReflectionCheckRequest.field_j = FirstCrystalTallyStep.getDefaultAccountWidgetStyle(-9918);
         if (param0 == -3121) {
           LastCrystalBonus.field_g = new ModalDialogHost();

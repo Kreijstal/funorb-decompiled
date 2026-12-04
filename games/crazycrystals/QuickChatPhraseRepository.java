@@ -33,7 +33,7 @@ final class QuickChatPhraseRepository {
         throw new Error();
     }
 
-    final QuickChatPhrase a(int param0, int param1) {
+    final QuickChatPhrase getQuickChatPhraseDefinition(int param0, int param1) {
         byte[] var4 = null;
         QuickChatPhrase var3 = (QuickChatPhrase) (this.field_d.getAndRefreshRecency(101, (long)param1));
         if (var3 != null) {

@@ -18,7 +18,7 @@ final class BombCountStep extends BombTallyStep {
             this.field_k = -18;
           }
           this.field_j = this.field_j + 1;
-          RegistrationAgreementPane.a(1, (byte) 107, param1, param4);
+          RegistrationAgreementPane.addTallyScoreAndFloatingLabel(1, (byte) 107, param1, param4);
           stackIn_3_0 = new TallyExplosionOverlay(IsaacRandom.field_g);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

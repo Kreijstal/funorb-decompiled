@@ -220,6 +220,6 @@ final class ByteArrayPoolSupport {
     }
 
     static {
-        StrongCacheEntry.a(-82, 50);
+        StrongCacheEntry.setScaledAnimationTiming(-82, 50);
     }
 }

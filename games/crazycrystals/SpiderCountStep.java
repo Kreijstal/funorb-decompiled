@@ -51,7 +51,7 @@ final class SpiderCountStep extends SpiderTallyStep {
           if (param0) {
             field_j = (String) null;
           }
-          RegistrationAgreementPane.a(100, (byte) 107, param1, param4);
+          RegistrationAgreementPane.addTallyScoreAndFloatingLabel(100, (byte) 107, param1, param4);
           stackIn_3_0 = IsaacRandom.field_g;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

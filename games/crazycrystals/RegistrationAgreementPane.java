@@ -152,13 +152,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void a(int param0, byte param1, int param2, AnimatedScoreTallyPhase param3) {
+    final static void addTallyScoreAndFloatingLabel(int param0, byte param1, int param2, AnimatedScoreTallyPhase param3) {
         try {
           KeyTallyStep.field_g[param2] = KeyTallyStep.field_g[param2] + param0;
           TallyAnimationData.field_b.addElement(new FloatingScoreLabel(param3.field_j * 15 + (-30 + HighscoreCategoryMenu.field_l[param2] * 15), -15 + 15 * param3.field_g, Integer.toString(param0)));
           if (param1 != 107) {
             AnimatedScoreTallyPhase var5 = (AnimatedScoreTallyPhase) null;
-            RegistrationAgreementPane.a(67, (byte) 78, -61, (AnimatedScoreTallyPhase) null);
+            RegistrationAgreementPane.addTallyScoreAndFloatingLabel(67, (byte) 78, -61, (AnimatedScoreTallyPhase) null);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ph.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

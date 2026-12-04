@@ -254,7 +254,7 @@ abstract class ByteStorage {
                 } else {
                   stackIn_161_2 = 12640511;
                 }
-                DefaultTextWidgetRenderer.a(stackIn_160_0, stackIn_160_1, stackIn_161_2, 632, -60);
+                DefaultTextWidgetRenderer.drawRightAlignedOutlinedText(stackIn_160_0, stackIn_160_1, stackIn_161_2, 632, -60);
                 decompiledFrameRemainder0 = (var11 != 0);
               }
               if (decompiledFrameRemainder0) {
@@ -290,7 +290,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_192_2 = 12640511;
                   }
-                  DefaultTextWidgetRenderer.a(stackIn_191_0, stackIn_191_1, stackIn_192_2, 632, -102);
+                  DefaultTextWidgetRenderer.drawRightAlignedOutlinedText(stackIn_191_0, stackIn_191_1, stackIn_192_2, 632, -102);
                   decompiledFrameRemainder0 = (var11 != 0);
                 }
                 if (decompiledFrameRemainder0) {
@@ -325,7 +325,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_220_2 = 16777215;
                   }
-                  DefaultTextWidgetRenderer.a(stackIn_219_0, stackIn_219_1, stackIn_220_2, 632, param0 ^ 414);
+                  DefaultTextWidgetRenderer.drawRightAlignedOutlinedText(stackIn_219_0, stackIn_219_1, stackIn_220_2, 632, param0 ^ 414);
                   var2 -= 20;
                   if (ScoreModifierCountStep.field_i >= 480 &&
                     ScoreModifierCountStep.field_i < 640 &&
@@ -358,7 +358,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_245_2 = 16777215;
                   }
-                  DefaultTextWidgetRenderer.a(stackIn_244_0, stackIn_244_1, stackIn_245_2, 632, 9);
+                  DefaultTextWidgetRenderer.drawRightAlignedOutlinedText(stackIn_244_0, stackIn_244_1, stackIn_245_2, 632, 9);
                 }
               }
             }

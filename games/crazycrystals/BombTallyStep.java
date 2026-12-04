@@ -9,7 +9,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
 
     final static void toggleFullscreenMode(boolean param0, int param1) {
         if (RegistrationAgreementPane.field_E == null) {
-          MarkedValueWidget.a(-32056, param0);
+          MarkedValueWidget.requestFullscreenMode(-32056, param0);
         } else {
           PlayerResultState.exitFullscreenMode(false);
         }

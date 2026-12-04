@@ -101,7 +101,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
 
     final static void g(int param0) {
         int var1 = -38 % ((18 - param0) / 61);
-        SecondaryNodeDequeIterator.a(Cp1252AndClientTiming.field_a, true, SpiderClearingBonus.field_i, false);
+        SecondaryNodeDequeIterator.showLoginProgressForCredentials(Cp1252AndClientTiming.field_a, true, SpiderClearingBonus.field_i, false);
         ContentTransitionDialog.field_U = true;
     }
 

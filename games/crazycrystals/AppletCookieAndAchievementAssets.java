@@ -45,7 +45,7 @@ final class AppletCookieAndAchievementAssets {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawAccountDialogStack(byte param0, boolean param1) {
         LastCrystalBonus.field_g.drawAllLayers((byte) -80, 0, 0);
         int var2 = 51 % ((param0 - 10) / 47);
     }

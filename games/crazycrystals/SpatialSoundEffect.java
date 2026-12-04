@@ -250,7 +250,7 @@ final class SpatialSoundEffect {
           PlayerFallIntoHoleAnimation.predecodeStartupLogoSound(param2, 640);
           ArchiveProvider.loadStartupLogoMeshes(param2, (byte) 65);
           HoleTile.loadFinalFrameLayers((byte) -67, param2);
-          SpiderClearingBonus.a(true);
+          SpiderClearingBonus.initializeLogoSpecularTable(true);
           StartupLogoAndAccountSupport.buildStartupLogoGlowSprite(-85);
           ClientTextEncoding.field_c = param1 - AccountCreationAndBoardSupport.field_a;
         } catch (RuntimeException runtimeException) {

@@ -18,8 +18,8 @@ final class LevelLostExitPhase extends ResultScenePhase {
         field_g = null;
     }
 
-    final static void a(boolean param0, int param1) {
-        AccountRegistrationPanel.a(param0, (byte) 114, true);
+    final static void drawAccountOverlayForGame(boolean param0, int param1) {
+        AccountRegistrationPanel.drawAccountOverlayLayers(param0, (byte) 114, true);
         if (param1 != 7923) {
           CharSequence var3 = (CharSequence) null;
           LevelLostExitPhase.normalizeDisplayName(91, (CharSequence) null);

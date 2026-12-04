@@ -11,10 +11,10 @@ final class MarkedValueWidget extends InteractiveWidget {
     int field_J;
     static String field_G;
 
-    final static void a(int param0, boolean param1) {
+    final static void requestFullscreenMode(int param0, boolean param1) {
         int var3 = CrazyCrystals.field_B;
         if (param0 != -32056) {
-          MarkedValueWidget.a(-128, true);
+          MarkedValueWidget.requestFullscreenMode(-128, true);
           if (DelayedIncomingPacket.field_l <= 0) {
             if (!CampaignAndOfflineSupport.isOfflinePlayActive(param0 ^ 32034)) {
               TextFieldValidator.showFullscreenStatusDialog((byte) -64, param1, 1);

@@ -296,7 +296,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(String param0, int param1, int param2, int param3, int param4) {
+    final static void drawRightAlignedOutlinedText(String param0, int param1, int param2, int param3, int param4) {
         try {
           LevelMenuRow.field_q.drawRightAligned(param0, param3 - 1, param1, 0, -1);
           LevelMenuRow.field_q.drawRightAligned(param0, param3 + 1, param1, 0, -1);
@@ -526,7 +526,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param1 <= 117) {
             var6 = (String) null;
-            DefaultTextWidgetRenderer.a((String) null, -72, 126, -1, 47);
+            DefaultTextWidgetRenderer.drawRightAlignedOutlinedText((String) null, -72, 126, -1, 47);
           }
           stackIn_3_0 = param3.field_k + this.field_n + (param3.field_j + param0 + param2);
           return stackIn_3_0;

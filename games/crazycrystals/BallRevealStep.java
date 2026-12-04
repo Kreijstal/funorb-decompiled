@@ -107,7 +107,7 @@ final class BallRevealStep extends BallTallyStep {
         field_k = null;
     }
 
-    final static String c(int param0) {
+    final static String getLoginIdentifierForAccountFlow(int param0) {
         if (AccountCreationAndBoardSupport.field_c == ResultScenePhase.field_b) {
           return Cp1252AndClientTiming.field_a;
         }

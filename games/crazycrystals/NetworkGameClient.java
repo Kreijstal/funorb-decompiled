@@ -154,7 +154,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = AccountFlowAndDeathAnimationSupport.pollAccountCreation(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.c(70), TallyAnimationData.getAccountCreationAge(6), AccountLoginText.getLoginTextForAccountFlow((byte) -29), HighScoreSubmission.getLoginPassword(5));
+            var5_intLifetime1 = AccountFlowAndDeathAnimationSupport.pollAccountCreation(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.getLoginIdentifierForAccountFlow(70), TallyAnimationData.getAccountCreationAge(6), AccountLoginText.getLoginTextForAccountFlow((byte) -29), HighScoreSubmission.getLoginPassword(5));
             if (var5_intLifetime1 != -1) {
               LevelLostScene.setLoginResponseMessage(-13405, ScoreTallyRevealPhase.field_o, var5_intLifetime1, MainMenu.field_j);
               MainMenu.field_j = null;
@@ -189,7 +189,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               BoundedRandomAccessFile.field_c = true;
               HighScoreSubmission.field_s = 10;
             } else {
-              ProgressDialog.a((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
+              ProgressDialog.clearAppletSessionAndRefresh((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
             }
           }
           if (var4 == 5) {
@@ -203,7 +203,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ArchivedSpriteDecoder.openServerListPage(FirstTryBonus.getActiveApplet((byte) -20), 2);
           }
           if (var4 == 8) {
-            ProgressDialog.a((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
+            ProgressDialog.clearAppletSessionAndRefresh((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (var4 == 9) {
             GuestAccountMenu.openSupportPage(FirstTryBonus.getActiveApplet((byte) -20), (byte) 87);
@@ -276,7 +276,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         this.setBackground(java.awt.Color.black);
         SecondCrystalRevealStep.field_g = this.field_o;
         AlphaWidgetContainer.selectLocalizedLoadingMessages(SecondCrystalRevealStep.field_g, -127);
-        LastCrystalBonus.a((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, SecondCrystalRevealStep.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
+        LastCrystalBonus.initializeGameConnectionState((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, SecondCrystalRevealStep.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
         ScoreTallyStep.initializeArchiveNetworkServices(this.field_A, ResultScene.field_a, param7, this.field_s, 1843275042, this.field_v, this.field_u, this.field_z, SecondCrystalRevealStep.field_g);
         DelayedGamePhase.initializePunctuationKeyMappings(-25281);
         TextLinkRenderer.field_g = UiWidget.createMouseWheelInput(1);
@@ -485,7 +485,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (TextLinkRenderer.field_g != null) {
           CheckboxWidget.field_H = TextLinkRenderer.field_g.pollRotation(false);
         }
-        if (CheckboxWidget.a(param1 - 15000)) {
+        if (CheckboxWidget.isGameSocketLoggedIn(param1 - 15000)) {
           var3 = AdvanceLevelAfterTallyPhase.getClientTickRate((byte) 24) * 1200;
           if (this.field_q ||
             !(var3 >= Spider.e((byte) 125)) &&
@@ -631,7 +631,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           MembershipBenefitsMenu.field_k = null;
           FullscreenFocusCanvas.field_a = null;
           TextLinkRenderer.field_c = null;
-          MembershipBenefitsMenu.a((java.applet.Applet) (this), (byte) 126);
+          MembershipBenefitsMenu.checkAppletUsernameParameter((java.applet.Applet) (this), (byte) 126);
           SecondaryIntrusiveHashTable.resetFrameTimingHistory(param1 ^ 15078);
           FirstCrystalCountStep.field_j = 10;
         }
@@ -675,7 +675,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!param0 &&
           PlayerElectrocutionAnimation.field_f) {
           PlayerTileEntity.detachCanvasInputListeners(-101, DialogMessagePane.field_D);
-          this.b(-109);
+          this.recreateGameCanvas(-109);
           SpriteAndCanvasSupport.detachCanvasInputListeners(DialogMessagePane.field_D, true);
         }
         if (GameChatMessage.field_i[8]) {

@@ -376,7 +376,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               stackIn_67_0 = var7_ref;
             }
-            RichTextWidget.a(stackIn_67_0, var6_ref, 47);
+            RichTextWidget.insertNodeBefore(stackIn_67_0, var6_ref, 47);
             if (var8 == 0) {
               return;
             }

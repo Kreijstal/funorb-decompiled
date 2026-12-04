@@ -14,7 +14,7 @@ final class BombClearingBonus extends ScoreModifier {
         return (1 << param0 & ArchiveIndex.field_q) != 0 ? 1 : 0;
     }
 
-    final static void b(byte param0) {
+    final static void refreshAccountOverlay(byte param0) {
         int var1 = 4 / ((84 - param0) / 42);
         ModalDialog.refreshAccountDialogsAndResetHover((byte) -49);
     }

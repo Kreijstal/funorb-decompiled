@@ -181,7 +181,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           DelayedIncomingPacket.setOverlayLineMetrics(param20, param3, param4, param0, (byte) -16);
           TextMenuButton.a(param7, -20, param1);
           PuzzleTile.configureNoticePanelFrames(param16, param15, param17, param13, param14, (byte) 104);
-          AccountRequestState.a(param6, param12, 250, param9);
+          AccountRequestState.configureNoticeFrameStyle(param6, param12, 250, param9);
           KeyboardInputHandler.setOverlayTextColors(param11, (byte) 118, param10, param19);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

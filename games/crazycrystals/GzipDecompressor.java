@@ -66,7 +66,7 @@ final class GzipDecompressor {
         field_d = null;
     }
 
-    final static void a(byte param0, int param1, String param2, int param3) {
+    final static void drawTileHelpHeading(byte param0, int param1, String param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

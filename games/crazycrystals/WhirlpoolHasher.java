@@ -329,7 +329,7 @@ final class WhirlpoolHasher {
     final static void a(String param0, int param1, int param2, byte param3, int param4) {
         try {
           int var5_int = 108 % ((param3 - 31) / 54);
-          TallyExplosionOverlay.a(32293, 32, param1, param4, param2, param0);
+          TallyExplosionOverlay.drawFadingBoardHintText(32293, 32, param1, param4, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

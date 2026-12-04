@@ -24,7 +24,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         field_g = null;
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;

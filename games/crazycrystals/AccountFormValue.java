@@ -48,7 +48,7 @@ final class AccountFormValue {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawMembershipScreenshotPreview(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RgbSprite var1 = null;
         RuntimeException var1_ref = null;
@@ -134,7 +134,7 @@ final class AccountFormValue {
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountFormValue(AccountLoginText.getLoginTextForAccountFlow((byte) -29), ArchiveProvider.b(param0 - 359));
+        return new AccountFormValue(AccountLoginText.getLoginTextForAccountFlow((byte) -29), ArchiveProvider.isDisplayNameLookupPending(param0 - 359));
     }
 
     AccountFormValue(String param0, boolean param1) {

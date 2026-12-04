@@ -487,7 +487,7 @@ final class Cp1252AndClientTiming {
         return (byte) var2Lifetime2;
     }
 
-    final static void a(byte param0) {
+    final static void clearLocalProgressAndPendingScores(byte param0) {
         ClientClockSupport.field_b = null;
         SurvivalBonus.field_l.clear(22800);
         FrameTimer.field_b[CrystalTile.field_o] = 0;

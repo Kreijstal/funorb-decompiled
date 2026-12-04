@@ -19,7 +19,7 @@ final class StartupRasterAndLoginSupport {
           }
           StartupProgressState.field_b.setProgress(8405024, param3, param0, param1);
           SoftwareRasterizer.clearRaster();
-          AppletCookieAndAchievementAssets.a((byte) -75, true);
+          AppletCookieAndAchievementAssets.drawAccountDialogStack((byte) -75, true);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

@@ -45,7 +45,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2) {
+    final static void setMembershipAssetArchives(int param0, ResourceArchive param1, ResourceArchive param2) {
         try {
           DraggableWidgetContainer.field_H = param2;
           MusicPatchPcmStream.field_m = param1;

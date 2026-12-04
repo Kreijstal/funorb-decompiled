@@ -12,7 +12,7 @@ final class DisplayMode {
     int field_g;
     int field_i;
 
-    final static boolean a(byte param0) {
+    final static boolean useFullscreenStartupLayout(byte param0) {
         if (param0 != 2) {
           DisplayMode.clearDisplayModeSharedReferences(-100);
           return RegistrationAgreementPane.field_E == null ? LoginMethodToken.field_d : true;

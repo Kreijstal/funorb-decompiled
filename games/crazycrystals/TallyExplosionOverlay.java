@@ -14,7 +14,7 @@ final class TallyExplosionOverlay extends ExplosionTileOverlay {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, String param5) {
+    final static void drawFadingBoardHintText(int param0, int param1, int param2, int param3, int param4, String param5) {
         BinaryBitmapFont var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;

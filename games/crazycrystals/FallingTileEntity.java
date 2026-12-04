@@ -26,7 +26,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
               var4 = CheckboxRenderer.field_a.field_l - 40;
             }
           }
-          RasterClipSnapshot.a(var4, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
+          RasterClipSnapshot.drawClippedAdditiveSpriteHighlight(var4, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
           return;
         }
         field_t = (String[]) null;
@@ -44,7 +44,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             var4Lifetime1 = CheckboxRenderer.field_a.field_l - 40;
           }
         }
-        RasterClipSnapshot.a(var4Lifetime1, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
+        RasterClipSnapshot.drawClippedAdditiveSpriteHighlight(var4Lifetime1, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
     }
 
     boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {

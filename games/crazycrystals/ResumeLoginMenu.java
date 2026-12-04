@@ -107,7 +107,7 @@ final class ResumeLoginMenu extends FrontendMenu {
             this.field_j = this.field_j - 1;
           }
           if (0 == this.field_j) {
-            Cp1252AndClientTiming.a((byte) -85);
+            Cp1252AndClientTiming.clearLocalProgressAndPendingScores((byte) -85);
             MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_f, this.field_b.field_i));
           }
           return;
@@ -141,7 +141,7 @@ final class ResumeLoginMenu extends FrontendMenu {
             this.field_f.decreaseBackgroundFade(-1);
             super.updateMenu(param0);
           } else {
-            EmailLoginCredentials.a((byte) -12);
+            EmailLoginCredentials.flushQueuedScoreAchievementAndProgressUpdates((byte) -12);
             if (null != this.field_i) {
               this.field_i.buildHighScoreCategoryMenu(136);
             }

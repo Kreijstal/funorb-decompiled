@@ -178,18 +178,18 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(boolean param0, byte param1, boolean param2) {
+    final static void drawAccountOverlayLayers(boolean param0, byte param1, boolean param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (!param2) {
           SoftwareRasterizer.clearRaster();
           var3 = -33 % ((param1 - 49) / 52);
-          AppletCookieAndAchievementAssets.a((byte) 90, param2);
+          AppletCookieAndAchievementAssets.drawAccountDialogStack((byte) 90, param2);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 192);
         var3Lifetime1 = -33 % ((param1 - 49) / 52);
-        AppletCookieAndAchievementAssets.a((byte) 90, param2);
+        AppletCookieAndAchievementAssets.drawAccountDialogStack((byte) 90, param2);
     }
 
     private final boolean submitRegistration(int param0) {

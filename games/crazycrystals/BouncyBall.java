@@ -91,7 +91,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         if (param0 != 26500) {
           field_F = (BitmapFont) null;
         }
-        return new AccountFormValue(BallRevealStep.c(61), SecondaryIntrusiveDeque.isAccountNameValidationPending((byte) -102));
+        return new AccountFormValue(BallRevealStep.getLoginIdentifierForAccountFlow(61), SecondaryIntrusiveDeque.isAccountNameValidationPending((byte) -102));
     }
 
     private final void b(int param0, boolean param1, int param2, int param3, int param4, int param5) {

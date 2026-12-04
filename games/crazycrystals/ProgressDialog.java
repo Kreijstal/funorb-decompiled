@@ -38,7 +38,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void clearAppletSessionAndRefresh(byte param0, java.applet.Applet param1) {
         try {
           AppletCookieAndAchievementAssets.writeAppletSessionCookie(param1, (byte) 125, "");
           if (param0 != -1) {

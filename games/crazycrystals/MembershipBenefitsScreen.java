@@ -293,7 +293,7 @@ final class MembershipBenefitsScreen {
               DisplayNameSelectionPanel.field_H.field_u + var1_int > IsaacRandom.field_h) {
               var2Lifetime5 = 40 + (40 * ProxyAuthenticationRequiredException.a(2047, LevelLostEntrancePhase.field_g << 4) >> 16);
               if (var2Lifetime5 <= 0) {
-                AccountFormValue.a(false);
+                AccountFormValue.drawMembershipScreenshotPreview(false);
                 NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
                 return;
               }
@@ -314,7 +314,7 @@ final class MembershipBenefitsScreen {
               }
             }
           }
-          AccountFormValue.a(false);
+          AccountFormValue.drawMembershipScreenshotPreview(false);
           NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

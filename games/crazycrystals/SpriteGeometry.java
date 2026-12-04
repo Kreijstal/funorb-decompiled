@@ -25,7 +25,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         field_p = null;
     }
 
-    final static String a(byte param0) {
+    final static String getActiveTooltipText(byte param0) {
         if (StripedProgressWidget.field_F) {
           if (param0 != 6) {
             return (String) null;

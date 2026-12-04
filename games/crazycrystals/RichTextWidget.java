@@ -129,7 +129,7 @@ class RichTextWidget extends InteractiveWidget {
         LastCrystalBonus.field_g.showDialog(param0 ^ -3261, StartupProgressState.field_b);
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, int param2) {
         try {
           if (param2 != 47) {
             RichTextWidget.showConnectionProgressDialog(-16);

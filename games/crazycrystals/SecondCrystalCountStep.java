@@ -54,7 +54,7 @@ final class SecondCrystalCountStep extends SecondCrystalTallyStep {
           }
           this.field_i = this.field_i + 1;
           this.field_g = this.field_g + param3;
-          RegistrationAgreementPane.a(100, (byte) 107, param1, param4);
+          RegistrationAgreementPane.addTallyScoreAndFloatingLabel(100, (byte) 107, param1, param4);
           stackIn_3_0 = IsaacRandom.field_g;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -302,7 +302,7 @@ final class StripedProgressWidget extends UiWidget {
           if (PlayerExplosionAnimation.field_o == 1) {
             WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
             WhirlpoolHasher.a(ClientExceptionSupport.field_b, var4, 9, (byte) 89, 9);
-            TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
+            TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
             WhirlpoolHasher.a(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
           } else {
             if (PlayerExplosionAnimation.field_o != 2) {
@@ -314,10 +314,10 @@ final class StripedProgressWidget extends UiWidget {
               } else {
                 WhirlpoolHasher.a(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
                 WhirlpoolHasher.a(LevelRestartAndClientServices.field_c, var4, 3, (byte) -71, 6);
-                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
-                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
-                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
-                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
+                TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
+                TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
+                TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
+                TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }
             } else {
               WhirlpoolHasher.a(SecondaryIntrusiveHashTable.field_g, var4, 2, (byte) -94, 1);
