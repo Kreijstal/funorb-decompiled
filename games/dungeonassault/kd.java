@@ -71,7 +71,7 @@ final class kd {
           var10.beginBitAccess(false);
           UsernameLoginCredentials.field_n = IndexedSpriteState.a(var10, (byte) -128);
           RaiderRecruitmentScreen.field_w = new qh[var3];
-          lk.field_R = new int[var3][];
+          MasteryOrbWidget.field_R = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             RaiderRecruitmentScreen.field_w[var4] = df.a(false, var8);
           }
@@ -83,7 +83,7 @@ final class kd {
             var5.a(1, false, 6, 6, 6);
             var5.a((byte) -127);
             var6 = new int[]{var5.field_H + var5.field_i >> 1, var5.field_p + var5.field_M >> 1, var5.field_a + var5.field_b >> 1};
-            lk.field_R[var9] = var6;
+            MasteryOrbWidget.field_R[var9] = var6;
             var5.a(0, -var6[0], -var6[2], -var6[1]);
             var9++;
           }

@@ -58,8 +58,8 @@ final class dl {
         RememberedLoginMethod.field_f = 0;
         IterableNodeHashTable.field_e = null;
         pe.field_l = null;
-        var2 = lk.field_T;
-        lk.field_T = GlowingOrbAnimation.field_k;
+        var2 = MasteryOrbWidget.field_T;
+        MasteryOrbWidget.field_T = GlowingOrbAnimation.field_k;
         if (param1 == 51) {
           Raider.field_a.field_c = 2;
           Raider.field_a.field_h = Raider.field_a.field_h + 1;

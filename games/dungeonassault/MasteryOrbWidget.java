@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lk extends DungeonImageButton {
+final class MasteryOrbWidget extends DungeonImageButton {
     static int field_S;
     static int field_T;
     static String field_Q;
@@ -14,7 +14,7 @@ final class lk extends DungeonImageButton {
           jj.field_d = param0;
           sn.a(93, 12);
           if (param1 != 58) {
-            lk.f(87);
+            MasteryOrbWidget.f(87);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -33,7 +33,7 @@ final class lk extends DungeonImageButton {
         }
     }
 
-    lk(int param0, int param1, int param2, int param3, int param4) {
+    MasteryOrbWidget(int param0, int param1, int param2, int param3, int param4) {
         super(param0, param1, param2, param3, 0);
         this.field_O = param4;
         this.g(255);
@@ -47,7 +47,7 @@ final class lk extends DungeonImageButton {
           return;
         }
         String var2 = (String) null;
-        lk.a((String) null, (byte) -122);
+        MasteryOrbWidget.a((String) null, (byte) -122);
         field_P = null;
     }
 

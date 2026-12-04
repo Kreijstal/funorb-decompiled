@@ -407,7 +407,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
         if (param0 == 37) {
           var6.drawOpaque(16, 16);
-          DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
+          DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
           jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
           jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
           vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
@@ -427,7 +427,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         this.drawRaidTreasureAndRiskSummary(-55, 119, -92, (byte) -82, -62);
         var6.drawOpaque(16, 16);
-        DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
+        DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
         jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
         jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);

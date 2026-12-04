@@ -28,7 +28,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         SoftwareRasterizer.resetClip();
         this.drawRenownRankingsTable(117, 122);
-        this.a(20, 84, 117);
+        this.drawRankingsColumnHeaders(20, 84, 117);
         var8 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var8 != null) {
           var8.drawWidgetBackgroundAtOrigin(126);
@@ -135,7 +135,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         ArchiveRequest.a(32, true, 164, -54, 8);
         ArchiveRequest.a(32, true, 468, 107, 8);
         ByteStorage.a(41, (byte) 63, 558, 416, true);
-        this.a(40, 70, 117);
+        this.drawRankingsColumnHeaders(40, 70, 117);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         DungeonLoginDialog.a((byte) 121, CipherPacketBuffer.field_u);
         ao.field_o = 0;
@@ -174,7 +174,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var5_int = (int)((ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a) + 1.0) * 128.0);
           if (param0 != 432) {
             RenownRankingEntry var6 = (RenownRankingEntry) null;
-            this.a(124, (byte) 59, (RenownRankingEntry) null, 121);
+            this.drawRankingTableRow(124, (byte) 59, (RenownRankingEntry) null, 121);
           }
           if (0 > var5_int) {
             var5_int = 0;
@@ -264,7 +264,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         this.field_p.addFirst(hi.field_c, false);
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void drawRankingsColumnHeaders(int param0, int param1, int param2) {
         int var5 = 0;
         int var4;
         String var6;
@@ -299,7 +299,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4, RenownRankingEntry param5, int param6) {
+    private final void drawRankingPlayerNameAndMarkers(int param0, int param1, int param2, byte param3, int param4, RenownRankingEntry param5, int param6) {
         String var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -338,8 +338,8 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         var7 = DungeonAssault.field_K;
         am.field_a.draw(41, 48);
         for (var3 = 0; var3 < 4; var3++) {
-          RenownRankingsScreen.b(s.field_b[var3], 85, -2 + (s.field_b[1 + var3] - s.field_b[var3]), 25, 0, 48, 128);
-          RenownRankingsScreen.b(s.field_b[var3], 112, -2 - s.field_b[var3] + s.field_b[1 + var3], 256, 0, 48, 128);
+          RenownRankingsScreen.blendFilledRectangleWithStoredAlpha(s.field_b[var3], 85, -2 + (s.field_b[1 + var3] - s.field_b[var3]), 25, 0, 48, 128);
+          RenownRankingsScreen.blendFilledRectangleWithStoredAlpha(s.field_b[var3], 112, -2 - s.field_b[var3] + s.field_b[1 + var3], 256, 0, 48, 128);
         }
         if (!DropTargetWidgetContainer.field_G) {
           var3Lifetime1 = 4 + param0;
@@ -352,7 +352,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           for (var5 = 0; var4 > var5; var5++) {
             var6 = vd.field_a + var5;
             if (var6 != MenuScreen.field_y) {
-              this.a(var6, (byte) -79, fb.field_d[var5], var3Lifetime1);
+              this.drawRankingTableRow(var6, (byte) -79, fb.field_d[var5], var3Lifetime1);
             }
             var3Lifetime1 += 24;
           }
@@ -371,7 +371,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (param1 < 44) {
           return;
         }
-        RenownRankingsScreen.a(66, 76, 507, 306, 256, 32, 8, 128);
+        RenownRankingsScreen.drawInsetPanelShadow(66, 76, 507, 306, 256, 32, 8, 128);
     }
 
     private final void a(int param0, int param1, RenownRankingEntry param2, int param3) {
@@ -416,7 +416,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             la.field_b.drawCentred(Integer.toString(param2.field_b + 1), s.field_b[0] + s.field_b[1] >> 1, param0, 16777215, -1);
             var7Lifetime2 = -s.field_b[1] + (s.field_b[2] - 5);
             var8Lifetime1 = s.field_b[1] + s.field_b[2] >> 1;
-            this.a(var8Lifetime1, var7Lifetime2, 16777215, (byte) 126, param0, param2, var5_int);
+            this.drawRankingPlayerNameAndMarkers(var8Lifetime1, var7Lifetime2, 16777215, (byte) 126, param0, param2, var5_int);
             la.field_b.drawCentred(gh.a(param2.field_a, (byte) -121), s.field_b[2] + s.field_b[3] >> 1, param0, 16777215, -1);
             if (!param2.field_c.equals("")) {
               var9 = u.a(la.field_b, (byte) -111, param2.field_c, FullscreenFocusCanvas.field_c, 16777215, -s.field_b[3] + (s.field_b[4] - 25));
@@ -712,7 +712,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(int param0, byte param1, RenownRankingEntry param2, int param3) {
+    private final void drawRankingTableRow(int param0, byte param1, RenownRankingEntry param2, int param3) {
         int stackIn_4_0 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -743,7 +743,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             la.field_b.drawCentred(Integer.toString(1 + param2.field_b), s.field_b[0] + s.field_b[1] >> 1, param3, var5_int, -1);
             var7 = -5 + (-s.field_b[1] + s.field_b[2]);
             var8 = s.field_b[1] + s.field_b[2] >> 1;
-            this.a(var8, var7, var5_int, (byte) 125, param3, param2, var6);
+            this.drawRankingPlayerNameAndMarkers(var8, var7, var5_int, (byte) 125, param3, param2, var6);
             la.field_b.drawCentred(gh.a(param2.field_a, (byte) -110), s.field_b[3] + s.field_b[2] >> 1, param3, var5_int, -1);
             if (0 < param2.field_c.length()) {
               var9 = u.a(la.field_b, (byte) -76, param2.field_c, FullscreenFocusCanvas.field_c, var5_int, -s.field_b[3] + (s.field_b[4] - 25));

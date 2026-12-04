@@ -140,7 +140,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             var17 = RaiderRecruitmentScreen.field_w[var16];
             PcmOutputWorker.a(7, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              CombatState.field_e[var18] = CombatState.field_e[var18] + lk.field_R[var15][var18];
+              CombatState.field_e[var18] = CombatState.field_e[var18] + MasteryOrbWidget.field_R[var15][var18];
             }
             pb.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
             QuickChatParameterType.a(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);

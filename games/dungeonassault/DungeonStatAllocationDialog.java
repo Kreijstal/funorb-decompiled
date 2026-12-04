@@ -109,7 +109,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         IntrusiveNode.field_c.drawCentred(this.field_p, var2, var3 + IntrusiveNode.field_c.field_H, 16777215, -1);
         var3 = var3 + (10 + IntrusiveNode.field_c.field_H);
         int var4 = 50 + this.field_j;
-        DungeonAssaultScreen.b(this.field_k + 32, var4, -64 + this.field_a, 4, 0, 128, 128);
+        DungeonAssaultScreen.blendFilledRectangleWithStoredAlpha(this.field_k + 32, var4, -64 + this.field_a, 4, 0, 128, 128);
         int var5 = 119 / ((param0 - 41) / 63);
         for (var6 = 0; this.field_n - 1 > var6; var6++) {
           var7 = var6 * (this.field_a - 64) / (this.field_n - 2) + (32 + this.field_k);

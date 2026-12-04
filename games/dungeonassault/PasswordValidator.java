@@ -33,9 +33,9 @@ final class PasswordValidator extends TextFieldValidator {
             }
             var5_int = var5_int + var6;
           }
-          DungeonAssaultScreen.b(param4, param2, param3, param1, 2105376, 192, 80);
+          DungeonAssaultScreen.blendFilledRectangleWithStoredAlpha(param4, param2, param3, param1, 2105376, 192, 80);
           for (var7Lifetime1 = 0; var7Lifetime1 < 4; var7Lifetime1++) {
-            DungeonAssaultScreen.a(param4 + var7Lifetime1, param2 + var7Lifetime1, param3 - var7Lifetime1 * 2, param1 - 2 * var7Lifetime1, 16777215, -(var7Lifetime1 * 16) + 64, 80 - var7Lifetime1 * 20);
+            DungeonAssaultScreen.blendRectangleOutlineWithStoredAlpha(param4 + var7Lifetime1, param2 + var7Lifetime1, param3 - var7Lifetime1 * 2, param1 - 2 * var7Lifetime1, 16777215, -(var7Lifetime1 * 16) + 64, 80 - var7Lifetime1 * 20);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

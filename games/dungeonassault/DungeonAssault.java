@@ -924,7 +924,7 @@ public final class DungeonAssault extends NetworkGameClient {
           RoomDetailsTooltip.clearDeclaredStaticReferences(76);
           cp.resetStaticState((byte) -66);
           u.clearStaticReferences((byte) 96);
-          lk.h(25161);
+          MasteryOrbWidget.h(25161);
           DialogMessagePane.clearDeclaredStaticReferences(0);
           pe.clearDeclaredStaticReferences(9);
           ak.clearDeclaredStaticReferences(-120);

@@ -22,7 +22,7 @@ class DungeonModalDialog {
         if (param0) {
           this.field_a = 126;
         } else {
-          DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
+          DungeonAssaultScreen.lightDialogBackground(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
           this.field_g.draw(this.field_k, this.field_j);
           var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
@@ -31,7 +31,7 @@ class DungeonModalDialog {
           }
           return;
         }
-        DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
+        DungeonAssaultScreen.lightDialogBackground(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
         this.field_g.draw(this.field_k, this.field_j);
         var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
@@ -83,7 +83,7 @@ class DungeonModalDialog {
           ke.a(21, this.field_a - 8, this.field_i, 0);
           ByteStorage.a(8, (byte) -127, this.field_a - 16, 0, true);
           ByteStorage.a(8, (byte) 50, this.field_a - 16, this.field_i - 8, true);
-          DungeonAssaultScreen.a(8, 8, -16 + this.field_a, this.field_i - 16, 224, 32, 7, 128);
+          DungeonAssaultScreen.drawInsetPanelShadow(8, 8, -16 + this.field_a, this.field_i - 16, 224, 32, 7, 128);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }

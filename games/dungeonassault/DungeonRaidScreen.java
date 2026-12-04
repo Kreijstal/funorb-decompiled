@@ -330,7 +330,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           DungeonWidgetContainer.field_I[var2_int] = 110 - la.field_b.field_H * (var2_int * 4) / 3;
         }
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
-        DungeonRaidScreen.a(this.field_e, 0, 0, 640, 480, 320, 240);
+        DungeonRaidScreen.tintPanelWithRadialLight(this.field_e, 0, 0, 640, 480, 320, 240);
         PasswordValidator.a(82, 82, 398, 336, 152);
         PasswordValidator.a(118, 72, 408, 185, 0);
         PasswordValidator.a(57, 72, 408, 185, 455);
@@ -2634,7 +2634,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               stackIn_26_1 = 1;
             }
             var4Lifetime2 = stackIn_25_0 & stackIn_26_1;
-            var3.field_f = DungeonRaidScreen.a(var3, this.field_Y.field_j.isBitSet(var2, (byte) 79), var4Lifetime2 != 0, this.field_Y.field_i);
+            var3.field_f = DungeonRaidScreen.createRoomStatAndStatusIndicators(var3, this.field_Y.field_j.isBitSet(var2, (byte) 79), var4Lifetime2 != 0, this.field_Y.field_i);
           }
         }
     }

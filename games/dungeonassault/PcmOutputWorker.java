@@ -61,7 +61,7 @@ final class PcmOutputWorker implements Runnable {
           }
           try {
             if (RememberedLoginMethod.field_f == 0) {
-              IterableNodeHashTable.field_e = ByteArrayPoolSupport.field_f.requestDirectSocket(param0 ^ -119, lk.field_T, MusicPatchEnvelope.field_d);
+              IterableNodeHashTable.field_e = ByteArrayPoolSupport.field_f.requestDirectSocket(param0 ^ -119, MasteryOrbWidget.field_T, MusicPatchEnvelope.field_d);
               RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
             }
             if (RememberedLoginMethod.field_f == 1) {

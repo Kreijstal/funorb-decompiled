@@ -147,11 +147,11 @@ final class VerticalScrollbar extends DungeonWidget {
           ProceduralTextureGenerator.drawVerticalNoiseLine(var6 + (6 + var4), var5 + 11, this.field_F - 2, DialogMessagePane.field_M);
         }
         for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
-          DungeonAssaultScreen.b(-var6Lifetime1 + var4 + 5, 11 + var5, this.field_F - 2, 0, 192 - var6Lifetime1 * 64);
-          DungeonAssaultScreen.b(var6Lifetime1 + (13 + var4), var5 + 11, -2 + this.field_F, 0, (3 - var6Lifetime1) * 64);
+          DungeonAssaultScreen.blendVerticalLine(-var6Lifetime1 + var4 + 5, 11 + var5, this.field_F - 2, 0, 192 - var6Lifetime1 * 64);
+          DungeonAssaultScreen.blendVerticalLine(var6Lifetime1 + (13 + var4), var5 + 11, -2 + this.field_F, 0, (3 - var6Lifetime1) * 64);
         }
         for (var6Lifetime2 = 1; -1 + this.field_F > var6Lifetime2; var6Lifetime2++) {
-          DungeonAssaultScreen.a(var4 + 7, var5 + 10 + var6Lifetime2, 5, 0, -(var6Lifetime2 * 80 / this.field_F) + 144);
+          DungeonAssaultScreen.blendHorizontalLine(var4 + 7, var5 + 10 + var6Lifetime2, 5, 0, -(var6Lifetime2 * 80 / this.field_F) + 144);
         }
         bo.field_Kb.draw(var4, var5);
         if (param1 != 8187) {

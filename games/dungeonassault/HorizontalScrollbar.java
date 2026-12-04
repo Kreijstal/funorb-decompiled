@@ -111,11 +111,11 @@ final class HorizontalScrollbar extends DungeonWidget {
           ProceduralTextureGenerator.drawHorizontalNoiseLine(var4 + 11, var6 + var5 + 6, -2 + this.field_D, DialogMessagePane.field_M);
         }
         for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
-          DungeonAssaultScreen.a(11 + var4, var5 + 5 - var6Lifetime1, -2 + this.field_D, 0, 64 * (-var6Lifetime1 + 3));
-          DungeonAssaultScreen.a(11 + var4, var5 + 13 + var6Lifetime1, -2 + this.field_D, 0, (3 - var6Lifetime1) * 64);
+          DungeonAssaultScreen.blendHorizontalLine(11 + var4, var5 + 5 - var6Lifetime1, -2 + this.field_D, 0, 64 * (-var6Lifetime1 + 3));
+          DungeonAssaultScreen.blendHorizontalLine(11 + var4, var5 + 13 + var6Lifetime1, -2 + this.field_D, 0, (3 - var6Lifetime1) * 64);
         }
         for (var6Lifetime2 = 1; this.field_D - 1 > var6Lifetime2; var6Lifetime2++) {
-          DungeonAssaultScreen.b(var6Lifetime2 + (10 + var4), var5 + 7, 5, 0, -(var6Lifetime2 * 80 / this.field_D) + 144);
+          DungeonAssaultScreen.blendVerticalLine(var6Lifetime2 + (10 + var4), var5 + 7, 5, 0, -(var6Lifetime2 * 80 / this.field_D) + 144);
         }
         if (this.field_G != 0) {
           stackIn_12_0 = (this.field_D - 46) * this.field_F / this.field_G;

@@ -193,14 +193,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param0 != 0) {
             if (param0 == 1) {
-              lk.a("privacy.ws", (byte) 58);
+              MasteryOrbWidget.a("privacy.ws", (byte) 58);
             } else {
               if (param0 == 2) {
-                lk.a("conduct.ws", (byte) 58);
+                MasteryOrbWidget.a("conduct.ws", (byte) 58);
               }
             }
           } else {
-            lk.a("terms.ws", (byte) 58);
+            MasteryOrbWidget.a("terms.ws", (byte) 58);
           }
           if (param2 != 126) {
             this.field_K = (ValidatedTextField) null;
@@ -443,7 +443,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_N = new InteractiveWidget(ef.field_a, (WidgetEventListener) null);
         this.field_V = new InteractiveWidget(pp.field_I, (WidgetEventListener) null);
         this.field_R.field_i = ByteStorage.field_d;
-        this.field_O.field_i = lk.field_Q;
+        this.field_O.field_i = MasteryOrbWidget.field_Q;
         this.field_U.field_i = PcmOutputWorker.field_c;
         this.field_K.field_i = FindDragonDialog.field_t;
         this.field_L.field_i = UiWidget.field_p;

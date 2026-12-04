@@ -32,7 +32,7 @@ abstract class DungeonAssaultScreen {
         this.field_p = new IntrusiveDeque();
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void blendHorizontalLine(int param0, int param1, int param2, int param3, int param4) {
         int var13 = 0;
         int incrementValue$0 = 0;
         int var5;
@@ -71,7 +71,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5) {
+    private final static void applyPixelLighting(int[] param0, int[] param1, int param2, int param3, int param4, int param5) {
         int var6;
         while (param5 >= 0) {
           var6 = param0[param5] >>> 25 & 255;
@@ -91,15 +91,15 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void a(int param0, int param1, RaiderDefinition param2) {
+    final static void drawRaiderTypeStatBars(int param0, int param1, RaiderDefinition param2) {
         if (param2 != null) {
-          DungeonAssaultScreen.b(param0, param1, field_i, field_h, new int[]{param2.field_m, param2.field_r, param2.field_b, param2.field_o});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_i, field_h, new int[]{param2.field_m, param2.field_r, param2.field_b, param2.field_o});
         } else {
-          DungeonAssaultScreen.b(param0, param1, field_i, field_h, new int[]{0, 0, 0, 0});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_i, field_h, new int[]{0, 0, 0, 0});
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void blendHorizontalLineWithStoredAlpha(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var14 = 0;
         int incrementValue$0 = 0;
         int var6;
@@ -140,7 +140,7 @@ abstract class DungeonAssaultScreen {
     }
 
     final static StatusEffectIndicator[] buildRaiderStatusIndicators(Raider param0, int param1) {
-        int var2 = DungeonAssaultScreen.a(param0, param1, field_k);
+        int var2 = DungeonAssaultScreen.appendRaiderStatAndStatusIndicators(param0, param1, field_k);
         if (var2 == 0) {
           return null;
         }
@@ -170,7 +170,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void b(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
+    final static void tintPanelRegionGreen(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var5 = 0;
         int var7 = 0;
@@ -185,16 +185,16 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        DungeonAssaultScreen.a(param0, param1, param2, param4, param5, param6);
-        DungeonAssaultScreen.a(param0, param1 + param3 - 1, param2, param4, param5, param6);
+    final static void blendRectangleOutlineWithStoredAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+        DungeonAssaultScreen.blendHorizontalLineWithStoredAlpha(param0, param1, param2, param4, param5, param6);
+        DungeonAssaultScreen.blendHorizontalLineWithStoredAlpha(param0, param1 + param3 - 1, param2, param4, param5, param6);
         if (param3 >= 3) {
-          DungeonAssaultScreen.b(param0, param1 + 1, param3 - 2, param4, param5, param6);
-          DungeonAssaultScreen.b(param0 + param2 - 1, param1 + 1, param3 - 2, param4, param5, param6);
+          DungeonAssaultScreen.blendVerticalLineWithStoredAlpha(param0, param1 + 1, param3 - 2, param4, param5, param6);
+          DungeonAssaultScreen.blendVerticalLineWithStoredAlpha(param0 + param2 - 1, param1 + 1, param3 - 2, param4, param5, param6);
         }
     }
 
-    final static void a(NormalMappedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void tintPanelWithRadialLight(NormalMappedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -229,7 +229,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    private final static StatusEffectIndicator a(int param0, int param1, String param2, RgbSprite param3) {
+    private final static StatusEffectIndicator createStatDifferenceIndicator(int param0, int param1, String param2, RgbSprite param3) {
         if (param0 < param1) {
           return new StatusEffectIndicator(StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2, Integer.toString(param1 - param0)}, vc.field_b, 30496), param3, 16711680);
         }
@@ -257,11 +257,11 @@ abstract class DungeonAssaultScreen {
     }
 
     final static void drawRaiderStatusIndicators(int param0, int param1, int param2, Raider param3, int param4) {
-        int var5 = DungeonAssaultScreen.a(param3, param4, field_k);
+        int var5 = DungeonAssaultScreen.appendRaiderStatAndStatusIndicators(param3, param4, field_k);
         DungeonAssaultScreen.drawStatusIndicatorGrid(param0, param1, param2, field_k, var5);
     }
 
-    private final static int a(Raider param0, int param1, StatusEffectIndicator[] param2) {
+    private final static int appendRaiderStatAndStatusIndicators(Raider param0, int param1, StatusEffectIndicator[] param2) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -294,25 +294,25 @@ abstract class DungeonAssaultScreen {
         if (var7 < 0) {
           var7 = 0;
         }
-        var8 = DungeonAssaultScreen.a(var4, param0.field_n.field_m, qk.field_d, ue.field_i[0]);
+        var8 = DungeonAssaultScreen.createStatDifferenceIndicator(var4, param0.field_n.field_m, qk.field_d, ue.field_i[0]);
         if (var8 != null) {
           incrementValue$0 = var3;
           var3++;
           param2[incrementValue$0] = var8;
         }
-        var8Lifetime1 = DungeonAssaultScreen.a(var5, param0.field_n.field_r, IntrusiveDequeCursor.field_c, ue.field_i[1]);
+        var8Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var5, param0.field_n.field_r, IntrusiveDequeCursor.field_c, ue.field_i[1]);
         if (var8Lifetime1 != null) {
           incrementValue$1 = var3;
           var3++;
           param2[incrementValue$1] = var8Lifetime1;
         }
-        var8Lifetime2 = DungeonAssaultScreen.a(var6, param0.field_n.field_b, pm.field_n, ue.field_i[2]);
+        var8Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_n.field_b, pm.field_n, ue.field_i[2]);
         if (var8Lifetime2 != null) {
           incrementValue$2 = var3;
           var3++;
           param2[incrementValue$2] = var8Lifetime2;
         }
-        var8Lifetime3 = DungeonAssaultScreen.a(var7, param0.field_n.field_o, QuickChatPhraseDefinition.field_x, ue.field_i[3]);
+        var8Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_n.field_o, QuickChatPhraseDefinition.field_x, ue.field_i[3]);
         if (var8Lifetime3 != null) {
           incrementValue$3 = var3;
           var3++;
@@ -341,7 +341,7 @@ abstract class DungeonAssaultScreen {
         return var3;
     }
 
-    private final static void b(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final static void blendVerticalLineWithStoredAlpha(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var14 = 0;
         int var6;
         int var7;
@@ -393,7 +393,7 @@ abstract class DungeonAssaultScreen {
         field_i = new RgbSprite[]{param0, param1, param2, param3};
     }
 
-    final static void a(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
+    final static void lightDialogBackground(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
         int var5;
         int var6;
         int var7;
@@ -461,14 +461,14 @@ abstract class DungeonAssaultScreen {
           var5 = var5 + param3;
         }
         var19Lifetime1 = param3 * param4;
-        DungeonAssaultScreen.a(param0.field_a.field_B, FullscreenStatusDialog.field_ib, 0, 0, 0, var19Lifetime1 - 1);
+        DungeonAssaultScreen.applyPixelLighting(param0.field_a.field_B, FullscreenStatusDialog.field_ib, 0, 0, 0, var19Lifetime1 - 1);
     }
 
     final static void drawRoomDefinitionStatBars(int param0, int param1, ac param2) {
         if (param2 != null) {
-          DungeonAssaultScreen.b(param0, param1, field_o, field_g, new int[]{param2.field_A, param2.field_k, param2.field_y, param2.field_r});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_o, field_g, new int[]{param2.field_A, param2.field_k, param2.field_y, param2.field_r});
         } else {
-          DungeonAssaultScreen.b(param0, param1, field_o, field_g, new int[]{0, 0, 0, 0});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_o, field_g, new int[]{0, 0, 0, 0});
         }
     }
 
@@ -545,8 +545,8 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static StatusEffectIndicator[] a(DungeonTileState param0, boolean param1, boolean param2, int param3) {
-        int var4 = DungeonAssaultScreen.a(param0, param1, param2, param3, field_k);
+    final static StatusEffectIndicator[] createRoomStatAndStatusIndicators(DungeonTileState param0, boolean param1, boolean param2, int param3) {
+        int var4 = DungeonAssaultScreen.appendRoomStatAndStatusIndicators(param0, param1, param2, param3, field_k);
         StatusEffectIndicator[] var5 = new StatusEffectIndicator[var4];
         ArrayBlockSupport.copyObjectRange(field_k, 0, var5, 0, var4);
         return var5;
@@ -591,7 +591,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void blendVerticalLine(int param0, int param1, int param2, int param3, int param4) {
         int var13 = 0;
         int var5;
         int var6;
@@ -628,10 +628,10 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawRecessedPanelFrame(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.fillRectangle(param0 - 1, param1 - 1, param2 + 2, param3 + 2, 0);
         ob.a(param0, param1, (byte) -102, param3, param2);
-        DungeonAssaultScreen.a(param0 + 2, param1 + 2, param2 - 4, param3 - 4, 256, 64, 4, 128);
+        DungeonAssaultScreen.drawInsetPanelShadow(param0 + 2, param1 + 2, param2 - 4, param3 - 4, 256, 64, 4, 128);
         rp.drawBeveledPanelBorder(5, param2 - 4, (byte) 108, param0 + 2, param3 - 4, DialogMessagePane.field_S, param1 + 2);
     }
 
@@ -661,30 +661,30 @@ abstract class DungeonAssaultScreen {
           if (var5 < 0) {
             var5 = 0;
           }
-          DungeonAssaultScreen.a(param0, param1, field_o, field_g, new int[]{var5, var6, var7, var8});
+          DungeonAssaultScreen.drawLeftwardStatBarStack(param0, param1, field_o, field_g, new int[]{var5, var6, var7, var8});
         } else {
-          DungeonAssaultScreen.a(param0, param1, field_o, field_g, new int[]{0, 0, 0, 0});
+          DungeonAssaultScreen.drawLeftwardStatBarStack(param0, param1, field_o, field_g, new int[]{0, 0, 0, 0});
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawInsetPanelShadow(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
         for (var8 = 0; var8 < param6; var8++) {
           var9 = param4 - param5 * var8;
           var10 = param7 * var8 / param6;
-          DungeonAssaultScreen.a(param0, param1 + var8, param2, 0, var9, var10);
-          DungeonAssaultScreen.a(param0, param1 + param3 - 1 - var8, param2, 0, var9, var10);
-          DungeonAssaultScreen.b(param0 + var8, param1, param3, 0, var9, var10);
-          DungeonAssaultScreen.b(param0 + param2 - 1 - var8, param1, param3, 0, var9, var10);
+          DungeonAssaultScreen.blendHorizontalLineWithStoredAlpha(param0, param1 + var8, param2, 0, var9, var10);
+          DungeonAssaultScreen.blendHorizontalLineWithStoredAlpha(param0, param1 + param3 - 1 - var8, param2, 0, var9, var10);
+          DungeonAssaultScreen.blendVerticalLineWithStoredAlpha(param0 + var8, param1, param3, 0, var9, var10);
+          DungeonAssaultScreen.blendVerticalLineWithStoredAlpha(param0 + param2 - 1 - var8, param1, param3, 0, var9, var10);
         }
     }
 
     void renderScreen(boolean param0) {
     }
 
-    private final static int a(DungeonTileState param0, boolean param1, boolean param2, int param3, StatusEffectIndicator[] param4) {
+    private final static int appendRoomStatAndStatusIndicators(DungeonTileState param0, boolean param1, boolean param2, int param3, StatusEffectIndicator[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -715,25 +715,25 @@ abstract class DungeonAssaultScreen {
         if (var6 < 0) {
           var6 = 0;
         }
-        var10 = DungeonAssaultScreen.a(var6, param0.field_h.field_A, qk.field_d, ue.field_i[0]);
+        var10 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_h.field_A, qk.field_d, ue.field_i[0]);
         if (var10 != null) {
           incrementValue$0 = var5;
           var5++;
           param4[incrementValue$0] = var10;
         }
-        var10Lifetime1 = DungeonAssaultScreen.a(var7, param0.field_h.field_k, IntrusiveDequeCursor.field_c, ue.field_i[1]);
+        var10Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_h.field_k, IntrusiveDequeCursor.field_c, ue.field_i[1]);
         if (var10Lifetime1 != null) {
           incrementValue$1 = var5;
           var5++;
           param4[incrementValue$1] = var10Lifetime1;
         }
-        var10Lifetime2 = DungeonAssaultScreen.a(var8, param0.field_h.field_y, BufferedSocket.field_a, ue.field_i[7]);
+        var10Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var8, param0.field_h.field_y, BufferedSocket.field_a, ue.field_i[7]);
         if (var10Lifetime2 != null) {
           incrementValue$2 = var5;
           var5++;
           param4[incrementValue$2] = var10Lifetime2;
         }
-        var10Lifetime3 = DungeonAssaultScreen.a(var9, param0.field_h.field_r, WeightedLruCache.field_f, ue.field_i[8]);
+        var10Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var9, param0.field_h.field_r, WeightedLruCache.field_f, ue.field_i[8]);
         if (var10Lifetime3 != null) {
           incrementValue$3 = var5;
           var5++;
@@ -775,11 +775,11 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    private final static void b(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7) {
+    private final static void drawRightwardStatBar(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7) {
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;
-        DungeonAssaultScreen.b(param0, param1, 16, 16, 128, 64, 2, 192);
+        DungeonAssaultScreen.drawOuterPanelShadow(param0, param1, 16, 16, 128, 64, 2, 192);
         param5.drawOpaque(param0, param1);
         if (param3 > param4) {
           param3 = param4;
@@ -799,18 +799,18 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    private final static void a(int param0, int param1, RgbSprite[] param2, int[][] param3, int[] param4) {
+    private final static void drawLeftwardStatBarStack(int param0, int param1, RgbSprite[] param2, int[][] param3, int[] param4) {
         int var5 = 0;
         for (var5 = 0; var5 < param4.length; var5++) {
-          DungeonAssaultScreen.a(param0, param1 + 16 * var5, 96, param4[var5], 10, param2[var5], param3[var5][0], param3[var5][1]);
+          DungeonAssaultScreen.drawLeftwardStatBar(param0, param1 + 16 * var5, 96, param4[var5], 10, param2[var5], param3[var5][0], param3[var5][1]);
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7) {
+    private final static void drawLeftwardStatBar(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7) {
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;
-        DungeonAssaultScreen.b(param0 - 16, param1, 16, 16, 128, 64, 2, 192);
+        DungeonAssaultScreen.drawOuterPanelShadow(param0 - 16, param1, 16, 16, 128, 64, 2, 192);
         param5.drawOpaque(param0 - 16, param1);
         if (param3 > param4) {
           param3 = param4;
@@ -901,13 +901,13 @@ abstract class DungeonAssaultScreen {
           var0 += 640;
         }
         var14Lifetime1 = 307200;
-        DungeonAssaultScreen.a(SoftwareRasterizer.field_b, field_m, 0, 0, 0, var14Lifetime1 - 1);
+        DungeonAssaultScreen.applyPixelLighting(SoftwareRasterizer.field_b, field_m, 0, 0, 0, var14Lifetime1 - 1);
     }
 
-    private final static void b(int param0, int param1, RgbSprite[] param2, int[][] param3, int[] param4) {
+    private final static void drawRightwardStatBarStack(int param0, int param1, RgbSprite[] param2, int[][] param3, int[] param4) {
         int var5 = 0;
         for (var5 = 0; var5 < param4.length; var5++) {
-          DungeonAssaultScreen.b(param0, param1 + 16 * var5, 96, param4[var5], 10, param2[var5], param3[var5][0], param3[var5][1]);
+          DungeonAssaultScreen.drawRightwardStatBar(param0, param1 + 16 * var5, 96, param4[var5], 10, param2[var5], param3[var5][0], param3[var5][1]);
         }
     }
 
@@ -931,13 +931,13 @@ abstract class DungeonAssaultScreen {
           if (var7 < 0) {
             var7 = 0;
           }
-          DungeonAssaultScreen.b(param0, param1, field_i, field_h, new int[]{var4, var5, var6, var7});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_i, field_h, new int[]{var4, var5, var6, var7});
         } else {
-          DungeonAssaultScreen.b(param0, param1, field_i, field_h, new int[]{0, 0, 0, 0});
+          DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_i, field_h, new int[]{0, 0, 0, 0});
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void blendFilledRectangleWithStoredAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = 0;
         int var11 = 0;
         int incrementValue$0 = 0;
@@ -976,10 +976,10 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawOuterPanelShadow(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8 = 0;
         for (var8 = 0; var8 < param6; var8++) {
-          DungeonAssaultScreen.a(param0 - 1 - var8, param1 - 1 - var8, param2 + 2 + 2 * var8, param3 + 2 + 2 * var8, 0, param4 - param5 * var8, param7);
+          DungeonAssaultScreen.blendRectangleOutlineWithStoredAlpha(param0 - 1 - var8, param1 - 1 - var8, param2 + 2 + 2 * var8, param3 + 2 + 2 * var8, 0, param4 - param5 * var8, param7);
         }
     }
 

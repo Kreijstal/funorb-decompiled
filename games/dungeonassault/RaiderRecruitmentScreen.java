@@ -144,7 +144,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           RaiderRecruitmentScreen.drawFramedSpriteAnimation(216, 275, this.field_F, DialogMessagePane.field_S);
         }
         if (var2 == null) {
-          RaiderRecruitmentScreen.a(339, 289, (RaiderDefinition) (var3));
+          RaiderRecruitmentScreen.drawRaiderTypeStatBars(339, 289, (RaiderDefinition) (var3));
         } else {
           RaiderRecruitmentScreen.drawRaiderStatBars(339, 289, (Raider) (var2), 0);
         }
@@ -443,20 +443,20 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         DungeonLoginDialog.a((byte) 121, SaveChangesDialog.field_w);
         bl.a((byte) 123);
-        RaiderRecruitmentScreen.b(this.field_e, 188, 48, 605, 279);
-        RaiderRecruitmentScreen.b(this.field_e, 188, 364, 605, 378);
-        RaiderRecruitmentScreen.b(this.field_e, 188, 401, 605, 407);
+        RaiderRecruitmentScreen.tintPanelRegionGreen(this.field_e, 188, 48, 605, 279);
+        RaiderRecruitmentScreen.tintPanelRegionGreen(this.field_e, 188, 364, 605, 378);
+        RaiderRecruitmentScreen.tintPanelRegionGreen(this.field_e, 188, 401, 605, 407);
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         ProceduralTextureGenerator.drawHorizontalNoiseLine(188, 280, 423, DialogMessagePane.field_M);
         ProceduralTextureGenerator.drawHorizontalNoiseLine(188, 362, 423, DialogMessagePane.field_M);
         ProceduralTextureGenerator.drawHorizontalNoiseLine(188, 378, 423, DialogMessagePane.field_M);
         ProceduralTextureGenerator.drawHorizontalNoiseLine(188, 399, 423, DialogMessagePane.field_M);
         ProceduralTextureGenerator.drawHorizontalNoiseLine(188, 408, 423, DialogMessagePane.field_M);
-        RaiderRecruitmentScreen.a(188, 281, 433, 80, 256, 32, 8, 128);
-        RaiderRecruitmentScreen.a(188, 379, 433, 20, 256, 32, 8, 128);
-        RaiderRecruitmentScreen.a(8, 8, 172, 32, 256, 64, 4, 128);
-        RaiderRecruitmentScreen.a(188, 8, 264, 32, 256, 64, 4, 128);
-        RaiderRecruitmentScreen.a(460, 8, 172, 32, 256, 64, 4, 128);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(188, 281, 433, 80, 256, 32, 8, 128);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(188, 379, 433, 20, 256, 32, 8, 128);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(8, 8, 172, 32, 256, 64, 4, 128);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(188, 8, 264, 32, 256, 64, 4, 128);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(460, 8, 172, 32, 256, 64, 4, 128);
         this.field_B.b(12, 32, 640 - this.field_B.field_i >> 1);
         RaiderDefinition.drawTiledPanelBorder(false, 425, 618, true, PcmOutputWorker.field_e.field_b + 40);
         ke.a(55, 180, 480, 0);
@@ -467,10 +467,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         AwtRasterBuffer.a(0, 640, 40, (byte) 55);
         jc.a(32, 460 - MatchingFieldValidator.field_o.field_d, 8, 1, 2, 1);
         AwtRasterBuffer.a(0, 640, 480 - PcmOutputWorker.field_e.field_b, (byte) 110);
-        RaiderRecruitmentScreen.b(MatchingFieldValidator.field_o.field_d, 40 + PcmOutputWorker.field_e.field_b, 170, 425, 16777215, 32, 128);
+        RaiderRecruitmentScreen.blendFilledRectangleWithStoredAlpha(MatchingFieldValidator.field_o.field_d, 40 + PcmOutputWorker.field_e.field_b, 170, 425, 16777215, 32, 128);
         RaiderDefinition.drawTiledPanelBorder(false, 425, 20, true, PcmOutputWorker.field_e.field_b + 40);
-        RaiderRecruitmentScreen.a(8, 47, 172, 425, 256, 32, 8, 128);
-        RaiderRecruitmentScreen.a(14, 55, 161, 36);
+        RaiderRecruitmentScreen.drawInsetPanelShadow(8, 47, 172, 425, 256, 32, 8, 128);
+        RaiderRecruitmentScreen.drawRecessedPanelFrame(14, 55, 161, 36);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         this.c(65);
         PlayerDungeonProfile var3 = (PlayerDungeonProfile) null;
@@ -492,8 +492,8 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     }
 
     private final void drawRecruitmentCosts(int param0, int param1, int param2) {
-        RaiderRecruitmentScreen.a(param2, param0, param1, 30);
-        RaiderRecruitmentScreen.a(param2, 40 + param0, 144, 30);
+        RaiderRecruitmentScreen.drawRecessedPanelFrame(param2, param0, param1, 30);
+        RaiderRecruitmentScreen.drawRecessedPanelFrame(param2, 40 + param0, 144, 30);
         int var4 = 8 + param0 + la.field_b.field_H;
         DungeonOverviewScreen.field_v.drawString(pb.field_I, param2 + 7, var4, 16777215, -1);
         DungeonOverviewScreen.field_v.drawRightAligned(Integer.toString(gm.field_d.field_s / 10), 133 + param2, var4, 16777215, -1);
@@ -512,7 +512,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         op.field_d = new nn(true);
         SpriteAnimationPlayer.field_f = new nn(false);
         IntroSequenceScreen.field_t = new ScrollableWidgetContainer(8, 90, 180, 382);
-        sn.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, jm.field_i, -107, lk.field_P);
+        sn.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, jm.field_i, -107, MasteryOrbWidget.field_P);
         MouseWheelInput.field_a = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, jm.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
         NetworkGameClient.field_y = ValidationStatusWidget.a((164 - jm.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, jm.field_i, -100, AnimatedTooltipDisplay.field_e);
         LoginCredentials.field_b = ResizableModalDialog.a(22, param0 ^ 38, 65, uj.field_c, SpriteAnimationPlayer.field_f);

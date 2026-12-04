@@ -139,7 +139,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         if (param0 != 37) {
           this.advanceDialogAnimation((byte) -26);
         }
-        DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
+        DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
         jc.a(this.field_i - 26, 16, 14, 1, 2, 1);
         jc.a(-26 + this.field_i, -24 + this.field_a, 14, 1, param0 - 35, 1);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);

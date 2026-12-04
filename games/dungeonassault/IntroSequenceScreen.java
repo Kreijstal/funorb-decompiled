@@ -70,7 +70,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
 
     private final void finishIntroSequence(boolean param0, int param1) {
         GuestPlayConfirmationForm.field_K.field_w = 0;
-        lk.f(param1 - 4080);
+        MasteryOrbWidget.f(param1 - 4080);
         DungeonImageButton.a(0, param1 ^ param1, 0, param0);
         RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
     }

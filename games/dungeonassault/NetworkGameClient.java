@@ -797,7 +797,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (dk.field_c == 11) {
           if (null != PacketBuffer.field_k && (!PacketBuffer.field_k.ensureIndexLoaded(-14354) ||
             !PacketBuffer.field_k.tryLoadAllGroups((byte) 59))) {
-            SocketArchiveNetworkClient.a(10, 0.0f, lk.a(DisplayMode.field_c, PacketBuffer.field_k, PacketBuffer.field_r, (byte) -125));
+            SocketArchiveNetworkClient.a(10, 0.0f, MasteryOrbWidget.a(DisplayMode.field_c, PacketBuffer.field_k, PacketBuffer.field_r, (byte) -125));
             decompiledFrameRemainder0 = false;
           }
           else {

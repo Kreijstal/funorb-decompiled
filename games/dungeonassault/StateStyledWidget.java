@@ -122,7 +122,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
           MusicPatchEnvelope.field_d = param4;
           ri.field_b = param0;
           ValidationStatusIcon.field_I = param6;
-          lk.field_T = param3;
+          MasteryOrbWidget.field_T = param3;
           ByteArrayPoolSupport.field_f = param8;
           if (param2 >= -55) {
             field_w = -6;

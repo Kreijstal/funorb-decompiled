@@ -171,17 +171,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.onTextHotspotActivated(113, (RichTextWidget) null, 9, -25);
           }
           if (param0 == 0) {
-            lk.a("terms.ws", (byte) 58);
+            MasteryOrbWidget.a("terms.ws", (byte) 58);
             return;
           }
           if (param0 == 1) {
-            lk.a("privacy.ws", (byte) 58);
+            MasteryOrbWidget.a("privacy.ws", (byte) 58);
             return;
           }
           if (param0 != 2) {
             return;
           }
-          lk.a("conduct.ws", (byte) 58);
+          MasteryOrbWidget.a("conduct.ws", (byte) 58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

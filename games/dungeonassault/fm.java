@@ -164,7 +164,7 @@ final class fm {
           var5Lifetime1 = -(param2 / 2) + 240;
           StripedProgressWidget.field_E.drawOpaque(var4_int, var5Lifetime1);
           SoftwareRasterizer.fillRectangle(var4_int, var5Lifetime1, param1, param2, 6637335);
-          DungeonAssaultScreen.b(var4_int, var5Lifetime1, param1, param2, 8421504, 128, 128);
+          DungeonAssaultScreen.blendFilledRectangleWithStoredAlpha(var4_int, var5Lifetime1, param1, param2, 8421504, 128, 128);
           var6 = MatchingFieldValidator.field_o.field_d / 2;
           var7 = PcmOutputWorker.field_e.field_b / 2;
           ByteStorage.a(var4_int, (byte) 41, param1, var5Lifetime1 - var7, true);

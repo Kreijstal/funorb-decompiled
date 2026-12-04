@@ -36,9 +36,9 @@ final class MenuScreen extends DungeonAssaultScreen {
           var6 += 4;
         } else {
           SoftwareRasterizer.drawRectangleOutline(var4 - 4, var6 - 6, var5 + (-var4 + 8), var7 + 8, 0);
-          MenuScreen.b(var4, -2 + var6, var5 - var4, var7, 8421504, 128, 128);
+          MenuScreen.blendFilledRectangleWithStoredAlpha(var4, -2 + var6, var5 - var4, var7, 8421504, 128, 128);
           rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, -2 + var6);
-          MenuScreen.a(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
+          MenuScreen.drawInsetPanelShadow(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
         }
         if (var3 == 13 ||
           var3 == 14) {

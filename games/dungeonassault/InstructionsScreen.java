@@ -307,7 +307,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var6 = this.a(false, param2);
         var7 = this.c(30, param2);
         SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + (var5 - var4), 8 + var7, 0);
-        InstructionsScreen.b(var4, var6 - 2, -var4 + var5, var7, 8421504, 128, 128);
+        InstructionsScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, -var4 + var5, var7, 8421504, 128, 128);
         var9 = 106 % ((param1 - 71) / 37);
         var8 = ProgressMessageDialog.field_Fb[param2];
         if (var8 != 25) {
@@ -325,7 +325,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         } else {
           rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
         }
-        InstructionsScreen.a(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
+        InstructionsScreen.drawInsetPanelShadow(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
     }
 
     final static void a(int param0, int param1, String param2, int param3) {

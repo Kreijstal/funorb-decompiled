@@ -154,7 +154,7 @@ final class jm {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         SoftwareRasterizer.drawRectangleOutline(param1, param4, param2, param0, 0);
         SoftwareRasterizer.drawRectangleOutline(param1 - 1, param4 - 1, param2 + 2, 2 + param0, 12632256);
-        DungeonAssaultScreen.b(param1 - 1, -1 + param4, 2 + param2, param0 + 2, 192, 64, 3, 192);
+        DungeonAssaultScreen.drawOuterPanelShadow(param1 - 1, -1 + param4, 2 + param2, param0 + 2, 192, 64, 3, 192);
         if (param3 >= -73) {
           la var6 = (la) null;
           jm.a((la) null, (byte) 25);

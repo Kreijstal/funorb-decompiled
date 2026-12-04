@@ -18,16 +18,16 @@ final class hi {
     final static void b(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        lk var3 = null;
+        MasteryOrbWidget var3 = null;
         RuntimeException decompiledCaughtException = null;
         var2 = DungeonAssault.field_K;
         try {
           if (null != KeyboardInput.field_e &&
             KeyboardInput.field_e.field_J != null) {
-            var3 = (lk) (KeyboardInput.field_e.field_J.beginBackward(-24172));
+            var3 = (MasteryOrbWidget) (KeyboardInput.field_e.field_J.beginBackward(-24172));
             while (var3 != null) {
               var3.g(255);
-              var3 = (lk) (KeyboardInput.field_e.field_J.nextBackward(param0 + 3));
+              var3 = (MasteryOrbWidget) (KeyboardInput.field_e.field_J.nextBackward(param0 + 3));
             }
             if (param0 == 1) {
               return;

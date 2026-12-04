@@ -364,7 +364,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                   } else if (0 == var12Lifetime2) {
                     HuffmanDecoder.field_b[0].draw(var7 + var2_int, var8 + var2_int);
                     DungeonBuilderScreen.field_G[var15].drawWithOpacity(var7 + var2_int, var2_int + var8, 128);
-                    DungeonAssaultScreen.b(var7 + var2_int, var8 + var2_int, 32, 32, 0, 0, 0);
+                    DungeonAssaultScreen.blendFilledRectangleWithStoredAlpha(var7 + var2_int, var8 + var2_int, 32, 32, 0, 0, 0);
                   } else {
                     HuffmanDecoder.field_b[var12Lifetime2].draw(var7 + var2_int, var2_int + var8);
                     if (var6 != 24) {

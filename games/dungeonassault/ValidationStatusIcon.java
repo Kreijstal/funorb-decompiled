@@ -1605,7 +1605,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_email_tooltip", 75);
                 if (var2 != null) {
-                  lk.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  MasteryOrbWidget.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_email_confirm_tooltip", 53);
                 if (null != var2) {

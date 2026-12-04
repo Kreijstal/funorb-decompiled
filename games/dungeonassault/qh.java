@@ -77,7 +77,7 @@ final class qh {
           }
           if (param2 == 6) {
             if (!la.field_f) {
-              if (lk.field_S > 0) {
+              if (MasteryOrbWidget.field_S > 0) {
                 param2 = 7;
               }
             } else {
@@ -85,7 +85,7 @@ final class qh {
               param2 = 4;
               DungeonSoundEffectPlayback.field_n.setBit(6, -64);
             }
-            lk.field_S = lk.field_S + 1;
+            MasteryOrbWidget.field_S = MasteryOrbWidget.field_S + 1;
           } else {
             if (param2 != 8) {
               if (param2 == 11 &&

@@ -3167,7 +3167,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_commit", param1);
                 if (null != var2) {
-                  lk.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  MasteryOrbWidget.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_cancel", false);
                 if (var2 != null) {
