@@ -244,11 +244,11 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
 
     final static void e(byte param0) {
         if (HighScoreSubmission.field_s == 10) {
-          ServiceAcknowledgment.a((byte) 102);
+          ServiceAcknowledgment.showReconnectProgressDialog((byte) 102);
           HighScoreSubmission.field_s = 11;
         } else {
           if (!AchievementSubmission.a((byte) 72)) {
-            ServiceAcknowledgment.a((byte) 102);
+            ServiceAcknowledgment.showReconnectProgressDialog((byte) 102);
             HighScoreSubmission.field_s = 11;
           }
         }

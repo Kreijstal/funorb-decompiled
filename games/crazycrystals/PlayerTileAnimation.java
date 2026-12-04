@@ -22,7 +22,7 @@ abstract class PlayerTileAnimation {
         field_c = null;
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
         RuntimeException runtimeException = null;
         int var5_int = 0;
         int var6 = 0;

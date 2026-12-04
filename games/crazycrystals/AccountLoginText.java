@@ -60,7 +60,7 @@ final class AccountLoginText {
           var1 = GameConnectionStage.field_b.getAccountIdentifier(-1);
         }
         if (0 == var1.length()) {
-          var1 = IsaacRandom.b((byte) 89);
+          var1 = IsaacRandom.getLoggedInDisplayName((byte) 89);
         }
         if (var1.length() == 0) {
           var1 = StandardContentDialog.field_eb;

@@ -272,7 +272,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             field_o = -68;
           }
-          stackIn_3_0 = PacketBuffer.a(Bomb.field_y, param1, new CrystalTile(new FloorTile(-1), this.field_n), (byte) -83, EncodedNameLoginCredentials.field_k);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(Bomb.field_y, param1, new CrystalTile(new FloorTile(-1), this.field_n), (byte) -83, EncodedNameLoginCredentials.field_k);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

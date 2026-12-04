@@ -136,7 +136,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var5.field_B = TextMenuButton.readPackedShortArray((byte) -2, param1, 16, var5.field_B);
           }
           if (BallClearingBonus.readBooleanBit(param0 ^ -31742, param1)) {
-            var5.field_o = Bomb.a(16, 2048, param1, var5.field_o);
+            var5.field_o = Bomb.readPackedByteArray(16, 2048, param1, var5.field_o);
             var6 = 0;
             for (var7 = 0; var5.field_o.length > var7; var7++) {
               if (var6 < (255 & var5.field_o[var7])) {

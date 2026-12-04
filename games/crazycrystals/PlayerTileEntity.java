@@ -694,7 +694,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               var5 = PauseMenu.field_h;
             }
           }
-          stackIn_17_0 = PacketBuffer.a(var4, param1, new PlayerTileEntity(new FloorTile(-1), this.field_u, 0, 0), (byte) -83, var5 + "<br><br>" + var6);
+          stackIn_17_0 = PacketBuffer.getOrCreateTileHelpPanel(var4, param1, new PlayerTileEntity(new FloorTile(-1), this.field_u, 0, 0), (byte) -83, var5 + "<br><br>" + var6);
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

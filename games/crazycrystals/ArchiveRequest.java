@@ -196,7 +196,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             } while (var30 == 0);
             break;
           }
-          TextLinkRenderer.a(param1, var7_int, (byte) -119, param4, var8);
+          TextLinkRenderer.bucketVisibleMeshFacesByDepth(param1, var7_int, (byte) -119, param4, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -277,7 +277,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void decodePackedClientOptions(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {

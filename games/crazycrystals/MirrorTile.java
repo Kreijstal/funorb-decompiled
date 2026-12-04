@@ -549,7 +549,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             this.receiveSpiderWebPropagation(-44, -106, 68, (PuzzleTile[][]) null, 106, 20, 110, -87);
           }
-          stackIn_3_0 = PacketBuffer.a(ClientTextEncoding.field_b, param1, new MirrorTile(this.field_m, new FloorTile(-1)), (byte) -83, DisplayNameSelectionPanel.field_z);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(ClientTextEncoding.field_b, param1, new MirrorTile(this.field_m, new FloorTile(-1)), (byte) -83, DisplayNameSelectionPanel.field_z);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

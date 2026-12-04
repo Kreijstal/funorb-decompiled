@@ -80,7 +80,7 @@ final class TintedFrameButtonRenderer extends DefaultTextWidgetRenderer {
             }
           }
           var7 = stackIn_14_0;
-          IntrusiveDequeIterator.a(param3.field_r + param2, var7, param3.field_j + (param0 + (param3.field_f - this.field_u[0].field_o >> 1)), this.field_u, param3.field_g, (byte) 89);
+          IntrusiveDequeIterator.drawTintedHorizontalThreeSlice(param3.field_r + param2, var7, param3.field_j + (param0 + (param3.field_f - this.field_u[0].field_o >> 1)), this.field_u, param3.field_g, (byte) 89);
           stackIn_17_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_17_0;
           this.field_p.drawParagraph(param3.field_o, param3.field_r + param2, param0 + (param3.field_j - 2), param3.field_g, param3.field_f, var8, -1, 1, 1, this.field_p.field_o);

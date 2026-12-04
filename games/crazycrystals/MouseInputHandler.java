@@ -260,7 +260,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleLoginConnectionResult(byte param0) {
         int var1;
         int var2;
         CharSequence var3;
@@ -314,7 +314,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void openSessionOverlayMenu(int param0, int param1, boolean param2) {
         int stackIn_59_0 = 0;
         int stackIn_62_0 = 0;
         String[] stackIn_69_0 = null;
@@ -613,7 +613,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (2 == SpatialSoundEffect.field_g) {
             DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, -1, -1);
           } else {
-            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h), 0);
+            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.findSessionMenuActionAtPoint(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

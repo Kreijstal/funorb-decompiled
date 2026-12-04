@@ -7,11 +7,11 @@ final class ServiceAcknowledgment extends IntrusiveNode {
     static boolean field_f;
     static String[] field_g;
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void pushAndIntersectRasterClip(int param0, int param1, int param2, byte param3, int param4) {
         RasterStateSupport.pushRasterState(false);
         SoftwareRasterizer.intersectClip(param0, param4, param2, param1);
         if (param3 != 73) {
-          ServiceAcknowledgment.a(90, 81, -14, (byte) -52, 17);
+          ServiceAcknowledgment.pushAndIntersectRasterClip(90, 81, -14, (byte) -52, 17);
         }
     }
 
@@ -134,16 +134,16 @@ final class ServiceAcknowledgment extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         RasterViewport.field_d > var17) {
-                        DecodedSpritePixels.a(param4, var18, param6, -109, var16Lifetime2 + var17);
+                        DecodedSpritePixels.fillHalfBlendedSpan(param4, var18, param6, -109, var16Lifetime2 + var17);
                       }
                     } else {
                       if (var18 + var17 >= RasterViewport.field_d) {
                         var18 = -1 + RasterViewport.field_d - var17;
                       }
                       if (0 <= var17) {
-                        DecodedSpritePixels.a(param4, var18, param6, param0 ^ -59, var17 + var16Lifetime2);
+                        DecodedSpritePixels.fillHalfBlendedSpan(param4, var18, param6, param0 ^ -59, var17 + var16Lifetime2);
                       } else {
-                        DecodedSpritePixels.a(param4, var17 + var18, param6, -39, var16Lifetime2);
+                        DecodedSpritePixels.fillHalfBlendedSpan(param4, var17 + var18, param6, -39, var16Lifetime2);
                       }
                     }
                   }
@@ -185,16 +185,16 @@ final class ServiceAcknowledgment extends IntrusiveNode {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     RasterViewport.field_d > var16Lifetime1) {
-                    DecodedSpritePixels.a(param4, var17Lifetime1, param6, -122, var16Lifetime1 + var15Lifetime1);
+                    DecodedSpritePixels.fillHalfBlendedSpan(param4, var17Lifetime1, param6, -122, var16Lifetime1 + var15Lifetime1);
                   }
                 } else {
                   if (RasterViewport.field_d <= var17Lifetime1 + var16Lifetime1) {
                     var17Lifetime1 = RasterViewport.field_d - (var16Lifetime1 + 1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    DecodedSpritePixels.a(param4, var17Lifetime1, param6, -107, var16Lifetime1 + var15Lifetime1);
+                    DecodedSpritePixels.fillHalfBlendedSpan(param4, var17Lifetime1, param6, -107, var16Lifetime1 + var15Lifetime1);
                   } else {
-                    DecodedSpritePixels.a(param4, var16Lifetime1 + var17Lifetime1, param6, -47, var15Lifetime1);
+                    DecodedSpritePixels.fillHalfBlendedSpan(param4, var16Lifetime1 + var17Lifetime1, param6, -47, var15Lifetime1);
                   }
                 }
               }
@@ -223,7 +223,7 @@ final class ServiceAcknowledgment extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showReconnectProgressDialog(byte param0) {
         MusicPatchNode.e(-119);
         StrongCacheEntry.field_q = true;
         int var1 = 91 % ((-59 - param0) / 58);

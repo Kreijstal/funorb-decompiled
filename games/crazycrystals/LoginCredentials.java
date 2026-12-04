@@ -34,7 +34,7 @@ abstract class LoginCredentials {
         field_f = null;
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadForegroundTileSprites(int param0, ResourceArchive param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_14_0 = null;

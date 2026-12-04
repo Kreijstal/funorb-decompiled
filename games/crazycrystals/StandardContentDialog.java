@@ -30,7 +30,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void n(int param0) {
+    final static void clearFacePriorityCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -65,7 +65,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void m(int param0) {
+    final static void resetOverlayHoverState(int param0) {
         StartupUiState.field_f = null;
         StripedProgressWidget.field_F = false;
         ScoreModifierRevealStep.field_o = param0;

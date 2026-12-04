@@ -237,7 +237,7 @@ final class MainMenu extends FrontendMenu {
             if (!this.field_b.isClickOrConfirmRequested(true)) {
               return false;
             }
-            PlayerResultState.a(false);
+            PlayerResultState.exitFullscreenMode(false);
             AnimatedScoreTallyPhase.openQuitPage(FirstTryBonus.getActiveApplet((byte) -20), 19);
           }
           return false;

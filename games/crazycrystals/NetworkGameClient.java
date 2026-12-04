@@ -70,7 +70,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                           WhirlpoolHasher.decodeAndQueueReflectionCheck(ConfirmedEmailAvailabilityValidator.field_n, AccountDialogActions.field_b, -126, ResultScene.field_a);
                         } else {
                           if (var2 == 16) {
-                            NetworkArchiveRequest.g(-1266);
+                            NetworkArchiveRequest.readServerDisplayName(-1266);
                           } else {
                             if (var2 != 11 &&
                               var2 != 12) {
@@ -177,7 +177,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   MainMenu.field_j = null;
                 } else {
                   IndexedSpriteState.field_h = FriendlyFirePenalty.field_h;
-                  MouseInputHandler.a((byte) 63);
+                  MouseInputHandler.handleLoginConnectionResult((byte) 63);
                   BoundedRandomAccessFile.field_c = false;
                   HighScoreSubmission.field_s = 10;
                 }
@@ -277,7 +277,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         SecondCrystalRevealStep.field_g = this.field_o;
         AlphaWidgetContainer.selectLocalizedLoadingMessages(SecondCrystalRevealStep.field_g, -127);
         LastCrystalBonus.a((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, SecondCrystalRevealStep.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
-        ScoreTallyStep.a(this.field_A, ResultScene.field_a, param7, this.field_s, 1843275042, this.field_v, this.field_u, this.field_z, SecondCrystalRevealStep.field_g);
+        ScoreTallyStep.initializeArchiveNetworkServices(this.field_A, ResultScene.field_a, param7, this.field_s, 1843275042, this.field_v, this.field_u, this.field_z, SecondCrystalRevealStep.field_g);
         DelayedGamePhase.initializePunctuationKeyMappings(-25281);
         TextLinkRenderer.field_g = UiWidget.createMouseWheelInput(1);
         SpriteAndCanvasSupport.detachCanvasInputListeners(DialogMessagePane.field_D, true);
@@ -401,7 +401,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (this.field_b) {
           return -1;
         }
-        if (!BoundedRandomAccessFile.c(-11)) {
+        if (!BoundedRandomAccessFile.canAttemptAutomaticReconnect(-11)) {
           return -1;
         }
         if (LevelMenuRow.field_r) {
@@ -415,7 +415,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           1 == var2) {
           if (HighScoreSubmission.field_s == 11 &&
             LabeledWidgetContainer.field_E == 0) {
-            MouseInputHandler.a((byte) 63);
+            MouseInputHandler.handleLoginConnectionResult((byte) 63);
           }
           return var2;
         }
@@ -477,10 +477,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           NameCheckAndPixelEffects.field_f.updateViewport(true);
         }
         KeyboardFrameStateSupport.applyQueuedKeyboardChanges((byte) -124);
-        ArchiveLoadTask.a((byte) 64);
+        ArchiveLoadTask.snapshotPointerInputForFrame((byte) 64);
         if (!TallyExplosionOverlay.shouldDrawStartupScreen((byte) -14) &&
           HighScoreSubmission.field_s != 11) {
-          ConfirmedEmailAvailabilityValidator.d(3);
+          ConfirmedEmailAvailabilityValidator.updateFullscreenDialogs(3);
         }
         if (TextLinkRenderer.field_g != null) {
           CheckboxWidget.field_H = TextLinkRenderer.field_g.pollRotation(false);
@@ -507,8 +507,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var3Lifetime1 != 0 &&
             LabeledWidgetContainer.field_E == 0 &&
             HighScoreSubmission.field_s == 11 &&
-            !BoundedRandomAccessFile.c(-11)) {
-            MouseInputHandler.a((byte) 63);
+            !BoundedRandomAccessFile.canAttemptAutomaticReconnect(-11)) {
+            MouseInputHandler.handleLoginConnectionResult((byte) 63);
           }
           if (LabeledWidgetContainer.field_E != -1 &&
             LabeledWidgetContainer.field_E != 0) {
@@ -561,7 +561,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if ((LabeledWidgetContainer.field_E != -1 &&
           LabeledWidgetContainer.field_E != 0 ||
-          BoundedRandomAccessFile.c(-11)) &&
+          BoundedRandomAccessFile.canAttemptAutomaticReconnect(-11)) &&
           CachedArchiveSource.field_e <= ClientClockSupport.correctedCurrentTimeMillis((byte) -86)) {
           LevelMenuRow.field_r = false;
           if (LabeledWidgetContainer.field_E != -1 &&
@@ -571,7 +571,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (LabeledWidgetContainer.field_E == 0 &&
-          !BoundedRandomAccessFile.c(param1 - 15011)) {
+          !BoundedRandomAccessFile.canAttemptAutomaticReconnect(param1 - 15011)) {
           BallTallyStep.field_f = false;
         }
         if (FirstCrystalCountStep.field_j == 0 &&
@@ -745,7 +745,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void readSessionCookieUpdate(int param0) {
-        String var2 = EmailFormatValidator.b(false);
+        String var2 = EmailFormatValidator.readSessionCookieValue(false);
         if (param0 != -8) {
           field_m = (String) null;
         }

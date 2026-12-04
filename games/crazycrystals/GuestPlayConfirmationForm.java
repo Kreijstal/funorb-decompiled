@@ -94,7 +94,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             BoundedRandomAccessFile.b(53);
           } else {
             if (this.field_E == param4) {
-              GzipDecompressor.a((byte) 63);
+              GzipDecompressor.showAccountRegistrationForm((byte) 63);
             } else {
               if (this.field_z != param4) {
                 var6_int = -40 % ((param0 - 83) / 36);

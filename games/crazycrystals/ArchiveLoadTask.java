@@ -13,7 +13,7 @@ final class ArchiveLoadTask {
     static QuickChatParameterType field_e;
     static PuzzleTile[] field_d;
 
-    final static void a(byte param0) {
+    final static void snapshotPointerInputForFrame(byte param0) {
         int var2 = 0;
         Throwable decompiledCaughtException = null;
         Object var1 = null;
@@ -42,7 +42,7 @@ final class ArchiveLoadTask {
           field_d = null;
           return;
         }
-        ArchiveLoadTask.a((byte) -120);
+        ArchiveLoadTask.snapshotPointerInputForFrame((byte) -120);
         field_d = null;
     }
 

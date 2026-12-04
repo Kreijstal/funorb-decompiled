@@ -30,7 +30,7 @@ final class BoundedRandomAccessFile {
         int var1 = 2 / ((1 - param0) / 38);
     }
 
-    final static boolean c(int param0) {
+    final static boolean canAttemptAutomaticReconnect(int param0) {
         if (param0 != -11) {
           BoundedRandomAccessFile.b(-7);
           if (HighScoreSubmission.field_s < 10) {

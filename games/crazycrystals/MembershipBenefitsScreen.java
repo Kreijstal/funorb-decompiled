@@ -110,7 +110,7 @@ final class MembershipBenefitsScreen {
             LevelMusicCatalog.field_c = null;
             FloorTile.field_n = EditableTextField.field_E.copy();
             FloorTile.field_n.bindAsRenderTarget();
-            NameCheckAndPixelEffects.a(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
+            NameCheckAndPixelEffects.recolorGreenDominantPixels(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
@@ -278,7 +278,7 @@ final class MembershipBenefitsScreen {
             SecondCrystalCountStep.field_h.draw(434, 390);
             SingleSequencePlayerAnimation.field_g.draw(0, 0);
             if (1 == AwtRasterBuffer.field_f.field_c) {
-              NameCheckAndPixelEffects.a(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
+              NameCheckAndPixelEffects.recolorGreenDominantPixels(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
             }
             stackIn_65_0 = ClientServicesAndAudioState.field_a;
             stackIn_65_1 = -1;

@@ -119,7 +119,7 @@ final class PlayerLevelStatistics {
           var5 = 1;
           var4 = 1;
         }
-        StartupUiState.field_a = Bomb.d(param1 ^ -10660, var4 * var2, var2 * var5);
+        StartupUiState.field_a = Bomb.createPitchYawTransform(param1 ^ -10660, var4 * var2, var2 * var5);
     }
 
     final void resetLevelStatistics(byte param0) {

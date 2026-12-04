@@ -78,7 +78,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               AlphaWidgetContainer.field_A[var6_int] = var14.readString(param0 + 128);
             }
-            LabeledWidgetContainer.a(var4, var5, false);
+            LabeledWidgetContainer.allocateRankingWorkspace(var4, var5, false);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               TextLayout.readPackedScoreRow(-31416, var14);
               if (var6_intLifetime1 != 0) {

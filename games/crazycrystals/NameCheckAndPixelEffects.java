@@ -12,7 +12,7 @@ final class NameCheckAndPixelEffects {
     static RgbSprite field_i;
     static boolean field_d;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recolorGreenDominantPixels(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

@@ -24,7 +24,7 @@ final class GameChatMessage {
             return 1;
           }
           if (TextMenuButton.field_h == 2 &&
-            HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
+            HighscoreCategoryMenu.hasFriendWithName((byte) -126, this.field_b)) {
             return 1;
           }
           if (param0) {
@@ -39,7 +39,7 @@ final class GameChatMessage {
           return 1;
         }
         if (TextMenuButton.field_h == 2 &&
-          HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
+          HighscoreCategoryMenu.hasFriendWithName((byte) -126, this.field_b)) {
           return 1;
         }
         if (!param0) {

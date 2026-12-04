@@ -38,7 +38,7 @@ final class EarthTile extends CloneableTileOverlay implements Cloneable {
           if (param0 != 23525) {
             this.onEntityEnteringTile(-78, (PositionedTileEntity) null, 7, -88, (byte) 87, 74, (PuzzleTile[][]) null);
           }
-          stackIn_3_0 = PacketBuffer.a(MarkedValueWidget.field_H, param1, new EarthTile(new FloorTile(-1)), (byte) -83, IndexedSpriteState.field_b);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(MarkedValueWidget.field_H, param1, new EarthTile(new FloorTile(-1)), (byte) -83, IndexedSpriteState.field_b);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

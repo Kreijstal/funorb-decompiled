@@ -277,7 +277,7 @@ final class OffsetEntityTile extends TileOverlay {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, int param2) {
+    final static boolean hasValidDisplayNameStructure(boolean param0, CharSequence param1, int param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

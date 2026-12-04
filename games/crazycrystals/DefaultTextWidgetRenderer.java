@@ -162,7 +162,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = CrazyCrystals.field_B;
         try {
-          ServiceAcknowledgment.a(param0 + param1.field_r, param1.field_j + (param5 + param1.field_f), param0 + param1.field_r + param1.field_g, (byte) 73, param5 + param1.field_j);
+          ServiceAcknowledgment.pushAndIntersectRasterClip(param0 + param1.field_r, param1.field_j + (param5 + param1.field_f), param0 + param1.field_r + param1.field_g, (byte) 73, param5 + param1.field_j);
           if (param6 != 2) {
             return;
           }
@@ -385,7 +385,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(param3, var9, 116, param2);
             var11 = this.getTextOriginY(param4, (byte) 50, param2) + Math.max(0, var8.field_f);
             var12 = this.getTextOriginY(param4, (byte) 50, param2) + Math.min(this.getTextAreaHeight(param1 ^ 27340, param2), Math.min(var8.field_b, var14.field_h.length > var7 + 1 ? var13.field_h[var7 + 1].field_f : var8.field_b));
-            ServiceAcknowledgment.a(param2.field_r + param3, param4 - (-param2.field_j - param2.field_f), param2.field_g + (param2.field_r + param3), (byte) 73, param4 + param2.field_j);
+            ServiceAcknowledgment.pushAndIntersectRasterClip(param2.field_r + param3, param4 - (-param2.field_j - param2.field_f), param2.field_g + (param2.field_r + param3), (byte) 73, param4 + param2.field_j);
             ReflectionCheckRequest.field_j.drawLine(var11, false, this.field_e, var10, var10, var12);
             QuickChatPhraseRepository.popRasterState(param1 - 27309);
           }
@@ -476,7 +476,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, 62);
             var11 = var18.getLineIndexForTextOffset(var9, 62);
-            ServiceAcknowledgment.a(param2 + param1.field_r, param1.field_f + param1.field_j + param5, param1.field_r + (param2 + param1.field_g), (byte) 73, param1.field_j + param5);
+            ServiceAcknowledgment.pushAndIntersectRasterClip(param2 + param1.field_r, param1.field_f + param1.field_j + param5, param1.field_r + (param2 + param1.field_g), (byte) 73, param1.field_j + param5);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_h[var12];
               if (var12 != var10) {

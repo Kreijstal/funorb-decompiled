@@ -23,7 +23,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         RgbSprite[] var18 = null;
         try {
           MouseInputHandler.configureClientNoticeTheme(param8, param9, 0, param16, param7, param1, PlayerLevelStatistics.field_f, param14, param0, TallyExplosionOverlay.field_t, PasswordValidator.field_i, KeyboardFrameStateSupport.field_e, MembershipBenefitsScreen.field_a, new NineSliceFrame(param11), param12, new NineSliceFrame(param10), param15, param5, param4, SpriteGeometry.field_s, param6);
-          MouseInputHandler.a(126, param13, param3);
+          MouseInputHandler.openSessionOverlayMenu(126, param13, param3);
           if (!param2) {
             var18 = (RgbSprite[]) null;
             EncodedNameLoginCredentials.configureMenuThemeFromSprites((BitmapFont) null, (BitmapFont) null, true, false, 27, -22, 78, -62, -125, 77, (RgbSprite[]) null, (RgbSprite[]) null, -82, -3, -91, -105, 37);

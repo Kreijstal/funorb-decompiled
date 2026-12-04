@@ -621,7 +621,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(ScrollArrowButton.field_h, param1, new StickyBall(new FloorTile(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
+            stackIn_4_0 = PacketBuffer.getOrCreateTileHelpPanel(ScrollArrowButton.field_h, param1, new StickyBall(new FloorTile(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
             return stackIn_4_0;
           }
           stackIn_2_0 = (TileInspectionEntry) null;

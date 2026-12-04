@@ -292,43 +292,43 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static void f(byte param0) {
+    final static void refreshAccountDialogsAndResetHover(byte param0) {
         if (param0 != -49) {
           field_D = (ResultScene) null;
           if (null == LastCrystalBonus.field_g) {
             if (StartupProgressState.field_b == null) {
-              StandardContentDialog.m(0);
+              StandardContentDialog.resetOverlayHoverState(0);
               return;
             }
             StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
-            StandardContentDialog.m(0);
+            StandardContentDialog.resetOverlayHoverState(0);
             return;
           }
           LastCrystalBonus.field_g.snapAndPruneDialogs(0);
           if (StartupProgressState.field_b != null) {
             StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
-            StandardContentDialog.m(0);
+            StandardContentDialog.resetOverlayHoverState(0);
             return;
           }
-          StandardContentDialog.m(0);
+          StandardContentDialog.resetOverlayHoverState(0);
           return;
         }
         if (null != LastCrystalBonus.field_g) {
           LastCrystalBonus.field_g.snapAndPruneDialogs(0);
           if (StartupProgressState.field_b == null) {
-            StandardContentDialog.m(0);
+            StandardContentDialog.resetOverlayHoverState(0);
             return;
           }
           StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
-          StandardContentDialog.m(0);
+          StandardContentDialog.resetOverlayHoverState(0);
           return;
         }
         if (StartupProgressState.field_b == null) {
-          StandardContentDialog.m(0);
+          StandardContentDialog.resetOverlayHoverState(0);
           return;
         }
         StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
-        StandardContentDialog.m(0);
+        StandardContentDialog.resetOverlayHoverState(0);
     }
 
     static {

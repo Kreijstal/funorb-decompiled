@@ -28,7 +28,7 @@ final class TextLinkRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(ModelMesh param0, int param1, byte param2, boolean param3, int param4) {
+    final static void bucketVisibleMeshFacesByDepth(ModelMesh param0, int param1, byte param2, boolean param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_25_0 = 0;
@@ -73,7 +73,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           FriendlyFirePenalty.clearMeshDepthBucketCounts(-21587);
           if (0 < param0.field_s &&
             null != param0.field_o) {
-            StandardContentDialog.n(48);
+            StandardContentDialog.clearFacePriorityCounts(48);
           }
           ReflectionCheckRequest.field_o = 0;
           var9 = 0;

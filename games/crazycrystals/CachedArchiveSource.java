@@ -618,7 +618,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               AccountDialogActions.field_b = param0[AdvanceLevelAfterTallyPhase.field_i];
             }
-            if (!ModalDialogHost.f((byte) 60)) {
+            if (!ModalDialogHost.pollIncomingPacketPayload((byte) 60)) {
               return false;
             }
             if (IntrusiveDeque.field_d == 0) {

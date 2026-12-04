@@ -404,7 +404,7 @@ final class GuestAccountMenu extends FrontendMenu {
             if (!CampaignAndOfflineSupport.isOfflinePlayActive(-46)) {
               this.layoutGuestMenu(false);
               if (this.field_t != null) {
-                this.field_t.d(136);
+                this.field_t.buildHighScoreCategoryMenu(136);
               }
             }
           }

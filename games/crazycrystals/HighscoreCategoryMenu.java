@@ -32,7 +32,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           this.field_g = param0;
           this.field_b.field_c = -1;
           this.field_h = param1;
-          this.d(136);
+          this.buildHighScoreCategoryMenu(136);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "m.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -83,7 +83,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           this.field_f = false;
           this.field_o = false;
           if (!CampaignAndOfflineSupport.isOfflinePlayActive(-98)) {
-            this.d(136);
+            this.buildHighScoreCategoryMenu(136);
           }
         }
         if (BouncyBall.field_B < 20) {
@@ -173,7 +173,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
     final static void c(int param0) {
         if (param0 != 29537) {
           String var2 = (String) null;
-          HighscoreCategoryMenu.a((byte) 17, (String) null);
+          HighscoreCategoryMenu.hasFriendWithName((byte) 17, (String) null);
         }
     }
 
@@ -207,7 +207,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         return false;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasFriendWithName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -292,7 +292,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           FriendlyFirePenalty.field_l.drawCentred(this.field_j, 320, 106, 16777215, -1);
         }
         var4 = CrazyCrystals.field_C;
-        var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, ClientClockSupport.field_b);
+        var5 = DisplayNameSelectionPanel.findSubmittedHighScoreRow(DisplayMode.field_c, param0 ^ 119, this.field_k, ClientClockSupport.field_b);
         FriendlyFirePenalty.field_l.drawString(GuestPlayConfirmationForm.field_G, 100, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(GuestAccountMenu.field_m, 340, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(StartupRasterAndLoginSupport.field_a, 440, 136, 16760896, -1);
@@ -387,7 +387,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         return;
     }
 
-    final void d(int param0) {
+    final void buildHighScoreCategoryMenu(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;

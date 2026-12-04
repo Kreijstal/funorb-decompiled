@@ -1071,7 +1071,7 @@ public final class CrazyCrystals extends NetworkGameClient {
         RuntimeException var2 = null;
         try {
           if (null != RegistrationAgreementPane.field_E) {
-            PlayerResultState.a(false);
+            PlayerResultState.exitFullscreenMode(false);
           }
           if (RankingTableRequest.field_h != null) {
             RankingTableRequest.field_h.dispose();
@@ -1287,7 +1287,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               if (var9.length <= var12) {
                 SecondaryIntrusiveHashTable.field_a[4] = var11;
                 SurvivalBonus.field_j = FullscreenNoticeType.loadNamedRgbSprites(-1, "bgtiles_teleport", "", ResultScenePhase.field_d);
-                LoginCredentials.a(-104, ResultScenePhase.field_d);
+                LoginCredentials.loadForegroundTileSprites(-104, ResultScenePhase.field_d);
                 break;
               }
               incrementValue$5 = var11;
@@ -1749,7 +1749,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           if (RegistrationAgreementPane.field_E != null &&
             RegistrationAgreementPane.field_E.focusLost) {
-            PlayerResultState.a(false);
+            PlayerResultState.exitFullscreenMode(false);
             MembershipAndSessionMenuSupport.resetActiveSessionMenu(-15544);
           }
           RankingTableRequest.field_h.serviceOutput();
@@ -1794,10 +1794,10 @@ public final class CrazyCrystals extends NetworkGameClient {
                         ServicePayloadRequest.a(33423575);
                       }
                       if (var2_int == 1) {
-                        PlayerResultState.a(false);
+                        PlayerResultState.exitFullscreenMode(false);
                       }
                       if (var2_int == 2) {
-                        PlayerResultState.a(false);
+                        PlayerResultState.exitFullscreenMode(false);
                         AnimatedScoreTallyPhase.openQuitPage(FirstTryBonus.getActiveApplet((byte) -20), 19);
                       }
                       decompiledFrameRemainder1 = (var5 != 0);
@@ -1881,7 +1881,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                       MarkedValueWidget.a(-32056, true);
                     }
                     if (var4 == 2) {
-                      PlayerResultState.a(false);
+                      PlayerResultState.exitFullscreenMode(false);
                     }
                     if (var4 == 4) {
                       NanoFrameTimer.field_l = true;
@@ -1924,7 +1924,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               }
               break;
             }
-            if (!BoundedRandomAccessFile.c(-11)) {
+            if (!BoundedRandomAccessFile.canAttemptAutomaticReconnect(-11)) {
               return;
             }
             var2_intLifetime1 = this.attemptReconnect(-1);

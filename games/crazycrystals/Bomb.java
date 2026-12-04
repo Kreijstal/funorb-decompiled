@@ -18,7 +18,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         }
         if (!param0) {
           byte[] var4 = (byte[]) null;
-          Bomb.a(-101, 72, (CipherPacketBuffer) null, (byte[]) null);
+          Bomb.readPackedByteArray(-101, 72, (CipherPacketBuffer) null, (byte[]) null);
         }
         LoadingScreenState.field_c = LoadingScreenState.field_c + 1;
     }
@@ -993,7 +993,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         }
     }
 
-    final static byte[] a(int param0, int param1, CipherPacketBuffer param2, byte[] param3) {
+    final static byte[] readPackedByteArray(int param0, int param1, CipherPacketBuffer param2, byte[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -1071,7 +1071,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         this.field_D = param0;
         if (param1 < 61) {
           byte[] var4 = (byte[]) null;
-          Bomb.a(29, -120, (CipherPacketBuffer) null, (byte[]) null);
+          Bomb.readPackedByteArray(29, -120, (CipherPacketBuffer) null, (byte[]) null);
         }
     }
 
@@ -1103,7 +1103,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(ConfirmedEmailAvailabilityValidator.field_i, param1, new Bomb(new FloorTile(-1), this.field_D, 0, 0), (byte) -83, SharedExplosionResources.field_l);
+            stackIn_4_0 = PacketBuffer.getOrCreateTileHelpPanel(ConfirmedEmailAvailabilityValidator.field_i, param1, new Bomb(new FloorTile(-1), this.field_D, 0, 0), (byte) -83, SharedExplosionResources.field_l);
             return stackIn_4_0;
           }
           stackIn_2_0 = (TileInspectionEntry) null;
@@ -1283,7 +1283,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         }
     }
 
-    final static int[] d(int param0, int param1, int param2) {
+    final static int[] createPitchYawTransform(int param0, int param1, int param2) {
         int var3 = FirstCrystalTallyStep.sampleFixedPointSine(param1, (byte) -23);
         int var4 = IntrusiveDequeIterator.sampleFixedPointCosine(param1, 500);
         int var5 = FirstCrystalTallyStep.sampleFixedPointSine(param2, (byte) -23);

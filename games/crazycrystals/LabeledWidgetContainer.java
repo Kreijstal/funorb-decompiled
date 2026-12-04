@@ -25,10 +25,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param1 < -12) {
           return;
         }
-        LabeledWidgetContainer.a(-13, -55, true);
+        LabeledWidgetContainer.allocateRankingWorkspace(-13, -55, true);
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void allocateRankingWorkspace(int param0, int param1, boolean param2) {
         if (CampaignAndOfflineSupport.field_b == null) {
           CampaignAndOfflineSupport.field_b = new int[2 * param0];
           if (param2) {

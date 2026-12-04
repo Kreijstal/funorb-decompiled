@@ -209,7 +209,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = CrazyCrystals.field_B;
         try {
           var5_int = this.field_g + param3;
-          ServiceAcknowledgment.a(this.field_z.field_l + param3, this.field_f + param2, var5_int - this.field_z.field_l, (byte) 73, param2);
+          ServiceAcknowledgment.pushAndIntersectRasterClip(this.field_z.field_l + param3, this.field_f + param2, var5_int - this.field_z.field_l, (byte) 73, param2);
           if (param0 <= 0) {
             this.setBounds(-15, -31, 68, -69, (byte) -1);
           }
@@ -262,7 +262,7 @@ final class StripedProgressWidget extends UiWidget {
           return;
         }
         if (this.field_A < 65536) {
-          ServiceAcknowledgment.a((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
+          ServiceAcknowledgment.pushAndIntersectRasterClip((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
           this.drawStripeTexture((byte) 119, this.field_y[1], var6, var5);
           QuickChatPhraseRepository.popRasterState(1);
         }

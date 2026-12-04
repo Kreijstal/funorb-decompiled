@@ -324,7 +324,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var3 = var1.readString(111);
             NameSuggestionsPanel.field_z = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(255);
-            ArchiveRequest.a(7, var4);
+            ArchiveRequest.decodePackedClientOptions(7, var4);
             return;
           }
           if (null == AccountErrorAndReportState.field_f) {

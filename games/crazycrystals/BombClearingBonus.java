@@ -16,7 +16,7 @@ final class BombClearingBonus extends ScoreModifier {
 
     final static void b(byte param0) {
         int var1 = 4 / ((84 - param0) / 42);
-        ModalDialog.f((byte) -49);
+        ModalDialog.refreshAccountDialogsAndResetHover((byte) -49);
     }
 
     final static String normalizeRegistrationPassword(int param0, CharSequence param1) {

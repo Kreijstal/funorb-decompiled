@@ -24,7 +24,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_n = null;
     }
 
-    final static void d(int param0) {
+    final static void updateFullscreenDialogs(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

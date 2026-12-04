@@ -299,7 +299,7 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          DefaultTextWidgetRenderer.field_l.updatePointerSelection(0, SecondaryNodeDeque.a(-1013410975, LoadingScreenState.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h));
+          DefaultTextWidgetRenderer.field_l.updatePointerSelection(0, SecondaryNodeDeque.findSessionMenuActionAtPoint(-1013410975, LoadingScreenState.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.findSessionMenuActionAtPoint(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h));
           if (DefaultTextWidgetRenderer.field_l.isClickOrConfirmRequested(param0)) {
             var1_int = 1;
           }
@@ -323,7 +323,7 @@ abstract class TextLayout {
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
               var3 = 2;
-              MouseInputHandler.a(108, 5, true);
+              MouseInputHandler.openSessionOverlayMenu(108, 5, true);
             }
           }
           stackIn_26_0 = var3;

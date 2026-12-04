@@ -374,7 +374,7 @@ final class AsyncUrlDownload implements Runnable {
             }
           }
           if (ScoreTallyRevealPhase.field_k == StartupUiState.field_b &&
-            ModalDialogHost.f((byte) 60)) {
+            ModalDialogHost.pollIncomingPacketPayload((byte) 60)) {
             if (FullscreenNoticeType.field_b != 255) {
               MainMenu.field_j = ConfirmedEmailAvailabilityValidator.field_n.readString(122);
             } else {

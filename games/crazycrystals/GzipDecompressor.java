@@ -44,7 +44,7 @@ final class GzipDecompressor {
         this(-1, 1000000, 1000000);
     }
 
-    final static void a(byte param0) {
+    final static void showAccountRegistrationForm(byte param0) {
         PlayerExplosionAnimation.field_i = new AccountRegistrationPanel();
         MouseWheelInput.field_d.replaceContent((UiWidget) (PlayerExplosionAnimation.field_i), (byte) -50);
         if (param0 != 63) {
@@ -57,7 +57,7 @@ final class GzipDecompressor {
 
     public static void clearStaticReferences(int param0) {
         if (param0 <= 39) {
-          GzipDecompressor.a((byte) -111);
+          GzipDecompressor.showAccountRegistrationForm((byte) -111);
           field_b = null;
           field_d = null;
           return;

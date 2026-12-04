@@ -76,14 +76,14 @@ final class MembershipBenefitsMenu extends FrontendMenu {
             if (!EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "benefits")) {
               if (!ArchiveNetworkClient.field_o &&
                 EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "screenshots")) {
-                IsaacRandom.a(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
+                IsaacRandom.setMembershipPreviewScreenshots(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
                 ArchiveNetworkClient.field_o = true;
                 SecondaryIntrusiveHashTable.resetFrameTimingHistory(127);
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              IntrusiveDeque.a(0, ArchiveRequest.loadNamedRgbSprite("main", EditableTextField.field_L, param0 + 2, "benefits"), LabeledWidgetContainer.field_G);
+              IntrusiveDeque.setMembershipBannerArtwork(0, ArchiveRequest.loadNamedRgbSprite("main", EditableTextField.field_L, param0 + 2, "benefits"), LabeledWidgetContainer.field_G);
               QuickChatParameterType.configureMembershipPreviewLayout(ArchiveRequest.loadNamedRgbSprite("crystal", EditableTextField.field_L, 10, "benefits"), -2, 17, 10, 107, 71, 40, 2500, (byte) 113);
               var3 = new RgbSprite(CachedArchiveSource.field_m.field_n / 3 + 6, 6 + CachedArchiveSource.field_m.field_o / 3);
               var3.bindAsRenderTarget();
@@ -97,7 +97,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
           }
           if ((decompiledFrameRemainder0) && (!ArchiveNetworkClient.field_o &&
             EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "screenshots"))) {
-            IsaacRandom.a(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
+            IsaacRandom.setMembershipPreviewScreenshots(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
             ArchiveNetworkClient.field_o = true;
             SecondaryIntrusiveHashTable.resetFrameTimingHistory(127);
           }
@@ -132,7 +132,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         }
         var2 = LevelSelectionMenu.updateMembershipSlides(true, true);
         if (3 == var2) {
-          PlayerResultState.a(param0);
+          PlayerResultState.exitFullscreenMode(param0);
           StartupLogoAndAccountSupport.openSubscriptionPage(95, FirstTryBonus.getActiveApplet((byte) -20));
         }
         if (var2 == 1) {

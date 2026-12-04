@@ -16,7 +16,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         int var4 = CrazyCrystals.field_B;
         IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_A);
         if (param0 != 0) {
-          ModalDialogHost.f((byte) 68);
+          ModalDialogHost.pollIncomingPacketPayload((byte) 68);
         }
         ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 97));
         while (var3 != null) {
@@ -111,7 +111,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_w = null;
     }
 
-    final static boolean f(byte param0) {
+    final static boolean pollIncomingPacketPayload(byte param0) {
         if (AccountDialogActions.field_b == -1) {
           if (!PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) -44)) {
             return false;
@@ -148,7 +148,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_C = true;
           var3.takeFocus(true, (UiWidget) (this));
           if (param0 != -3264) {
-            ModalDialogHost.f((byte) -84);
+            ModalDialogHost.pollIncomingPacketPayload((byte) -84);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

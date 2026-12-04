@@ -324,7 +324,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
           if (param0 != 23525) {
             this.drawTile(-24, -83, 51, true, 50, -127);
           }
-          stackIn_3_0 = PacketBuffer.a(ScoreModifierCountStep.field_g, param1, new SafeTile(new FloorTile(-1), this.field_k), (byte) -83, MembershipBenefitsMenu.field_j);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(ScoreModifierCountStep.field_g, param1, new SafeTile(new FloorTile(-1), this.field_k), (byte) -83, MembershipBenefitsMenu.field_j);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

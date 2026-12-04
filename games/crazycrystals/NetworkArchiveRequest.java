@@ -63,7 +63,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return 0;
     }
 
-    final static void g(int param0) {
+    final static void readServerDisplayName(int param0) {
         CharSequence var3 = null;
         SessionMenuAndScoreState.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(111);
         if (param0 == -1266) {

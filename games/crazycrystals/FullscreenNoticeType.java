@@ -6,7 +6,7 @@ final class FullscreenNoticeType {
     static int field_c;
     static int field_b;
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean hasInvalidPasswordLength(String param0, boolean param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -88,7 +88,7 @@ final class FullscreenNoticeType {
         field_a = null;
         if (param0 != -125) {
           String var2 = (String) null;
-          FullscreenNoticeType.a((String) null, false);
+          FullscreenNoticeType.hasInvalidPasswordLength((String) null, false);
         }
     }
 

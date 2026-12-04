@@ -87,7 +87,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static String b(boolean param0) {
+    final static String readSessionCookieValue(boolean param0) {
         if (param0) {
           return (String) null;
         }

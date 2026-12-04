@@ -98,7 +98,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
             var4 = (LaserTraceCursor) null;
             this.canReceiveLaserBeam(true, (PuzzleTile[][]) null, (LaserTraceCursor) null);
           }
-          stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new TeleportTile(new FloorTile(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(PuzzleTile.field_f, param1, new TeleportTile(new FloorTile(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

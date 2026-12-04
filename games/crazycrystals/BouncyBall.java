@@ -416,7 +416,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             BouncyBall.queueAchievementNotices(58);
           }
-          stackIn_3_0 = PacketBuffer.a(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, CheckboxRenderer.field_f);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, CheckboxRenderer.field_f);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -97,7 +97,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (BombTallyStep.isRepeatedCharacterString(param2, -122)) {
             return false;
           }
-          if (FullscreenNoticeType.a(param2, false)) {
+          if (FullscreenNoticeType.hasInvalidPasswordLength(param2, false)) {
             return false;
           }
           if (param1.length() == 0) {
@@ -171,7 +171,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (FullscreenNoticeType.a(var5, false)) {
+          if (FullscreenNoticeType.hasInvalidPasswordLength(var5, false)) {
             stackIn_5_0 = MarkedValueWidget.field_G;
             return stackIn_5_0;
           }

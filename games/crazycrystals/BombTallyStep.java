@@ -11,7 +11,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
         if (RegistrationAgreementPane.field_E == null) {
           MarkedValueWidget.a(-32056, param0);
         } else {
-          PlayerResultState.a(false);
+          PlayerResultState.exitFullscreenMode(false);
         }
         if (param1 != 0) {
           RgbSprite[] var3 = (RgbSprite[]) null;

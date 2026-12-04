@@ -21,7 +21,7 @@ final class MembershipAndSessionMenuSupport {
         if (!ByteStorageAndMenuSupport.isSessionMenuActive(136)) {
           return;
         }
-        MouseInputHandler.a(112, 4, false);
+        MouseInputHandler.openSessionOverlayMenu(112, 4, false);
         if (param0 != -15544) {
           MembershipAndSessionMenuSupport.clearStaticReferences(44);
         }

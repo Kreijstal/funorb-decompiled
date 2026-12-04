@@ -604,7 +604,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           }
           var4 = new SpiderWebTile(this.field_o, this.field_s, new FloorTile(-1));
           var4.field_q = 1024;
-          stackIn_5_0 = PacketBuffer.a(OffsetSparkBurstOverlay.field_m, param1, var4, (byte) -83, GuestPlayConfirmationForm.field_C);
+          stackIn_5_0 = PacketBuffer.getOrCreateTileHelpPanel(OffsetSparkBurstOverlay.field_m, param1, var4, (byte) -83, GuestPlayConfirmationForm.field_C);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

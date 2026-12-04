@@ -57,7 +57,7 @@ final class AccountDialogActions {
           throw new IllegalStateException();
         }
         DialogMessagePane.field_z = true;
-        CheckboxRenderer.a(true, param0 + 1);
+        CheckboxRenderer.showLoginDialogForAction(true, param0 + 1);
         HighScoreSubmission.field_s = param0;
     }
 

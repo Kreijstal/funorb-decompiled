@@ -79,7 +79,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (this.field_M != param4) {
             if (this.field_H == param4) {
-              GzipDecompressor.a((byte) 63);
+              GzipDecompressor.showAccountRegistrationForm((byte) 63);
             } else {
               if (this.field_G == param4) {
                 if (this.field_E) {

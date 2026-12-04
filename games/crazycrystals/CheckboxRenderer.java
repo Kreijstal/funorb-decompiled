@@ -79,7 +79,7 @@ final class CheckboxRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginDialogForAction(boolean param0, int param1) {
         if (param1 == 1) {
           LoginPanel.openLoginForm(param1 ^ -39, false, param0);
           return;

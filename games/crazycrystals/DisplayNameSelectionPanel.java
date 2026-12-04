@@ -279,7 +279,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static int a(int param0, int param1, HighScoreTableRequest param2, HighScoreSubmission param3) {
+    final static int findSubmittedHighScoreRow(int param0, int param1, HighScoreTableRequest param2, HighScoreSubmission param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;

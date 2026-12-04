@@ -13,7 +13,7 @@ final class CheckboxWidget extends InteractiveWidget {
           throw new IllegalStateException();
         }
         DialogMessagePane.field_z = true;
-        CheckboxRenderer.a(false, 1);
+        CheckboxRenderer.showLoginDialogForAction(false, 1);
         if (param0 >= -36) {
           field_C = (LoginRequestType) null;
         }

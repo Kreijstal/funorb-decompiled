@@ -55,7 +55,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             this.drawTileForeground(-112, 33, -8, true, -15, -44);
           }
-          stackIn_3_0 = PacketBuffer.a(NameAvailabilityCheck.field_a, param1, new KeyTile(this.field_p, new FloorTile(-1)), (byte) -83, StrongCacheEntry.field_p);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(NameAvailabilityCheck.field_a, param1, new KeyTile(this.field_p, new FloorTile(-1)), (byte) -83, StrongCacheEntry.field_p);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

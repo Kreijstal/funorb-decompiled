@@ -7,7 +7,7 @@ final class PlayerResultState {
     static RgbSprite[] field_b;
     static String[] field_c;
 
-    final static void a(boolean param0) {
+    final static void exitFullscreenMode(boolean param0) {
         if (param0) {
           field_b = (RgbSprite[]) null;
           if (RegistrationAgreementPane.field_E != null) {

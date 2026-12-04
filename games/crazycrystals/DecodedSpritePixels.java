@@ -6,7 +6,7 @@ final class DecodedSpritePixels {
     static byte[][] field_c;
     static String field_b;
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4) {
+    final static void fillHalfBlendedSpan(int[] param0, int param1, int param2, int param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -55,7 +55,7 @@ final class DecodedSpritePixels {
           return;
         }
         int[] var2 = (int[]) null;
-        DecodedSpritePixels.a((int[]) null, 61, 21, -49, 90);
+        DecodedSpritePixels.fillHalfBlendedSpan((int[]) null, 61, 21, -49, 90);
         field_c = (byte[][]) null;
         field_b = null;
     }

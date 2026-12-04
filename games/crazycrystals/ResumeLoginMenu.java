@@ -143,13 +143,13 @@ final class ResumeLoginMenu extends FrontendMenu {
           } else {
             EmailLoginCredentials.a((byte) -12);
             if (null != this.field_i) {
-              this.field_i.d(136);
+              this.field_i.buildHighScoreCategoryMenu(136);
             }
             if (InteractiveWidget.field_y != 0) {
               MouseInputHandler.field_b = (FrontendMenu) ((Object) new GuestAccountMenu(this.field_i, this.field_f, true));
             } else {
               if (null != this.field_i) {
-                this.field_i.d(136);
+                this.field_i.buildHighScoreCategoryMenu(136);
                 MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_i);
               } else {
                 if (0 == DelayedIncomingPacket.field_l) {

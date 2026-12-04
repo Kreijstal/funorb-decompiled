@@ -191,11 +191,11 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           }
           var3 = new HoleTile(this.field_i);
           if (null == this.field_j) {
-            stackIn_5_0 = PacketBuffer.a(LoginCredentials.field_h, param1, var3, (byte) -83, LevelLostEntrancePhase.field_e);
+            stackIn_5_0 = PacketBuffer.getOrCreateTileHelpPanel(LoginCredentials.field_h, param1, var3, (byte) -83, LevelLostEntrancePhase.field_e);
             return stackIn_5_0;
           }
           var3.field_j = (PositionedTileEntity) (this.field_j.clone());
-          stackIn_7_0 = PacketBuffer.a(LoginCredentials.field_h, param1, var3, (byte) -83, GameAppletShell.field_j);
+          stackIn_7_0 = PacketBuffer.getOrCreateTileHelpPanel(LoginCredentials.field_h, param1, var3, (byte) -83, GameAppletShell.field_j);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

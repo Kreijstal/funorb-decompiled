@@ -118,7 +118,7 @@ final class GameLoginHandshake {
               }
             }
             if (TeleportParticleOverlay.field_y == ScoreTallyRevealPhase.field_k &&
-              ModalDialogHost.f((byte) 60)) {
+              ModalDialogHost.pollIncomingPacketPayload((byte) 60)) {
               FriendlyFirePenalty.field_h = ConfirmedEmailAvailabilityValidator.field_n.readLong(true);
               MembershipBenefitsMenu.field_h = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
@@ -190,7 +190,7 @@ final class GameLoginHandshake {
               return stackIn_74_0;
             }
             if (GameCanvas.field_a == ScoreTallyRevealPhase.field_k &&
-              ModalDialogHost.f((byte) 60)) {
+              ModalDialogHost.pollIncomingPacketPayload((byte) 60)) {
               GameLoginHandshake.closeGameSocket(4);
               if (FullscreenNoticeType.field_b == 7 &&
                 !SurvivalBonus.field_g) {

@@ -105,7 +105,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             this.resolveEntityTileHazard(115, 40, (PuzzleTile[][]) null, -25);
           }
-          stackIn_3_0 = PacketBuffer.a(SurvivalBonus.field_n, param1, new Spider(new FloorTile(-1), true), (byte) -83, GrowableIntArray.field_c);
+          stackIn_3_0 = PacketBuffer.getOrCreateTileHelpPanel(SurvivalBonus.field_n, param1, new Spider(new FloorTile(-1), true), (byte) -83, GrowableIntArray.field_c);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

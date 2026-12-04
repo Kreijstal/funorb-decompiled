@@ -13,7 +13,7 @@ final class IsaacRandom {
     private int field_c;
     static PuzzleTile field_g;
 
-    final static String b(byte param0) {
+    final static String getLoggedInDisplayName(byte param0) {
         if (param0 <= 88) {
           return (String) null;
         }
@@ -23,7 +23,7 @@ final class IsaacRandom {
         return SessionMenuAndScoreState.field_g;
     }
 
-    final static void a(int param0, RgbSprite[] param1) {
+    final static void setMembershipPreviewScreenshots(int param0, RgbSprite[] param1) {
         try {
           if (param0 != 6437) {
             field_h = -125;
@@ -46,7 +46,7 @@ final class IsaacRandom {
           this.generateResults(-95);
           this.field_b = 256;
           if (param0) {
-            IsaacRandom.b((byte) 50);
+            IsaacRandom.getLoggedInDisplayName((byte) 50);
             fieldTemp$0 = this.field_b - 1;
             this.field_b = this.field_b - 1;
             return this.field_f[fieldTemp$0];
@@ -60,7 +60,7 @@ final class IsaacRandom {
           this.field_b = this.field_b - 1;
           return this.field_f[fieldTemp$2];
         }
-        IsaacRandom.b((byte) 50);
+        IsaacRandom.getLoggedInDisplayName((byte) 50);
         int fieldTemp$3 = this.field_b - 1;
         this.field_b = this.field_b - 1;
         return this.field_f[fieldTemp$3];

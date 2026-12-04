@@ -270,7 +270,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
             stackIn_5_0 = (UiWidget) (param3);
           }
           var10 = (InteractiveWidget) (stackIn_5_0);
-          ServiceAcknowledgment.a(param2 + param3.field_r, param0 - (-param3.field_j - param3.field_f), param3.field_r + param2 + param3.field_g, (byte) 73, param0 + param3.field_j);
+          ServiceAcknowledgment.pushAndIntersectRasterClip(param2 + param3.field_r, param0 - (-param3.field_j - param3.field_f), param3.field_r + param2 + param3.field_g, (byte) 73, param0 + param3.field_j);
           if (var10 != null) {
             param4 = param4 & var10.field_x;
           }
