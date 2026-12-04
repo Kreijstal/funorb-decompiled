@@ -23,7 +23,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         }
     }
 
-    final static void f(byte param0) {
+    final static void clearActiveAccountRequest(byte param0) {
         if (param0 != 48) {
           field_i = (String) null;
           RefreshingSpecial.field_p = null;
@@ -69,9 +69,9 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedStatusLabels(int param0) {
         if (param0 != -20330) {
-          HoveringStatusVisual.f((byte) -87);
+          HoveringStatusVisual.clearActiveAccountRequest((byte) -87);
           field_k = null;
           field_i = null;
           return;

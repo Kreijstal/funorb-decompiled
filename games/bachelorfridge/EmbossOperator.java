@@ -6,7 +6,7 @@ final class EmbossOperator extends TextureOperator {
     private int[] field_p;
     private int field_o;
     private int field_q;
-    static cf field_m;
+    static HomingMissilePhase field_m;
     static int[] field_k;
     static PalettedBitmapFont field_n;
 
@@ -32,7 +32,7 @@ final class EmbossOperator extends TextureOperator {
         int var9Lifetime1;
         var10 = BachelorFridge.field_y;
         try {
-          var7_int = ValidatedTextField.a(-9938, param6);
+          var7_int = ValidatedTextField.roundUpToEightBytes(-9938, param6);
           if (null == SavedRasterState.field_i) {
             SavedRasterState.field_i = new java.security.SecureRandom();
           }
@@ -282,6 +282,6 @@ final class EmbossOperator extends TextureOperator {
     }
 
     static {
-        field_m = new cf();
+        field_m = new HomingMissilePhase();
     }
 }

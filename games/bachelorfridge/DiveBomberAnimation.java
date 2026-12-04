@@ -75,7 +75,7 @@ final class DiveBomberAnimation extends EventAnimation {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (ona.c(param0, 34)) {
+          if (ona.isPowerOfTwoOrZero(param0, 34)) {
             stackIn_6_0 = (int)((long)param0 * ((long)param1.nextInt() & 4294967295L) >> 32);
             return stackIn_6_0;
           }

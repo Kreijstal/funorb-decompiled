@@ -64,7 +64,7 @@ final class ip extends TileEffect {
             return stackIn_15_0;
           }
           if (BirthDateValidator.a(3, param0)) {
-            stackIn_18_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, fja.field_b);
+            stackIn_18_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, MembershipBenefitsCaptionState.field_b);
             return stackIn_18_0;
           }
           if (param1 != -80) {
@@ -102,7 +102,7 @@ final class ip extends TileEffect {
 
     final boolean advanceTileEffect(int param0) {
         if (0 == this.field_g) {
-          MartyrAnimation.a(69, (byte) -91);
+          MartyrAnimation.playIndexedSoundEffect(69, (byte) -91);
         }
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
@@ -125,21 +125,21 @@ final class ip extends TileEffect {
         }
         var2 = param1;
         if (var2 == 0) {
-          ala.a(26219, HazmatSpecial.field_p);
+          EmailUpdateMessages.a(26219, HazmatSpecial.field_p);
           return;
         }
         if (var2 == 12) {
-          ala.a(26219, PizzaPartyAnimation.field_z);
+          EmailUpdateMessages.a(26219, PizzaPartyAnimation.field_z);
           return;
         }
         if (-3 == var2) {
-          ala.a(26219, TileSpriteRevealEffect.field_i);
+          EmailUpdateMessages.a(26219, TileSpriteRevealEffect.field_i);
           return;
         }
         if (var2 != -2) {
           return;
         }
-        ala.a(26219, IncomingAnimation.field_z);
+        EmailUpdateMessages.a(26219, IncomingAnimation.field_z);
         AirstrikeEvent.d(-80);
     }
 

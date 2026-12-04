@@ -103,7 +103,7 @@ final class RestoreBaseTileFlags extends BoardChange {
           if (param1 != 6) {
             return;
           }
-          if (300 > ep.field_m) {
+          if (300 > FridgeDirtLevelState.field_m) {
             kaa.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_clean", IterableNodeHashTable.field_a, param1 ^ -108);
             var6 = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, param1 - 68);
             var7 = SoftwareRasterizer.field_i;
@@ -112,7 +112,7 @@ final class RestoreBaseTileFlags extends BoardChange {
             for (var10 = 0; kaa.field_l.length > var10; var10++) {
               kaa.field_l[var10].normalizeCanvas();
               kaa.field_l[var10].bindAsRenderTarget();
-              var6[var10].drawWithOpacity(0, 0, ep.field_m * 255 / 300);
+              var6[var10].drawWithOpacity(0, 0, FridgeDirtLevelState.field_m * 255 / 300);
               kaa.field_l[var10].trimTransparentBorders();
             }
             SoftwareRasterizer.setTarget(var16, var7, var8);

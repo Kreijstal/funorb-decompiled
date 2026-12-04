@@ -98,7 +98,7 @@ final class TeleportEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_q = param0.readUnsignedByte(16711935);
           this.field_t = param0.readUnsignedByte(16711935);

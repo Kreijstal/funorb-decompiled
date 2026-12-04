@@ -36,7 +36,7 @@ final class SpiltMilkEvent extends SpecialEvent {
               }
               var3 = var3 + param1;
             }
-            DamageTileEffect.a((byte) -86, var3);
+            DamageTileEffect.logClientError((byte) -86, var3);
             var7 = BrickPatternOperator.a(param0 - 19385, var3, ":", "%3a");
             var8 = BrickPatternOperator.a(-19384, var7, "@", "%40");
             var9 = BrickPatternOperator.a(param0 - 19385, var8, "&", "%26");
@@ -156,7 +156,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         RuntimeException var1 = null;
         var2 = BachelorFridge.field_y;
         try {
-          if (!StatusEffectInfo.b(true)) {
+          if (!StatusEffectInfo.hasActiveClientView(true)) {
             if (kga.field_c != null &&
               kga.field_c.field_f) {
               FridgeRoutePlanner.leaveFullscreen((byte) 112);
@@ -201,7 +201,7 @@ final class SpiltMilkEvent extends SpecialEvent {
             if (var2_int < 0) {
               return;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

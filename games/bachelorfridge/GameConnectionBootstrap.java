@@ -119,8 +119,8 @@ final class GameConnectionBootstrap {
           var20 = var17 * (1 + var6_int);
           if (SpriteTileOperator.field_q <= param2 &&
             GreenCreatureParticleBurst.field_n >= param2) {
-            var22 = IntHashTable.a(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
-            var23 = IntHashTable.a(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
+            var22 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
+            var23 = IntHashTable.clampToRange(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
             TargetedAttackEvent.fillRasterSpan(param1, var23, ShapeRasterState.field_b[param2], 7, var22);
           }
           var21 = (-1 + var7) * var16;
@@ -157,8 +157,8 @@ final class GameConnectionBootstrap {
             if (GreenCreatureParticleBurst.field_n < var22Lifetime1) {
               continue;
             }
-            var24 = IntHashTable.a(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
-            var25 = IntHashTable.a(DualLinkNode.field_l, -var6_int + param5, SnowAnimation.field_x, 0);
+            var24 = IntHashTable.clampToRange(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
+            var25 = IntHashTable.clampToRange(DualLinkNode.field_l, -var6_int + param5, SnowAnimation.field_x, 0);
             if (var22Lifetime1 >= SpriteTileOperator.field_q) {
               TargetedAttackEvent.fillRasterSpan(param1, var25, ShapeRasterState.field_b[var22Lifetime1], 7, var24);
             }

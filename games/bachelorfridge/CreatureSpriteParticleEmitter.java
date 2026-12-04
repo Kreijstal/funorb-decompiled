@@ -501,21 +501,21 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
 
     final boolean advanceCreatureOverlay(int param0) {
         int var3;
-        b var4;
+        AnimatedSpriteParticle var4;
         boolean stackIn_12_0 = false;
         var3 = BachelorFridge.field_y;
         int fieldTemp$1 = this.field_g - 1;
         this.field_g = this.field_g - 1;
         if ((fieldTemp$1 & 31) == 0) {
-          this.field_j.addLast(new b(), true);
+          this.field_j.addLast(new AnimatedSpriteParticle(), true);
         }
         if (param0 >= 0) {
           field_l = (int[]) null;
         }
-        var4 = (b) (this.field_j.beginForward((byte) 90));
+        var4 = (AnimatedSpriteParticle) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {
           var4.update(true);
-          var4 = (b) (this.field_j.nextForward(0));
+          var4 = (AnimatedSpriteParticle) (this.field_j.nextForward(0));
         }
         stackIn_12_0 = !(this.field_g <= 0) || (this.field_j.isEmpty(12917));
         return stackIn_12_0;
@@ -526,10 +526,10 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
         if (param1 != 25415) {
           CreatureSpriteParticleEmitter.releaseStatics(-62);
         }
-        b var4 = (b) (this.field_j.beginForward((byte) 90));
+        AnimatedSpriteParticle var4 = (AnimatedSpriteParticle) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {
           this.field_i[var4.field_s].drawWithOpacity(param2 + (var4.field_i >> 3), -32 + ((var4.field_q >> 3) + (var4.field_h >> 3)) + (param0 - 64), var4.field_o);
-          var4 = (b) (this.field_j.nextForward(0));
+          var4 = (AnimatedSpriteParticle) (this.field_j.nextForward(0));
         }
     }
 

@@ -12,7 +12,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
     private ValidatedTextField field_G;
     private InteractiveWidget field_L;
     private LinkTextWidget field_E;
-    private dia field_H;
+    private ReportTextField field_H;
     private ValidatedTextField field_F;
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -172,7 +172,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_F = new ValidatedTextField("", (WidgetListener) null, 20);
         this.field_D = new ValidatedTextField("", (WidgetListener) null, 3);
         int var1 = 1;
-        this.field_H = new dia("", (WidgetListener) null, var1 != 0);
+        this.field_H = new ReportTextField("", (WidgetListener) null, var1 != 0);
         this.field_L = new InteractiveWidget(ShoppingBagTutorialLesson.field_p, (WidgetListener) null);
         this.field_M = new InteractiveWidget(SuperSpeedAllAnimation.field_x, (WidgetListener) null);
         this.field_C.tooltip = FloodAnimation.field_z;
@@ -181,7 +181,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_G.tooltip = UiWidget.field_r;
         this.field_F.tooltip = eu.field_a;
         this.field_D.tooltip = ColorizeOperator.field_m;
-        this.field_H.tooltip = ala.field_c;
+        this.field_H.tooltip = EmailUpdateMessages.field_c;
         this.field_C.setFieldValidator(7, new AccountNameAvailabilityValidator(this.field_C));
         this.field_I.setFieldValidator(7, new EmailFormatValidator(this.field_I));
         this.field_K.setFieldValidator(7, new ConfirmedEmailAvailabilityValidator(this.field_K, this.field_I));

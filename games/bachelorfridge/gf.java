@@ -91,7 +91,7 @@ final class gf extends TileEffect {
         var3 = BachelorFridge.field_y;
         this.field_f = this.field_f - 1;
         if (this.field_f == 270) {
-          MartyrAnimation.a(14, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(14, (byte) 126);
         }
         if (param0 <= 21) {
           return true;
@@ -99,13 +99,13 @@ final class gf extends TileEffect {
         if (50 < this.field_f &&
           this.field_f < 270) {
           if (this.field_f % 79 == 0) {
-            MartyrAnimation.a(14, (byte) 127);
+            MartyrAnimation.playIndexedSoundEffect(14, (byte) 127);
           }
           if (this.field_f % 31 == 0) {
-            MartyrAnimation.a(15, (byte) 24);
+            MartyrAnimation.playIndexedSoundEffect(15, (byte) 24);
           }
           if (0 == this.field_f % 109) {
-            MartyrAnimation.a(16, (byte) 127);
+            MartyrAnimation.playIndexedSoundEffect(16, (byte) 127);
           }
         }
         if (50 <= this.field_f) {

@@ -71,7 +71,7 @@ final class uu extends UiComponent {
         WidgetWrapper.field_z.drawCentred(BacteriumVerticalSlideAnimation.field_l, 334, 84, 16204, -1);
         if (ProxySocketConnector.field_f <= 0 &&
           !fw.field_h[this.field_Cb].field_e) {
-          TileCaptureFlash.field_g.drawRightAligned(dj.field_b, 288, 92, 16736256, -1);
+          TileCaptureFlash.field_g.drawRightAligned(ActiveBattleScreenState.field_b, 288, 92, 16736256, -1);
         }
         SoftwareRasterizer.drawRectangleBorder(8, 10, 75, 83, 2, 16694784);
         ProgressDialog.field_U.setAsRasterTarget((byte) -27);

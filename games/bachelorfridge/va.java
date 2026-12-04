@@ -86,7 +86,7 @@ final class va {
           return;
         }
         IntrusiveDeque.field_b = -1;
-        b.field_r = false;
+        AnimatedSpriteParticle.field_r = false;
         MoveEvent.field_o = 0;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ep extends pu {
+final class FridgeDirtLevelState extends pu {
     static int[] field_l;
     static int field_m;
 
@@ -36,7 +36,7 @@ final class ep extends pu {
     final static void queueAccountUiAction(int param0, int param1) {
         TBomberEvent.field_r = param0;
         if (param1 != 8192) {
-          ep.a(true, 42, 63);
+          FridgeDirtLevelState.a(true, 42, 63);
         }
     }
 

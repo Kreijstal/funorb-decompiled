@@ -28,7 +28,7 @@ final class ViewportSizingController {
         this.field_t = MouseInputHandler.field_b;
         this.field_f = MissileLaunchTileReveal.field_j;
         this.field_j.resizeViewport(this.field_b, (byte) 19, this.field_m);
-        daa.field_vb = false;
+        StackedReportNoticeWidget.field_vb = false;
         FullscreenFocusCanvas var2 = GameKeyHandler.createFullscreenCanvas(true, this.field_m, 0, this.field_b, DiveBomberEvent.field_r, 0);
         if (var2 == null) {
           this.restoreWindowedSize(true);

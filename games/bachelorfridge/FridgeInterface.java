@@ -182,7 +182,7 @@ final class FridgeInterface {
               this.field_p = stackIn_37_1;
               var2_int = -1;
               var2_intLifetime3 = (this.field_p) ? 1 : 0;
-              OneEvent.c(var2_intLifetime3, -123);
+              OneEvent.setHoveredFoodIconIndex(var2_intLifetime3, -123);
               this.field_o = 5;
             }
             if (BirthDateChatEnableForm.field_H.field_T &&
@@ -200,13 +200,13 @@ final class FridgeInterface {
                   this.field_k = null;
                   mg.field_m.field_e.field_j.field_d = true;
                 } else {
-                  RasterBuffer.a(11, 7758);
+                  RasterBuffer.playBattleSound(11, 7758);
                   TileOperator.a(this.field_k, (byte) -104);
                   this.field_n = 12;
                   this.field_k.unlink(false);
                   mg.field_m.field_e.field_j = null;
                 }
-                OneEvent.c(0, -114);
+                OneEvent.setHoveredFoodIconIndex(0, -114);
                 this.field_s = null;
               } else {
                 if (var2_intLifetime1 == 1) {
@@ -231,19 +231,19 @@ final class FridgeInterface {
           if (this.field_p &&
             lf.field_c == 2) {
             this.field_p = false;
-            OneEvent.c(0, -123);
+            OneEvent.setHoveredFoodIconIndex(0, -123);
             this.field_o = 5;
             this.field_t = false;
           }
           if (this.field_h &&
             lf.field_c == 2) {
             this.field_h = false;
-            OneEvent.c(0, -124);
+            OneEvent.setHoveredFoodIconIndex(0, -124);
           }
           if (this.field_j &&
             lf.field_c == 2) {
             this.field_j = false;
-            OneEvent.c(0, -127);
+            OneEvent.setHoveredFoodIconIndex(0, -127);
           }
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_h) {
@@ -252,7 +252,7 @@ final class FridgeInterface {
               -1 != gd.field_m) {
               this.field_t = false;
             }
-            if (bfa.field_a) {
+            if (FontColorPalette.field_a) {
               if (null == this.field_q &&
                 null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m)) {
                 stackIn_119_0 = this.field_p;
@@ -359,7 +359,7 @@ final class FridgeInterface {
             this.field_l = -1;
           }
           aq.field_b.updateComponentTreeInput(19842, true);
-          cf.field_b.updateComponentTreeInput(19842, true);
+          HomingMissilePhase.field_b.updateComponentTreeInput(19842, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -486,7 +486,7 @@ final class FridgeInterface {
         UiComponent discarded$0 = null;
         UiComponent discarded$1 = null;
         try {
-          var2 = mka.a(13558251, 13558251, 13558251, (byte) -124, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
+          var2 = FridgeRouteNode.createStyledWidget(13558251, 13558251, 13558251, (byte) -124, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           var2.field_eb = WidgetStyle.field_w;
           var2.field_A = RageSpecial.field_p;
           var2.field_db = BattleState.field_I;
@@ -500,8 +500,8 @@ final class FridgeInterface {
           discarded$1 = new UiComponent("throwin", var2, 580, 380, 80, 20, "Throw in");
           aq.field_b = new UiComponent("viewstats", var2, -50, -50, 50, 20, "View");
           aq.field_b.field_L = 10;
-          cf.field_b = new UiComponent("close", var2, -50, -50, 50, 20, "Close");
-          cf.field_b.field_L = 10;
+          HomingMissilePhase.field_b = new UiComponent("close", var2, -50, -50, 50, 20, "Close");
+          HomingMissilePhase.field_b.field_L = 10;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.G(" + param0 + ')');
         }
@@ -527,7 +527,7 @@ final class FridgeInterface {
                 if (var4.containsScreenPoint(gd.field_m, (byte) 116, CreatureProfileDialog.field_p)) {
                   var3_int = 1;
                   if (FoodBasketIconWidget.field_vb <= 3) {
-                    OneEvent.c(4 + FoodBasketIconWidget.field_vb, -113);
+                    OneEvent.setHoveredFoodIconIndex(4 + FoodBasketIconWidget.field_vb, -113);
                   }
                 }
                 var4 = (FridgeCreature) (this.field_d.field_c.field_m.nextForward(0));
@@ -541,7 +541,7 @@ final class FridgeInterface {
               }
               if (var3_int == 0 &&
                 !(FoodBasketIconWidget.field_vb <= 3)) {
-                OneEvent.c(-4 + FoodBasketIconWidget.field_vb, -126);
+                OneEvent.setHoveredFoodIconIndex(-4 + FoodBasketIconWidget.field_vb, -126);
               }
             }
             this.updateFridgeControlsAndDialogs((byte) -85);
@@ -573,23 +573,23 @@ final class FridgeInterface {
           if (this.field_m != au.field_c) {
             if (1 != au.field_c) {
               if (au.field_c == 5) {
-                RasterBuffer.a(19, 7758);
+                RasterBuffer.playBattleSound(19, 7758);
               } else {
                 if (au.field_c == 2) {
-                  RasterBuffer.a(27, 7758);
+                  RasterBuffer.playBattleSound(27, 7758);
                 } else {
                   if (au.field_c != 3) {
                     if (-1 == au.field_c &&
                       this.field_m == 5) {
-                      RasterBuffer.a(20, 7758);
+                      RasterBuffer.playBattleSound(20, 7758);
                     }
                   } else {
-                    RasterBuffer.a(22, 7758);
+                    RasterBuffer.playBattleSound(22, 7758);
                   }
                 }
               }
             } else {
-              RasterBuffer.a(28, 7758);
+              RasterBuffer.playBattleSound(28, 7758);
             }
             this.field_m = au.field_c;
           }

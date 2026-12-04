@@ -146,7 +146,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
-        eea.field_b = false;
+        ChatVisibilityState.field_b = false;
         var1 = 92 / ((0 - param0) / 52);
         AnimationNode.field_i = null;
         if (CreaturePartTransform.field_i) {

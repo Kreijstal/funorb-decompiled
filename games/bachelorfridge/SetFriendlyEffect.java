@@ -31,12 +31,12 @@ final class SetFriendlyEffect extends EventEffect {
             } else {
               var6 = FreezerPadlockSprite.measureMenuTextWidth(true, -103, mj.field_h[var3_int]);
               var7 = mg.field_k - (var6 >> 1);
-              var4 = var4 + cba.field_d;
-              if (SleepAnimation.a((um.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {
+              var4 = var4 + BagAndTileDropSprites.field_d;
+              if (SleepAnimation.containsPointInRectangle((um.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
-              var4 = var4 + (cba.field_d + (um.field_d << 1) + DialogMessagePane.field_D);
+              var4 = var4 + (BagAndTileDropSprites.field_d + (um.field_d << 1) + DialogMessagePane.field_D);
             }
             var3_int++;
           }
@@ -96,7 +96,7 @@ final class SetFriendlyEffect extends EventEffect {
         }
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int getRedComponent(boolean param0, int param1) {
         if (param0) {
           field_k = (Sprite) null;
           return 255 & param1 >> 16;

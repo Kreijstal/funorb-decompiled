@@ -17,7 +17,7 @@ final class ActiveSoundEffect extends IntrusiveNode {
           this.field_i = param0;
           this.field_f = param0.getTargetVolume();
           this.field_h = param1;
-          this.field_i.setVolume(128 + b.field_u * this.field_f >> 8);
+          this.field_i.setVolume(128 + AnimatedSpriteParticle.field_u * this.field_f >> 8);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

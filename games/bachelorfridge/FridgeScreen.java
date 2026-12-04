@@ -53,14 +53,14 @@ final class FridgeScreen {
             if (this.isPointerOverFreezerDropTarget(-103) &&
               var2 != -1 &&
               null == this.field_r[var2]) {
-              RasterBuffer.a(3, 7758);
+              RasterBuffer.playBattleSound(3, 7758);
               this.field_r[var2] = this.field_j.field_c;
               PlayerContextMenu.sendFreezeCreatureRequest(this.field_j.field_g, this.field_j.field_c, -6622, var2);
               this.field_j.field_c.field_v.setAnimationSequence(false, 0, 0, true, -1);
               this.field_j = null;
             } else {
               if (this.tryPositionCreatureInFridge(this.field_j.field_c, gd.field_m, -19906, CreatureProfileDialog.field_p)) {
-                RasterBuffer.a(2, 7758);
+                RasterBuffer.playBattleSound(2, 7758);
                 this.field_m.addLast(this.field_j.field_c, param0);
                 this.field_j = null;
               } else {
@@ -112,7 +112,7 @@ final class FridgeScreen {
     }
 
     private final void createFridgeNavigationButtons(int param0) {
-        UiComponent var2 = mka.a(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
+        UiComponent var2 = FridgeRouteNode.createStyledWidget(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
         if (param0 <= 40) {
           return;
         }
@@ -465,7 +465,7 @@ final class FridgeScreen {
     }
 
     final static void requestQuitToWebsite(byte param0) {
-        ep.queueAccountUiAction(17, 8192);
+        FridgeDirtLevelState.queueAccountUiAction(17, 8192);
         if (param0 > 0) {
           field_g = (DualLinkNodeHashTable) null;
         }
@@ -511,7 +511,7 @@ final class FridgeScreen {
                   null != this.field_j ||
                   !(this.field_m.countWithOffset(0) >= 8) &&
                   this.field_j == null)) {
-                  RasterBuffer.a(0, 7758);
+                  RasterBuffer.playBattleSound(0, 7758);
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.a(9, (byte) 99);
@@ -530,7 +530,7 @@ final class FridgeScreen {
     }
 
     private final boolean isPointerOverCleanButton(int param0) {
-        if (!mka.field_j) {
+        if (!FridgeRouteNode.field_j) {
           return false;
         }
         int var2 = -24 / ((param0 + 54) / 43);

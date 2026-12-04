@@ -268,7 +268,7 @@ final class SplitSpecial extends SpecialOrder {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearSharedSplitWidget(byte param0) {
         try {
           field_p = null;
           if (param0 >= -80) {

@@ -80,7 +80,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage((byte) 112, this.field_e.text);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void playCreatureSound(byte param0, int param1) {
         int var2 = 84 % ((param0 + 18) / 34);
         ol.playSoundEffect(PizzaPartyAnimation.field_y[param1], true);
     }

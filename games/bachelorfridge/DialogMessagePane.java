@@ -33,7 +33,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActionLis
             }
             var7 = this.field_G[var6_int];
             if (var7 != -1) {
-              ep.queueAccountUiAction(this.field_G[var6_int], 8192);
+              FridgeDirtLevelState.queueAccountUiAction(this.field_G[var6_int], 8192);
             } else {
               this.field_I.closeDialog(-83);
             }

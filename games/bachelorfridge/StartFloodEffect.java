@@ -112,7 +112,7 @@ final class StartFloodEffect extends EventEffect {
             mj.field_h[-2 + var4] = IsaacRandom.field_h;
             fr.field_l[var4 - 2] = 0;
             mu.field_l[0] = 4;
-            mj.field_h[-1 + var4] = ala.field_d;
+            mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
             fr.field_l[-1 + var4] = 1;
             mu.field_l[1] = 5;
           } else if (BoardChangeAnimation.field_j == 1) {
@@ -128,7 +128,7 @@ final class StartFloodEffect extends EventEffect {
               mj.field_h[var5] = ec.field_a[var5];
             }
             mj.field_h[-2 + var4] = "";
-            mj.field_h[-1 + var4] = ala.field_d;
+            mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
             fr.field_l[-1 + var4] = 0;
             mu.field_l[0] = 5;
           } else if (2 != BoardChangeAnimation.field_j) {
@@ -149,7 +149,7 @@ final class StartFloodEffect extends EventEffect {
                 mj.field_h[var5] = ec.field_a[var5];
               }
               mj.field_h[var4 - 2] = "";
-              mj.field_h[-1 + var4] = ala.field_d;
+              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               fr.field_l[var4 - 1] = 0;
               mu.field_l[0] = 5;
             } else if (BoardChangeAnimation.field_j == 4) {
@@ -165,7 +165,7 @@ final class StartFloodEffect extends EventEffect {
                 mj.field_h[var5] = ec.field_a[var5];
               }
               mj.field_h[var4 - 2] = "";
-              mj.field_h[-1 + var4] = ala.field_d;
+              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               fr.field_l[-1 + var4] = 0;
               mu.field_l[0] = 5;
             } else {
@@ -187,7 +187,7 @@ final class StartFloodEffect extends EventEffect {
               mj.field_h[var4 - 2] = DiveBomberSpecial.field_p;
               fr.field_l[-2 + var4] = 0;
               mu.field_l[0] = 3;
-              mj.field_h[-1 + var4] = ala.field_d;
+              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               fr.field_l[-1 + var4] = 1;
               mu.field_l[1] = 5;
             }
@@ -306,7 +306,7 @@ final class StartFloodEffect extends EventEffect {
             }
           }
           RaiseSpecial.field_p = mg.field_k - (var3_intLifetime1 >> 1);
-          EdgeDetectOperator.field_l = (um.field_d + cba.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
+          EdgeDetectOperator.field_l = (um.field_d + BagAndTileDropSprites.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
           TextureCubicCurve.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; mj.field_h.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = EdgeDetectOperator.field_l;
@@ -327,14 +327,14 @@ final class StartFloodEffect extends EventEffect {
               var5Lifetime3 = var5Lifetime3 + FlyAnimation.field_z;
             } else {
               var7Lifetime2 = FreezerPadlockSprite.measureMenuTextWidth(true, -84, mj.field_h[var4Lifetime3]);
-              var5Lifetime3 = var5Lifetime3 + cba.field_d;
+              var5Lifetime3 = var5Lifetime3 + BagAndTileDropSprites.field_d;
               var8Lifetime1 = mg.field_k - (var7Lifetime2 >> 1);
               a.field_m[var4Lifetime3] = new int[4];
               a.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
               a.field_m[var4Lifetime3][1] = var5Lifetime3;
               a.field_m[var4Lifetime3][2] = var7Lifetime2 + (CreatureSpriteParticleEmitter.field_k << 1);
               a.field_m[var4Lifetime3][3] = (um.field_d << 1) + DialogMessagePane.field_D;
-              var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + cba.field_d + (um.field_d << 1));
+              var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + BagAndTileDropSprites.field_d + (um.field_d << 1));
             }
             var4Lifetime3++;
           }

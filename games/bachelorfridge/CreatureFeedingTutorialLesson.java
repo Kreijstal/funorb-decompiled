@@ -135,14 +135,14 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         var5 = BachelorFridge.field_y;
         try {
           ByteArrayPoolSupport.field_b = new int[50];
-          var1_int = (SetFriendlyEffect.a(false, 16777088) - SetFriendlyEffect.a(false, 16711680)) / 50;
-          var2 = (UiNode.a(-6, 16777088) - UiNode.a(-127, 16711680)) / 50;
+          var1_int = (SetFriendlyEffect.getRedComponent(false, 16777088) - SetFriendlyEffect.getRedComponent(false, 16711680)) / 50;
+          var2 = (UiNode.getGreenComponent(-6, 16777088) - UiNode.getGreenComponent(-127, 16711680)) / 50;
           if (param0 < 16) {
             CreatureFeedingTutorialLesson.a(120, true);
           }
           var3 = (InterfaceFrameSprites.toUnsignedByte(16777088, (byte) -36) - InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -45)) / 50;
           for (var4 = 0; var4 < 50; var4++) {
-            ByteArrayPoolSupport.field_b[var4] = LobbyOptionWidget.a(SetFriendlyEffect.a(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -21), UiNode.a(-127, 16711680) + var4 * var2);
+            ByteArrayPoolSupport.field_b[var4] = LobbyOptionWidget.a(SetFriendlyEffect.getRedComponent(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -21), UiNode.getGreenComponent(-127, 16711680) + var4 * var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

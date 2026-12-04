@@ -195,7 +195,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.createCanvas(50);
                 ProgressDialog.field_U = GasCloudEvent.a(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
                 this.initialize((byte) 91);
-                FreezerAssetLoader.field_m = us.a(-4127);
+                FreezerAssetLoader.field_m = us.createNanoGameClock(-4127);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ResizableModalDialog.field_K) {
@@ -484,7 +484,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              daa.field_vb = true;
+              StackedReportNoticeWidget.field_vb = true;
             }
             return;
           }
@@ -615,7 +615,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           BoardChangeAnimation.field_l = true;
           SetMoveSlotCooldownEffect.field_i = true;
           ValidationStatusWidget.field_K = true;
-          daa.field_vb = false;
+          StackedReportNoticeWidget.field_vb = false;
           gd.field_l = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

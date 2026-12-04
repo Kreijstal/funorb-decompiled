@@ -158,10 +158,10 @@ final class ColorFillOperator extends TextureOperator {
           DirectByteStorage.field_k = false;
         }
         if (CreatureType.field_n < 8) {
-          mka.field_j = false;
+          FridgeRouteNode.field_j = false;
         }
         if (CreatureType.field_n <= 5) {
-          bfa.field_a = false;
+          FontColorPalette.field_a = false;
         }
         if (ChangeAllCreaturesHealthEffect.d((byte) 54)) {
           AccountRequestState.field_a = false;

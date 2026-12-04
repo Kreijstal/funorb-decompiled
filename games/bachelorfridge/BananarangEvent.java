@@ -59,7 +59,7 @@ final class BananarangEvent extends SpecialEvent {
         }
     }
 
-    final static int c(int param0, int param1) {
+    final static int evaluatePerlinFade(int param0, int param1) {
         int var2 = param1 * (param1 * param1 >> 12) >> 12;
         int var3 = -61440 + 6 * param1;
         int var4 = param0 + (param1 * var3 >> 12);
@@ -97,7 +97,7 @@ final class BananarangEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_r = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {

@@ -141,7 +141,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          tr.a(-97);
+          FoodMouldRenderer.a(-97);
           this.closeDialog(-120);
           if (param3 < 50) {
             field_lb = (String) null;

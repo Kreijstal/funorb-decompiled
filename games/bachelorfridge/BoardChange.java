@@ -29,8 +29,8 @@ abstract class BoardChange extends IntrusiveNode {
         if (gs.field_f != null) {
           gs.field_f.drawFridgeInterface(2, 0, param0);
         }
-        if (dj.field_c != null) {
-          dj.field_c.drawBattleScreen(78, param0);
+        if (ActiveBattleScreenState.field_c != null) {
+          ActiveBattleScreenState.field_c.drawBattleScreen(78, param0);
         }
         if (!param1) {
           BoardChange.a((byte) 31, 92);

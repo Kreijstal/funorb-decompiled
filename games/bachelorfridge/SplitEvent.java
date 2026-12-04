@@ -72,7 +72,7 @@ final class SplitEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_p = 1 == param0.readUnsignedByte(16711935) ? true : false;
         } catch (RuntimeException runtimeException) {

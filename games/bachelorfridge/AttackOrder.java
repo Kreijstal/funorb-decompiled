@@ -541,26 +541,26 @@ final class AttackOrder extends CreatureOrder {
         int var2;
         byte[] var3;
         var2 = BachelorFridge.field_y;
-        if (((BattleScreenBase) ((Object) dj.field_c)).field_a) {
-          if ((dj.field_c.field_h.field_f & 1 << dj.field_c.field_n) == 0) {
-            if (0 != dj.field_c.field_h.field_f) {
+        if (((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).field_a) {
+          if ((ActiveBattleScreenState.field_c.field_h.field_f & 1 << ActiveBattleScreenState.field_c.field_n) == 0) {
+            if (0 != ActiveBattleScreenState.field_c.field_h.field_f) {
               ArenaBoardLayout.field_k[12] = IterableNodeHashTable.field_g;
             } else {
-              if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
+              if ((1 << ActiveBattleScreenState.field_c.field_h.playerCount) - 1 == (1 << ActiveBattleScreenState.field_c.field_n | ActiveBattleScreenState.field_c.field_V)) {
                 ArenaBoardLayout.field_k[12] = ShapeRasterizerOperator.field_m;
               } else {
                 ArenaBoardLayout.field_k[12] = IntrusiveDequeCursor.field_b;
               }
             }
           } else {
-            ArenaBoardLayout.field_k[12] = as.field_b;
+            ArenaBoardLayout.field_k[12] = BoxShadowSpriteState.field_b;
           }
         } else {
-          if (0 == (1 << dj.field_c.field_n & dj.field_c.field_h.field_f)) {
-            if (dj.field_c.field_h.field_f != 0) {
+          if (0 == (1 << ActiveBattleScreenState.field_c.field_n & ActiveBattleScreenState.field_c.field_h.field_f)) {
+            if (ActiveBattleScreenState.field_c.field_h.field_f != 0) {
               ArenaBoardLayout.field_k[12] = iia.field_o;
             } else {
-              if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
+              if ((1 << ActiveBattleScreenState.field_c.field_h.playerCount) - 1 == (1 << ActiveBattleScreenState.field_c.field_n | ActiveBattleScreenState.field_c.field_V)) {
                 ArenaBoardLayout.field_k[12] = MissileLaunchTileReveal.field_k;
               } else {
                 ArenaBoardLayout.field_k[12] = mw.field_g;

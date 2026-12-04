@@ -26,7 +26,7 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
         if (param0 == 39) {
           this.recordTutorialStep(1);
           ShieldSpecial.b(23621);
-          mka.field_j = true;
+          FridgeRouteNode.field_j = true;
           LinkWidgetRenderer.field_f = true;
           MeshObject.field_a = true;
         }

@@ -120,7 +120,7 @@ final class ChargeAttackEvent extends AttackEvent {
             }
             FullscreenNoticeType.field_b.drawText(param3, 5, 3 + FullscreenNoticeType.field_b.field_u, 0, -1);
             SoftwareRasterizer.setTarget(var12, var7, var8);
-            HomingMissileEvent.d((byte) 69);
+            HomingMissileEvent.restoreSavedRasterClipBounds((byte) 69);
             if (param5) {
               fw.a(param4, MouseWheelInput.field_a, var9, param1, true, ArchiveLoadingStep.field_c, param2);
               return;

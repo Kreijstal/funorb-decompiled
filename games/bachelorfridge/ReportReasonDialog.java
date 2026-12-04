@@ -9,7 +9,7 @@ final class ReportReasonDialog extends UiComponent {
     private int field_vb;
     private UiComponent field_yb;
     long field_Eb;
-    private daa field_Db;
+    private StackedReportNoticeWidget field_Db;
     static Sprite[] field_zb;
     private UiComponent[] field_Bb;
     private UiComponent field_Gb;
@@ -19,7 +19,7 @@ final class ReportReasonDialog extends UiComponent {
 
     final int a(boolean param0, boolean param1) {
         int var3 = 0;
-        daa stackIn_7_0 = null;
+        StackedReportNoticeWidget stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
         UiComponent stackIn_16_0 = null;
         boolean stackIn_17_1 = false;
@@ -179,7 +179,7 @@ final class ReportReasonDialog extends UiComponent {
         var9.copyToArray((byte) 88, var10);
         BattleScreen var11 = new BattleScreen(var8, var7, var10, false);
         hp.field_c = 0;
-        dj.field_c = var11;
+        ActiveBattleScreenState.field_c = var11;
         AttackOrder.c((byte) -124);
         qi.a((byte) 78);
         kaa.field_m = -1;
@@ -208,18 +208,18 @@ final class ReportReasonDialog extends UiComponent {
         return true;
     }
 
-    ReportReasonDialog(int param0, int param1, int param2, int param3, int param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, daa param9, UiComponent param10, String param11, long param12) {
+    ReportReasonDialog(int param0, int param1, int param2, int param3, int param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, StackedReportNoticeWidget param9, UiComponent param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$0 = null;
         Object stackIn_6_0;
-        daa stackIn_6_1;
-        daa stackIn_6_2;
+        StackedReportNoticeWidget stackIn_6_1;
+        StackedReportNoticeWidget stackIn_6_2;
         long stackIn_6_3;
-        daa stackIn_6_4;
+        StackedReportNoticeWidget stackIn_6_4;
         Object stackIn_7_0;
         Object stackIn_8_0;
-        daa stackIn_8_1;
-        daa stackIn_8_2;
+        StackedReportNoticeWidget stackIn_8_1;
+        StackedReportNoticeWidget stackIn_8_2;
         String stackIn_8_5;
         UiComponent stackIn_14_0 = null;
         boolean stackIn_15_1 = false;
@@ -256,8 +256,8 @@ final class ReportReasonDialog extends UiComponent {
         UiComponent[] var28 = null;
         Object stackIn_6_0Lifetime1;
         Object stackIn_8_0Lifetime1;
-        daa stackIn_8_1Lifetime1;
-        daa stackIn_8_2Lifetime1;
+        StackedReportNoticeWidget stackIn_8_1Lifetime1;
+        StackedReportNoticeWidget stackIn_8_2Lifetime1;
         int var16Lifetime1;
         int var17Lifetime1;
         int var18Lifetime1;
@@ -286,7 +286,7 @@ final class ReportReasonDialog extends UiComponent {
           this.field_Ab = new UiComponent(0L, (UiComponent) null);
           this.addChildComponent(-1, this.field_Ab);
           if (param11 != null) {
-            this.field_wb = new UiComponent(0L, param8, dia.field_D);
+            this.field_wb = new UiComponent(0L, param8, ReportTextField.field_D);
             this.field_wb.field_N = 1;
             this.field_wb.field_gb = 11184810;
             this.field_Ab.addChildComponent(-1, this.field_wb);
@@ -305,7 +305,7 @@ final class ReportReasonDialog extends UiComponent {
                 stackIn_6_1 = null;
                 stackIn_6_2 = null;
                 stackIn_6_3 = 0L;
-                stackIn_6_4 = (daa) (param9);
+                stackIn_6_4 = (StackedReportNoticeWidget) (param9);
                 if (7 > AgeValidator.field_i) {
                   stackIn_7_0 = this;
                   stackIn_6_0Lifetime1 = stackIn_7_0;
@@ -322,7 +322,7 @@ final class ReportReasonDialog extends UiComponent {
                 stackIn_8_2Lifetime1 = null;
                 stackIn_8_5 = FlySpecial.field_r;
               }
-              this.field_Db = new daa(stackIn_6_3, stackIn_6_4, stackIn_8_5);
+              this.field_Db = new StackedReportNoticeWidget(stackIn_6_3, stackIn_6_4, stackIn_8_5);
               this.field_Ab.addChildComponent(-1, this.field_Db);
             }
             var28 = new UiComponent[3];

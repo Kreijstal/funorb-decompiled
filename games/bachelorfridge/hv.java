@@ -8,7 +8,7 @@ final class hv {
         if (param0 != -19229) {
           return false;
         }
-        return eea.isAvailableChatContact(MoveEvent.field_s, IntrusiveDeque.field_a, 12);
+        return ChatVisibilityState.isAvailableChatContact(MoveEvent.field_s, IntrusiveDeque.field_a, 12);
     }
 
     public static void releaseStatics(boolean param0) {

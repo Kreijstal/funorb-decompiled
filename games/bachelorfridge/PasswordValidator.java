@@ -234,11 +234,11 @@ final class PasswordValidator extends TextFieldValidator {
         if (param1 > -21) {
           return;
         }
-        if (jea.field_c != null) {
-          if (!jea.field_c.a(param0, (byte) -113)) {
+        if (MeshFaceNormal.field_c != null) {
+          if (!MeshFaceNormal.field_c.a(param0, (byte) -113)) {
             return;
           }
-          jea.field_c = null;
+          MeshFaceNormal.field_c = null;
         }
     }
 

@@ -217,7 +217,7 @@ class GameMenuScreen {
                   continue;
                 }
                 Crc32Table.a(32, (byte) 121);
-                RasterBuffer.a(7, param1 ^ 29576);
+                RasterBuffer.playBattleSound(7, param1 ^ 29576);
                 ImageProducerRasterBuffer.a(param1 - 28204, var2.field_Cb, 1);
               }
               var2 = (uu) (mda.field_b.children.nextForward(0));
@@ -238,7 +238,7 @@ class GameMenuScreen {
               if (!(ArenaBasicsTutorialLesson.field_n <= mg.field_m.field_a) ||
                 !(gu.field_d > 0) ||
                 !DisableEvent.c(false)) {
-                RasterBuffer.a(32, 7758);
+                RasterBuffer.playBattleSound(32, 7758);
                 if (var3 == 0) {
                   break regionExit1;
                 }
@@ -259,7 +259,7 @@ class GameMenuScreen {
                   break regionExit1;
                 }
               }
-              RasterBuffer.a(6, 7758);
+              RasterBuffer.playBattleSound(6, 7758);
               boolean decompiledSharedTail0 = (AccountRequestState.field_a ||
                 AttackUpAllAnimation.isAccountBackActionPending(-29919));
               if (!decompiledSharedTail0) {
@@ -285,7 +285,7 @@ class GameMenuScreen {
           }
           EffectBatch.field_l.updateComponentTreeInput(19842, true);
           if (1 == EffectBatch.field_l.field_R) {
-            RasterBuffer.a(7, param1 ^ 29576);
+            RasterBuffer.playBattleSound(7, param1 ^ 29576);
             DreamsSpecial.field_p = DreamsSpecial.field_p - 1;
             if (DreamsSpecial.field_p < 0) {
               DreamsSpecial.field_p = 0;
@@ -293,7 +293,7 @@ class GameMenuScreen {
           }
           LoginIdentifierType.field_c.updateComponentTreeInput(param1 - 8260, true);
           if (LoginIdentifierType.field_c.field_R == 1) {
-            RasterBuffer.a(7, 7758);
+            RasterBuffer.playBattleSound(7, 7758);
             DreamsSpecial.field_p = DreamsSpecial.field_p + 1;
             if (DreamsSpecial.field_p > gu.field_d - 1) {
               DreamsSpecial.field_p = gu.field_d - 1;
@@ -302,56 +302,56 @@ class GameMenuScreen {
           mg.field_l.updateComponentTreeInput(param1 - 8260, true);
           if (mg.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -127);
-            RasterBuffer.a(31, 7758);
+            RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 1;
             lf.a(param1 ^ 28154);
           }
           LocalizedTextResources.field_l.updateComponentTreeInput(19842, true);
           if (LocalizedTextResources.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -87);
-            RasterBuffer.a(31, 7758);
+            RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 2;
             lf.a(106);
           }
           FisticuffsModeAssets.field_b.updateComponentTreeInput(19842, true);
           if (FisticuffsModeAssets.field_b.field_R == 1) {
             Crc32Table.a(31, (byte) -10);
-            RasterBuffer.a(31, param1 ^ 29576);
+            RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 3;
             lf.a(82);
           }
           ClamsEvent.field_u.updateComponentTreeInput(19842, true);
           if (ClamsEvent.field_u.field_R == 1) {
             Crc32Table.a(31, (byte) 105);
-            RasterBuffer.a(31, 7758);
+            RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 4;
             lf.a(97);
           }
           sea.field_k.updateComponentTreeInput(19842, true);
           if (sea.field_k.field_R == 1) {
             Crc32Table.a(31, (byte) -91);
-            RasterBuffer.a(31, param1 ^ 29576);
+            RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 5;
             lf.a(76);
           }
           CreatureProfileDialog.field_h.updateComponentTreeInput(param1 ^ 8260, true);
           if (1 == CreatureProfileDialog.field_h.field_R) {
             Crc32Table.a(31, (byte) -62);
-            RasterBuffer.a(31, 7758);
+            RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 6;
             lf.a(114);
           }
           StampedeSpecial.field_q.updateComponentTreeInput(param1 ^ 8260, true);
           if (StampedeSpecial.field_q.field_R == 1) {
             Crc32Table.a(31, (byte) -65);
-            RasterBuffer.a(31, 7758);
+            RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 7;
             lf.a(param1 ^ 28154);
           }
           MagnifierHoverSpriteState.field_b.updateComponentTreeInput(19842, true);
           if (1 == MagnifierHoverSpriteState.field_b.field_R) {
             Crc32Table.a(31, (byte) 120);
-            RasterBuffer.a(31, param1 ^ 29576);
+            RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 8;
             lf.a(103);
           }
@@ -383,10 +383,10 @@ class GameMenuScreen {
           GasCloudEvent.field_u) {
           CreatureStatusVisual.field_g.draw(var2 + 410, 148);
           if (BachelorFridge.field_y != 0) {
-            cba.field_a.draw(var2 + 410, 148);
+            BagAndTileDropSprites.field_a.draw(var2 + 410, 148);
           }
         } else {
-          cba.field_a.draw(var2 + 410, 148);
+          BagAndTileDropSprites.field_a.draw(var2 + 410, 148);
         }
         vj.field_p.draw(154, 17);
         if (param0 != -12988) {
@@ -517,10 +517,10 @@ class GameMenuScreen {
         var9 = BachelorFridge.field_y;
         if (OhNoEvent.field_s != 12) {
           if (this.field_e.field_b) {
-            RasterBuffer.a(17, 7758);
+            RasterBuffer.playBattleSound(17, 7758);
           }
           if (this.field_e.isSelectionActivated(0)) {
-            RasterBuffer.a(18, param0 ^ -7788);
+            RasterBuffer.playBattleSound(18, param0 ^ -7788);
           }
         }
         if (!this.canUseMenuButton(param1, 26891)) {
@@ -752,7 +752,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              if (dj.field_c == null &&
+              if (ActiveBattleScreenState.field_c == null &&
                 UiComponent.field_fb == null) {
                 lg.a(true, -3, param2);
                 if (var9 == 0) {
@@ -870,7 +870,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
-              ie.field_a = 0;
+              RasterClipScratch.field_a = 0;
               lg.a(true, 6, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -942,12 +942,12 @@ class GameMenuScreen {
               (decompiledFrameRemainder9)) {
               var5 = 0;
               if (this.field_e.isHomeKey(param0 - 9869) &&
-                b.field_u > 0) {
+                AnimatedSpriteParticle.field_u > 0) {
                 var5 = 1;
                 di.a(true, 0);
               }
               if (this.field_e.isEndKey(param0 ^ 37) &&
-                b.field_u < 256) {
+                AnimatedSpriteParticle.field_u < 256) {
                 di.a(true, 256);
                 var5 = 1;
               }
@@ -978,12 +978,12 @@ class GameMenuScreen {
                 var5 = 1;
               }
               if (this.field_e.isLeftKey(-27) &&
-                b.field_u > 0) {
+                AnimatedSpriteParticle.field_u > 0) {
                 var5 = 1;
                 gb.a(-9372);
               }
               if (this.field_e.isRightKey((byte) -73) &&
-                256 > b.field_u) {
+                256 > AnimatedSpriteParticle.field_u) {
                 var5 = 1;
                 CreatureEvent.increaseSoundEffectsVolume((byte) 62);
               }
@@ -1094,8 +1094,8 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              if (null != dj.field_c) {
-                ((BattleScreenBase) ((Object) dj.field_c)).leaveBattleView(8, param2);
+              if (null != ActiveBattleScreenState.field_c) {
+                ((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).leaveBattleView(8, param2);
               }
               if (gs.field_f != null) {
                 gs.field_f.resetFridgeView(param2, false);
@@ -1128,7 +1128,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
-              dj.field_c.field_e.sendOnlineBattleCommand(param0 + 97);
+              ActiveBattleScreenState.field_c.field_e.sendOnlineBattleCommand(param0 + 97);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1147,7 +1147,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              dj.field_c.field_e.markPlayerExitedBattle(-111);
+              ActiveBattleScreenState.field_c.field_e.markPlayerExitedBattle(-111);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1168,7 +1168,7 @@ class GameMenuScreen {
               if (null != UiComponent.field_fb) {
                 break regionExit2;
               }
-              dj.field_c.field_e.sendBattleExitCommand((byte) 27);
+              ActiveBattleScreenState.field_c.field_e.sendBattleExitCommand((byte) 27);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1202,8 +1202,8 @@ class GameMenuScreen {
               (decompiledFrameRemainder17)) {
               if ((null == UiComponent.field_fb ||
                 !UiComponent.field_fb.field_e.field_a) &&
-                (dj.field_c == null ||
-                !dj.field_c.field_e.field_a)) {
+                (ActiveBattleScreenState.field_c == null ||
+                !ActiveBattleScreenState.field_c.field_e.field_a)) {
                 if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit2;
                 }
@@ -1211,7 +1211,7 @@ class GameMenuScreen {
                   break regionExit2;
                 }
                 hp.field_c = -3;
-                ((BattleScreenBase) ((Object) dj.field_c)).leaveBattleView(8, param2);
+                ((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).leaveBattleView(8, param2);
                 vs.field_d = false;
                 Crc32Table.a(39, (byte) -97);
                 if (var9 == 0) {
@@ -1288,7 +1288,7 @@ class GameMenuScreen {
               if (!this.canUseMenuButton(param1, 26891)) {
                 break regionExit1;
               }
-              ie.field_a = ie.field_a - 1;
+              RasterClipScratch.field_a = RasterClipScratch.field_a - 1;
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1301,7 +1301,7 @@ class GameMenuScreen {
               if (!this.canUseMenuButton(param1, param0 + 26929)) {
                 break regionExit1;
               }
-              ie.field_a = ie.field_a + 1;
+              RasterClipScratch.field_a = RasterClipScratch.field_a + 1;
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1408,16 +1408,16 @@ class GameMenuScreen {
         int var3;
         int var4;
         int var5;
-        if (null == eea.field_a) {
+        if (null == ChatVisibilityState.field_a) {
           boolean decompiledSharedTail0 = (null == ColorizeOperator.field_k);
           if (!decompiledSharedTail0) {
-            eea.field_a = ColorizeOperator.field_k;
+            ChatVisibilityState.field_a = ColorizeOperator.field_k;
             decompiledSharedTail0 = (BachelorFridge.field_y != 0);
           }
           if (decompiledSharedTail0) {
             dupTemp$1 = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_bg", IterableNodeHashTable.field_a, "basic", (byte) 58);
             ColorizeOperator.field_k = dupTemp$1;
-            eea.field_a = dupTemp$1;
+            ChatVisibilityState.field_a = dupTemp$1;
           }
           BoardChange.field_i = new CreatureSpriteRenderer(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
           BoardChange.field_i.setAnimationSequence(false, 1, 1, true, 0);
@@ -1429,13 +1429,13 @@ class GameMenuScreen {
         var3 = 0;
         var3++;
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_k[1], 25, 30 + var3 * MidiNoteMask.field_g.field_u, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
-        var4 = 35 + MidiNoteMask.field_g.field_u * var3 + eea.field_a.field_p / 4;
+        var4 = 35 + MidiNoteMask.field_g.field_u * var3 + ChatVisibilityState.field_a.field_p / 4;
         VoronoiNoiseOperator.field_r.draw(25, var4 - VoronoiNoiseOperator.field_r.field_p / 2);
         BoardChange.field_i.advanceAnimation(11);
         SoundCache.field_d.advanceAnimation(11);
         BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, VoronoiNoiseOperator.field_r.field_q + 45, -(3 * AlternateUsernameCredentials.field_i.field_p / 8) + var4);
-        eea.field_a.drawScaled(615 - eea.field_a.field_q / 2, -(eea.field_a.field_p / 4) + var4, eea.field_a.field_q / 2, eea.field_a.field_p / 2);
-        SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - AlternateUsernameCredentials.field_i.field_p * 29 / 64);
+        ChatVisibilityState.field_a.drawScaled(615 - ChatVisibilityState.field_a.field_q / 2, -(ChatVisibilityState.field_a.field_p / 4) + var4, ChatVisibilityState.field_a.field_q / 2, ChatVisibilityState.field_a.field_p / 2);
+        SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - ChatVisibilityState.field_a.field_q * 15 / 32, var4 - AlternateUsernameCredentials.field_i.field_p * 29 / 64);
         SoftwareRasterizer.fillRectangle(45 + VoronoiNoiseOperator.field_r.field_q, var4 - 5, 20, 4, 3518976);
         SoftwareRasterizer.fillRectangle(53 + VoronoiNoiseOperator.field_r.field_q, var4 - 13, 4, 20, 3518976);
         SoftwareRasterizer.fillRectangle(163 + VoronoiNoiseOperator.field_r.field_q, -8 + var4, 20, 4, 3518976);
@@ -1525,11 +1525,11 @@ class GameMenuScreen {
     boolean isMenuButtonEnabled(int param0, int param1) {
         if (this.field_b == 6) {
           if (0 == param0 &&
-            ie.field_a == 0) {
+            RasterClipScratch.field_a == 0) {
             return false;
           }
           if (param0 == 2 &&
-            ie.field_a == 5) {
+            RasterClipScratch.field_a == 5) {
             return false;
           }
         }
@@ -1573,7 +1573,7 @@ class GameMenuScreen {
           break;
         }
         var2Lifetime1 = stackIn_11_0;
-        MidiNoteMask.field_g.drawRightAligned(BoardChange.a((byte) -117, ie.field_a), 600, 460, FullHealAnimation.field_v, -1);
+        MidiNoteMask.field_g.drawRightAligned(BoardChange.a((byte) -117, RasterClipScratch.field_a), 600, 460, FullHealAnimation.field_v, -1);
         return;
     }
 
@@ -1617,7 +1617,7 @@ class GameMenuScreen {
                   var3 = BachelorFridge.field_y;
                   this.drawHelpPageBackground(116);
                   this.drawEnabledMenuButtons(true);
-                  var2 = ie.field_a;
+                  var2 = RasterClipScratch.field_a;
                   if ((0 != var2 ||
                     var3 != 0) &&
                     (decompiledFrameRemainder0 = (var2 != 1))) {
@@ -1730,7 +1730,7 @@ class GameMenuScreen {
                     continue;
                   }
                 }
-                if (null == dj.field_c &&
+                if (null == ActiveBattleScreenState.field_c &&
                   UiComponent.field_fb == null) {
                   if (this.field_b != 13 ||
                     gs.field_f != null) {
@@ -1950,7 +1950,7 @@ class GameMenuScreen {
           if (var4Lifetime1 != 20) {
             stackIn_36_0 = 89 * DelayedGamePacket.field_k / 230;
           } else {
-            stackIn_36_0 = 89 * b.field_u / 256;
+            stackIn_36_0 = 89 * AnimatedSpriteParticle.field_u / 256;
           }
           var15 = stackIn_36_0;
           var15 += 7;
@@ -2143,7 +2143,7 @@ class GameMenuScreen {
 
     private final void releaseHelpPageGraphics(int param0) {
         TwoAxisScrollPane.field_yb = (Sprite[][]) null;
-        eea.field_a = null;
+        ChatVisibilityState.field_a = null;
         if (param0 != 2) {
           this.field_e = (MenuSelectionState) null;
         }

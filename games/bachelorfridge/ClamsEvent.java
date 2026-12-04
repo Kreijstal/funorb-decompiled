@@ -26,7 +26,7 @@ final class ClamsEvent extends SpecialEvent {
           while (true) {
             var2_int--;
             if (0 <= var2_int) {
-              this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+              this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
               continue;
             }
             break;
@@ -225,7 +225,7 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final static void d(int param0) {
+    final static void resetChatInputMode(int param0) {
         BoardChange.field_g.setLength(0);
         gk.field_d = 0;
         if (param0 > -100) {

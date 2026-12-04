@@ -106,10 +106,10 @@ final class fu extends AnimationNode {
           qs.field_l[3] = dupTemp$4;
           wo.field_k[3] = SocketArchiveNetworkClient.a(CranberryAnimation.field_v, param1);
           dupTemp$5 = FridgeCreature.loadCreaturePartSprites(param0, 4, "left_hand");
-          fja.field_d = dupTemp$5;
+          MembershipBenefitsCaptionState.field_d = dupTemp$5;
           qs.field_l[5] = dupTemp$5;
           TeleportSpecial.a(0, qs.field_l[5]);
-          wo.field_k[5] = SocketArchiveNetworkClient.a(fja.field_d, false);
+          wo.field_k[5] = SocketArchiveNetworkClient.a(MembershipBenefitsCaptionState.field_d, false);
           dupTemp$6 = FridgeCreature.loadCreaturePartSprites(param0, 4, "torso");
           BoardChange.field_f = dupTemp$6;
           qs.field_l[9] = dupTemp$6;
@@ -168,7 +168,7 @@ final class fu extends AnimationNode {
           EventAnimation.field_r = FullHealEvent.loadFirstColorSpriteByName("small_button", param0, "basic", (byte) -17);
           StripedProgressWidget.field_A = MidiNote.loadNineSliceSpritesByName("frame_tape", param0, "basic", 7);
           VoronoiNoiseOperator.field_r = FullHealEvent.loadFirstColorSpriteByName("mag", param0, "basic", (byte) 62);
-          cba.field_a = FullHealEvent.loadFirstColorSpriteByName("bag", param0, "basic", (byte) -105);
+          BagAndTileDropSprites.field_a = FullHealEvent.loadFirstColorSpriteByName("bag", param0, "basic", (byte) -105);
           CreatureStatusVisual.field_g = FullHealEvent.loadFirstColorSpriteByName("bag_full", param0, "basic", (byte) 106);
           FoodCategoryAndSoundBarAssets.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 94, "sound_bar_empty");
           ni.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -42, "sound_bar_full");

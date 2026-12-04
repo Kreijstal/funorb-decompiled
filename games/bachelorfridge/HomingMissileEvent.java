@@ -46,7 +46,7 @@ final class HomingMissileEvent extends SpecialEvent {
         }
     }
 
-    final static void d(int param0) {
+    final static void resetChatComposer(int param0) {
         gk.field_d = 0;
         int var1 = -62 / ((58 - param0) / 51);
         bb.h(0);
@@ -77,7 +77,7 @@ final class HomingMissileEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_q = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
@@ -101,7 +101,7 @@ final class HomingMissileEvent extends SpecialEvent {
           }
           var2 = us.field_e.beginForward((byte) 90);
           if (param0 > -12) {
-            HomingMissileEvent.d((byte) -20);
+            HomingMissileEvent.restoreSavedRasterClipBounds((byte) -20);
           }
           while (var2 != null) {
             NormalMapOperator.b(param1, 0);
@@ -136,7 +136,7 @@ final class HomingMissileEvent extends SpecialEvent {
 
     final static void a(int param0, int param1, int param2, int param3) {
         if (param0 <= 76) {
-          HomingMissileEvent.d((byte) 22);
+          HomingMissileEvent.restoreSavedRasterClipBounds((byte) 22);
           if (param1 != 0) {
             if (1 == param1 &&
               IncomingGamePacketState.field_c != param3) {
@@ -278,7 +278,7 @@ final class HomingMissileEvent extends SpecialEvent {
         }
     }
 
-    final static void d(byte param0) {
+    final static void restoreSavedRasterClipBounds(byte param0) {
         SoftwareRasterizer.field_j = FlyAnimation.field_D;
         SoftwareRasterizer.field_k = ColorRowCache.field_d;
         int var1 = -34 % ((-63 - param0) / 42);

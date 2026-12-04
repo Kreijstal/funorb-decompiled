@@ -145,9 +145,9 @@ final class QuickChatMenu extends UiComponent {
         if (param2 >= -82) {
           field_wb = (IndexedSprite) null;
         }
-        if (jea.field_c != null &&
+        if (MeshFaceNormal.field_c != null &&
           13 == gf.field_k) {
-          jea.field_c = null;
+          MeshFaceNormal.field_c = null;
           return true;
         }
         if (!CreatureSpriteRenderer.field_q) {
@@ -176,7 +176,7 @@ final class QuickChatMenu extends UiComponent {
           CreatureSpriteRenderer.field_q = false;
         }
         if (gf.field_k == 13) {
-          ClamsEvent.d(-125);
+          ClamsEvent.resetChatInputMode(-125);
           var4 = 1;
           CreatureSpriteRenderer.field_q = false;
         }
@@ -225,7 +225,7 @@ final class QuickChatMenu extends UiComponent {
           var12 = "</col>";
           for (var13 = 0; this.field_Cb > var13; var13++) {
             if (0 < this.field_Db[var13]) {
-              param6[var13] = var11 + oja.a((byte) -113, this.field_Db[var13]).toUpperCase() + ": " + var12 + param6[var13];
+              param6[var13] = var11 + oja.characterToString((byte) -113, this.field_Db[var13]).toUpperCase() + ": " + var12 + param6[var13];
             }
             var14 = null;
             if (null != this.field_Hb[var13] ||

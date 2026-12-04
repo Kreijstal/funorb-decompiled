@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jea {
+final class MeshFaceNormal {
     int field_b;
     int field_a;
     int field_e;
     static ofa field_c;
     static String field_d;
 
-    final static void a(boolean param0) {
+    final static void shutdownAppletServices(boolean param0) {
         if (!param0) {
-          jea.releaseStatics(25);
+          MeshFaceNormal.releaseStatics(25);
         }
         FridgeRoutePlanner.leaveFullscreen((byte) 112);
         if (TBomberAnimation.field_y != null) {

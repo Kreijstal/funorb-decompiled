@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dia extends InteractiveWidget {
+final class ReportTextField extends InteractiveWidget {
     static volatile int field_A;
     static String field_D;
 
-    private dia(String param0, WidgetRenderer param1, WidgetListener param2) {
+    private ReportTextField(String param0, WidgetRenderer param1, WidgetListener param2) {
         super(param0, param1, param2);
         try {
           this.renderer = RemoveDefeatedCreatureEffect.field_i.field_h;
@@ -19,7 +19,7 @@ final class dia extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    dia(String param0, WidgetListener param1, boolean param2) {
+    ReportTextField(String param0, WidgetListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_B = param2 ? true : false;
@@ -28,7 +28,7 @@ final class dia extends InteractiveWidget {
         }
     }
 
-    private dia(String param0, WidgetListener param1) {
+    private ReportTextField(String param0, WidgetListener param1) {
         this(param0, RemoveDefeatedCreatureEffect.field_i.field_r, param1);
         try {
           this.renderer = RemoveDefeatedCreatureEffect.field_i.field_h;
@@ -40,7 +40,7 @@ final class dia extends InteractiveWidget {
     public static void releaseStatics(int param0) {
         field_D = null;
         if (param0 != 14213) {
-          dia.releaseStatics(-32);
+          ReportTextField.releaseStatics(-32);
         }
     }
 

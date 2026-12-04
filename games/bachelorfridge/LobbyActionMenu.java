@@ -191,10 +191,10 @@ final class LobbyActionMenu extends UiComponent {
           QuickChatCategoryArchive.field_d[3] = BacteriumAnimation.field_h;
           QuickChatCategoryArchive.field_d[1] = oja.field_d;
           tv.field_o = new UiComponent(0L, (UiComponent) null);
-          fja.field_a = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
+          MembershipBenefitsCaptionState.field_a = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
           oca.field_n = new UiComponent(0L, GameConnectionBootstrap.field_a, tv.field_m);
           LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
-          tv.field_o.addChildComponent(-1, fja.field_a);
+          tv.field_o.addChildComponent(-1, MembershipBenefitsCaptionState.field_a);
           if (IntrusiveDeque.field_c) {
             tv.field_o.addChildComponent(-1, oca.field_n);
           }
@@ -216,8 +216,8 @@ final class LobbyActionMenu extends UiComponent {
           ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, LoginCredentials.field_b);
           TextLinkRegion.field_l = new UiComponent(0L, GameConnectionBootstrap.field_a, fu.field_s);
           p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
-          ae.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());
-          ae.field_a.field_u = IntrusiveDeque.field_c;
+          RatedGameButtonState.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());
+          RatedGameButtonState.field_a.field_u = IntrusiveDeque.field_c;
           stackIn_8_0 = null;
           stackIn_8_1 = null;
           stackIn_8_2 = 0L;
@@ -245,7 +245,7 @@ final class LobbyActionMenu extends UiComponent {
           nea.field_yb.addChildComponent(-1, TextLinkRegion.field_l);
           nea.field_yb.addChildComponent(-1, p.field_n);
           if (IntrusiveDeque.field_c) {
-            FullHealSpecial.field_r.addChildComponent(-1, ae.field_a);
+            FullHealSpecial.field_r.addChildComponent(-1, RatedGameButtonState.field_a);
           }
           FullHealSpecial.field_r.addChildComponent(-1, BagpipeAnimation.field_y);
           RaiseSpecial.field_q = new UiComponent(0L, qs.field_m);

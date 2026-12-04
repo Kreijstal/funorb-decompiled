@@ -394,7 +394,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
             stackIn_7_3 = var13.field_a[var7 + 1].field_c;
           }
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
-          DirectionalCreatureParticleTrail.a(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
+          DirectionalCreatureParticleTrail.pushAndIntersectRasterClip(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
           RemoveDefeatedCreatureEffect.field_i.drawThemeLine(var10, var10, var11, var12, this.field_p, 1);
           db.restoreRasterState(82);
           return;
@@ -413,41 +413,41 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
     }
 
     final static void b(int param0) {
-        NanoGameClock.a(0, (byte) -101, -1, false, false, 0);
-        NanoGameClock.a(0, (byte) 113, 2, true, true, 6);
-        NanoGameClock.a(0, (byte) 126, 3, true, true, 7);
-        NanoGameClock.a(0, (byte) -44, 2, true, true, 8);
-        NanoGameClock.a(0, (byte) 127, 3, true, true, 9);
-        NanoGameClock.a(0, (byte) 114, 2, true, true, 10);
-        NanoGameClock.a(0, (byte) 125, 3, true, true, 11);
-        NanoGameClock.a(0, (byte) -91, 2, true, true, 12);
-        NanoGameClock.a(0, (byte) 115, 3, true, true, 13);
-        NanoGameClock.a(0, (byte) -78, 5, false, true, 14);
-        NanoGameClock.a(0, (byte) -70, 4, false, true, 15);
-        NanoGameClock.a(0, (byte) -60, 9, true, false, param0);
-        NanoGameClock.a(0, (byte) -40, 4, false, false, 17);
-        NanoGameClock.a(0, (byte) -83, 0, true, false, 18);
-        NanoGameClock.a(0, (byte) -114, -1, false, false, 19);
-        NanoGameClock.a(0, (byte) -4, 1, false, true, 20);
-        NanoGameClock.a(0, (byte) -60, 8, false, false, 21);
-        NanoGameClock.a(0, (byte) -5, 8, false, false, 22);
-        NanoGameClock.a(0, (byte) -67, 8, true, false, 23);
-        NanoGameClock.a(0, (byte) 121, 8, true, false, 24);
-        NanoGameClock.a(0, (byte) -77, 8, true, false, 25);
-        NanoGameClock.a(0, (byte) -82, 8, true, false, 26);
-        NanoGameClock.a(0, (byte) 116, 8, false, false, 27);
-        NanoGameClock.a(50, (byte) 122, 8, false, false, 28);
-        NanoGameClock.a(0, (byte) -121, 8, true, false, 29);
-        NanoGameClock.a(10, (byte) 113, 8, false, false, 30);
-        NanoGameClock.a(0, (byte) -104, 8, false, false, 31);
-        NanoGameClock.a(0, (byte) -106, 8, false, false, 32);
-        NanoGameClock.a(0, (byte) -80, 8, false, true, 33);
-        NanoGameClock.a(5, (byte) -42, 8, false, false, 34);
-        NanoGameClock.a(50, (byte) -37, 8, false, false, 35);
-        NanoGameClock.a(50, (byte) 119, 8, false, false, 36);
-        NanoGameClock.a(0, (byte) -105, 8, false, true, 37);
-        NanoGameClock.a(0, (byte) 118, 8, false, true, 38);
-        NanoGameClock.a(20, (byte) -55, -1, false, false, 39);
+        NanoGameClock.registerBoardTileType(0, (byte) -101, -1, false, false, 0);
+        NanoGameClock.registerBoardTileType(0, (byte) 113, 2, true, true, 6);
+        NanoGameClock.registerBoardTileType(0, (byte) 126, 3, true, true, 7);
+        NanoGameClock.registerBoardTileType(0, (byte) -44, 2, true, true, 8);
+        NanoGameClock.registerBoardTileType(0, (byte) 127, 3, true, true, 9);
+        NanoGameClock.registerBoardTileType(0, (byte) 114, 2, true, true, 10);
+        NanoGameClock.registerBoardTileType(0, (byte) 125, 3, true, true, 11);
+        NanoGameClock.registerBoardTileType(0, (byte) -91, 2, true, true, 12);
+        NanoGameClock.registerBoardTileType(0, (byte) 115, 3, true, true, 13);
+        NanoGameClock.registerBoardTileType(0, (byte) -78, 5, false, true, 14);
+        NanoGameClock.registerBoardTileType(0, (byte) -70, 4, false, true, 15);
+        NanoGameClock.registerBoardTileType(0, (byte) -60, 9, true, false, param0);
+        NanoGameClock.registerBoardTileType(0, (byte) -40, 4, false, false, 17);
+        NanoGameClock.registerBoardTileType(0, (byte) -83, 0, true, false, 18);
+        NanoGameClock.registerBoardTileType(0, (byte) -114, -1, false, false, 19);
+        NanoGameClock.registerBoardTileType(0, (byte) -4, 1, false, true, 20);
+        NanoGameClock.registerBoardTileType(0, (byte) -60, 8, false, false, 21);
+        NanoGameClock.registerBoardTileType(0, (byte) -5, 8, false, false, 22);
+        NanoGameClock.registerBoardTileType(0, (byte) -67, 8, true, false, 23);
+        NanoGameClock.registerBoardTileType(0, (byte) 121, 8, true, false, 24);
+        NanoGameClock.registerBoardTileType(0, (byte) -77, 8, true, false, 25);
+        NanoGameClock.registerBoardTileType(0, (byte) -82, 8, true, false, 26);
+        NanoGameClock.registerBoardTileType(0, (byte) 116, 8, false, false, 27);
+        NanoGameClock.registerBoardTileType(50, (byte) 122, 8, false, false, 28);
+        NanoGameClock.registerBoardTileType(0, (byte) -121, 8, true, false, 29);
+        NanoGameClock.registerBoardTileType(10, (byte) 113, 8, false, false, 30);
+        NanoGameClock.registerBoardTileType(0, (byte) -104, 8, false, false, 31);
+        NanoGameClock.registerBoardTileType(0, (byte) -106, 8, false, false, 32);
+        NanoGameClock.registerBoardTileType(0, (byte) -80, 8, false, true, 33);
+        NanoGameClock.registerBoardTileType(5, (byte) -42, 8, false, false, 34);
+        NanoGameClock.registerBoardTileType(50, (byte) -37, 8, false, false, 35);
+        NanoGameClock.registerBoardTileType(50, (byte) 119, 8, false, false, 36);
+        NanoGameClock.registerBoardTileType(0, (byte) -105, 8, false, true, 37);
+        NanoGameClock.registerBoardTileType(0, (byte) 118, 8, false, true, 38);
+        NanoGameClock.registerBoardTileType(20, (byte) -55, -1, false, false, 39);
     }
 
     final static void a(int param0, int param1) {
@@ -474,7 +474,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         var14 = BachelorFridge.field_y;
         try {
           boolean decompiledFrameRemainder0 = true;
-          DirectionalCreatureParticleTrail.a(param4.width + param3 + param4.x, (byte) 124, param6 + param4.y, param4.x + param3, param4.y + (param6 + param4.height));
+          DirectionalCreatureParticleTrail.pushAndIntersectRasterClip(param4.width + param3 + param4.x, (byte) 124, param6 + param4.y, param4.x + param3, param4.y + (param6 + param4.height));
           var9_int = 32 / ((-2 - param2) / 49);
           var10 = this.getTextAreaWidth(param4, false);
           var11 = this.getTextAreaHeight(param4, 8);
@@ -638,7 +638,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
             }
             var10 = var18.getLineIndexForTextOffset(param1 + 17520, var8);
             var11 = var18.getLineIndexForTextOffset(112, var9);
-            DirectionalCreatureParticleTrail.a(param2 + param5.x + param5.width, (byte) 6, param5.y + param4, param2 + param5.x, param5.y + (param4 + param5.height));
+            DirectionalCreatureParticleTrail.pushAndIntersectRasterClip(param2 + param5.x + param5.width, (byte) 6, param5.y + param4, param2 + param5.x, param5.y + (param4 + param5.height));
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_a[var12];
               if (var10 == var12) {

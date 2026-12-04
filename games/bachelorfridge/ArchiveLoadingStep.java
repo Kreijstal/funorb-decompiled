@@ -13,8 +13,8 @@ final class ArchiveLoadingStep {
         if (param3 > 50) {
           if (DualLinkNode.field_l <= param1 &&
             param1 <= SnowAnimation.field_x) {
-            param2 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
-            param0 = IntHashTable.a(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
+            param2 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
+            param0 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
             ColorGradientOperator.a(param2, param4, param1, 80, param0);
           }
           return;
@@ -22,8 +22,8 @@ final class ArchiveLoadingStep {
         ArchiveLoadingStep.drawClippedHorizontalLine(57, -68, -47, 62, 23);
         if (DualLinkNode.field_l <= param1 &&
           param1 <= SnowAnimation.field_x) {
-          param2 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
-          param0 = IntHashTable.a(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
+          param2 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
+          param0 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
           ColorGradientOperator.a(param2, param4, param1, 80, param0);
         }
     }

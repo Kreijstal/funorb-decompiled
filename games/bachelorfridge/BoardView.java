@@ -664,22 +664,22 @@ final class BoardView {
                   BuffVendorAnimation.field_C.draw(var19.field_c, var19.field_a - 64);
                 } else {
                   if (var6.statusId == 2) {
-                    ala.field_a[(this.field_i.field_L >> 2) % 4 + 8].draw(42 + var19.field_c, var19.field_a - 42);
+                    EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 8].draw(42 + var19.field_c, var19.field_a - 42);
                   } else {
                     if (29 != var6.statusId) {
                       if (var6.statusId == 1) {
-                        ala.field_a[(this.field_i.field_L >> 2) % 4 + 4].draw(42 + var19.field_c, -42 + var19.field_a);
+                        EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 4].draw(42 + var19.field_c, -42 + var19.field_a);
                       } else {
                         if (var6.statusId != 12) {
                           if (var6.statusId == 37) {
-                            ala.field_a[(this.field_i.field_L >> 2) % 4 + 16].draw(42 + var19.field_c, -42 + var19.field_a);
+                            EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 16].draw(42 + var19.field_c, -42 + var19.field_a);
                           }
                         } else {
-                          ala.field_a[12 + (this.field_i.field_L >> 2) % 4].draw(var19.field_c + 42, -42 + var19.field_a);
+                          EmailUpdateMessages.field_a[12 + (this.field_i.field_L >> 2) % 4].draw(var19.field_c + 42, -42 + var19.field_a);
                         }
                       }
                     } else {
-                      ala.field_a[(this.field_i.field_L >> 2) % 4 + 0].draw(var19.field_c + 42, -42 + var19.field_a);
+                      EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 0].draw(var19.field_c + 42, -42 + var19.field_a);
                     }
                   }
                 }
@@ -711,7 +711,7 @@ final class BoardView {
                   } else {
                     stackIn_38_1 = this.field_i.field_L % 128;
                   }
-                  cba.a(stackIn_37_0, stackIn_38_1 * 4, -29 + var8, var14, -60);
+                  BagAndTileDropSprites.a(stackIn_37_0, stackIn_38_1 * 4, -29 + var8, var14, -60);
                 } else {
                   CreatureActor.field_h.drawCentred("" + var6.field_v, var8 + 2 - 16, var9 + 30 - 26, var6.ownerIndex + 2, -1);
                 }
@@ -731,27 +731,27 @@ final class BoardView {
                   } else {
                     if (var5.field_s.statusId == 2) {
                       SoftwareRasterizer.setClip(var19.field_c + 42, var19.field_a - 28, var19.field_c + 88, var19.field_a);
-                      ala.field_a[(this.field_i.field_L >> 2) % 4 + 8].draw(42 + var19.field_c, var19.field_a - 42);
+                      EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 8].draw(42 + var19.field_c, var19.field_a - 42);
                       SoftwareRasterizer.resetClip();
                     } else {
                       if (var5.field_s.statusId == 29) {
                         SoftwareRasterizer.setClip(42 + var19.field_c, -28 + var19.field_a, 88 + var19.field_c, var19.field_a);
-                        ala.field_a[0 + (this.field_i.field_L >> 2) % 4].draw(var19.field_c + 42, -42 + var19.field_a);
+                        EmailUpdateMessages.field_a[0 + (this.field_i.field_L >> 2) % 4].draw(var19.field_c + 42, -42 + var19.field_a);
                         SoftwareRasterizer.resetClip();
                       } else {
                         if (1 == var5.field_s.statusId) {
                           SoftwareRasterizer.setClip(var19.field_c + 42, -28 + var19.field_a, var19.field_c + 88, var19.field_a);
-                          ala.field_a[(this.field_i.field_L >> 2) % 4 + 4].draw(var19.field_c + 42, -42 + var19.field_a);
+                          EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 4].draw(var19.field_c + 42, -42 + var19.field_a);
                           SoftwareRasterizer.resetClip();
                         } else {
                           if (var5.field_s.statusId == 12) {
                             SoftwareRasterizer.setClip(var19.field_c + 42, -28 + var19.field_a, 88 + var19.field_c, var19.field_a);
-                            ala.field_a[(this.field_i.field_L >> 2) % 4 + 12].draw(42 + var19.field_c, -42 + var19.field_a);
+                            EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 12].draw(42 + var19.field_c, -42 + var19.field_a);
                             SoftwareRasterizer.resetClip();
                           } else {
                             if (var5.field_s.statusId == 37) {
                               SoftwareRasterizer.setClip(var19.field_c + 42, var19.field_a - 28, var19.field_c + 88, var19.field_a);
-                              ala.field_a[(this.field_i.field_L >> 2) % 4 + 16].draw(42 + var19.field_c, -42 + var19.field_a);
+                              EmailUpdateMessages.field_a[(this.field_i.field_L >> 2) % 4 + 16].draw(42 + var19.field_c, -42 + var19.field_a);
                               SoftwareRasterizer.resetClip();
                             }
                           }
@@ -2422,9 +2422,9 @@ final class BoardView {
               var6 = this.getTileScreenPosition(this.field_z + 1, (byte) 27, var3_int);
               param1 = var6;
               if (var3_int != 0) {
-                as.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var6.field_c + 14, var6.field_a + 48, 128);
+                BoxShadowSpriteState.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var6.field_c + 14, var6.field_a + 48, 128);
               } else {
-                as.field_a[1 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var6.field_c + 14, 48 + var6.field_a, 128);
+                BoxShadowSpriteState.field_a[1 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var6.field_c + 14, 48 + var6.field_a, 128);
               }
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
@@ -2447,14 +2447,14 @@ final class BoardView {
             var12 = this.getTileScreenPosition(0, (byte) -99, this.field_a);
             FoodCategoryAndSoundBarAssets.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(4 + var12.field_c + 14, var12.field_a + 50, 128);
             var13 = this.getTileScreenPosition(1 + this.field_z, (byte) -111, -1);
-            as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var13.field_c, var13.field_a + 48, 128);
+            BoxShadowSpriteState.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var13.field_c, var13.field_a + 48, 128);
             var14 = this.getTileScreenPosition(this.field_z, (byte) -113, -1);
-            as.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var14.field_c + 14, 48 + var14.field_a, 128);
+            BoxShadowSpriteState.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var14.field_c + 14, 48 + var14.field_a, 128);
             var15 = this.getTileScreenPosition(this.field_z - 1, (byte) -123, -1);
-            as.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(14 + var15.field_c, 48 + var15.field_a, 128);
+            BoxShadowSpriteState.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(14 + var15.field_c, 48 + var15.field_a, 128);
             var16 = this.getTileScreenPosition(this.field_z, (byte) 105, 0);
             param1 = var16;
-            as.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(14 + var16.field_c - 4, var16.field_a + 50, 128);
+            BoxShadowSpriteState.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(14 + var16.field_c - 4, var16.field_a + 50, 128);
             return;
           }
           if (var3_int == 0) {
@@ -2462,15 +2462,15 @@ final class BoardView {
               var17 = this.getTileScreenPosition(this.field_z + 1, (byte) -110, var3_int);
               param1 = var17;
               if (-1 == var3_int) {
-                as.field_a[1 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var17.field_c, var17.field_a + 48, 128);
+                BoxShadowSpriteState.field_a[1 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var17.field_c, var17.field_a + 48, 128);
               } else {
-                as.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(var17.field_c + 14, 48 + var17.field_a, 128);
+                BoxShadowSpriteState.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(var17.field_c + 14, 48 + var17.field_a, 128);
               }
             }
             for (var3_int = -5; var3_int < -1; var3_int++) {
               var18 = this.getTileScreenPosition(this.field_z + 1, (byte) 74, var3_int);
               param1 = var18;
-              as.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(30 + var18.field_c, 40 + var18.field_a, 128);
+              BoxShadowSpriteState.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(30 + var18.field_c, 40 + var18.field_a, 128);
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
               var19 = this.getTileScreenPosition(var3_int, (byte) 72, this.field_a + 1);
@@ -2502,9 +2502,9 @@ final class BoardView {
               var25 = this.getTileScreenPosition(this.field_z + 1, (byte) -110, var3_int);
               param1 = var25;
               if (var3_int == 0) {
-                as.field_a[this.field_i.field_h.field_E * 5 + 1].drawWithOpacity(16 + var25.field_c, var25.field_a - 32, 128);
+                BoxShadowSpriteState.field_a[this.field_i.field_h.field_E * 5 + 1].drawWithOpacity(16 + var25.field_c, var25.field_a - 32, 128);
               } else {
-                as.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(16 + var25.field_c, var25.field_a - 32, 128);
+                BoxShadowSpriteState.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(16 + var25.field_c, var25.field_a - 32, 128);
               }
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
@@ -2527,14 +2527,14 @@ final class BoardView {
             var31 = this.getTileScreenPosition(0, (byte) -111, this.field_a);
             FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var31.field_c + 16, -32 + var31.field_a, 128);
             var32 = this.getTileScreenPosition(this.field_z + 1, (byte) 88, -1);
-            as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var32.field_c + 16, -32 + var32.field_a, 128);
+            BoxShadowSpriteState.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var32.field_c + 16, -32 + var32.field_a, 128);
             var33 = this.getTileScreenPosition(this.field_z, (byte) 71, -1);
-            as.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var33.field_c, -32 + var33.field_a, 128);
+            BoxShadowSpriteState.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var33.field_c, -32 + var33.field_a, 128);
             var34 = this.getTileScreenPosition(-1 + this.field_z, (byte) -95, -1);
-            as.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(16 + var34.field_c, -32 + var34.field_a, 128);
+            BoxShadowSpriteState.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(16 + var34.field_c, -32 + var34.field_a, 128);
             var35 = this.getTileScreenPosition(this.field_z, (byte) -96, 0);
             param1 = var35;
-            as.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var35.field_c, var35.field_a - 32, 128);
+            BoxShadowSpriteState.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var35.field_c, var35.field_a - 32, 128);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sv {
-    static cf field_a;
+    static HomingMissilePhase field_a;
     static String field_b;
     static IndexedSprite field_c;
     private static String field_z;
@@ -22,7 +22,7 @@ final class sv {
 
     static {
         field_z = "sv.A(";
-        field_a = new cf();
+        field_a = new HomingMissilePhase();
         field_b = "Report abuse";
     }
 }

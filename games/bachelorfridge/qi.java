@@ -49,7 +49,7 @@ final class qi {
 
     final static void a(byte param0) {
         int var2 = BachelorFridge.field_y;
-        if ((dj.field_c.field_h.field_h & 1 << dj.field_c.field_n) != 0) {
+        if ((ActiveBattleScreenState.field_c.field_h.field_h & 1 << ActiveBattleScreenState.field_c.field_n) != 0) {
           ArenaBoardLayout.field_k[10] = ClampOperator.field_k;
           if (param0 < 27) {
             field_b = (AccountCreationPanel) null;
@@ -57,7 +57,7 @@ final class qi {
           }
           return;
         }
-        if (0 == dj.field_c.field_h.field_h) {
+        if (0 == ActiveBattleScreenState.field_c.field_h.field_h) {
           ArenaBoardLayout.field_k[10] = SuperSpeedAllAnimation.field_w;
           if (param0 < 27) {
             field_b = (AccountCreationPanel) null;

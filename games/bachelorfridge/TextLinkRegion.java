@@ -89,7 +89,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var27 = SoftwareRasterizer.field_e;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_c;
-            SoftwareRasterizer.saveClip(ie.field_b);
+            SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
             var11 = new Sprite(4 + PizzaArenaTheme.field_h.field_q, 4 + PizzaArenaTheme.field_h.field_p);
             var11.bindAsRenderTarget();
             PizzaArenaTheme.field_h.drawGrayModulated(2, 2, bha.field_o);
@@ -118,7 +118,7 @@ final class TextLinkRegion extends IntrusiveNode {
             BananarangAnimation.field_y.bindAsRenderTarget();
             AirstrikeSpecial.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
             SoftwareRasterizer.setTarget(var27, var2, var3);
-            SoftwareRasterizer.restoreClip(ie.field_b);
+            SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
             WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2;
             SnowEvent.field_u = 434 + (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
             MembershipBenefitsArchiveState.field_l = null;
@@ -133,7 +133,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var28 = SoftwareRasterizer.field_e;
             var2Lifetime1 = SoftwareRasterizer.field_i;
             var3Lifetime1 = SoftwareRasterizer.field_c;
-            SoftwareRasterizer.saveClip(ie.field_b);
+            SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
             var14 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SpectatorListState.field_m[SuperSpeedAllEvent.field_q]}, Crc32Table.field_c);
             var5 = ShuffleEvent.field_q.maxLineWidth(var14, TeleportEvent.field_r);
             var6Lifetime1 = ShuffleEvent.field_q.measureWrappedHeight(var14, TeleportEvent.field_r, ShuffleEvent.field_q.field_B + ShuffleEvent.field_q.field_u);
@@ -192,14 +192,14 @@ final class TextLinkRegion extends IntrusiveNode {
             BuffVendorAnimation.field_B = null;
             is.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var28, var2Lifetime1, var3Lifetime1);
-            SoftwareRasterizer.restoreClip(ie.field_b);
+            SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           }
           if (null != AirstrikeProjectileAnimation.field_r &&
             MidiNoteMask.field_f != null) {
             var29 = SoftwareRasterizer.field_e;
             var2Lifetime2 = SoftwareRasterizer.field_i;
             var3Lifetime2 = SoftwareRasterizer.field_c;
-            SoftwareRasterizer.saveClip(ie.field_b);
+            SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
             var16 = new Sprite(412, 43);
             var5_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AirstrikeProjectileAnimation.field_r}, FoodBasketIconWidget.field_wb);
             AirstrikeProjectileAnimation.field_r = null;
@@ -209,28 +209,28 @@ final class TextLinkRegion extends IntrusiveNode {
             BagpipeAnimation.field_x.bindAsRenderTarget();
             var16.draw(-BagpipeAnimation.field_x.field_t + 199, 83 - BagpipeAnimation.field_x.field_u);
             SoftwareRasterizer.setTarget(var29, var2Lifetime2, var3Lifetime2);
-            SoftwareRasterizer.restoreClip(ie.field_b);
+            SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           }
           if (kka.field_h != null &&
             MidiNoteMask.field_f != null) {
             var30 = SoftwareRasterizer.field_e;
             var2Lifetime3 = SoftwareRasterizer.field_i;
             var3Lifetime3 = SoftwareRasterizer.field_c;
-            SoftwareRasterizer.saveClip(ie.field_b);
-            var4 = 6 + MidiNoteMask.field_f.maxLineWidth(fja.field_c, 640);
+            SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
+            var4 = 6 + MidiNoteMask.field_f.maxLineWidth(MembershipBenefitsCaptionState.field_c, 640);
             var5Lifetime1 = 20 + kka.field_h.field_n + var4;
             var6Lifetime2 = 427 - var5Lifetime1 / 2;
             var7Lifetime2 = 20 + kka.field_h.field_n + var6Lifetime2;
             BagpipeAnimation.field_x.bindAsRenderTarget();
-            MidiNoteMask.field_f.drawText(fja.field_c, -BagpipeAnimation.field_x.field_t + var7Lifetime2, MidiNoteMask.field_f.field_B + (MidiNoteMask.field_f.field_u - BagpipeAnimation.field_x.field_u) + 155, 16777215, -1);
+            MidiNoteMask.field_f.drawText(MembershipBenefitsCaptionState.field_c, -BagpipeAnimation.field_x.field_t + var7Lifetime2, MidiNoteMask.field_f.field_B + (MidiNoteMask.field_f.field_u - BagpipeAnimation.field_x.field_u) + 155, 16777215, -1);
             sb.a(-4 - BagpipeAnimation.field_x.field_t + var7Lifetime2, 3, BagpipeAnimation.field_x, 50, -BagpipeAnimation.field_x.field_u + 155, var4, 1, 117);
             var8Lifetime1 = -((-MidiNoteMask.field_f.field_B + (-MidiNoteMask.field_f.field_u - 3 + kka.field_h.field_o)) / 2) + 155 - BagpipeAnimation.field_x.field_u;
             kka.field_h.draw(-BagpipeAnimation.field_x.field_t + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setTarget(var30, var2Lifetime3, var3Lifetime3);
-            SoftwareRasterizer.restoreClip(ie.field_b);
+            SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
             kka.field_h = null;
           }
-          SoftwareRasterizer.saveClip(ie.field_b);
+          SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
           if (null != LobbyTabPanel.field_b) {

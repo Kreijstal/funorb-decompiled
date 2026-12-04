@@ -134,7 +134,7 @@ final class FlirtEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_s = qi.a(param0, (byte) 78);
         } catch (RuntimeException runtimeException) {

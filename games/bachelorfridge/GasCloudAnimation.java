@@ -721,7 +721,7 @@ final class GasCloudAnimation extends EventAnimation {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ep.a(false, param5, var13.f((byte) -79));
+                  FridgeDirtLevelState.a(false, param5, var13.f((byte) -79));
                 }
               }
             }
@@ -1003,17 +1003,17 @@ final class GasCloudAnimation extends EventAnimation {
           TileDamageParticleCloud.field_i.field_K = dupTemp$3;
           TileDamageParticleCloud.field_i.field_db = dupTemp$3;
           var17 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "checkbox", param2, -76);
-          RageAnimation.field_v = new daa(0L, var17[1], var17[0], 1, DefeatedCreatureEntry.field_k, (String) null);
+          RageAnimation.field_v = new StackedReportNoticeWidget(0L, var17[1], var17[0], 1, DefeatedCreatureEntry.field_k, (String) null);
           ClampOperator.field_n = new UiComponent(0L, (UiComponent) null);
           ClampOperator.field_n.field_eb = TextFieldValidator.a(BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, -56, "slideregion"), true);
           ClampOperator.field_n.field_A = TextFieldValidator.a(BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, 110, "slideregion_mouseover"), true);
           ClampOperator.field_n.field_db = TextFieldValidator.a(BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, 81, "slideregion_mouseheld"), true);
           ClampOperator.field_n.field_X = TextFieldValidator.a(BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, param0 - 30970, "slideregion_disabled"), true);
-          dj.field_d = new UiComponent(0L, (UiComponent) null);
-          dj.field_d.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar", param2, param0 - 30977), (byte) -94);
-          dj.field_d.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_mouseover", param2, -125), (byte) -82);
-          dj.field_d.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_mouseheld", param2, -78), (byte) -92);
-          dj.field_d.field_X = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_disabled", param2, -76), (byte) -22);
+          ActiveBattleScreenState.field_d = new UiComponent(0L, (UiComponent) null);
+          ActiveBattleScreenState.field_d.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar", param2, param0 - 30977), (byte) -94);
+          ActiveBattleScreenState.field_d.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_mouseover", param2, -125), (byte) -82);
+          ActiveBattleScreenState.field_d.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_mouseheld", param2, -78), (byte) -92);
+          ActiveBattleScreenState.field_d.field_X = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "dragbar_disabled", param2, -76), (byte) -22);
           LinkTextWidget.field_F = new UiComponent(0L, (UiComponent) null);
           LinkTextWidget.field_F.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, 82, "upbutton");
           LinkTextWidget.field_F.field_U = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, 107, "upbutton_mouseover");
@@ -1024,7 +1024,7 @@ final class GasCloudAnimation extends EventAnimation {
           FoodBasketInterface.field_l.field_U = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, 120, "downbutton_mouseover");
           FoodBasketInterface.field_l.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, param0 ^ -30859, "downbutton_mouseheld");
           FoodBasketInterface.field_l.field_H = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, param0 ^ -30898, "downbutton_disabled");
-          MoveEventAnimation.field_y = new VerticalScrollbar(0L, LinkTextWidget.field_F, FoodBasketInterface.field_l, ClampOperator.field_n, dj.field_d);
+          MoveEventAnimation.field_y = new VerticalScrollbar(0L, LinkTextWidget.field_F, FoodBasketInterface.field_l, ClampOperator.field_n, ActiveBattleScreenState.field_d);
           ob.field_g = new ok(0L, (UiComponent) null, MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y, SleepingStatusVisual.field_k, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

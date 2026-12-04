@@ -31,7 +31,7 @@ final class kf {
           TextLinkRegion.field_l.setBounds(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
           p.field_n.layoutVerticalScrollPane((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), TextureCubicCurve.field_j, 2);
           var3 = (FullHealSpecial.field_r.field_sb + 2) / 2;
-          ae.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
+          RatedGameButtonState.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
           if (!IntrusiveDeque.field_c) {
             var3 = 0;
           }
@@ -57,7 +57,7 @@ final class kf {
           if (!eu.canOpenQuickChatOptions(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
             if (gf.field_k == 10) {
               if (var3 == 0) {
-                HomingMissileEvent.d(116);
+                HomingMissileEvent.resetChatComposer(116);
                 return true;
               }
               return false;
@@ -87,7 +87,7 @@ final class kf {
               }
               return false;
             }
-            if (eea.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
+            if (ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
               if (EmailFormatValidator.field_h != 2 &&
                 var3 != 0) {
                 return false;
@@ -113,13 +113,13 @@ final class kf {
           if (var3 != 0) {
             return false;
           }
-          HomingMissileEvent.d(116);
+          HomingMissileEvent.resetChatComposer(116);
           return true;
         }
         if (11 == gf.field_k &&
           PasswordValidator.field_g) {
           if (EmailFormatValidator.field_h == 2 &&
-            !eea.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
+            !ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
             return false;
           }
           if (EmailFormatValidator.field_h != 2 &&

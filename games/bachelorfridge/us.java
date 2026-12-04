@@ -8,9 +8,9 @@ final class us {
     static IndexedSprite field_c;
     static String field_d;
 
-    final static GameClock a(int param0) {
+    final static GameClock createNanoGameClock(int param0) {
         if (param0 != -4127) {
-          us.a(23);
+          us.createNanoGameClock(23);
           return (GameClock) ((Object) new NanoGameClock());
         }
         return (GameClock) ((Object) new NanoGameClock());

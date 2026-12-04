@@ -307,7 +307,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void close(int param0);
 
-    public static void a(byte param0) {
+    public static void clearArchiveClientSharedAssets(byte param0) {
         try {
           field_i = null;
           int var1_int = -127 % ((param0 - 71) / 46);

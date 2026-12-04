@@ -21,16 +21,16 @@ final class via implements WidgetRenderer {
           param0 = param0 & 8191;
           if (4096 > param0) {
             if (param0 < 2048) {
-              stackIn_19_0 = ed.field_b[param0];
+              stackIn_19_0 = QuarterWaveTrigTable.field_b[param0];
             } else {
-              stackIn_19_0 = ed.field_b[4096 - param0];
+              stackIn_19_0 = QuarterWaveTrigTable.field_b[4096 - param0];
             }
             return stackIn_19_0;
           }
           if (param0 >= 6144) {
-            stackIn_15_0 = -ed.field_b[-param0 + 8192];
+            stackIn_15_0 = -QuarterWaveTrigTable.field_b[-param0 + 8192];
           } else {
-            stackIn_15_0 = -ed.field_b[-4096 + param0];
+            stackIn_15_0 = -QuarterWaveTrigTable.field_b[-4096 + param0];
           }
           return stackIn_15_0;
         }
@@ -38,16 +38,16 @@ final class via implements WidgetRenderer {
         param0 = param0 & 8191;
         if (4096 > param0) {
           if (param0 < 2048) {
-            stackIn_9_0 = ed.field_b[param0];
+            stackIn_9_0 = QuarterWaveTrigTable.field_b[param0];
           } else {
-            stackIn_9_0 = ed.field_b[4096 - param0];
+            stackIn_9_0 = QuarterWaveTrigTable.field_b[4096 - param0];
           }
           return stackIn_9_0;
         }
         if (param0 >= 6144) {
-          stackIn_5_0 = -ed.field_b[-param0 + 8192];
+          stackIn_5_0 = -QuarterWaveTrigTable.field_b[-param0 + 8192];
         } else {
-          stackIn_5_0 = -ed.field_b[-4096 + param0];
+          stackIn_5_0 = -QuarterWaveTrigTable.field_b[-4096 + param0];
         }
         return stackIn_5_0;
     }

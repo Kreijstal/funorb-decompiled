@@ -220,7 +220,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         if (this.isAchievementUnlocked(var2, true)) {
           EmbossOperator.field_n.drawCentred(DualLinkNode.field_g, 495, 265, 10, -1);
         } else {
-          EmbossOperator.field_n.drawCentred(ed.field_e, 495, 265, 10, -1);
+          EmbossOperator.field_n.drawCentred(QuarterWaveTrigTable.field_e, 495, 265, 10, -1);
         }
         var9 = HslAdjustOperator.field_k;
         ((BitmapFont) ((Object) var9)).drawParagraph(var7, 400, 275, 190, 100, 16777215, -1, 3, 0, ((BitmapFont) ((Object) var9)).field_u);

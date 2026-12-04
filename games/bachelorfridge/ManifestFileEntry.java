@@ -80,9 +80,9 @@ final class ManifestFileEntry extends IntrusiveNode {
         }
         param0 = param0 & 8191;
         if (4096 <= param0) {
-          return param0 >= 6144 ? ed.field_b[param0 - 6144] : -ed.field_b[6144 - param0];
+          return param0 >= 6144 ? QuarterWaveTrigTable.field_b[param0 - 6144] : -QuarterWaveTrigTable.field_b[6144 - param0];
         }
-        return 2048 > param0 ? ed.field_b[2048 - param0] : -ed.field_b[-2048 + param0];
+        return 2048 > param0 ? QuarterWaveTrigTable.field_b[2048 - param0] : -QuarterWaveTrigTable.field_b[-2048 + param0];
     }
 
     ManifestFileEntry(PacketBuffer param0) {

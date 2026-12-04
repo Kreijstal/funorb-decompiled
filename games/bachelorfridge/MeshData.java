@@ -21,7 +21,7 @@ final class MeshData extends MeshObject {
     byte[] field_s;
     int field_u;
     private byte[] field_c;
-    jea[] field_B;
+    MeshFaceNormal[] field_B;
     short[] field_w;
     private byte[] field_h;
     byte[] field_q;
@@ -456,7 +456,7 @@ final class MeshData extends MeshObject {
     }
 
     final void calculateNormals() {
-        jea dupTemp$0 = null;
+        MeshFaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -472,7 +472,7 @@ final class MeshData extends MeshObject {
         int var13;
         int var14;
         int var15;
-        jea var16;
+        MeshFaceNormal var16;
         sr var17;
         sr var18;
         sr var19;
@@ -523,9 +523,9 @@ final class MeshData extends MeshObject {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_B == null) {
-                    this.field_B = new jea[this.field_i];
+                    this.field_B = new MeshFaceNormal[this.field_i];
                   }
-                  dupTemp$0 = new jea();
+                  dupTemp$0 = new MeshFaceNormal();
                   this.field_B[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_b = var11;

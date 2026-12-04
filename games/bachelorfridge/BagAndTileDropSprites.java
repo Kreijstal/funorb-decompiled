@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cba {
+final class BagAndTileDropSprites {
     static String field_b;
     static Sprite field_a;
     static int field_d;

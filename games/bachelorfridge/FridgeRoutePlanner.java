@@ -9,7 +9,7 @@ final class FridgeRoutePlanner {
     private FridgeGridCell[][] field_f;
     private int field_c;
     static String[] field_n;
-    private mka[][] field_m;
+    private FridgeRouteNode[][] field_m;
     private int field_q;
     private int field_b;
     static int field_r;
@@ -162,14 +162,14 @@ final class FridgeRoutePlanner {
         }
     }
 
-    private final void visitFridgeRouteNeighbor(mka param0, int param1, int param2, int param3) {
+    private final void visitFridgeRouteNeighbor(FridgeRouteNode param0, int param1, int param2, int param3) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
-        mka var5 = null;
+        FridgeRouteNode var5 = null;
         RuntimeException var5_ref = null;
-        mka var6 = null;
+        FridgeRouteNode var6 = null;
         try {
           if (param3 >= ~param1 &&
             param2 >= 0 &&
@@ -192,7 +192,7 @@ final class FridgeRoutePlanner {
             }
             this.field_p[param1][param2] = true;
             this.field_d[param1][param2] = param0.field_l + 1;
-            var6 = new mka(param0, param1, param2, this.field_d[param1][param2]);
+            var6 = new FridgeRouteNode(param0, param1, param2, this.field_d[param1][param2]);
             var5 = var6;
             this.field_m[param1][param2] = var6;
             this.field_e.addFirst(-16, var5);
@@ -243,14 +243,14 @@ final class FridgeRoutePlanner {
     }
 
     final void buildRouteMovementSteps(int param0) {
-        mka var2;
+        FridgeRouteNode var2;
         int var3;
         int var4;
         mc var5;
         int var6;
-        mka var8;
-        mka var9;
-        mka var12;
+        FridgeRouteNode var8;
+        FridgeRouteNode var9;
+        FridgeRouteNode var12;
         var6 = BachelorFridge.field_y;
         if (param0 == 8) {
           var8 = this.field_m[this.field_h][this.field_c];
@@ -348,17 +348,17 @@ final class FridgeRoutePlanner {
 
     final void searchFridgeRoutes(byte param0) {
         int var3;
-        mka var4;
-        mka var5;
+        FridgeRouteNode var4;
+        FridgeRouteNode var5;
         var3 = BachelorFridge.field_y;
         this.field_q = this.field_g;
         this.field_a = this.field_j;
         if (param0 <= 48) {
           return;
         }
-        this.field_e.addFirst(-79, new mka((mka) null, this.field_a, this.field_q, 0));
+        this.field_e.addFirst(-79, new FridgeRouteNode((FridgeRouteNode) null, this.field_a, this.field_q, 0));
         while (!this.field_e.isEmpty(12917)) {
-          var4 = (mka) (this.field_e.removeFirst(false));
+          var4 = (FridgeRouteNode) (this.field_e.removeFirst(false));
           var5 = var4;
           if ((this.field_f[var4.field_k][var4.field_g].field_d & 2) == 2) {
             this.visitFridgeRouteNeighbor(var5, 1 + var5.field_k, var5.field_g, -1);
@@ -405,7 +405,7 @@ final class FridgeRoutePlanner {
           this.field_j = this.field_o.field_u;
           this.field_c = this.field_o.field_z;
           this.field_p = new boolean[this.field_l][this.field_b];
-          this.field_m = new mka[this.field_l][this.field_b];
+          this.field_m = new FridgeRouteNode[this.field_l][this.field_b];
           this.field_g = this.field_o.field_l;
           this.field_e = new IntrusiveDeque();
         } catch (RuntimeException runtimeException) {

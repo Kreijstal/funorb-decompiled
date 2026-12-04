@@ -106,7 +106,7 @@ final class CreatureDetailsPanel {
                 stackIn_43_0 = hi.field_a;
               }
               var9 = stackIn_43_0;
-              var1_int = var1_int + cba.field_d;
+              var1_int = var1_int + BagAndTileDropSprites.field_d;
               if (var9 != null) {
                 var9.drawFrame((um.field_d << 1) + DialogMessagePane.field_D, 28, var8Lifetime1 - CreatureSpriteParticleEmitter.field_k, var1_int, (CreatureSpriteParticleEmitter.field_k << 1) + var7Lifetime1);
               }
@@ -117,7 +117,7 @@ final class CreatureDetailsPanel {
               var1_int = var1_int + FlyAnimation.field_z;
             } else {
               CachedArchiveSource.field_f.drawText(var6, var8Lifetime1, var1_int + JaggrabDownloader.field_f, var5, -1);
-              var1_int = var1_int + (um.field_d + (cba.field_d + DialogMessagePane.field_D));
+              var1_int = var1_int + (um.field_d + (BagAndTileDropSprites.field_d + DialogMessagePane.field_D));
             }
           }
           if (param0 != 1) {

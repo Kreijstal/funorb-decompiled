@@ -202,7 +202,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         var2.writeByte(2, param0 ^ param0);
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4) {
+    final static void pushAndIntersectRasterClip(int param0, byte param1, int param2, int param3, int param4) {
         int var5 = 71 / ((param1 - 52) / 45);
         uc.d(107);
         SoftwareRasterizer.intersectClip(param3, param2, param0, param4);

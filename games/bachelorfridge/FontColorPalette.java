@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bfa {
+final class FontColorPalette {
     static int[][] field_c;
     static boolean field_a;
     static Sprite[] field_b;

@@ -212,7 +212,7 @@ final class CreatureActor extends IntrusiveNode {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean hasStartupAnimationElapsed(byte param0) {
         if (param0 < 7) {
           CreatureActor.isLeapYear(54, -103);
         }

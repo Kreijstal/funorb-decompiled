@@ -35,7 +35,7 @@ final class GreenTileParticleEffect extends TileEffect {
         var4 = BachelorFridge.field_y;
         try {
           if (SuperSpeedAllEvent.field_r >= 10) {
-            if (!CreatureActor.d((byte) 27)) {
+            if (!CreatureActor.hasStartupAnimationElapsed((byte) 27)) {
               SoftwareRasterizer.clear();
               IndentedTextBuilder.a(240, false, 320);
               IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);

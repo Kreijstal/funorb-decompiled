@@ -79,7 +79,7 @@ class UiNode extends DualLinkNode {
         return var13;
     }
 
-    final static int a(int param0, int param1) {
+    final static int getGreenComponent(int param0, int param1) {
         int var2 = -13 % ((-60 - param0) / 39);
         return param1 >> 8 & 255;
     }

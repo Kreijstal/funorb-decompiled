@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-final class b extends BattleParticle {
+final class AnimatedSpriteParticle extends BattleParticle {
     int field_s;
     static boolean field_r;
     static PalettedBitmapFont field_t;
     static int field_u;
 
-    b() {
+    AnimatedSpriteParticle() {
         super(-DiveBomberAnimation.nextIntBelowBound(256, kf.field_a, -2147483648), 0, 0);
         this.setOpacityAndFadeRate(88, 128, -2);
         this.setVelocity(0, DiveBomberAnimation.nextIntBelowBound(64, kf.field_a, -2147483648) - 32, 0, -32 + DiveBomberAnimation.nextIntBelowBound(64, kf.field_a, -2147483648));

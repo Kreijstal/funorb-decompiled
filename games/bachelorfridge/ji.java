@@ -34,7 +34,7 @@ final class ji extends IntrusiveNode {
             decompiledFrameRemainder0 = (null == ov.field_g);
           }
           if (decompiledFrameRemainder0) {
-            if (!b.field_r) {
+            if (!AnimatedSpriteParticle.field_r) {
               if (BacteriumAnimation.field_i <= MoveEvent.field_o) {
                 stackIn_19_0 = (BacteriumAnimation.field_i + MoveDefinition.field_i > MoveEvent.field_o) ? 1 : 0;
               } else {
@@ -47,7 +47,7 @@ final class ji extends IntrusiveNode {
             if (param1 == null) {
               MoveEvent.field_o = 0;
             } else {
-              if (b.field_r) {
+              if (AnimatedSpriteParticle.field_r) {
                 MoveEvent.field_o = BacteriumAnimation.field_i;
               } else {
                 if (var2_int != 0) {
@@ -58,17 +58,17 @@ final class ji extends IntrusiveNode {
               }
             }
             if (param1 != null) {
-              b.field_r = false;
+              AnimatedSpriteParticle.field_r = false;
             } else {
               if (var2_int != 0) {
-                b.field_r = true;
+                AnimatedSpriteParticle.field_r = true;
               }
             }
             SuperSpeedEvent.field_s = ld.field_n;
             IntrusiveDeque.field_b = StripeOperator.field_o;
           }
           ov.field_g = param1;
-          if (!b.field_r &&
+          if (!AnimatedSpriteParticle.field_r &&
             BacteriumAnimation.field_i > MoveEvent.field_o &&
             MissileLaunchTileReveal.field_f) {
             SuperSpeedEvent.field_s = ld.field_n;
@@ -77,10 +77,10 @@ final class ji extends IntrusiveNode {
           }
           ld.field_n = -1;
           StripeOperator.field_o = -1;
-          if (b.field_r &&
+          if (AnimatedSpriteParticle.field_r &&
             MoveEvent.field_o == CrossedSineBandsOperator.field_o) {
             MoveEvent.field_o = 0;
-            b.field_r = false;
+            AnimatedSpriteParticle.field_r = false;
             return;
           }
           return;

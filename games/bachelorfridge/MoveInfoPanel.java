@@ -330,7 +330,7 @@ final class MoveInfoPanel {
                     }
                     ((Sprite) (Object) stackIn_48_0).drawGrayRampTinted(stackIn_48_1, stackIn_48_2, stackIn_48_3[stackIn_49_4]);
                   } else {
-                    stackIn_44_0 = bfa.field_b[var8.field_xb];
+                    stackIn_44_0 = FontColorPalette.field_b[var8.field_xb];
                     stackIn_44_1 = var8.field_kb + this.field_d.field_kb - 10;
                     stackIn_44_2 = var8.field_rb + (this.field_d.field_rb - 9);
                     stackIn_44_3 = this.field_b;
@@ -343,7 +343,7 @@ final class MoveInfoPanel {
                   }
                 } else {
                   if (var8.field_xb <= 2) {
-                    bfa.field_b[var8.field_xb].drawGrayRampTinted(-10 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb + var8.field_rb - 9, 12889);
+                    FontColorPalette.field_b[var8.field_xb].drawGrayRampTinted(-10 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb + var8.field_rb - 9, 12889);
                   } else {
                     BacteriumFoodContactAnimation.field_j[-3 + var8.field_xb].drawGrayRampTinted(this.field_d.field_kb + (var8.field_kb - 19), -9 + (var8.field_rb + this.field_d.field_rb), 12889);
                   }
@@ -932,7 +932,7 @@ final class MoveInfoPanel {
         int var1;
         boolean stackIn_5_0 = false;
         var1 = -100 / ((param0 + 83) / 43);
-        stackIn_5_0 = (null != jea.field_c) || (MoveOrder.field_k);
+        stackIn_5_0 = (null != MeshFaceNormal.field_c) || (MoveOrder.field_k);
         return stackIn_5_0;
     }
 

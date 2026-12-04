@@ -155,7 +155,7 @@ final class FullHealAnimation extends EventAnimation {
           if (this.field_l != 25) {
             return false;
           }
-          MartyrAnimation.a(22, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(22, (byte) 126);
           this.e((byte) -90);
           return false;
         }

@@ -49,7 +49,7 @@ final class ns extends BoardChange {
         RuntimeException decompiledCaughtException = null;
         try {
           ImageProducerRasterBuffer.field_j = false;
-          eea.field_b = false;
+          ChatVisibilityState.field_b = false;
           if (oq.field_b != null &&
             oq.field_b.field_C) {
             if (param2 == 8) {

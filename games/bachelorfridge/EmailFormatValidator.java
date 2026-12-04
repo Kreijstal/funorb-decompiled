@@ -157,7 +157,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearEmailValidationLabel(byte param0) {
         field_g = null;
         if (param0 != -24) {
           EmailFormatValidator.e((byte) -102);

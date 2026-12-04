@@ -114,7 +114,7 @@ final class TargetedAttackEvent extends AttackEvent {
           ChangeCreatureStatOrHealthEffect.field_i[0] = var10[17];
           ChangeCreatureStatOrHealthEffect.field_i[2] = var10[19];
           ChangeCreatureStatOrHealthEffect.field_i[1] = var10[18];
-          cba.field_c = new IndexedSprite[]{var10[23], var10[24], var10[25]};
+          BagAndTileDropSprites.field_c = new IndexedSprite[]{var10[23], var10[24], var10[25]};
           iw.field_b = new IndexedSprite[]{var10[26], var10[27], var10[28]};
           sv.field_c = var10[29];
           FridgeFoodItem.field_i = var10[32];
@@ -162,7 +162,7 @@ final class TargetedAttackEvent extends AttackEvent {
               SauceOfFlameAnimation.field_v[var5_int][var6_int] = var4[3 * var5_int + var6_int];
             }
           }
-          ala.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
+          EmailUpdateMessages.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
           var12 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "milk_jam", param1);
           var5 = var12;
           ld.field_l = new IndexedSprite[7];
@@ -175,9 +175,9 @@ final class TargetedAttackEvent extends AttackEvent {
           }
           FoodCategoryAndSoundBarAssets.field_a = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "box_shadows", param1, -42);
           var5Lifetime1 = null;
-          as.field_a = new Sprite[FoodCategoryAndSoundBarAssets.field_a.length];
+          BoxShadowSpriteState.field_a = new Sprite[FoodCategoryAndSoundBarAssets.field_a.length];
           for (var6_intLifetime3 = 0; var6_intLifetime3 < FoodCategoryAndSoundBarAssets.field_a.length; var6_intLifetime3++) {
-            as.field_a[var6_intLifetime3] = FoodCategoryAndSoundBarAssets.field_a[var6_intLifetime3].copyFlippedHorizontal();
+            BoxShadowSpriteState.field_a[var6_intLifetime3] = FoodCategoryAndSoundBarAssets.field_a[var6_intLifetime3].copyFlippedHorizontal();
           }
           GrayscaleOperator.field_k = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_takenhold", param1);
           DisableMoveSlotEffect.field_j = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_ctf", param1);
@@ -192,10 +192,10 @@ final class TargetedAttackEvent extends AttackEvent {
             PlayerContextMenu.field_h[var6_intLifetime5] = SleepAnimation.field_y[var6_intLifetime5].copyFlippedHorizontal();
           }
           SetFriendlyEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("target", param1, "basic", (byte) -124);
-          bfa.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "select_drop");
-          BacteriumFoodContactAnimation.field_j = new Sprite[bfa.field_b.length];
-          for (var6_intLifetime6 = 0; bfa.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
-            BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (bfa.field_b[var6_intLifetime6])).copyArgb());
+          FontColorPalette.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "select_drop");
+          BacteriumFoodContactAnimation.field_j = new Sprite[FontColorPalette.field_b.length];
+          for (var6_intLifetime6 = 0; FontColorPalette.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
+            BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (FontColorPalette.field_b[var6_intLifetime6])).copyArgb());
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6].flipHorizontal();
             GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
@@ -229,7 +229,7 @@ final class TargetedAttackEvent extends AttackEvent {
           vc.field_d[8] = (Sprite) ((Object) ((ArgbSprite) (var8[0])).copyArgb());
           ip.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
           CartoonExplosionSprites.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
-          ed.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
+          QuarterWaveTrigTable.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
           LoginCredentials.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");
           TutorialLesson.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "goo_particles");
           NormalMapOperator.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "heal_particles");

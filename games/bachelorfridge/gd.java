@@ -9,7 +9,7 @@ final class gd extends pu {
     static LobbyOptionWidget[][] field_n;
     static volatile long field_l;
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int floorDivide(int param0, boolean param1, int param2) {
         int var3 = param2 >>> 31;
         if (param1) {
           return -13;

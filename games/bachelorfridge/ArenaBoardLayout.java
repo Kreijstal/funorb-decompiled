@@ -97,7 +97,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
               var8 = 256;
             }
             var7++;
-            ed.field_f[3 + (var7 & 3)].drawWithOpacity(param4 + (param2 * var6.field_i >> 16) - 32, param1 + (-(param2 * var6.field_q >> 16) - 34), var6.field_o << 1);
+            QuarterWaveTrigTable.field_f[3 + (var7 & 3)].drawWithOpacity(param4 + (param2 * var6.field_i >> 16) - 32, param1 + (-(param2 * var6.field_q >> 16) - 34), var6.field_o << 1);
             var6 = (lh) (param3.nextForward(0));
           }
           return;

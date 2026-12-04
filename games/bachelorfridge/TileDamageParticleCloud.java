@@ -163,7 +163,7 @@ final class TileDamageParticleCloud extends TileEffect {
     }
 
     final static void a(boolean param0) {
-        UiComponent var3 = mka.a(5222712, 9883516, 5222712, (byte) -121, TileCaptureFlash.field_g, 9883516, 16777215, 9883516);
+        UiComponent var3 = FridgeRouteNode.createStyledWidget(5222712, 9883516, 5222712, (byte) -121, TileCaptureFlash.field_g, 9883516, 16777215, 9883516);
         UiComponent var4 = var3;
         var4.field_Y = 1;
         var4.field_N = 1;

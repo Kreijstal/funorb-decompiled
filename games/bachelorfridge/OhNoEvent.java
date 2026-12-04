@@ -46,8 +46,8 @@ final class OhNoEvent extends SpecialEvent {
         PacketBuffer.field_f = null;
         BattleState.field_I = null;
         rw.field_a = null;
-        if (null != dj.field_c) {
-          dj.field_c.field_s.field_k = null;
+        if (null != ActiveBattleScreenState.field_c) {
+          ActiveBattleScreenState.field_c.field_s.field_k = null;
         }
         vj.field_m = null;
         TutorialLesson.field_b = null;
@@ -56,7 +56,7 @@ final class OhNoEvent extends SpecialEvent {
         TextureEllipse.field_j = null;
         ResizableModalDialog.field_M = null;
         AppletPopupFrameState.field_m = (Sprite[][]) null;
-        bfa.field_b = null;
+        FontColorPalette.field_b = null;
         StickyAnimation.field_x = null;
         WidgetStyle.field_w = null;
         IncomingAnimation.field_v = null;
@@ -73,16 +73,16 @@ final class OhNoEvent extends SpecialEvent {
         DebouncedFieldValidator.field_b = null;
         NormalMapOperator.field_l = null;
         CreatureDetailsPanel.field_g = null;
-        cba.field_c = null;
+        BagAndTileDropSprites.field_c = null;
         ThreePieceButtonRenderer.field_u = null;
         MusicPatch.field_g = (IndexedSprite[][]) null;
         DisableMoveSlotEffect.field_j = null;
         ChangeCreatureStatOrHealthEffect.field_i = null;
         FridgeFoodItem.field_i = null;
         FixedCapacityNodeCache.field_f = null;
-        as.field_a = null;
+        BoxShadowSpriteState.field_a = null;
         SauceOfFlameAnimation.field_v = (IndexedSprite[][]) null;
-        ed.field_f = null;
+        QuarterWaveTrigTable.field_f = null;
         MiniCreatureStatsPanel.field_h = null;
         IterableDualLinkDeque.field_d = null;
         SleepAnimation.field_y = null;
@@ -183,7 +183,7 @@ final class OhNoEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_q = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);

@@ -94,7 +94,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createCenterOnlyFrame(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         if (param1 <= -13) {

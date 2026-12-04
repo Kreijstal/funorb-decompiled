@@ -813,7 +813,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("open_fridge", (byte) 90);
                 if (var2 != null) {
-                  dj.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ActiveBattleScreenState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("rating_byrating_short", (byte) 115);
                 if (var2 != null) {
@@ -991,7 +991,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("spectate_waiting_for_teamselect", (byte) 107);
                 if (var2 != null) {
-                  cba.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BagAndTileDropSprites.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("fly_immunity", (byte) 70);
                 if (var2 != null) {
@@ -1035,7 +1035,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("x_wins", (byte) 109);
                 if (null != var2) {
-                  jea.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MeshFaceNormal.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_drawn", (byte) 79);
                 if (null != var2) {
@@ -1051,7 +1051,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("out", (byte) 103);
                 if (var2 != null) {
-                  cf.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HomingMissilePhase.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("offered_draw", (byte) 76);
                 if (null != var2) {
@@ -1207,7 +1207,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("members_only", (byte) 83);
                 if (var2 != null) {
-                  dj.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ActiveBattleScreenState.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("you_cant_delete", (byte) 74);
                 if (var2 != null) {

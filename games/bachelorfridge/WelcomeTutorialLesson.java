@@ -94,7 +94,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
             var1 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.beginForward((byte) 90));
             while (var1 != null) {
               if (var1.field_R == 1) {
-                RasterBuffer.a(7, 7758);
+                RasterBuffer.playBattleSound(7, 7758);
                 var1.field_yb.c((byte) -80);
                 if (var1.field_yb.field_g == 0) {
                   var1.field_yb.unlink(false);

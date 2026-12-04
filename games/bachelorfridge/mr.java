@@ -74,7 +74,7 @@ final class mr extends TileEffect {
           return true;
         }
         if (this.field_g == 35) {
-          MartyrAnimation.a(44, (byte) 20);
+          MartyrAnimation.playIndexedSoundEffect(44, (byte) 20);
           this.field_e.getCreatureActorAtTile(this.field_c, false, this.field_d).field_j = 0;
           this.field_i.applyToBattle(false, this.field_e.field_h);
         }

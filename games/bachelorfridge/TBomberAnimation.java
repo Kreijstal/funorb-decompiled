@@ -19,11 +19,11 @@ final class TBomberAnimation extends EventAnimation {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearGameCanvasReference(byte param0) {
         field_y = null;
         if (param0 != -87) {
           PacketBuffer var2 = (PacketBuffer) null;
-          TBomberAnimation.a((byte) 46, (PacketBuffer) null);
+          TBomberAnimation.decodeBattleEffect((byte) 46, (PacketBuffer) null);
         }
     }
 
@@ -57,7 +57,7 @@ final class TBomberAnimation extends EventAnimation {
         return false;
     }
 
-    final static EventEffect a(byte param0, PacketBuffer param1) {
+    final static EventEffect decodeBattleEffect(byte param0, PacketBuffer param1) {
         EventEffect stackIn_4_0 = null;
         EventEffect stackIn_8_0 = null;
         EventEffect stackIn_11_0 = null;
@@ -119,7 +119,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_19_0;
           }
           if (var2_int == 9) {
-            stackIn_45_0 = ie.a(param1, false);
+            stackIn_45_0 = RasterClipScratch.decodeArmPetAttackEffect(param1, false);
             return stackIn_45_0;
           }
           if (10 == var2_int) {
@@ -173,7 +173,7 @@ final class TBomberAnimation extends EventAnimation {
         }
         fma.a(1, true, CachedRasterTextureProvider.field_o);
         fma.a(2, true, MoveOrder.field_j);
-        fma.a(4, true, fm.field_g);
+        fma.a(4, true, MeshProjectionScratch.field_g);
     }
 
     static {

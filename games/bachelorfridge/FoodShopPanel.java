@@ -77,7 +77,7 @@ final class FoodShopPanel {
         if (decompiledFrameRemainder2) {
           if (!FloodEvent.field_q ||
             null == QuickChatCategoryArchive.field_b.children) {
-            cba.field_a.draw(410 + param0, 148);
+            BagAndTileDropSprites.field_a.draw(410 + param0, 148);
             if (var11 != 0) {
               if (!this.field_s.field_T ||
                 QuickChatCategoryArchive.field_b.children == null) {
@@ -632,7 +632,7 @@ final class FoodShopPanel {
     }
 
     private final void createShopControls(int param0) {
-        UiComponent var3 = mka.a(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
+        UiComponent var3 = FridgeRouteNode.createStyledWidget(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
         var3.field_eb = WidgetStyle.field_w;
         var3.field_A = RageSpecial.field_p;
         var3.field_db = BattleState.field_I;
@@ -645,8 +645,8 @@ final class FoodShopPanel {
         this.field_t = new UiComponent("down", var3, 441, 371, 179, 16, "");
         this.field_k = new UiComponent();
         this.field_k.inheritComponentStyle(var3, param0 ^ 12760);
-        this.field_n = mka.a(12688481, 12688481, 12688481, (byte) -119, TileCaptureFlash.field_g, 12688481, 16777215, 12688481);
-        this.field_e = mka.a(12688481, 12688481, 12688481, (byte) -123, TileCaptureFlash.field_g, 12688481, 12688481, 12688481);
+        this.field_n = FridgeRouteNode.createStyledWidget(12688481, 12688481, 12688481, (byte) -119, TileCaptureFlash.field_g, 12688481, 16777215, 12688481);
+        this.field_e = FridgeRouteNode.createStyledWidget(12688481, 12688481, 12688481, (byte) -123, TileCaptureFlash.field_g, 12688481, 12688481, 12688481);
         this.field_e.field_db = og.field_b;
         this.field_e.field_A = og.field_b;
         this.field_e.field_N = 1;
@@ -742,7 +742,7 @@ final class FoodShopPanel {
             if (this.field_a == 1 &&
               this.field_l.field_R == 1) {
               this.field_a = 2;
-              RasterBuffer.a(25, 7758);
+              RasterBuffer.playBattleSound(25, 7758);
               this.positionCloseButtonForPanel(62, this.field_a);
               decompiledFrameRemainder0 = (var3 != 0);
             }
@@ -752,40 +752,40 @@ final class FoodShopPanel {
                 if ((this.field_k.field_R == 1) &&
                   (DateInputWidget.field_I)) {
                   if (this.field_a != 0) {
-                    RasterBuffer.a(25, 7758);
+                    RasterBuffer.playBattleSound(25, 7758);
                     if (var3 != 0) {
                       Crc32Table.a(11, (byte) -103);
-                      RasterBuffer.a(21, 7758);
+                      RasterBuffer.playBattleSound(21, 7758);
                     }
                   } else {
                     Crc32Table.a(11, (byte) -103);
-                    RasterBuffer.a(21, 7758);
+                    RasterBuffer.playBattleSound(21, 7758);
                   }
                   this.field_a = 2;
                   this.positionCloseButtonForPanel(-43, this.field_a);
                   if (var3 != 0) {
                     this.field_a = 1;
-                    RasterBuffer.a(26, 7758);
+                    RasterBuffer.playBattleSound(26, 7758);
                     this.positionCloseButtonForPanel(88, this.field_a);
                     this.field_a = 0;
-                    RasterBuffer.a(23, 7758);
+                    RasterBuffer.playBattleSound(23, 7758);
                     this.positionCloseButtonForPanel(90, this.field_a);
                   }
                 }
               } else {
                 this.field_a = 1;
-                RasterBuffer.a(26, 7758);
+                RasterBuffer.playBattleSound(26, 7758);
                 this.positionCloseButtonForPanel(88, this.field_a);
                 if (var3 != 0) {
                   this.field_a = 0;
-                  RasterBuffer.a(23, 7758);
+                  RasterBuffer.playBattleSound(23, 7758);
                   this.positionCloseButtonForPanel(90, this.field_a);
                 }
               }
             }
           } else {
             this.field_a = 0;
-            RasterBuffer.a(23, 7758);
+            RasterBuffer.playBattleSound(23, 7758);
             this.positionCloseButtonForPanel(90, this.field_a);
           }
           if (this.field_a == 0) {

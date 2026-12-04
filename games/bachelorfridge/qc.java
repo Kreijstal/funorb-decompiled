@@ -24,7 +24,7 @@ final class qc {
         }
     }
 
-    final static void a(PcmSampleStream param0, int param1) {
+    final static void removeSoundEffectStream(PcmSampleStream param0, int param1) {
         if (param1 != -2490) {
           return;
         }

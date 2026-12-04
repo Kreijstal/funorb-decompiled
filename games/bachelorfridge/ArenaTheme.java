@@ -122,7 +122,7 @@ abstract class ArenaTheme {
         try {
           var3_int = 0;
           if (1 == param0.field_F) {
-            MartyrAnimation.a(54, (byte) -57);
+            MartyrAnimation.playIndexedSoundEffect(54, (byte) -57);
           }
           if (param0.field_F > 80) {
             var3_int = 8 * (-80 + param0.field_F);
@@ -591,7 +591,7 @@ abstract class ArenaTheme {
                 return fw.field_f;
               }
               var7 = param3 * param0 % 3;
-              return cba.field_c[var7];
+              return BagAndTileDropSprites.field_c[var7];
             }
             return this.field_b[102];
           }

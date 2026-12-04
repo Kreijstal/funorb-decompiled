@@ -196,7 +196,7 @@ final class mma {
             var6_intLifetime2 = 52 / ((-58 - param2) / 58);
             if (null == GameSocketState.field_b) {
               if (DiskCacheRequest.field_x) {
-                if (TileOperator.e(-9109) <= 30000L) {
+                if (TileOperator.getConnectionElapsedMillis(-9109) <= 30000L) {
                   CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
                 } else {
                   CreatureSpriteParticleEmitter.field_m = BoardTileShadowSprites.field_b;

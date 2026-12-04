@@ -77,7 +77,7 @@ final class MartyrAnimation extends EventAnimation {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void playIndexedSoundEffect(int param0, byte param1) {
         ol.playSoundEffect(rt.field_a[param0], true);
         int var2 = 49 / ((83 - param1) / 43);
     }
@@ -93,7 +93,7 @@ final class MartyrAnimation extends EventAnimation {
         if (this.field_l != 25) {
           return false;
         }
-        MartyrAnimation.a(34, (byte) -101);
+        MartyrAnimation.playIndexedSoundEffect(34, (byte) -101);
         this.e((byte) 120);
         return false;
     }

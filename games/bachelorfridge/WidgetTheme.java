@@ -82,8 +82,8 @@ final class WidgetTheme {
           var6.field_m = 0;
           var7 = new WidgetStyle(var4, true);
           var7.field_m = 0;
-          var7.setNineSliceSpritesForAllStates((byte) 95, BoundedRandomAccessFile.a(8947848, -16));
-          var7.createStateStyle(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.a(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
+          var7.setNineSliceSpritesForAllStates((byte) 95, BoundedRandomAccessFile.createCenterOnlyFrame(8947848, -16));
+          var7.createStateStyle(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.createCenterOnlyFrame(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
           this.field_h = (WidgetRenderer) ((Object) new sea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new via(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new bka(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
@@ -391,7 +391,7 @@ final class WidgetTheme {
           UiNode.field_n = UiNode.field_n + 1;
           LevitateEvent.field_t = FlirtEvent.field_q;
           CreatureProfileDialog.field_p = AccountCreationPanel.field_N;
-          gd.field_m = dia.field_A;
+          gd.field_m = ReportTextField.field_A;
           MissileLaunchTileReveal.field_f = DirectionalCreatureSpriteReveal.field_j;
           DirectionalCreatureSpriteReveal.field_j = false;
           lf.field_c = BevelOperator.field_l;

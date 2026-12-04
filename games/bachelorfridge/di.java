@@ -111,7 +111,7 @@ final class di extends pu {
         ActiveSoundEffect var2Lifetime1;
         var3 = BachelorFridge.field_y;
         try {
-          b.field_u = param1;
+          AnimatedSpriteParticle.field_u = param1;
           if (!param0) {
             return;
           }
@@ -120,7 +120,7 @@ final class di extends pu {
             if (!var2.field_h.isLinked((byte) -106)) {
               var2.unlink(false);
             } else {
-              var2.field_i.setVolume(var2.field_f * b.field_u + 128 >> 8);
+              var2.field_i.setVolume(var2.field_f * AnimatedSpriteParticle.field_u + 128 >> 8);
             }
             var2 = (ActiveSoundEffect) (SocketConnector.field_d.nextForward(0));
           }
@@ -129,7 +129,7 @@ final class di extends pu {
             while (var2Lifetime1 != null) {
               stackIn_14_0 = var2Lifetime1.field_h.isLinked((byte) -106);
               if (stackIn_14_0) {
-                var2Lifetime1.field_i.setVolume(var2Lifetime1.field_f * b.field_u + 128 >> 8);
+                var2Lifetime1.field_i.setVolume(var2Lifetime1.field_f * AnimatedSpriteParticle.field_u + 128 >> 8);
               } else {
                 var2Lifetime1.unlink(false);
               }

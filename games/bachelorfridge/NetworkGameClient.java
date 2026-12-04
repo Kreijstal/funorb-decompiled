@@ -177,7 +177,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           vc.field_a = ByteArrayPoolSupport.field_c.pollRotation((byte) -127);
         }
         if (BattleParticle.isLobbyConnectionReady(0)) {
-          var3 = 1200 * RemoveDefeatedCreatureEffect.a(0);
+          var3 = 1200 * RemoveDefeatedCreatureEffect.getTargetFrameRate(0);
           if (this.field_s ||
             !(GasCloudAnimation.e(30) <= var3) &&
             !(var3 >= FridgeCreature.getInputTickCount(-124))) {
@@ -194,7 +194,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           0 == AttackUpAllAnimation.field_x) {
           stackIn_24_0 = (-1 != AttackUpAllAnimation.field_x) ? 0 : 1;
           var3Lifetime1 = stackIn_24_0;
-          AttackUpAllAnimation.field_x = dba.b((byte) 72);
+          AttackUpAllAnimation.field_x = ArchiveClientPollState.pollArchiveConnection((byte) 72);
           if (var3Lifetime1 != 0 &&
             AttackUpAllAnimation.field_x == 0 &&
             DirectionalCreatureParticleBurst.field_j == 11 &&
@@ -258,7 +258,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (-1 != AttackUpAllAnimation.field_x &&
             0 != AttackUpAllAnimation.field_x) {
             AttackUpAllAnimation.field_x = -1;
-            waa.b(false);
+            waa.resetArchiveConnectionErrors(false);
           }
         }
         if (AttackUpAllAnimation.field_x == 0 &&
@@ -271,11 +271,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (1 == SuperSpeedAllEvent.field_r) {
           if (0 != SetMoveSlotCooldownEffect.field_k) {
-            lh.field_s = daa.createStartupResourceArchive(68, OneAnimation.field_z);
+            lh.field_s = StackedReportNoticeWidget.createStartupResourceArchive(68, OneAnimation.field_z);
           }
-          Bzip2State.field_B = StatusEffectInfo.a(1, false, 0, true, OneEvent.field_q);
-          AdvanceTimedTileStage.field_n = StatusEffectInfo.a(1, false, 0, true, mj.field_j);
-          FullscreenStatusDialog.field_T = StatusEffectInfo.a(1, false, 0, true, GzipDecompressor.field_d);
+          Bzip2State.field_B = StatusEffectInfo.createClientResourceArchive(1, false, 0, true, OneEvent.field_q);
+          AdvanceTimedTileStage.field_n = StatusEffectInfo.createClientResourceArchive(1, false, 0, true, mj.field_j);
+          FullscreenStatusDialog.field_T = StatusEffectInfo.createClientResourceArchive(1, false, 0, true, GzipDecompressor.field_d);
           SuperSpeedAllEvent.field_r = 2;
           ClamsSpecial.field_p = AdvanceTimedTileStage.field_n;
           ScavengerSpecial.field_p = Bzip2State.field_B;
@@ -316,7 +316,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             SuperSpeedAllAnimation.e((byte) 88);
           }
           if (null == DefeatedCreatureEntry.field_l) {
-            DefeatedCreatureEntry.field_l = CreaturePartKeyframe.a(0);
+            DefeatedCreatureEntry.field_l = CreaturePartKeyframe.getGameAudioMixer(0);
             StripedProgressWidget.field_E = SocketConnector.getEffectsBufferDurationMillis(1);
           }
           DropTargetWidgetContainer.a(StripedProgressWidget.field_E, DefeatedCreatureEntry.field_l, FullscreenStatusDialog.field_T, false);
@@ -329,7 +329,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (10 == SuperSpeedAllEvent.field_r) {
           if (SetMoveSlotCooldownEffect.field_k != 0) {
-            nha.field_c = daa.createStartupResourceArchive(124, ov.field_c);
+            nha.field_c = StackedReportNoticeWidget.createStartupResourceArchive(124, ov.field_c);
           }
           SuperSpeedAllEvent.field_r = 11;
         }
@@ -342,11 +342,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           else {
             SuperSpeedAllEvent.field_r = 12;
-            ed.field_a = true;
+            QuarterWaveTrigTable.field_a = true;
           }
         }
         if (SuperSpeedAllEvent.field_r == 12 &&
-          !ed.field_a) {
+          !QuarterWaveTrigTable.field_a) {
           SuperSpeedAllEvent.field_r = 13;
         }
         if (param0 > -12) {
@@ -364,7 +364,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (!param1 &&
-          daa.field_vb) {
+          StackedReportNoticeWidget.field_vb) {
           WidgetStyle.detachCanvasInputListeners((byte) 70, TBomberAnimation.field_y);
           this.createCanvas(44);
           nl.attachCanvasInputListeners(TBomberAnimation.field_y, (byte) 106);
@@ -386,7 +386,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 < 48) {
           return (UiComponent) null;
         }
-        return ae.getLobbyGameListContent(true);
+        return RatedGameButtonState.getLobbyGameListContent(true);
     }
 
     final void dispatchCommonPacket(boolean param0) {
@@ -548,7 +548,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (-1 != AttackUpAllAnimation.field_x &&
               0 != AttackUpAllAnimation.field_x) {
               AttackUpAllAnimation.field_x = -1;
-              waa.b(false);
+              waa.resetArchiveConnectionErrors(false);
             }
             if (!param2) {
               var5Lifetime2 = mma.a(this.field_o, QuickChatPhraseArchive.a(true), 5, false, waa.a(true), this.field_p);
@@ -598,7 +598,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             NetworkArchiveRequest.reloadAppletPage(CreatureFeedingTutorialLesson.d(-31768), -61);
           }
           if (var4 == 12) {
-            eea.openAppletRelativePage((byte) 127, mg.getPendingAccountPagePath(320), CreatureFeedingTutorialLesson.d(-31768));
+            ChatVisibilityState.openAppletRelativePage((byte) 127, mg.getPendingAccountPagePath(320), CreatureFeedingTutorialLesson.d(-31768));
           }
           var5Lifetime3 = 110 / ((-1 - param1) / 57);
           if (var4 == 13) {
@@ -673,7 +673,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ResourceArchive.resendLeaderboardRequests((byte) 75, 7);
           }
           if (SocketArchiveNetworkClient.field_p[8]) {
-            OneEvent.c(true);
+            OneEvent.resetReflectionCheckQueue(true);
           }
         }
         if (param0 < -61) {
@@ -784,7 +784,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           discarded$7 = this.processAccountUiActions(stackIn_10_1, -89, false);
         } else {
           if (SuperSpeedAllEvent.field_r >= 10) {
-            if (CreatureActor.d((byte) 38)) {
+            if (CreatureActor.hasStartupAnimationElapsed((byte) 38)) {
               if (DirectionalCreatureParticleBurst.field_j != 0) {
                 TileParticleBurst.a((byte) -118, vc.field_a);
               } else {

@@ -17,7 +17,7 @@ final class RageEvent extends SpecialEvent {
             if (var2_int < 0) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_r = qi.a(param0, (byte) 68);
         } catch (RuntimeException runtimeException) {
@@ -55,7 +55,7 @@ final class RageEvent extends SpecialEvent {
     }
 
     final static void e(int param0) {
-        fja.field_a.setBounds(18, 31407, tv.field_o.field_sb - (IntrusiveDeque.field_c ? 2 + (TextureCubicCurve.field_j + 2 + 40) : 0), 0, 0);
+        MembershipBenefitsCaptionState.field_a.setBounds(18, 31407, tv.field_o.field_sb - (IntrusiveDeque.field_c ? 2 + (TextureCubicCurve.field_j + 2 + 40) : 0), 0, 0);
         oca.field_n.setBounds(18, param0 ^ 31407, TextureCubicCurve.field_j + 42, tv.field_o.field_sb - (TextureCubicCurve.field_j + 2 + 40), param0);
         LocalizedTextResources.field_m.layoutVerticalScrollPane((byte) -58, tv.field_o.field_p - 20, 0, 20, tv.field_o.field_sb, TextureCubicCurve.field_j, 2);
     }

@@ -99,7 +99,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int roundUpToEightBytes(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         if (param0 == -9938) {

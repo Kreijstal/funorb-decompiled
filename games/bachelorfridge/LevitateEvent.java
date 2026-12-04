@@ -26,7 +26,7 @@ final class LevitateEvent extends SpecialEvent {
             if (var2_int < 0) {
               return;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -42,7 +42,7 @@ final class LevitateEvent extends SpecialEvent {
         }
     }
 
-    final static void c(int param0, int param1) {
+    final static void playRandomCreatureSound(int param0, int param1) {
         ol.playSoundEffect(pja.field_a[param1][param0 + DiveBomberAnimation.nextIntBelowBound(3, m.field_a, -2147483648)], true);
     }
 

@@ -54,10 +54,10 @@ final class mi extends AnimationNode {
           this.field_q = 1;
         }
         if (this.field_o == 1) {
-          MartyrAnimation.a(19, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(19, (byte) 126);
         } else {
           if (0 == this.field_o % (100 / this.field_q)) {
-            MartyrAnimation.a(19, (byte) 126);
+            MartyrAnimation.playIndexedSoundEffect(19, (byte) 126);
           }
         }
         return false;

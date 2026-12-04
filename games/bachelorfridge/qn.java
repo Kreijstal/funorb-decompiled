@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qn extends TileEffect {
-    static cf field_i;
+    static HomingMissilePhase field_i;
     private boolean field_f;
     static Sprite field_g;
     static String field_h;
@@ -32,7 +32,7 @@ final class qn extends TileEffect {
             var7.writeInt(param1.field_m[var5], -1615464796);
           }
           if (param2 != -8692) {
-            field_i = (cf) null;
+            field_i = (HomingMissilePhase) null;
           }
           var8.appendCrc32(var4, 19);
           var8.writeLengthByte((byte) -108, -var4 + var8.position);
@@ -61,13 +61,13 @@ final class qn extends TileEffect {
         RuntimeException var6 = null;
         var11 = BachelorFridge.field_y;
         try {
-          var6_int = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
-          var7 = IntHashTable.a(SpriteTileOperator.field_q, param5, GreenCreatureParticleBurst.field_n, 0);
+          var6_int = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
+          var7 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param5, GreenCreatureParticleBurst.field_n, 0);
           if (param4 <= 28) {
             qn.releaseStatics((byte) -62);
           }
-          var8 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
-          var9 = IntHashTable.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
+          var8 = IntHashTable.clampToRange(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
+          var9 = IntHashTable.clampToRange(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
           for (var10 = var6_int; var10 <= var7; var10++) {
             TargetedAttackEvent.fillRasterSpan(param3, var8, ShapeRasterState.field_b[var10], 7, var9);
           }
@@ -92,7 +92,7 @@ final class qn extends TileEffect {
 
     final boolean advanceTileEffect(int param0) {
         if (param0 <= 21) {
-          field_i = (cf) null;
+          field_i = (HomingMissilePhase) null;
           return this.field_f;
         }
         return this.field_f;
@@ -114,7 +114,7 @@ final class qn extends TileEffect {
     }
 
     static {
-        field_i = new cf();
+        field_i = new HomingMissilePhase();
         field_h = "Try changing the following settings:  ";
     }
 }

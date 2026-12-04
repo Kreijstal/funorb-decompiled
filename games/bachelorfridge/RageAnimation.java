@@ -3,7 +3,7 @@
  */
 final class RageAnimation extends EventAnimation {
     private RageEvent field_x;
-    static daa field_v;
+    static StackedReportNoticeWidget field_v;
     static ok field_w;
     static String field_y;
 

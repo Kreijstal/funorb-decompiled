@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mka extends IntrusiveNode {
+final class FridgeRouteNode extends IntrusiveNode {
     static String[] field_i;
     static boolean field_j;
     static IntrusiveDeque field_f;
-    mka field_h;
+    FridgeRouteNode field_h;
     int field_g;
     int field_k;
     int field_l;
 
-    final static UiComponent a(int param0, int param1, int param2, byte param3, BitmapFont param4, int param5, int param6, int param7) {
+    final static UiComponent createStyledWidget(int param0, int param1, int param2, byte param3, BitmapFont param4, int param5, int param6, int param7) {
         UiComponent var8 = null;
         RuntimeException var8_ref = null;
         UiComponent stackIn_3_0 = null;
@@ -20,15 +20,15 @@ final class mka extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var8 = new UiComponent(0L, (UiComponent) null);
-          var8.field_eb = BoundedRandomAccessFile.a(param2, -94);
-          var8.field_A = BoundedRandomAccessFile.a(param5, -68);
-          var8.field_db = BoundedRandomAccessFile.a(param7, -127);
-          var8.field_K = BoundedRandomAccessFile.a(param1, -74);
-          var8.field_X = BoundedRandomAccessFile.a(param0, -58);
+          var8.field_eb = BoundedRandomAccessFile.createCenterOnlyFrame(param2, -94);
+          var8.field_A = BoundedRandomAccessFile.createCenterOnlyFrame(param5, -68);
+          var8.field_db = BoundedRandomAccessFile.createCenterOnlyFrame(param7, -127);
+          var8.field_K = BoundedRandomAccessFile.createCenterOnlyFrame(param1, -74);
+          var8.field_X = BoundedRandomAccessFile.createCenterOnlyFrame(param0, -58);
           var8.field_jb = param4;
           var8.field_gb = param6;
           if (param3 > -118) {
-            mka.releaseStatics(true);
+            FridgeRouteNode.releaseStatics(true);
           }
           stackIn_3_0 = var8;
           return stackIn_3_0;
@@ -50,11 +50,11 @@ final class mka extends IntrusiveNode {
         field_f = null;
         field_i = null;
         if (param0) {
-          mka.releaseStatics(true);
+          FridgeRouteNode.releaseStatics(true);
         }
     }
 
-    mka(mka param0, int param1, int param2, int param3) {
+    FridgeRouteNode(FridgeRouteNode param0, int param1, int param2, int param3) {
         try {
           this.field_l = param3;
           this.field_k = param1;

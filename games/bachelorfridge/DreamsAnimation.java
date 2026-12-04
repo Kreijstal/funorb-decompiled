@@ -98,7 +98,7 @@ final class DreamsAnimation extends EventAnimation {
         int var2 = -38 % ((-11 - param0) / 52);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void ensureRasterScratchCapacity(boolean param0, int param1) {
         if (FridgeFoodItem.field_l == null) {
           FridgeFoodItem.field_l = new int[param1];
         } else {

@@ -64,7 +64,7 @@ final class FlirtAnimation extends EventAnimation {
     }
 
     final static String f(int param0) {
-        if (b.field_r) {
+        if (AnimatedSpriteParticle.field_r) {
           if (param0 != 75) {
             field_x = (LoginIdentifierType) null;
             return null;
@@ -104,7 +104,7 @@ final class FlirtAnimation extends EventAnimation {
     }
 
     final static void e(byte param0) {
-        dj.field_c = null;
+        ActiveBattleScreenState.field_c = null;
         UiComponent.field_fb = null;
         OhNoEvent.d(34);
         au.field_b = true;

@@ -67,7 +67,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         }
     }
 
-    final static int a(int param0) {
+    final static int getTargetFrameRate(int param0) {
         if (param0 != 0) {
           gs var2 = (gs) null;
           RemoveDefeatedCreatureEffect.a((gs) null, 109);
@@ -95,11 +95,11 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           }
           if (TBomberEvent.field_r != -1) {
             var1_int = TBomberEvent.field_r;
-            ep.queueAccountUiAction(-1, param0 + 8191);
+            FridgeDirtLevelState.queueAccountUiAction(-1, param0 + 8191);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }
-          if (eea.field_b) {
+          if (ChatVisibilityState.field_b) {
             stackIn_10_0 = 3;
             return stackIn_10_0;
           }

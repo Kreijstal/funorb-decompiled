@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm extends IntrusiveNode {
+final class MeshProjectionScratch extends IntrusiveNode {
     static int[] field_f;
     static int[] field_g;
 
-    private fm() throws Throwable {
+    private MeshProjectionScratch() throws Throwable {
         throw new Error();
     }
 

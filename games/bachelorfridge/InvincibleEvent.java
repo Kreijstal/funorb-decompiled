@@ -50,7 +50,7 @@ final class InvincibleEvent extends SpecialEvent {
             if (var2_int < 0) {
               return;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -85,9 +85,9 @@ final class InvincibleEvent extends SpecialEvent {
         }
     }
 
-    final static QuickChatParameterType[] d(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == 0) {
-          return new QuickChatParameterType[]{MidiNote.field_i, DamageTileEffect.field_j, MoveCreatureEffect.field_k, HailEvent.field_u, Crc32Table.field_b, CreatureStatusCallout.field_j, ShapeRasterState.field_d, mj.field_l, PetAttackEvent.field_r, SpiltMilkSpecial.field_p, BananarangSpecial.field_p, ed.field_d, MaskBlendOperator.field_l, mda.field_a};
+          return new QuickChatParameterType[]{MidiNote.field_i, DamageTileEffect.field_j, MoveCreatureEffect.field_k, HailEvent.field_u, Crc32Table.field_b, CreatureStatusCallout.field_j, ShapeRasterState.field_d, mj.field_l, PetAttackEvent.field_r, SpiltMilkSpecial.field_p, BananarangSpecial.field_p, QuarterWaveTrigTable.field_d, MaskBlendOperator.field_l, mda.field_a};
         }
         return (QuickChatParameterType[]) null;
     }

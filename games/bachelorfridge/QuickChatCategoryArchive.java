@@ -161,7 +161,7 @@ final class QuickChatCategoryArchive {
           var64 = new int[param4.field_i];
           var62 = Bzip2State.field_G;
           var63 = PetAttackAnimation.field_x;
-          var61 = ep.field_l;
+          var61 = FridgeDirtLevelState.field_l;
           for (var13 = 0; param4.field_i > var13; var13++) {
             var14 = var61[var13] * param1 + (var62[var13] * param0 + param3 * var63[var13]) >> 8;
             if (var14 < 0) {

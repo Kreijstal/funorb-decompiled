@@ -113,7 +113,7 @@ final class ModalDialogHost extends WidgetWrapper {
 
     final static void a(boolean param0, PcmSampleStream param1) {
         try {
-          qc.a(param1, -2490);
+          qc.removeSoundEffectStream(param1, -2490);
           if (!param0) {
             field_C = (IntrusiveDeque) null;
           }

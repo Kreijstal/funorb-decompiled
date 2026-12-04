@@ -19,7 +19,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 112) {
-            DelayedGamePacket.a(-13);
+            DelayedGamePacket.clearPacketAndNameResources(-13);
           }
           var2 = new Sprite(param0.field_n, param0.field_o);
           var2.bindAsRenderTarget();
@@ -41,7 +41,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearPacketAndNameResources(int param0) {
         field_j = null;
         field_g = null;
         if (param0 < 88) {

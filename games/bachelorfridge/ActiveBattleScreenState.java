@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class ActiveBattleScreenState {
     static String field_a;
     static UiComponent field_d;
     static BattleScreen field_c;
@@ -9,7 +9,7 @@ final class dj {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != -75) {
-          dj.clearStaticReferences((byte) 111);
+          ActiveBattleScreenState.clearStaticReferences((byte) 111);
         }
         field_a = null;
         field_c = null;

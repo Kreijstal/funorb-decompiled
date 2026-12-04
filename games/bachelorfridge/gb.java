@@ -43,7 +43,7 @@ final class gb extends IntrusiveNode {
             SoftwareRasterizer.clear();
             AlphaWidgetContainer.field_C.drawText(param5, 5, 3 + AlphaWidgetContainer.field_C.field_u, param3, -1);
             SoftwareRasterizer.setTarget(var12, var7, var8);
-            HomingMissileEvent.d((byte) -121);
+            HomingMissileEvent.restoreSavedRasterClipBounds((byte) -121);
             if (param4) {
               fw.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, oa.field_Bb, param1);
             } else {
@@ -114,12 +114,12 @@ final class gb extends IntrusiveNode {
           String var2 = (String) null;
           gb.a(47, -38, 38, -128, true, (String) null);
         }
-        if (b.field_u > 32) {
-          var1 = b.field_u % 32;
+        if (AnimatedSpriteParticle.field_u > 32) {
+          var1 = AnimatedSpriteParticle.field_u % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          di.a(true, b.field_u - var1);
+          di.a(true, AnimatedSpriteParticle.field_u - var1);
         } else {
           di.a(true, 0);
         }

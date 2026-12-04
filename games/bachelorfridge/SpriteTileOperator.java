@@ -110,7 +110,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         try {
           TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
           if (param1 > -40) {
-            SpriteTileOperator.f((byte) 123);
+            SpriteTileOperator.clearTileSpriteAndCaption((byte) 123);
           }
           fw.field_h = new CreatureTableEntry[-1 + TextInputWidget.field_E.length];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
@@ -138,7 +138,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearTileSpriteAndCaption(byte param0) {
         field_s = null;
         if (param0 != 86) {
           String var2 = (String) null;

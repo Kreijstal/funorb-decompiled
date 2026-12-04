@@ -14,7 +14,7 @@ final class jna extends IntrusiveNode {
           if (0 != ResetAnimation.field_w.field_R &&
             !AlphaWidgetContainer.field_I) {
             if (sea.field_j) {
-              HomingMissileEvent.d(120);
+              HomingMissileEvent.resetChatComposer(120);
             } else {
               CreatureSpriteRenderer.field_q = true;
             }
@@ -27,7 +27,7 @@ final class jna extends IntrusiveNode {
                 CreatureSpriteRenderer.field_q = false;
               }
               if (ChangeCreatureStatOrHealthEffect.field_k.field_R != 0) {
-                ClamsEvent.d(param2 ^ 125);
+                ClamsEvent.resetChatInputMode(param2 ^ 125);
                 CreatureSpriteRenderer.field_q = false;
               }
             }

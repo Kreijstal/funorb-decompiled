@@ -68,8 +68,8 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
             return;
           }
           ShieldSpecial.b(param1 + 23548);
-          dj.field_c.field_h.endMatch(true, 0);
-          dj.field_c.showBattleResults(-60);
+          ActiveBattleScreenState.field_c.field_h.endMatch(true, 0);
+          ActiveBattleScreenState.field_c.showBattleResults(-60);
           if (param1 != 73) {
             var4Lifetime2 = (PacketBuffer) null;
             FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
@@ -92,7 +92,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
 
     final static void d(byte param0) {
         di.c(67);
-        HoveringStatusVisual.f((byte) 48);
+        HoveringStatusVisual.clearActiveAccountRequest((byte) 48);
         HslAdjustOperator.field_n = null;
         int var1 = 62 % ((58 - param0) / 40);
         OhNoAnimation.g(-26);

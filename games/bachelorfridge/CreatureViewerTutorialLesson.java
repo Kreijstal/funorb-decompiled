@@ -13,7 +13,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
     final void resetLessonProgress(int param0) {
         int var2 = -13 / ((59 - param0) / 33);
         this.showTutorialTip(117);
-        bfa.field_a = true;
+        FontColorPalette.field_a = true;
     }
 
     public static void releaseStatics(int param0) {

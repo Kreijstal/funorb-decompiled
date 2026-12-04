@@ -138,12 +138,12 @@ final class sr {
                 ShieldSpecial.field_q = false;
                 if (RestoreBaseTileFlags.field_o == null) {
                   RestoreBaseTileFlags.field_o = new byte[ld.field_q];
-                  ala.field_b = new boolean[ld.field_q];
+                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
                 while (var13 < ld.field_q) {
-                  ala.field_b[var13] = false;
+                  EmailUpdateMessages.field_b[var13] = false;
                   var13++;
                 }
                 BoardChangeAnimation.a(0, true, -81, -1, -1, EffectBatch.field_n, -1, ld.field_q);
@@ -164,7 +164,7 @@ final class sr {
                     var9 = var11Lifetime1;
                   }
                   for (var10Lifetime1 = 0; ld.field_q > var10Lifetime1; var10Lifetime1++) {
-                    if (ala.field_b[var10Lifetime1]) {
+                    if (EmailUpdateMessages.field_b[var10Lifetime1]) {
                       var11_ref = "<col=A00000>" + kka.field_k[var10Lifetime1] + "</col>";
                       var9 = var11_ref;
                       var9 = var11_ref;

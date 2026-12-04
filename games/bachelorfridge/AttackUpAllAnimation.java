@@ -45,7 +45,7 @@ final class AttackUpAllAnimation extends EventAnimation {
             this.g(-114);
             return true;
           }
-          MartyrAnimation.a(3, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(3, (byte) 126);
         }
         int fieldTemp$1 = this.field_l - 1;
         this.field_l = this.field_l - 1;

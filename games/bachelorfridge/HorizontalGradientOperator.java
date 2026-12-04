@@ -222,7 +222,7 @@ final class HorizontalGradientOperator extends TextureOperator {
     final static void a(boolean param0, String param1, boolean param2) {
         try {
           UiComponent.field_s = param2;
-          eea.field_b = true;
+          ChatVisibilityState.field_b = true;
           if (param0) {
             field_k = (String) null;
           }

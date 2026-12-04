@@ -42,7 +42,7 @@ abstract class IndexedSpriteState {
         ArenaBoardLayout.field_k[9] = WeightedCacheEntry.field_o;
         ArenaBoardLayout.field_k[4] = WelcomeTutorialLesson.field_l;
         ArenaBoardLayout.field_k[20] = HomingMissileSpecial.field_q;
-        ArenaBoardLayout.field_k[0] = dj.field_a;
+        ArenaBoardLayout.field_k[0] = ActiveBattleScreenState.field_a;
     }
 
     static {

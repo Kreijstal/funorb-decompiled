@@ -183,7 +183,7 @@ final class pt implements WidgetRenderer {
                   var24Lifetime1 = param2.field_o[var23Lifetime2];
                   var25Lifetime1 = param2.field_D[var23Lifetime2];
                   var26Lifetime1 = param2.field_L[var23Lifetime2];
-                  fm.field_f[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16) + var9;
+                  MeshProjectionScratch.field_f[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16) + var9;
                   GreenCreatureParticleBurst.field_m[var23Lifetime2] = var10 + (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16);
                   FishRainSpecial.field_p[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var24Lifetime1 * var14 + var17 * var25Lifetime1 >> 16);
                   var24Lifetime1 = param2.field_M[var23Lifetime2];
@@ -229,7 +229,7 @@ final class pt implements WidgetRenderer {
                   var21Lifetime2 = param2.field_b[var18];
                   Bzip2State.field_G[var18] = var12 * var20 + var9 * var19 + var21Lifetime2 * var15 >> 16;
                   PetAttackAnimation.field_x[var18] = var19 * var10 - (-(var20 * var13) - var21Lifetime2 * var16) >> 16;
-                  ep.field_l[var18] = var21Lifetime2 * var17 + var19 * var11 + var14 * var20 >> 16;
+                  FridgeDirtLevelState.field_l[var18] = var21Lifetime2 * var17 + var19 * var11 + var14 * var20 >> 16;
                   var18++;
                 }
               }

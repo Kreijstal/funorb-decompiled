@@ -31,7 +31,7 @@ final class BattleSessionController {
           RaiseEvent.field_t.position = 0;
           this.field_d.write(RaiseEvent.field_t, (byte) 123);
           RaiseEvent.field_t.position = 0;
-          dj.field_c.field_h.read(-2, RaiseEvent.field_t);
+          ActiveBattleScreenState.field_c.field_h.read(-2, RaiseEvent.field_t);
           this.syncBattleScreenFromState(15467);
         } else {
           StandardContentDialog.field_fb.writeCipheredByte(68, (byte) 108);

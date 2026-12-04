@@ -30,7 +30,7 @@ final class MonotonicClientClock {
         if (param0 < 88) {
           return;
         }
-        ep.queueAccountUiAction(4, 8192);
+        FridgeDirtLevelState.queueAccountUiAction(4, 8192);
     }
 
     public static void releaseClockStatics(boolean param0) {

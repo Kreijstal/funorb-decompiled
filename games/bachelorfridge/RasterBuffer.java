@@ -189,7 +189,7 @@ abstract class RasterBuffer {
         field_g = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void playBattleSound(int param0, int param1) {
         ol.playSoundEffect(PlayerRoster.field_d[param0], true);
         if (param1 != 7758) {
           field_a = (BitmapFont) null;

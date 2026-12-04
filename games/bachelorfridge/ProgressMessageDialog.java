@@ -140,10 +140,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_hb = (BitmapFont) null;
           }
           if (!this.field_ib) {
-            eea.openAppletRelativePage((byte) 127, "tochangedisplayname.ws", CreatureFeedingTutorialLesson.d(-31768));
+            ChatVisibilityState.openAppletRelativePage((byte) 127, "tochangedisplayname.ws", CreatureFeedingTutorialLesson.d(-31768));
             return;
           }
-          ep.queueAccountUiAction(3, 8192);
+          FridgeDirtLevelState.queueAccountUiAction(3, 8192);
           this.closeDialog(-106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

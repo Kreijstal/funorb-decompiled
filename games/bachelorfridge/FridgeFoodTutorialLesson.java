@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FridgeFoodTutorialLesson extends TutorialLesson {
-    static cf field_l;
+    static HomingMissilePhase field_l;
     static boolean field_m;
 
     final static void e(int param0) {
@@ -92,7 +92,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
 
     public static void releaseStatics(int param0) {
         if (param0 != -46) {
-          field_l = (cf) null;
+          field_l = (HomingMissilePhase) null;
           field_l = null;
           return;
         }
@@ -121,10 +121,10 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
         if (param1 == 73) {
           return;
         }
-        field_l = (cf) null;
+        field_l = (HomingMissilePhase) null;
     }
 
     static {
-        field_l = new cf();
+        field_l = new HomingMissilePhase();
     }
 }

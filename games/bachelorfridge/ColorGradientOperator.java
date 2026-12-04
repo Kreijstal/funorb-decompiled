@@ -169,7 +169,7 @@ final class ColorGradientOperator extends TextureOperator {
         if (mc.field_g.field_R != 0) {
           StickySpecial.field_p = true;
         }
-        if (ae.field_a.field_R != 0 && (bha.field_l ||
+        if (RatedGameButtonState.field_a.field_R != 0 && (bha.field_l ||
           !(ProxySocketConnector.field_f <= 0) ||
           !(BananarangSpecial.field_r < 2) &&
           InvincibleEvent.field_q[12])) {

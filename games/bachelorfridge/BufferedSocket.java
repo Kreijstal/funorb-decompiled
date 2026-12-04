@@ -282,7 +282,7 @@ final class BufferedSocket implements Runnable {
         int var19Lifetime1Lifetime1;
         var23 = BachelorFridge.field_y;
         try {
-          DreamsAnimation.a(true, param4);
+          DreamsAnimation.ensureRasterScratchCapacity(true, param4);
           var7_int = 0;
           var8 = param4 - param1;
           if (var8 < 0) {
@@ -300,10 +300,10 @@ final class BufferedSocket implements Runnable {
           if (SpriteTileOperator.field_q <= param0 &&
             param0 <= GreenCreatureParticleBurst.field_n) {
             var39 = ShapeRasterState.field_b[param0];
-            var16 = IntHashTable.a(DualLinkNode.field_l, param3 - param4, SnowAnimation.field_x, 0);
-            var17 = IntHashTable.a(DualLinkNode.field_l, param3 + param4, SnowAnimation.field_x, param2 - 170);
-            var18 = IntHashTable.a(DualLinkNode.field_l, -var8 + param3, SnowAnimation.field_x, param2 ^ 170);
-            var19 = IntHashTable.a(DualLinkNode.field_l, var8 + param3, SnowAnimation.field_x, param2 - 170);
+            var16 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 - param4, SnowAnimation.field_x, 0);
+            var17 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 + param4, SnowAnimation.field_x, param2 - 170);
+            var18 = IntHashTable.clampToRange(DualLinkNode.field_l, -var8 + param3, SnowAnimation.field_x, param2 ^ 170);
+            var19 = IntHashTable.clampToRange(DualLinkNode.field_l, var8 + param3, SnowAnimation.field_x, param2 - 170);
             TargetedAttackEvent.fillRasterSpan(param5, var16, var39, 7, var18);
             TargetedAttackEvent.fillRasterSpan(param6, var18, var39, param2 - 163, var19);
             TargetedAttackEvent.fillRasterSpan(param5, var19, var39, 7, var17);
@@ -332,10 +332,10 @@ final class BufferedSocket implements Runnable {
                 GreenCreatureParticleBurst.field_n >= var15) {
                 if (var8 > var9) {
                   var17Lifetime1 = FridgeFoodItem.field_l[var9];
-                  var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, param2 - 170);
-                  var19Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 - var7_int, SnowAnimation.field_x, 0);
-                  var20 = IntHashTable.a(DualLinkNode.field_l, param3 + var17Lifetime1, SnowAnimation.field_x, 0);
-                  var21 = IntHashTable.a(DualLinkNode.field_l, -var17Lifetime1 + param3, SnowAnimation.field_x, 0);
+                  var18Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, param2 - 170);
+                  var19Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 - var7_int, SnowAnimation.field_x, 0);
+                  var20 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 + var17Lifetime1, SnowAnimation.field_x, 0);
+                  var21 = IntHashTable.clampToRange(DualLinkNode.field_l, -var17Lifetime1 + param3, SnowAnimation.field_x, 0);
                   if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
                     var40 = ShapeRasterState.field_b[var16Lifetime1];
                     TargetedAttackEvent.fillRasterSpan(param5, var19Lifetime1, var40, 7, var21);
@@ -349,8 +349,8 @@ final class BufferedSocket implements Runnable {
                     TargetedAttackEvent.fillRasterSpan(param5, var20, var41, 7, var18Lifetime1);
                   }
                 } else {
-                  var17Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, 0);
-                  var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var7_int + param3, SnowAnimation.field_x, 0);
+                  var17Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, 0);
+                  var18Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, -var7_int + param3, SnowAnimation.field_x, 0);
                   if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
                     TargetedAttackEvent.fillRasterSpan(param5, var18Lifetime1, ShapeRasterState.field_b[var16Lifetime1], 7, var17Lifetime1);
                   }
@@ -376,8 +376,8 @@ final class BufferedSocket implements Runnable {
             if (SnowAnimation.field_x < var18Lifetime1Lifetime1) {
               continue;
             }
-            var17Lifetime1Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var17Lifetime1Lifetime1, SnowAnimation.field_x, param2 ^ 170);
-            var18Lifetime1Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var18Lifetime1Lifetime1, SnowAnimation.field_x, 0);
+            var17Lifetime1Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, var17Lifetime1Lifetime1, SnowAnimation.field_x, param2 ^ 170);
+            var18Lifetime1Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, var18Lifetime1Lifetime1, SnowAnimation.field_x, 0);
             if (var7_int >= var8) {
               if (var16Lifetime1Lifetime1 <= GreenCreatureParticleBurst.field_n) {
                 TargetedAttackEvent.fillRasterSpan(param5, var18Lifetime1Lifetime1, ShapeRasterState.field_b[var16Lifetime1Lifetime1], 7, var17Lifetime1Lifetime1);
@@ -394,8 +394,8 @@ final class BufferedSocket implements Runnable {
               stackIn_38_0 = var11;
             }
             var19Lifetime1Lifetime1 = stackIn_38_0;
-            var20Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 + var19Lifetime1Lifetime1, SnowAnimation.field_x, 0);
-            var21Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var19Lifetime1Lifetime1 + param3, SnowAnimation.field_x, 0);
+            var20Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, param3 + var19Lifetime1Lifetime1, SnowAnimation.field_x, 0);
+            var21Lifetime1 = IntHashTable.clampToRange(DualLinkNode.field_l, -var19Lifetime1Lifetime1 + param3, SnowAnimation.field_x, 0);
             if (GreenCreatureParticleBurst.field_n >= var16Lifetime1Lifetime1) {
               var42 = ShapeRasterState.field_b[var16Lifetime1Lifetime1];
               TargetedAttackEvent.fillRasterSpan(param5, var18Lifetime1Lifetime1, var42, 7, var21Lifetime1);

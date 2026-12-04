@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class QuarterWaveTrigTable {
     static int[] field_b;
     static boolean field_a;
     static QuickChatParameterType field_d;

@@ -7,7 +7,7 @@ final class LobbyOptionWidget extends UiComponent {
 
     final static void refreshFridgeSurfaceSprites(byte param0) {
         int var1 = 20 % ((-9 - param0) / 54);
-        RestoreBaseTileFlags.rebuildFridgeDirtSprites(new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y)), 6, ep.field_m);
+        RestoreBaseTileFlags.rebuildFridgeDirtSprites(new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y)), 6, FridgeDirtLevelState.field_m);
     }
 
     LobbyOptionWidget(long param0, UiComponent param1, UiComponent param2, UiComponent param3, Sprite param4, String param5) {
@@ -201,7 +201,7 @@ final class LobbyOptionWidget extends UiComponent {
             SoftwareRasterizer.clear();
             FullscreenNoticeType.field_b.drawText(param2, 5, 3 + FullscreenNoticeType.field_b.field_u, 0, -1);
             SoftwareRasterizer.setTarget(var12, var7, var8);
-            HomingMissileEvent.d((byte) -111);
+            HomingMissileEvent.restoreSavedRasterClipBounds((byte) -111);
             if (param4) {
               LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) -62);
             }

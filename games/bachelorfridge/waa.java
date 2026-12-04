@@ -30,7 +30,7 @@ final class waa {
         return BagpipeAnimation.field_w;
     }
 
-    final static void b(boolean param0) {
+    final static void resetArchiveConnectionErrors(boolean param0) {
         HomingMissileAnimation.field_G.field_e = 0;
         HomingMissileAnimation.field_G.field_k = 0;
         if (param0) {

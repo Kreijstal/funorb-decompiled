@@ -159,7 +159,7 @@ class SpriteSampleOperator extends TextureOperator {
             pt.field_a[var8 - 2] = var6;
             MessageMenuActionCodes.field_l[var8 - 2] = 0;
             MembershipBenefitsPriceSpriteState.field_a[0] = 1;
-            pt.field_a[-1 + var8] = ala.field_d;
+            pt.field_a[-1 + var8] = EmailUpdateMessages.field_d;
             MessageMenuActionCodes.field_l[-1 + var8] = 1;
             MembershipBenefitsPriceSpriteState.field_a[1] = 2;
           } else {
@@ -178,7 +178,7 @@ class SpriteSampleOperator extends TextureOperator {
               pt.field_a[var9] = db.field_b[var9];
             }
             pt.field_a[-2 + var8] = "";
-            pt.field_a[-1 + var8] = ala.field_d;
+            pt.field_a[-1 + var8] = EmailUpdateMessages.field_d;
             MessageMenuActionCodes.field_l[-1 + var8] = 0;
             MembershipBenefitsPriceSpriteState.field_a[0] = 2;
           }

@@ -41,7 +41,7 @@ final class IncomingAnimation extends EventAnimation {
         int var5 = 0;
         try {
           this.field_E = param1;
-          this.field_w = dba.field_a;
+          this.field_w = ArchiveClientPollState.field_a;
           this.field_l = 75;
           this.field_D = StripedProgressWidget.field_F.toRgbSprite();
           var3_int = this.screen.field_h.width;
@@ -93,7 +93,7 @@ final class IncomingAnimation extends EventAnimation {
         if (this.field_y.isLinked((byte) -106)) {
           return false;
         }
-        if (this.field_w == dba.field_a) {
+        if (this.field_w == ArchiveClientPollState.field_a) {
           this.field_x = new qn(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.field_x.attachTileEffect(0);
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
@@ -110,7 +110,7 @@ final class IncomingAnimation extends EventAnimation {
         }
         if (this.field_l == 65 &&
           TargetedAttackEvent.field_x == this.field_w) {
-          MartyrAnimation.a(30, (byte) 127);
+          MartyrAnimation.playIndexedSoundEffect(30, (byte) 127);
         }
         fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;

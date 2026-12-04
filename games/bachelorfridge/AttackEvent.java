@@ -136,9 +136,9 @@ class AttackEvent extends CreatureEvent {
 
     final static void a(byte param0, boolean param1) {
         if (param0 >= 84) {
-          if (null != jea.field_c) {
+          if (null != MeshFaceNormal.field_c) {
             SoftwareRasterizer.darkenRectangle(SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, -SoftwareRasterizer.field_f + SoftwareRasterizer.field_h, SoftwareRasterizer.field_k - SoftwareRasterizer.field_j);
-            jea.field_c.drawComponentTree(param1, 7802);
+            MeshFaceNormal.field_c.drawComponentTree(param1, 7802);
           }
           return;
         }
@@ -173,7 +173,7 @@ class AttackEvent extends CreatureEvent {
             if (var4 < 0) {
               return;
             }
-            this.field_o.addLast(TBomberAnimation.a((byte) 102, param1), true);
+            this.field_o.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param1), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

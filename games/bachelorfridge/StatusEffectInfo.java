@@ -41,7 +41,7 @@ final class StatusEffectInfo {
           SplitAnimation.field_v = 0;
           if (kaa.field_m != 1 &&
             kaa.field_m != -3) {
-            OneEvent.c(0, -114);
+            OneEvent.setHoveredFoodIconIndex(0, -114);
           }
           if (!param0) {
             field_h = (String) null;
@@ -49,7 +49,7 @@ final class StatusEffectInfo {
           if (ByteStorage.field_b) {
             ByteStorage.field_b = false;
             gs.field_f = null;
-            dj.field_c = null;
+            ActiveBattleScreenState.field_c = null;
             UiComponent.field_fb = null;
             BananarangAnimation.e(17035);
             OhNoEvent.d(34);
@@ -109,7 +109,7 @@ final class StatusEffectInfo {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean hasActiveClientView(boolean param0) {
         boolean stackIn_6_0 = false;
         if (!param0) {
           return true;
@@ -118,7 +118,7 @@ final class StatusEffectInfo {
         return stackIn_6_0;
     }
 
-    final static ResourceArchive a(int param0, boolean param1, int param2, boolean param3, int param4) {
+    final static ResourceArchive createClientResourceArchive(int param0, boolean param1, int param2, boolean param3, int param4) {
         if (param2 != 0) {
           StatusEffectInfo.a(false);
         }
@@ -128,7 +128,7 @@ final class StatusEffectInfo {
     public static void releaseStatics(int param0) {
         field_f = null;
         if (param0 != 2) {
-          StatusEffectInfo.b(true);
+          StatusEffectInfo.hasActiveClientView(true);
         }
         field_g = null;
         field_h = null;

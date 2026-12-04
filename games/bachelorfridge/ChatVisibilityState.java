@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eea {
+final class ChatVisibilityState {
     static Sprite field_a;
     static String field_c;
     static boolean field_b;
@@ -21,7 +21,7 @@ final class eea {
           try {
             if (param0 != 127) {
               var4 = (java.applet.Applet) null;
-              eea.openAppletRelativePage((byte) 106, (String) null, (java.applet.Applet) null);
+              ChatVisibilityState.openAppletRelativePage((byte) 106, (String) null, (java.applet.Applet) null);
             }
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
@@ -83,7 +83,7 @@ final class eea {
             var4.field_vb != null) {
             return true;
           }
-          stackIn_8_0 = (null != SnowAnimation.field_w) && (ImageProducerRasterBuffer.a(param1, 28791) != null);
+          stackIn_8_0 = (null != SnowAnimation.field_w) && (ImageProducerRasterBuffer.findLobbyPlayerById(param1, 28791) != null);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

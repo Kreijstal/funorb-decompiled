@@ -100,7 +100,7 @@ final class BattleScreen extends BattleScreenBase {
     }
 
     final void clearCreatureSelection(int param0) {
-        RasterBuffer.a(param0, 7758);
+        RasterBuffer.playBattleSound(param0, 7758);
         this.field_l = false;
         lf.field_c = 1;
         this.field_J = false;
@@ -203,7 +203,7 @@ final class BattleScreen extends BattleScreenBase {
           }
           this.field_P = param1;
           if (this.field_P != null) {
-            RasterBuffer.a(33, 7758);
+            RasterBuffer.playBattleSound(33, 7758);
             this.field_q = param1.field_s.tileX;
             this.field_E = param1.field_s.tileY;
             this.field_s.centerBoardOnTile((byte) -57, param1.field_s.tileY, param1.field_s.tileX);
@@ -371,7 +371,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_y.a(65793);
           } else {
             NoEffectSpecialEvent.field_r.draw(120, 100);
-            TileCaptureFlash.field_g.drawParagraph(cba.field_b, 230, 160, 200, 200, 16777215, -1, 1, 0, 14);
+            TileCaptureFlash.field_g.drawParagraph(BagAndTileDropSprites.field_b, 230, 160, 200, 200, 16777215, -1, 1, 0, 14);
           }
           if (null != this.field_A) {
             this.field_A.draw(false);
@@ -385,7 +385,7 @@ final class BattleScreen extends BattleScreenBase {
             qn.field_g.draw(-qn.field_g.field_q + 640, 0);
             if (this.field_n >= 0 &&
               !this.field_cb) {
-              var3 = (int)(Math.sin((double)dj.field_c.field_L / 10.0 * 0.5) * 5.0);
+              var3 = (int)(Math.sin((double)ActiveBattleScreenState.field_c.field_L / 10.0 * 0.5) * 5.0);
               var4 = 1;
               for (var5 = 0; var5 < this.field_G.length; var5++) {
                 stackIn_17_0 = null;
@@ -402,14 +402,14 @@ final class BattleScreen extends BattleScreenBase {
               if (this.field_C.field_T) {
                 ShieldSpecial.field_s.draw(574, 64);
               }
-              b.field_t.drawParagraph(NetworkGameClient.field_q, 580, 41, 40, 30, 0, -1, 1, 0, 10);
+              AnimatedSpriteParticle.field_t.drawParagraph(NetworkGameClient.field_q, 580, 41, 40, 30, 0, -1, 1, 0, 10);
             }
             if (null != this.field_G) {
               this.drawLocalRoster(-1);
             }
             if (this.field_n < 0) {
-              ShuffleSpecial.field_r.draw(-ShuffleSpecial.field_r.field_q + b.field_t.stringWidth(BufferedSocket.field_a) + 20, 5);
-              b.field_t.drawText(BufferedSocket.field_a, 5, -8 + b.field_t.field_u, 0, -1);
+              ShuffleSpecial.field_r.draw(-ShuffleSpecial.field_r.field_q + AnimatedSpriteParticle.field_t.stringWidth(BufferedSocket.field_a) + 20, 5);
+              AnimatedSpriteParticle.field_t.drawText(BufferedSocket.field_a, 5, -8 + AnimatedSpriteParticle.field_t.field_u, 0, -1);
             }
             if (this.field_Y != null &&
               this.field_Y[0] != null) {
@@ -674,7 +674,7 @@ final class BattleScreen extends BattleScreenBase {
         ScavengerAnimation.field_w.draw(var3, 4 - ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb);
         for (var4 = 0; var4 < this.field_h.playerCount; var4++) {
           var5 = var4 * 132 + 40;
-          b.field_t.drawCentred(this.field_h.field_y[var4], var3 + (var5 + 67), 10 - ScavengerAnimation.field_w.field_p + (SoundCache.field_a.field_rb + 12), var4 + 2, -1);
+          AnimatedSpriteParticle.field_t.drawCentred(this.field_h.field_y[var4], var3 + (var5 + 67), 10 - ScavengerAnimation.field_w.field_p + (SoundCache.field_a.field_rb + 12), var4 + 2, -1);
           SoftwareRasterizer.fillRoundedRectangleAlpha(7 + (var3 + var5), 14 - ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb + 10, 130, 16, 7, 65793, 128);
           if (this.field_h.field_o == 1) {
             for (var6 = 0; 7 > var6; var6++) {
@@ -698,13 +698,13 @@ final class BattleScreen extends BattleScreenBase {
             }
           }
           if (this.field_h.hasPlayerOfferedDraw((byte) -60, var4)) {
-            b.field_t.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_y[var4]}, DisableSpecial.field_p), 72 + var3 + (var5 - 5), 50 + SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p, 0, -1);
+            AnimatedSpriteParticle.field_t.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_y[var4]}, DisableSpecial.field_p), 72 + var3 + (var5 - 5), 50 + SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p, 0, -1);
           } else {
             if (this.field_h.hasPlayerResigned((byte) 106, var4)) {
-              b.field_t.drawCentred(ZombiesAnimation.field_w, 72 + (-5 + var5 + var3), 26 + (-ScavengerAnimation.field_w.field_p + (SoundCache.field_a.field_rb + 24)), 0, -1);
+              AnimatedSpriteParticle.field_t.drawCentred(ZombiesAnimation.field_w, 72 + (-5 + var5 + var3), 26 + (-ScavengerAnimation.field_w.field_p + (SoundCache.field_a.field_rb + 24)), 0, -1);
             } else {
               if (this.field_h.rosters[var4].field_c) {
-                b.field_t.drawCentred(cf.field_a, 72 + (-5 + var3 + var5), 50 + (SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p), 0, -1);
+                AnimatedSpriteParticle.field_t.drawCentred(HomingMissilePhase.field_a, 72 + (-5 + var3 + var5), 50 + (SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p), 0, -1);
               }
             }
           }
@@ -713,7 +713,7 @@ final class BattleScreen extends BattleScreenBase {
 
     private final void createBattleControls(int param0, CreatureProfile[] param1) {
         try {
-          this.field_z = mka.a(13558251, param0, 13558251, (byte) -128, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
+          this.field_z = FridgeRouteNode.createStyledWidget(13558251, param0, 13558251, (byte) -128, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           this.field_z.field_db = BattleState.field_I;
           this.field_z.field_eb = WidgetStyle.field_w;
           this.field_z.field_A = RageSpecial.field_p;
@@ -936,7 +936,7 @@ final class BattleScreen extends BattleScreenBase {
         int[] var6;
         int[] var7;
         var5 = BachelorFridge.field_y;
-        RasterBuffer.a(10, 7758);
+        RasterBuffer.playBattleSound(10, 7758);
         int fieldTemp$1 = this.field_U;
         this.field_U = this.field_U + 1;
         this.field_Y[fieldTemp$1] = this.field_Z;
@@ -1053,7 +1053,7 @@ final class BattleScreen extends BattleScreenBase {
             var8 = -7 + var2;
             var9 = 11;
             if (!var6.field_s.isDown(param0 ^ -111)) {
-              b.field_t.drawText("" + var7.field_v, var8 - 4, 6 + var9, 2 + this.field_n, -1);
+              AnimatedSpriteParticle.field_t.drawText("" + var7.field_v, var8 - 4, 6 + var9, 2 + this.field_n, -1);
             }
             var2 += 40;
           }
@@ -1365,10 +1365,10 @@ final class BattleScreen extends BattleScreenBase {
                 var5_ref_jha = new TileCaptureFlash(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
                 ((TileEffect) ((Object) var5_ref_jha)).attachTileEffect(0);
               } else {
-                TextFieldValidator.a((byte) -52, 15);
+                TextFieldValidator.playCreatureSound((byte) -52, 15);
               }
             } else {
-              TextFieldValidator.a((byte) -53, 16);
+              TextFieldValidator.playCreatureSound((byte) -53, 16);
               var5_ref_nj = new RisingTileIconEffect(this, param0.field_s.tileX, param0.field_s.tileY, BuffVendorAnimation.field_w[var13.terrain].field_f);
               ((TileEffect) ((Object) var5_ref_nj)).attachTileEffect(0);
             }
@@ -1399,9 +1399,9 @@ final class BattleScreen extends BattleScreenBase {
               var10 = new TileCaptureFlash(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
               ((TileEffect) ((Object) var10)).attachTileEffect(0);
               if (param0.field_s.ownerIndex != this.field_n) {
-                TextFieldValidator.a((byte) -117, 18);
+                TextFieldValidator.playCreatureSound((byte) -117, 18);
               } else {
-                TextFieldValidator.a((byte) 43, 17);
+                TextFieldValidator.playCreatureSound((byte) 43, 17);
               }
             }
           }
@@ -1539,7 +1539,7 @@ final class BattleScreen extends BattleScreenBase {
             CreatureActor var4 = (CreatureActor) null;
             this.showCreatureDetails((CreatureActor) null, (byte) -47);
           }
-          RasterBuffer.a(10, param1 ^ -7759);
+          RasterBuffer.playBattleSound(10, param1 ^ -7759);
           this.field_db = param0;
           var5 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(116, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           this.field_P.queueFloatingCreatureText(16776960, 41, var5.name);
@@ -1737,7 +1737,7 @@ final class BattleScreen extends BattleScreenBase {
           }
           this.field_l = false;
           this.field_ab = false;
-          RasterBuffer.a(10, 7758);
+          RasterBuffer.playBattleSound(10, 7758);
           this.field_db = param1;
           var6 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-103, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           var3 = var6;
@@ -2121,7 +2121,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_J) {
           if (!this.hasPointerMovedPastClickThreshold(-3985)) {
             this.clearCreatureSelection(10);
-            RasterBuffer.a(34, 7758);
+            RasterBuffer.playBattleSound(34, 7758);
             this.field_f = 5;
           }
           this.field_B = -1;
@@ -2174,7 +2174,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_J = false;
             this.field_e.submitBattleOrders(false, this.field_Y, this.field_h.field_A);
             Crc32Table.a(22, (byte) 103);
-            RasterBuffer.a(35, 7758);
+            RasterBuffer.playBattleSound(35, 7758);
           }
           this.field_k = this.field_k - 1;
         }
@@ -2235,7 +2235,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_e.submitBattleOrders(false, this.field_Y, this.field_h.field_A);
         }
         if (this.field_p == 250) {
-          RasterBuffer.a(36, 7758);
+          RasterBuffer.playBattleSound(36, 7758);
         }
         if (this.field_n >= 0 &&
           (this.field_h.rosters[this.field_n].field_c ||
@@ -2565,7 +2565,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_P.field_s.hasStatus(8, (byte) 55)) {
             return;
           }
-          RasterBuffer.a(10, 7758);
+          RasterBuffer.playBattleSound(10, 7758);
           this.field_ab = false;
           this.field_w = false;
           this.field_l = true;

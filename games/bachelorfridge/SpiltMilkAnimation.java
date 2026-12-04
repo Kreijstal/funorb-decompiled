@@ -70,7 +70,7 @@ final class SpiltMilkAnimation extends EventAnimation {
         if (25 != this.field_l) {
           return false;
         }
-        MartyrAnimation.a(69, (byte) 127);
+        MartyrAnimation.playIndexedSoundEffect(69, (byte) 127);
         this.b(true);
         return false;
     }

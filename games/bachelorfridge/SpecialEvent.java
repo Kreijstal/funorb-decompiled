@@ -6,7 +6,7 @@ abstract class SpecialEvent extends CreatureEvent {
     static CreaturePartAnimationReference[][] field_n;
     IntrusiveDeque effects;
 
-    public static void c(int param0) {
+    public static void clearCreaturePartAnimationCache(int param0) {
         if (param0 == 15) {
           field_n = (CreaturePartAnimationReference[][]) null;
           return;

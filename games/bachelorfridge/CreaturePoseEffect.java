@@ -161,7 +161,7 @@ final class CreaturePoseEffect extends EventEffect {
               var10 = 2;
               if (WeightedObjectCache.field_h != null) {
                 if (RestoreBaseTileFlags.field_o == null) {
-                  ala.field_b = new boolean[ld.field_q];
+                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
                   RestoreBaseTileFlags.field_o = new byte[ld.field_q];
                 }
                 var11 = 0;
@@ -170,7 +170,7 @@ final class CreaturePoseEffect extends EventEffect {
                     var10 = 0;
                     break;
                   }
-                  ala.field_b[var11] = false;
+                  EmailUpdateMessages.field_b[var11] = false;
                   var11++;
                 } while (var19 == 0);
                 scanLoop1: while (true) {
@@ -233,7 +233,7 @@ final class CreaturePoseEffect extends EventEffect {
                             }
                             var15 += 2;
                           }
-                          ala.field_b[var14] = true;
+                          EmailUpdateMessages.field_b[var14] = true;
                           break;
                         }
                         var12++;
@@ -265,7 +265,7 @@ final class CreaturePoseEffect extends EventEffect {
                   var13 = 0;
                   while (true) {
                     if (ld.field_q > var13) {
-                      stackOut_79_0 = ala.field_b[var13];
+                      stackOut_79_0 = EmailUpdateMessages.field_b[var13];
                       stackIn_87_0 = stackOut_79_0 ? 1 : 0;
                       stackIn_80_0 = stackOut_79_0;
                       if (var19 == 0) {

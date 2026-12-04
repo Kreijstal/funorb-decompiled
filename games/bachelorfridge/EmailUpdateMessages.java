@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ala {
+final class EmailUpdateMessages {
     static Sprite[] field_a;
     static boolean[] field_b;
     static String field_d;
@@ -19,7 +19,7 @@ final class ala {
         try {
           LinkWidgetRenderer.a(param1, true, (byte) 73);
           if (param0 != 26219) {
-            ala.releaseStatics(101);
+            EmailUpdateMessages.releaseStatics(101);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ala.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

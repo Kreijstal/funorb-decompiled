@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class HomingMissilePhase {
     static String field_a;
     static UiComponent field_b;
 
@@ -26,7 +26,7 @@ final class cf {
           if (param3 >= 13) {
             return;
           }
-          cf.releaseStatics(-81);
+          HomingMissilePhase.releaseStatics(-81);
           return;
         }
         if (-3 == param1) {
@@ -34,7 +34,7 @@ final class cf {
           if (param3 >= 13) {
             return;
           }
-          cf.releaseStatics(-81);
+          HomingMissilePhase.releaseStatics(-81);
           return;
         }
         if (-2 == param1) {
@@ -42,7 +42,7 @@ final class cf {
           if (param3 >= 13) {
             return;
           }
-          cf.releaseStatics(-81);
+          HomingMissilePhase.releaseStatics(-81);
           return;
         }
         if (param2) {
@@ -52,14 +52,14 @@ final class cf {
           if (param3 >= 13) {
             return;
           }
-          cf.releaseStatics(-81);
+          HomingMissilePhase.releaseStatics(-81);
           return;
         }
         LevitateSpecial.field_p[param1].drawMenu(9);
         if (param3 >= 13) {
           return;
         }
-        cf.releaseStatics(-81);
+        HomingMissilePhase.releaseStatics(-81);
     }
 
     static {

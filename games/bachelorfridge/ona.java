@@ -104,7 +104,7 @@ final class ona extends UiComponent {
         }
     }
 
-    final static boolean c(int param0, int param1) {
+    final static boolean isPowerOfTwoOrZero(int param0, int param1) {
         if (param1 != 34) {
           ona.releaseStatics(87);
         }

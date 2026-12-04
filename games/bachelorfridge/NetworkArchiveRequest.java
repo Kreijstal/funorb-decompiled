@@ -193,7 +193,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             NetworkArchiveRequest.a(1, -126, -56, (byte) -48, -64, (String) null, -14, 77, -120);
           }
           if (param0 == 6) {
-            stackIn_9_0 = ed.field_c;
+            stackIn_9_0 = QuarterWaveTrigTable.field_c;
             return stackIn_9_0;
           }
           if (param0 == 7) {
@@ -252,7 +252,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         bga var4_ref_bga = null;
         Object var5 = null;
         int var6 = 0;
-        fm var9 = null;
+        MeshProjectionScratch var9 = null;
         BitPacketBuffer var10 = null;
         byte[] var14 = null;
         var6 = BachelorFridge.field_y;
@@ -263,7 +263,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (0 == var2) {
-            var9 = (fm) (us.field_e.beginForward((byte) 90));
+            var9 = (MeshProjectionScratch) (us.field_e.beginForward((byte) 90));
             if (var9 == null) {
               vc.a((byte) -118);
               return;

@@ -12,7 +12,7 @@ final class lv extends iha {
         IntPoint var5 = null;
         mw var6 = null;
         int var7 = BachelorFridge.field_y;
-        RasterBuffer.a(37, 7758);
+        RasterBuffer.playBattleSound(37, 7758);
         IntPoint[] var8 = this.field_n;
         IntPoint[] var2 = var8;
         int var3 = -71 % ((param0 - 71) / 47);

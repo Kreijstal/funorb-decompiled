@@ -104,7 +104,7 @@ final class ScavengerAnimation extends EventAnimation {
           if (param0 != -60) {
             field_w = (Sprite) null;
           }
-          DreamsAnimation.a(true, param1);
+          DreamsAnimation.ensureRasterScratchCapacity(true, param1);
           var7_int = 0;
           var8 = -param2 + param1;
           if (var8 < 0) {

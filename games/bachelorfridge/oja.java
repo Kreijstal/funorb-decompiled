@@ -20,11 +20,11 @@ final class oja {
           field_a = null;
           return;
         }
-        oja.a((byte) 92, 'R');
+        oja.characterToString((byte) 92, 'R');
         field_a = null;
     }
 
-    final static String a(byte param0, char param1) {
+    final static String characterToString(byte param0, char param1) {
         int var2 = 31 % ((-50 - param0) / 44);
         return String.valueOf(param1);
     }

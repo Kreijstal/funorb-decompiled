@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae {
+final class RatedGameButtonState {
     static UiComponent field_a;
 
     final static UiComponent getLobbyGameListContent(boolean param0) {
         if (!param0) {
-          ae.getLobbyGameListContent(false);
+          RatedGameButtonState.getLobbyGameListContent(false);
           return LocalizedTextResources.field_m.field_vb;
         }
         return LocalizedTextResources.field_m.field_vb;

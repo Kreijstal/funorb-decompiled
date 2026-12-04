@@ -88,30 +88,30 @@ abstract class MeshObject {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, param5 + var11);
           param6.drawAdditive(-1 + param4, -1 + param0, param1);
           param6.drawAdditive(-1 + param4, param0 + 1, param1);
-          SoftwareRasterizer.restoreClip(ie.field_b);
+          SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           SoftwareRasterizer.intersectClip(var9_int + 1, 0, var10 + 1, var11 + param5);
           param6.drawAdditive(param4 + 1, -1 + param0, param1);
           param6.drawAdditive(1 + param4, param0 + 1, param1);
-          SoftwareRasterizer.restoreClip(ie.field_b);
+          SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           var9_intLifetime1 = -param8 + (-param2 + param4) + param6.field_t + param6.field_q;
           var10Lifetime1 = -param3 + (param6.field_q + param6.field_t + param4 - param2);
           SoftwareRasterizer.intersectClip(var9_intLifetime1, var11 - param5, var10Lifetime1, 480);
           param6.drawAdditive(-1 + param4, param0 - 1, param1);
           param6.drawAdditive(-1 + param4, param0 + 1, param1);
-          SoftwareRasterizer.restoreClip(ie.field_b);
+          SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           SoftwareRasterizer.intersectClip(var9_intLifetime1 + 1, -param5 + var11, var10Lifetime1 + 1, 480);
           param6.drawAdditive(param4 + 1, -1 + param0, param1);
           if (param7 != -3702) {
             field_a = false;
           }
           param6.drawAdditive(1 + param4, 1 + param0, param1);
-          SoftwareRasterizer.restoreClip(ie.field_b);
+          SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iaa.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedMeshReference(byte param0) {
         field_b = null;
         if (param0 > 85) {
           return;

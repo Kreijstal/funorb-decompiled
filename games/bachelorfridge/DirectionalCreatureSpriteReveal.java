@@ -23,7 +23,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
         return true;
     }
 
-    public static void c(int param0) {
+    public static void clearCreatureRevealResources(int param0) {
         field_k = (int[][][]) null;
         field_i = null;
         if (param0 == 4177) {

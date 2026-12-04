@@ -45,12 +45,12 @@ abstract class CreatureEvent extends BattleUpdate {
         if (param0 != 62) {
           return;
         }
-        if (b.field_u >= 224) {
+        if (AnimatedSpriteParticle.field_u >= 224) {
           di.a(true, 256);
           return;
         }
-        int var1 = b.field_u % 32;
-        di.a(true, -var1 + 32 + b.field_u);
+        int var1 = AnimatedSpriteParticle.field_u % 32;
+        di.a(true, -var1 + 32 + AnimatedSpriteParticle.field_u);
     }
 
     final static boolean pollIncomingBytes(int param0, int param1) {
@@ -71,7 +71,7 @@ abstract class CreatureEvent extends BattleUpdate {
                 vc.a((byte) -106);
                 return false;
               }
-              if (30000L >= TileOperator.e(param1 ^ -9109)) {
+              if (30000L >= TileOperator.getConnectionElapsedMillis(param1 ^ -9109)) {
                 return false;
               }
               vc.a((byte) -106);

@@ -87,7 +87,7 @@ final class FlyCaptureAnimation extends AnimationNode {
         int var2 = 112 % ((71 - param0) / 47);
         if (!this.field_q) {
           this.field_q = true;
-          MartyrAnimation.a(43, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(43, (byte) 126);
         }
         if (this.field_j) {
           this.addChild(27799, new TileEffectAnimation(this.field_l));

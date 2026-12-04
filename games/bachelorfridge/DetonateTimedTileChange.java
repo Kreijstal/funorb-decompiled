@@ -494,13 +494,13 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                 WeightedObjectCache.field_h != null && (!param3 ||
                 !ChargeAttackEvent.field_y)) {
                 if (null == RestoreBaseTileFlags.field_o) {
-                  ala.field_b = new boolean[ld.field_q];
+                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
                   RestoreBaseTileFlags.field_o = new byte[ld.field_q];
                 }
                 ShieldSpecial.field_q = false;
                 uu.field_yb = false;
                 for (var17_int = 0; var17_int < var7; var17_int++) {
-                  ala.field_b[var17_int] = false;
+                  EmailUpdateMessages.field_b[var17_int] = false;
                 }
                 BoardChangeAnimation.a(0, param3, -96, var9, -1, param1, -1, var7);
                 if (2 <= BananarangSpecial.field_r &&
@@ -617,7 +617,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                     var21 = var22;
                   }
                   for (var24 = 0; var7 > var24; var24++) {
-                    if (ala.field_b[var24]) {
+                    if (EmailUpdateMessages.field_b[var24]) {
                       var25_ref = "</col>" + kka.field_k[var24] + "<col=A00000>";
                       var22 = var25_ref;
                       var21 = var22;

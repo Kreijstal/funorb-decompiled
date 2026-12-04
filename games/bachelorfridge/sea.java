@@ -28,14 +28,14 @@ final class sea implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        dia var11 = null;
+        ReportTextField var11 = null;
         try {
-          if (param1 instanceof dia) {
+          if (param1 instanceof ReportTextField) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (dia) (stackIn_3_0);
+          var11 = (ReportTextField) (stackIn_3_0);
           if (var11 != null) {
             param4 = param4 & var11.field_z;
           }

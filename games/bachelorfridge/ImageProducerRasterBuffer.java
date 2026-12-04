@@ -68,7 +68,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static LobbyPlayerEntry a(long param0, int param1) {
+    final static LobbyPlayerEntry findLobbyPlayerById(long param0, int param1) {
         if (param1 != 28791) {
           return (LobbyPlayerEntry) null;
         }

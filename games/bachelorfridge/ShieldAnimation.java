@@ -64,7 +64,7 @@ final class ShieldAnimation extends EventAnimation {
         try {
           hi.field_a = param0;
           MembershipBenefitsPriceSpriteState.field_b = param1;
-          cba.field_d = param2;
+          BagAndTileDropSprites.field_d = param2;
           int var6_int = 68 % ((param5 - 1) / 47);
           um.field_d = param4;
           CreatureSpriteParticleEmitter.field_k = param3;

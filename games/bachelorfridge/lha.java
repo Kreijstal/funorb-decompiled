@@ -191,7 +191,7 @@ final class lha {
         this.field_f = (float)param0;
         this.field_d = (float)param1;
         this.field_g = param2;
-        RasterBuffer.a(4, 7758);
+        RasterBuffer.playBattleSound(4, 7758);
     }
 
     final static void b(byte param0) {

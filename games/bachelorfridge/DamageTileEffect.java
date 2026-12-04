@@ -19,7 +19,7 @@ final class DamageTileEffect extends EventEffect {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void logClientError(byte param0, String param1) {
         if (param0 >= -67) {
           return;
         }

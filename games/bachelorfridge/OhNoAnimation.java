@@ -48,7 +48,7 @@ final class OhNoAnimation extends EventAnimation {
           da.field_d.closeQuickChatSubmenus((byte) -118);
           if (param0 == -26) {
             if (gk.field_d != 0) {
-              ClamsEvent.d(param0 - 96);
+              ClamsEvent.resetChatInputMode(param0 - 96);
             }
             FullHealAnimation.field_x = 0;
             return;
@@ -57,7 +57,7 @@ final class OhNoAnimation extends EventAnimation {
         }
         if (param0 == -26) {
           if (gk.field_d != 0) {
-            ClamsEvent.d(param0 - 96);
+            ClamsEvent.resetChatInputMode(param0 - 96);
           }
           FullHealAnimation.field_x = 0;
           return;

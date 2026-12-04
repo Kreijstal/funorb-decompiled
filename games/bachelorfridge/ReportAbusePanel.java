@@ -103,7 +103,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 10) {
-            ReportAbusePanel.a(28);
+            ReportAbusePanel.clearReportPanelResources(28);
           }
           if (super.handleKey(param0 + 0, param1, param2, param3)) {
             return true;
@@ -131,7 +131,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         }
     }
 
-    public static void a(int param0) {
+    public static void clearReportPanelResources(int param0) {
         field_D = null;
         if (param0 != 26727) {
           QuickChatMenu var2 = (QuickChatMenu) null;

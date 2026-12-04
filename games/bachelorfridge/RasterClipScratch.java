@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie {
+final class RasterClipScratch {
     static int[] field_b;
     static int field_a;
 
-    final static EventEffect a(PacketBuffer param0, boolean param1) {
+    final static EventEffect decodeArmPetAttackEffect(PacketBuffer param0, boolean param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
         ArmPetAttackEffect stackIn_3_0 = null;
@@ -16,7 +16,7 @@ final class ie {
         try {
           if (param1) {
             var3 = (PacketBuffer) null;
-            ie.a((PacketBuffer) null, true);
+            RasterClipScratch.decodeArmPetAttackEffect((PacketBuffer) null, true);
           }
           stackIn_3_0 = new ArmPetAttackEffect();
           return (EventEffect) ((Object) stackIn_3_0);
@@ -34,10 +34,10 @@ final class ie {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRasterClipScratch(int param0) {
         if (param0 != 0) {
           PacketBuffer var2 = (PacketBuffer) null;
-          ie.a((PacketBuffer) null, true);
+          RasterClipScratch.decodeArmPetAttackEffect((PacketBuffer) null, true);
           field_b = null;
           return;
         }

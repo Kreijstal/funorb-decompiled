@@ -39,9 +39,9 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         if (this.field_g == 1) {
           this.field_f.field_v.setCreatureAnimationState((byte) 57, this.field_f.field_g.field_o.field_b, 0);
           if (this.field_n) {
-            RasterBuffer.a(29, 7758);
+            RasterBuffer.playBattleSound(29, 7758);
           } else {
-            RasterBuffer.a(30, 7758);
+            RasterBuffer.playBattleSound(30, 7758);
           }
         }
         if (40 >= this.field_g &&

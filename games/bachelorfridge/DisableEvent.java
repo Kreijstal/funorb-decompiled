@@ -281,7 +281,7 @@ final class DisableEvent extends SpecialEvent {
             if (0 > var2_int) {
               break;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
           this.field_q = qi.a(param0, (byte) 41);
         } catch (RuntimeException runtimeException) {

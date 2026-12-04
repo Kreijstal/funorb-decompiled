@@ -63,7 +63,7 @@ final class TileOperator extends TextureOperator {
         return var17;
     }
 
-    final static long e(int param0) {
+    final static long getConnectionElapsedMillis(int param0) {
         if (param0 != -9109) {
           FridgeCreature var2 = (FridgeCreature) null;
           TileOperator.a((FridgeCreature) null, (byte) 80);

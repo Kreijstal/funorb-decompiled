@@ -126,9 +126,9 @@ final class CreatureProfileDialog {
             this.field_m = new mj(100, 150, 440, 160, wja.field_n);
             return;
           }
-          RasterBuffer.a(14, 7758);
+          RasterBuffer.playBattleSound(14, 7758);
           if (!this.haveEqualMoveLoadouts(this.field_k, 0, BananarangEvent.field_s.field_g.field_m)) {
-            ep.a((byte) 42, BananarangEvent.field_s, this.field_l, this.field_e, BananarangEvent.field_s.field_g.field_m);
+            FridgeDirtLevelState.a((byte) 42, BananarangEvent.field_s, this.field_l, this.field_e, BananarangEvent.field_s.field_g.field_m);
           }
           if (this.field_l) {
             BananarangEvent.field_s.field_v.setAnimationSequence(false, 0, 0, true, -1);
@@ -175,7 +175,7 @@ final class CreatureProfileDialog {
                   break;
                 }
                 if (decompiledFrameCompleted0) {
-                  RasterBuffer.a(8, 7758);
+                  RasterBuffer.playBattleSound(8, 7758);
                   Crc32Table.a(17, (byte) 105);
                   BananarangEvent.field_s.field_g.field_m[var6] = this.field_x;
                   decompiledFrameRemainder0 = false;
@@ -184,7 +184,7 @@ final class CreatureProfileDialog {
               if ((decompiledFrameRemainder0) && (decompiledFrameCompleted0) && (-1 != this.field_x &&
                 this.containsMoveIndex(this.field_x, BananarangEvent.field_s.field_g.field_m, -126) && (this.field_x < 2 ||
                 BananarangEvent.field_s.field_g.field_g[-2 + this.field_x]))) {
-                RasterBuffer.a(9, 7758);
+                RasterBuffer.playBattleSound(9, 7758);
                 var4Lifetime1 = this.findMoveSlot(BananarangEvent.field_s.field_g.field_m, 0, this.field_x);
                 if (var4Lifetime1 != -1) {
                   BananarangEvent.field_s.field_g.field_m[var4Lifetime1] = -1;
@@ -201,7 +201,7 @@ final class CreatureProfileDialog {
           if (SleepAnimation.field_w[var7].field_T) {
             this.field_t = var7;
             if (SleepAnimation.field_w[var7].field_R == 1) {
-              RasterBuffer.a(9, 7758);
+              RasterBuffer.playBattleSound(9, 7758);
               BananarangEvent.field_s.field_g.field_m[this.field_t] = -1;
             }
           }
@@ -719,7 +719,7 @@ final class CreatureProfileDialog {
           ArrayOperations.copy(BananarangEvent.field_s.field_g.field_m, 0, this.field_k, 0, this.field_k.length);
           this.field_d = BananarangEvent.field_s.field_g.field_k;
           this.field_s = BananarangEvent.field_s.field_g.createCreatureModel((byte) -121);
-          BananarangEvent.field_v = mka.a(13558251, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
+          BananarangEvent.field_v = FridgeRouteNode.createStyledWidget(13558251, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           BananarangEvent.field_v.field_eb = WidgetStyle.field_w;
           BananarangEvent.field_v.field_A = RageSpecial.field_p;
           BananarangEvent.field_v.field_db = BattleState.field_I;
@@ -785,8 +785,8 @@ final class CreatureProfileDialog {
           ProgressDialog.field_U.setAsRasterTarget((byte) 125);
           this.field_s.setCreatureAnimationState((byte) 65, BananarangEvent.field_s.field_g.field_o.field_b, 0);
           BananarangEvent.field_s.field_g.field_f = -1;
-          RasterBuffer.a(13, 7758);
-          OneEvent.c(0, -121);
+          RasterBuffer.playBattleSound(13, 7758);
+          OneEvent.setHoveredFoodIconIndex(0, -121);
           a.interpolateRgbGradient(15843842, 32, 16763049, 16435458);
           Crc32Table.a(16, (byte) -61);
         } catch (RuntimeException runtimeException) {

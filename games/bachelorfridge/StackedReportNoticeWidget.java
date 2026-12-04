@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class daa extends UiComponent {
+final class StackedReportNoticeWidget extends UiComponent {
     private UiComponent field_xb;
     private UiComponent field_wb;
     static volatile boolean field_vb;
@@ -11,7 +11,7 @@ final class daa extends UiComponent {
         return CachedResourceArchiveFactory.createCachedResourceArchive(true, 2097152, false, 1, false, param1);
     }
 
-    private daa(long param0, UiComponent param1, UiComponent param2, String param3) {
+    private StackedReportNoticeWidget(long param0, UiComponent param1, UiComponent param2, String param3) {
         super(param0, (UiComponent) null);
         try {
           this.field_wb = new UiComponent(0L, param1);
@@ -41,11 +41,11 @@ final class daa extends UiComponent {
         return param1 + (this.field_wb.measurePreferredWidth(-1) + this.field_xb.measurePreferredWidth(-1));
     }
 
-    daa(long param0, daa param1, String param2) {
+    StackedReportNoticeWidget(long param0, StackedReportNoticeWidget param1, String param2) {
         this(param0, param1.field_wb, param1.field_xb, param2);
     }
 
-    daa(long param0, Sprite param1, Sprite param2, int param3, UiComponent param4, String param5) {
+    StackedReportNoticeWidget(long param0, Sprite param1, Sprite param2, int param3, UiComponent param4, String param5) {
         this(param0, (UiComponent) null, param4, param5);
         try {
           this.field_wb.field_v = param2;

@@ -302,7 +302,7 @@ final class DamageEffect extends EventEffect {
           }
           if (GameSocketState.field_b == null) {
             if (DiskCacheRequest.field_x) {
-              if (TileOperator.e(-9109) <= 30000L) {
+              if (TileOperator.getConnectionElapsedMillis(-9109) <= 30000L) {
                 CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
               } else {
                 CreatureSpriteParticleEmitter.field_m = BoardTileShadowSprites.field_b;

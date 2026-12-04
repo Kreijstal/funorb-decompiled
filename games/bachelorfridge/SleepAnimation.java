@@ -16,7 +16,7 @@ final class SleepAnimation extends EventAnimation {
         return ReportAbusePanel.field_G == StopFloodEffect.field_j ? true : false;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param3 != 1) {
           SleepAnimation.releaseStatics(-64);

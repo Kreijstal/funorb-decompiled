@@ -79,7 +79,7 @@ final class IntHashTable {
         }
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int clampToRange(int param0, int param1, int param2, int param3) {
         if (param3 != 0) {
           field_b = true;
         }

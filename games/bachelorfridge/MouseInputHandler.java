@@ -59,7 +59,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           UiNode.field_n = 0;
           AccountCreationPanel.field_N = param0.getX();
-          dia.field_A = param0.getY();
+          ReportTextField.field_A = param0.getY();
           DirectionalCreatureSpriteReveal.field_j = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -132,7 +132,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != uc.field_m) {
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = param0.getX();
-            dia.field_A = param0.getY();
+            ReportTextField.field_A = param0.getY();
             DirectionalCreatureSpriteReveal.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -155,7 +155,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != uc.field_m) {
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = -1;
-            dia.field_A = -1;
+            ReportTextField.field_A = -1;
             DirectionalCreatureSpriteReveal.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -283,7 +283,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           UiNode.field_n = 0;
           AccountCreationPanel.field_N = param0.getX();
-          dia.field_A = param0.getY();
+          ReportTextField.field_A = param0.getY();
           DirectionalCreatureSpriteReveal.field_j = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

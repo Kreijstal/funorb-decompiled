@@ -94,7 +94,7 @@ final class MiniCreatureStatsPanel {
           this.field_g = param3;
           this.field_i = (float)param0;
           this.field_c.field_v.setCreatureAnimationState((byte) 46, this.field_c.field_g.field_o.field_b, 3);
-          RasterBuffer.a(5, 7758);
+          RasterBuffer.playBattleSound(5, 7758);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ula.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

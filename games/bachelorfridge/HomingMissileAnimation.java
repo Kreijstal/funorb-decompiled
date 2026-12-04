@@ -5,7 +5,7 @@ final class HomingMissileAnimation extends EventAnimation {
     private int field_D;
     private HomingMissileEvent field_C;
     private ActorAnimation field_v;
-    private cf field_z;
+    private HomingMissilePhase field_z;
     private Sprite field_B;
     private MissileLaunchTileReveal field_A;
     static ResourceArchive field_w;
@@ -14,7 +14,7 @@ final class HomingMissileAnimation extends EventAnimation {
     static String field_y;
     static InterfaceFrameSprites field_x;
 
-    public static void e(byte param0) {
+    public static void clearMissileAndGraphicsResources(byte param0) {
         field_G = null;
         field_y = null;
         field_w = null;
@@ -39,7 +39,7 @@ final class HomingMissileAnimation extends EventAnimation {
             return false;
           }
           this.field_z = EmbossOperator.field_m;
-          MartyrAnimation.a(28, (byte) 3);
+          MartyrAnimation.playIndexedSoundEffect(28, (byte) 3);
         }
         if (this.field_z == EmbossOperator.field_m) {
           if (this.field_A.field_h) {

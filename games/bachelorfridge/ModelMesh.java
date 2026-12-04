@@ -1064,8 +1064,8 @@ final class ModelMesh extends ModelMeshBase {
         int var15;
         int var16;
         int[] var17;
-        jea var18;
-        jea var19;
+        MeshFaceNormal var18;
+        MeshFaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

@@ -141,7 +141,7 @@ final class BananarangAnimation extends EventAnimation {
         }
         if (!this.field_N) {
           this.field_N = true;
-          MartyrAnimation.a(6, (byte) -62);
+          MartyrAnimation.playIndexedSoundEffect(6, (byte) -62);
         }
         int var2 = 59 % ((param0 - 71) / 47);
         int fieldTemp$0 = this.field_L - 1;

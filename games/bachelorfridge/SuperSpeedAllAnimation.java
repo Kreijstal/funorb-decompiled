@@ -61,7 +61,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
             this.f(-6020);
             return true;
           }
-          MartyrAnimation.a(3, (byte) 126);
+          MartyrAnimation.playIndexedSoundEffect(3, (byte) 126);
         }
         int fieldTemp$1 = this.field_l - 1;
         this.field_l = this.field_l - 1;
@@ -96,7 +96,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
           return;
         }
         IconButtonMenuScreen.showClientMessagePanel(2);
-        ep.queueAccountUiAction(4, 8192);
+        FridgeDirtLevelState.queueAccountUiAction(4, 8192);
     }
 
     static {

@@ -53,8 +53,8 @@ class lg {
           if (param0 >= -10) {
             lg.c(56);
           }
-          for (var1_int = 0; mka.field_i.length > var1_int; var1_int++) {
-            DualLinkNode.field_f.put((long)mka.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new ji(var1_int));
+          for (var1_int = 0; FridgeRouteNode.field_i.length > var1_int; var1_int++) {
+            DualLinkNode.field_f.put((long)FridgeRouteNode.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new ji(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -93,7 +93,7 @@ class lg {
           this.field_f = param1;
           this.field_d = param2;
           this.field_g = param0;
-          this.field_e = mka.a(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
+          this.field_e = FridgeRouteNode.createStyledWidget(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
           this.field_e.field_N = 1;
           this.field_e.field_eb = WidgetStyle.field_w;
           this.field_e.field_db = BattleState.field_I;

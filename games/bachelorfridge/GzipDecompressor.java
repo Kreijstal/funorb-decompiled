@@ -139,7 +139,7 @@ final class GzipDecompressor {
                 }
               }
             }
-            ClamsEvent.d(param1 ^ -128);
+            ClamsEvent.resetChatInputMode(param1 ^ -128);
             if (var11 == 0) {
               return true;
             }
@@ -147,7 +147,7 @@ final class GzipDecompressor {
           if (gk.field_d == 0) {
             return true;
           }
-          ClamsEvent.d(-111);
+          ClamsEvent.resetChatInputMode(-111);
           return true;
         }
         if (85 == gf.field_k) {

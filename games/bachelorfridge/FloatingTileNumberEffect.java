@@ -57,7 +57,7 @@ final class FloatingTileNumberEffect extends TileEffect {
         this.field_g.drawAt(32 + param0, param2 + 64, false);
     }
 
-    public static void a(boolean param0) {
+    public static void clearBootstrapWidgetReference(boolean param0) {
         if (param0) {
           FloatingTileNumberEffect.a(126, (byte) -89);
           field_h = null;

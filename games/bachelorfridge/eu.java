@@ -30,7 +30,7 @@ final class eu {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param4 != null && (param3 != 2 ||
-            eea.isAvailableChatContact(param0, param2, -110))) {
+            ChatVisibilityState.isAvailableChatContact(param0, param2, -110))) {
             stackIn_8_0 = true;
             decompiledFrameRemainder0 = false;
           }

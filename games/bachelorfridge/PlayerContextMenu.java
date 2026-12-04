@@ -64,7 +64,7 @@ final class PlayerContextMenu {
           this.field_b = param1.field_p;
           if (0 == param1.field_p) {
             if (ShuffleSpecial.field_p == 0) {
-              this.field_a.addTextAction(eea.field_c, true, 12);
+              this.field_a.addTextAction(ChatVisibilityState.field_c, true, 12);
             }
             this.field_a.addTextAction(BirthDateChatEnableForm.field_D, true, 13);
           }
@@ -122,7 +122,7 @@ final class PlayerContextMenu {
           SnowAnimation.field_w != null &&
           ZombiesEvent.d(-117)) {
           var7 = gf.a(this.field_e, false);
-          var4 = ImageProducerRasterBuffer.a(this.field_e, 28791);
+          var4 = ImageProducerRasterBuffer.findLobbyPlayerById(this.field_e, 28791);
           var5 = this.getTargetDisplayName(8510);
           if (var4 != null) {
             if (!SnowAnimation.field_w.field_Zb ||
@@ -205,7 +205,7 @@ final class PlayerContextMenu {
                 ChargeAttackAnimation.a(param2, this.field_k, param1 - 10959);
               }
             } else {
-              ep.a(false, param2, this.field_k);
+              FridgeDirtLevelState.a(false, param2, this.field_k);
             }
           }
         }
@@ -309,7 +309,7 @@ final class PlayerContextMenu {
                       NoEffectSpecialEvent.a(this.field_c, this.field_e, this.field_b, false, this.field_j);
                       return true;
                     }
-                    HomingMissileEvent.d(param0 + 14);
+                    HomingMissileEvent.resetChatComposer(param0 + 14);
                   } else {
                     kw.a(true);
                   }

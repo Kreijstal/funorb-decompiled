@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fja {
+final class MembershipBenefitsCaptionState {
     static String field_c;
     static Sprite[] field_d;
     static String field_b;

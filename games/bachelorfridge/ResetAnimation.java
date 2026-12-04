@@ -7,7 +7,7 @@ final class ResetAnimation extends EventAnimation {
 
     private final void d(int param0) {
         if (param0 != 256) {
-          ResetAnimation.f(28);
+          ResetAnimation.clearResetAnimationResources(28);
         }
     }
 
@@ -77,7 +77,7 @@ final class ResetAnimation extends EventAnimation {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearResetAnimationResources(int param0) {
         if (param0 != -6887) {
           Sprite[] var2 = (Sprite[]) null;
           ResetAnimation.a(-14, (Sprite[]) null);

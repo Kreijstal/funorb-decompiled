@@ -38,7 +38,7 @@ final class FloodAnimation extends EventAnimation {
           this.field_A % (60 / this.field_l) != 0) {
           return false;
         }
-        MartyrAnimation.a(19, (byte) -77);
+        MartyrAnimation.playIndexedSoundEffect(19, (byte) -77);
         return false;
     }
 

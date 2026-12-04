@@ -27,7 +27,7 @@ final class ia extends BacteriumAnimation {
         }
         if (1 == this.field_g) {
           this.field_f.field_v.setCreatureAnimationState((byte) 77, this.field_f.field_g.field_o.field_b, 0);
-          LevitateEvent.c(3, this.field_f.field_g.field_o.field_e);
+          LevitateEvent.playRandomCreatureSound(3, this.field_f.field_g.field_o.field_e);
           if (param0) {
             return false;
           }

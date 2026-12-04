@@ -107,7 +107,7 @@ final class BoardChangeAnimation extends AnimationNode {
                     var13_int = var19[var12];
                     if (var13_int != -1) {
                       if (var13_int < param4) {
-                        ala.field_b[var13_int] = true;
+                        EmailUpdateMessages.field_b[var13_int] = true;
                       }
                     } else {
                       uu.field_yb = true;

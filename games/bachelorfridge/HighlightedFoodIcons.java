@@ -4,7 +4,7 @@
 final class HighlightedFoodIcons {
     static Sprite[] field_a;
 
-    public static void b(int param0) {
+    public static void clearHighlightedFoodIcons(int param0) {
         if (param0 != 12653) {
           return;
         }
@@ -128,7 +128,7 @@ final class HighlightedFoodIcons {
                 if (0 != HailAnimation.field_A.field_R &&
                   var9 > HailAnimation.field_A.field_nb &&
                   !AlphaWidgetContainer.field_I) {
-                  HomingMissileEvent.d(param0 ^ 127);
+                  HomingMissileEvent.resetChatComposer(param0 ^ 127);
                 }
               }
             }

@@ -15,7 +15,7 @@ final class OneEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 5) {
-            OneEvent.c(-33, 53);
+            OneEvent.setHoveredFoodIconIndex(-33, 53);
           }
           stackIn_3_0 = new OneAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -33,7 +33,7 @@ final class OneEvent extends SpecialEvent {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void resetReflectionCheckQueue(boolean param0) {
         if (!param0) {
           field_s = (String) null;
           AirstrikeAnimation.field_z = new IntrusiveDeque();
@@ -42,10 +42,10 @@ final class OneEvent extends SpecialEvent {
         AirstrikeAnimation.field_z = new IntrusiveDeque();
     }
 
-    final static void c(int param0, int param1) {
+    final static void setHoveredFoodIconIndex(int param0, int param1) {
         FoodBasketIconWidget.field_vb = param0;
         if (param1 > -112) {
-          OneEvent.c(-123, 40);
+          OneEvent.setHoveredFoodIconIndex(-123, 40);
         }
     }
 
@@ -74,7 +74,7 @@ final class OneEvent extends SpecialEvent {
             if (var2_int < 0) {
               return;
             }
-            this.effects.addLast(TBomberAnimation.a((byte) 102, param0), true);
+            this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

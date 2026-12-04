@@ -16,16 +16,16 @@ final class FoodBasketInterface extends pu {
     final static void initializeFoodBasketInterface(boolean param0, byte param1, int param2) {
         int var4 = BachelorFridge.field_y;
         FoodBasketItemList.field_d = new IntrusiveDeque();
-        TimedCreaturePoseAnimation.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
+        TimedCreaturePoseAnimation.field_m = FridgeRouteNode.createStyledWidget(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
         TimedCreaturePoseAnimation.field_m.field_N = 1;
-        ScoringTileFlash.field_j = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16777215, 16700762);
+        ScoringTileFlash.field_j = FridgeRouteNode.createStyledWidget(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16777215, 16700762);
         if (param2 == 0) {
-          BacteriumBubbleAnimation.field_p = mka.a(8698113, 8698113, 8698113, (byte) -119, TileCaptureFlash.field_g, 8698113, 8698113, 8698113);
+          BacteriumBubbleAnimation.field_p = FridgeRouteNode.createStyledWidget(8698113, 8698113, 8698113, (byte) -119, TileCaptureFlash.field_g, 8698113, 8698113, 8698113);
           BacteriumBubbleAnimation.field_p.field_N = 1;
           BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-          CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+          CreaturePartAnimationPose.field_b = FridgeRouteNode.createStyledWidget(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
           CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
           CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
@@ -71,12 +71,12 @@ final class FoodBasketInterface extends pu {
           return;
         }
         if (param2 == 1) {
-          BacteriumBubbleAnimation.field_p = mka.a(13553358, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 216853739, 2302755, 13553358);
+          BacteriumBubbleAnimation.field_p = FridgeRouteNode.createStyledWidget(13553358, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 216853739, 2302755, 13553358);
           BacteriumBubbleAnimation.field_p.field_N = 1;
           BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-          CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+          CreaturePartAnimationPose.field_b = FridgeRouteNode.createStyledWidget(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
           CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
           CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
@@ -125,7 +125,7 @@ final class FoodBasketInterface extends pu {
         BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
         BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
         BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-        CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+        CreaturePartAnimationPose.field_b = FridgeRouteNode.createStyledWidget(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
         CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
         CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
         if (param1 != 99) {

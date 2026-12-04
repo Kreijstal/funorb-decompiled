@@ -142,23 +142,23 @@ final class TileEffectAnimation extends AnimationNode {
         int var16Lifetime2;
         var18 = BachelorFridge.field_y;
         try {
-          var12 = IntHashTable.a(SpriteTileOperator.field_q, param7, GreenCreatureParticleBurst.field_n, 0);
-          var13 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
-          var14 = IntHashTable.a(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
+          var12 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param7, GreenCreatureParticleBurst.field_n, 0);
+          var13 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
+          var14 = IntHashTable.clampToRange(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
           if (param1 < 43) {
             field_j = (String[][]) null;
           }
-          var15 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
-          var8_int = IntHashTable.a(SpriteTileOperator.field_q, param6 + param7, GreenCreatureParticleBurst.field_n, 0);
-          var9 = IntHashTable.a(SpriteTileOperator.field_q, param2 - param6, GreenCreatureParticleBurst.field_n, 0);
+          var15 = IntHashTable.clampToRange(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
+          var8_int = IntHashTable.clampToRange(SpriteTileOperator.field_q, param6 + param7, GreenCreatureParticleBurst.field_n, 0);
+          var9 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2 - param6, GreenCreatureParticleBurst.field_n, 0);
           for (var16 = var12; var8_int > var16; var16++) {
             TargetedAttackEvent.fillRasterSpan(param3, var14, ShapeRasterState.field_b[var16], 7, var15);
           }
           for (var16Lifetime1 = var13; var16Lifetime1 > var9; var16Lifetime1--) {
             TargetedAttackEvent.fillRasterSpan(param3, var14, ShapeRasterState.field_b[var16Lifetime1], 7, var15);
           }
-          var10 = IntHashTable.a(DualLinkNode.field_l, param6 + param4, SnowAnimation.field_x, 0);
-          var11 = IntHashTable.a(DualLinkNode.field_l, param0 - param6, SnowAnimation.field_x, 0);
+          var10 = IntHashTable.clampToRange(DualLinkNode.field_l, param6 + param4, SnowAnimation.field_x, 0);
+          var11 = IntHashTable.clampToRange(DualLinkNode.field_l, param0 - param6, SnowAnimation.field_x, 0);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
             var22 = ShapeRasterState.field_b[var16Lifetime2];
             TargetedAttackEvent.fillRasterSpan(param3, var14, var22, 7, var10);

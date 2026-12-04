@@ -31,7 +31,7 @@ final class SlowAllAnimation extends EventAnimation {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -60) {
-            stackIn_4_0 = dj.a(false, -15437, param1);
+            stackIn_4_0 = ActiveBattleScreenState.a(false, -15437, param1);
             return stackIn_4_0;
           }
           return true;
@@ -70,7 +70,7 @@ final class SlowAllAnimation extends EventAnimation {
           }
           return false;
         }
-        MartyrAnimation.a(53, (byte) 126);
+        MartyrAnimation.playIndexedSoundEffect(53, (byte) 126);
         fieldTemp$1 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$1 < 0) {

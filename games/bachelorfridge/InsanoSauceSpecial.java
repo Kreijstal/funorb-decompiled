@@ -259,8 +259,8 @@ final class InsanoSauceSpecial extends SpecialOrder {
 
     final static void c(boolean param0) {
         CreaturePartTransform.field_i = false;
-        eea.field_b = param0 ? true : false;
-        ep.queueAccountUiAction(-1, 8192);
+        ChatVisibilityState.field_b = param0 ? true : false;
+        FridgeDirtLevelState.queueAccountUiAction(-1, 8192);
         FridgeScreen.field_p = GameClock.field_a;
         ReportAbusePanel.field_G = GameClock.field_a;
     }
