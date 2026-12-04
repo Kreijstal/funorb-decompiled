@@ -100,8 +100,8 @@ final class u extends RenderEffect {
               if (param3) {
                 var9 = var9 | 1;
               }
-              fa.field_c.writeInt((byte) 113, vr.field_h.nextInt());
-              fa.field_c.writeInt((byte) 115, vr.field_h.nextInt());
+              fa.field_c.writeInt((byte) 113, OpenGlMaterialEffectManager.field_h.nextInt());
+              fa.field_c.writeInt((byte) 115, OpenGlMaterialEffectManager.field_h.nextInt());
               fa.field_c.writePrefixedString(false, var14);
               fa.field_c.writePrefixedString(false, var8);
               CharSequence var15 = (CharSequence) ((Object) param2);
@@ -121,8 +121,8 @@ final class u extends RenderEffect {
               q.outgoingPacket.backpatchShortLength(false, q.outgoingPacket.position - var10);
             } else {
               fa.field_c.position = 0;
-              fa.field_c.writeInt((byte) 88, vr.field_h.nextInt());
-              fa.field_c.writeInt((byte) 23, vr.field_h.nextInt());
+              fa.field_c.writeInt((byte) 88, OpenGlMaterialEffectManager.field_h.nextInt());
+              fa.field_c.writeInt((byte) 23, OpenGlMaterialEffectManager.field_h.nextInt());
               PacketBuffer stackIn_11_0 = fa.field_c;
               boolean stackIn_11_1 = false;
               if (param6.a(-109)) {
@@ -155,7 +155,7 @@ final class u extends RenderEffect {
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               ca.field_f = OpenGlUnderwaterEffect.field_m;
-              sd.field_j = new String[-100 + var9Lifetime1];
+              OpenGlWaterReflectionEffect.field_j = new String[-100 + var9Lifetime1];
             } else {
               if (var9Lifetime1 == 248) {
                 oj.setAppletStartupMarker(26099, EditableTextField.m(112));
@@ -182,9 +182,9 @@ final class u extends RenderEffect {
               int var10Lifetime1 = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
               IntKeyLookup.incomingPacket.position = 0;
               if (wo.a(var10Lifetime1, true)) {
-                int var11 = sd.field_j.length;
+                int var11 = OpenGlWaterReflectionEffect.field_j.length;
                 for (int var12 = 0; var11 > var12; var12++) {
-                  sd.field_j[var12] = IntKeyLookup.incomingPacket.readPrefixedString((byte) 77);
+                  OpenGlWaterReflectionEffect.field_j[var12] = IntKeyLookup.incomingPacket.readPrefixedString((byte) 77);
                 }
                 te.b(true);
                 ld.field_d = false;

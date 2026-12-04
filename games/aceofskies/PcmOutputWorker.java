@@ -105,7 +105,7 @@ final class PcmOutputWorker implements Runnable {
 
     final static void enqueueAndWriteAchievementSubmission(AchievementSubmission param0, byte param1, int param2) {
         try {
-          ci.field_j.addLast(77, param0);
+          OpenGlFoamWaterReflectionEffect.field_j.addLast(77, param0);
           if (param1 > -70) {
             field_b = (long[]) null;
           }
@@ -118,12 +118,12 @@ final class PcmOutputWorker implements Runnable {
     final static void a(boolean param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var1_int = gi.field_i[0];
+          int var1_int = HardwareRendererNativeHeap.field_i[0];
           if (!param0) {
             return;
           }
-          for (int var2 = 1; var2 < gi.field_i.length; var2++) {
-            int var3 = gi.field_i[var2];
+          for (int var2 = 1; var2 < HardwareRendererNativeHeap.field_i.length; var2++) {
+            int var3 = HardwareRendererNativeHeap.field_i[var2];
             ArrayBlockSupport.copyIntRange(jr.field_n, var2 << 4, jr.field_n, var1_int, var3);
             var1_int = var1_int + var3;
           }

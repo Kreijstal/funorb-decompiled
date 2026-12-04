@@ -171,7 +171,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     }
                   }
                   if (displayName != null &&
-                    fd.isCurrentPlayerName(displayName, (byte) -6)) {
+                    OpenGlVolumeTextureData.isCurrentPlayerName(displayName, (byte) -6)) {
                     namesByView[1][ownRowCount] = fj.playerDisplayName;
                     alternateNamesByView[1][ownRowCount] = null;
                     submissionTokensByView[1][ownRowCount] = submissionToken;
@@ -393,9 +393,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_h = this.field_h + (5 + var7.measureWrappedHeight(this.field_y, this.field_q - 40, var7.maxAscent));
           }
           String var8 = ValidatedTextField.field_J;
-          gu var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.m(125));
+          LoginIdentifierKind var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.m(125));
           if (ViewportSizingController.field_k == var9) {
-            var8 = hu.field_b;
+            var8 = CurrentAppletReference.field_b;
           } else if (lp.field_f == var9) {
             var8 = OpenGlShaderProgram.field_e;
           }

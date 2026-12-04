@@ -229,7 +229,7 @@ final class MusicPatchPcmStream extends PcmStream {
             } else {
               uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ne.field_f)}, 3);
+            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);
@@ -248,7 +248,7 @@ final class MusicPatchPcmStream extends PcmStream {
             } else {
               uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ne.field_f)}, 3);
+            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);

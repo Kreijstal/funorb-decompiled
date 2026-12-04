@@ -242,8 +242,8 @@ final class sa {
     final static boolean a(boolean param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          bb var4 = (bb) (av.field_c.first(268435455));
-          bb var1 = var4;
+          ReflectionCheckRequest var4 = (ReflectionCheckRequest) (ReflectionCheckQueueAndPalette.field_c.first(268435455));
+          ReflectionCheckRequest var1 = var4;
           if (var1 == null) {
             return false;
           }

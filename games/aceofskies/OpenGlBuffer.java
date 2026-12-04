@@ -219,8 +219,8 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         if (!this.field_a.field_Cc) {
           this.field_k = 0;
         } else {
-          jaggl.OpenGL.glGenBuffersARB(1, ci.field_m, 0);
-          this.field_k = ci.field_m[0];
+          jaggl.OpenGL.glGenBuffersARB(1, OpenGlFoamWaterReflectionEffect.field_m, 0);
+          this.field_k = OpenGlFoamWaterReflectionEffect.field_m[0];
           jaggl.OpenGL.glBindBufferARB(this.field_b, this.field_k);
         }
     }

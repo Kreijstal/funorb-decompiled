@@ -353,7 +353,7 @@ final class ae extends RenderEffect {
             if (param2) {
               ae.encodeCp1252Character('￫', 105);
             }
-            bb var18 = new bb();
+            ReflectionCheckRequest var18 = new ReflectionCheckRequest();
             var18.field_g = param1.readUnsignedByte(99);
             var18.field_j = param1.readInt((byte) 127);
             var18.field_k = new byte[var18.field_g][][];
@@ -432,7 +432,7 @@ final class ae extends RenderEffect {
                 var18.field_e[var5] = -5;
               }
             }
-            av.field_c.addLast(66, var18);
+            ReflectionCheckQueueAndPalette.field_c.addLast(66, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;

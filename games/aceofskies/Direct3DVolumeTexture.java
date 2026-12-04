@@ -15,7 +15,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
         return (jagdx.IDirect3DBaseTexture) ((Object) this.field_g);
     }
 
-    Direct3DVolumeTexture(HardwareDirect3DRenderer param0, hd param1, int param2, int param3, int param4, byte[] param5) {
+    Direct3DVolumeTexture(HardwareDirect3DRenderer param0, TextureComponentLayout param1, int param2, int param3, int param4, byte[] param5) {
         super(param0, param1, BufferElementType.field_h, false, param2 * param3 * param4);
         this.field_h = param3;
         this.field_f = param4;

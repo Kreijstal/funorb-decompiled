@@ -5,9 +5,9 @@ final class OpenGlRenderSprite extends RenderSprite {
     private int field_k;
     private int field_a;
     private int field_b;
-    el field_j;
+    OpenGlSpriteTexture field_j;
     private OpenGlRenderer field_g;
-    private el field_f;
+    private OpenGlSpriteTexture field_f;
     private boolean field_e;
     private int field_c;
     private int field_d;
@@ -181,9 +181,9 @@ final class OpenGlRenderSprite extends RenderSprite {
 
     final void drawScaled(int x, int y, int destinationWidth, int destinationHeight, int param4, int param5, int param6, int param7) {
         int var15 = AceOfSkies.obfuscationControl ? 1 : 0;
-        el stackIn_2_0 = this.field_j;
+        OpenGlSpriteTexture stackIn_2_0 = this.field_j;
         boolean stackIn_3_1 = ((param7 & 1) == 0) ? false : true;
-        ((el) (Object) stackIn_2_0).a(stackIn_3_1, -128);
+        ((OpenGlSpriteTexture) (Object) stackIn_2_0).a(stackIn_3_1, -128);
         this.field_g.g(1025208104);
         this.field_g.b((byte) -97, param6);
         jaggl.OpenGL.glColor4ub((byte)(param5 >> 16), (byte)(param5 >> 8), (byte)param5, (byte)(param5 >> 24));

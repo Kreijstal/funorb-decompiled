@@ -83,7 +83,7 @@ final class qs {
 
     final static void a(int param0) {
         int var1 = 42 / ((66 - param0) / 59);
-        av.field_c = new IntrusiveDeque();
+        ReflectionCheckQueueAndPalette.field_c = new IntrusiveDeque();
     }
 
     public static void resetStaticState(byte param0) {

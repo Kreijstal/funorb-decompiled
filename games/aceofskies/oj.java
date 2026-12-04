@@ -146,7 +146,7 @@ final class oj extends RenderEffect {
             if (pr.field_b.isActivated((byte) 115)) {
               var1_int = true;
             }
-            if (bk.lastKeyCode != 13) {
+            if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 13) {
               continue;
             }
             var2 = true;
@@ -155,7 +155,7 @@ final class oj extends RenderEffect {
             int stackIn_9_0 = 65;
             return stackIn_9_0;
           }
-          pr.field_b.updatePointer(rc.b((byte) -113, ln.field_c, lq.field_a), rc.b((byte) -105, ic.field_b, cf.field_g), -24702);
+          pr.field_b.updatePointer(OpenGlScrollingTextureEffect.b((byte) -113, ln.field_c, lq.field_a), OpenGlScrollingTextureEffect.b((byte) -105, ic.field_b, cf.field_g), -24702);
           if (pr.field_b.isActivated((byte) 83)) {
             var1_int = true;
           }
@@ -202,9 +202,9 @@ final class oj extends RenderEffect {
         Throwable decompiledCaughtException = null;
         try {
           try {
-            java.awt.Graphics var9 = ci.field_f.getGraphics();
-            if (null == aq.field_b) {
-              aq.field_b = new java.awt.Font("Helvetica", 1, 13);
+            java.awt.Graphics var9 = OpenGlFoamWaterReflectionEffect.field_f.getGraphics();
+            if (null == OpenGlRendererShader.field_b) {
+              OpenGlRendererShader.field_b = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param4) {
               var9.setColor(java.awt.Color.black);
@@ -218,7 +218,7 @@ final class oj extends RenderEffect {
             }
             try {
               if (null == qn.field_d) {
-                qn.field_d = ci.field_f.createImage(304, 34);
+                qn.field_d = OpenGlFoamWaterReflectionEffect.field_f.createImage(304, 34);
               }
               java.awt.Graphics var10 = qn.field_d.getGraphics();
               var10.setColor(param1);
@@ -227,7 +227,7 @@ final class oj extends RenderEffect {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + 3 * param3, 2, 300 - 3 * param3, 30);
-              var10.setFont(aq.field_b);
+              var10.setFont(OpenGlRendererShader.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
               var9.drawImage(qn.field_d, td.field_b / 2 - 152, -18 + ArchiveIndex.field_h / 2, (java.awt.image.ImageObserver) null);
@@ -242,19 +242,19 @@ final class oj extends RenderEffect {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, var8 + 1, 301, 31);
               var9.fillRect(2 + (var7 + 3 * param3), var8 + 2, -(param3 * 3) + 300, 30);
-              var9.setFont(aq.field_b);
+              var9.setFont(OpenGlRendererShader.field_b);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, (304 - 6 * param0.length()) / 2 + var7, 22 + var8);
             }
             if (qh.field_b != null) {
-              var9.setFont(aq.field_b);
+              var9.setFont(OpenGlRendererShader.field_b);
               var9.setColor(java.awt.Color.white);
               var9.drawString(qh.field_b, td.field_b / 2 - 6 * qh.field_b.length() / 2, ArchiveIndex.field_h / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             Exception var5 = (Exception) (Object) decompiledCaughtException;
-            ci.field_f.repaint();
+            OpenGlFoamWaterReflectionEffect.field_f.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {

@@ -88,31 +88,31 @@ final class em {
           this.field_g = param0;
           this.field_e = this.field_g.field_J;
           if (this.field_e &&
-            !this.field_g.a((byte) -13, BufferElementType.field_h, hh.field_c)) {
+            !this.field_g.a((byte) -13, BufferElementType.field_h, OpenGlMaterialEffect.field_c)) {
             this.field_e = false;
           }
           if (!this.field_e &&
-            !this.field_g.a(BufferElementType.field_h, 0, hh.field_c)) {
+            !this.field_g.a(BufferElementType.field_h, 0, OpenGlMaterialEffect.field_c)) {
             return;
           }
-          fd.a(-70);
+          OpenGlVolumeTextureData.initializeOpenGlVolumeTextureData(-70);
           if (!this.field_e) {
             this.field_i = new HardwareTexture2D[16];
             for (int var2_int = 0; var2_int < 16; var2_int++) {
-              byte[] var15 = cs.a(false, var2_int * 32768, 32768, OpenGlRenderer.field_r);
-              this.field_i[var2_int] = this.field_g.a(var15, 128, true, 128, hh.field_c, true);
+              byte[] var15 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_int * 32768, 32768, OpenGlRenderer.field_r);
+              this.field_i[var2_int] = this.field_g.a(var15, 128, true, 128, OpenGlMaterialEffect.field_c, true);
             }
             this.field_h = new HardwareTexture2D[16];
             for (int var2_intLifetime1 = 0; 16 > var2_intLifetime1; var2_intLifetime1++) {
-              byte[] var16 = cs.a(false, 32768 * var2_intLifetime1, 32768, lg.field_l);
-              this.field_h[var2_intLifetime1] = this.field_g.a(var16, 128, true, 128, hh.field_c, true);
+              byte[] var16 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, 32768 * var2_intLifetime1, 32768, lg.field_l);
+              this.field_h[var2_intLifetime1] = this.field_g.a(var16, 128, true, 128, OpenGlMaterialEffect.field_c, true);
             }
             return;
           }
           byte[] var17 = PacketBuffer.extractByteArray(false, OpenGlRenderer.field_r, 66);
-          this.field_f = this.field_g.a(128, -123, 128, hh.field_c, 16, var17);
+          this.field_f = this.field_g.a(128, -123, 128, OpenGlMaterialEffect.field_c, 16, var17);
           byte[] var18 = PacketBuffer.extractByteArray(false, lg.field_l, 101);
-          this.field_g.a(128, -95, 128, hh.field_c, 16, var18);
+          this.field_g.a(128, -95, 128, OpenGlMaterialEffect.field_c, 16, var18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

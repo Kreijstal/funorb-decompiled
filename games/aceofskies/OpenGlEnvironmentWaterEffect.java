@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OpenGlEnvironmentWaterEffect extends RenderEffect {
-    static as field_j;
+    static OpenGlTextureCombineMode field_j;
     private OpenGlShaderProgram field_h;
     private boolean field_i;
     private em field_f;
@@ -18,7 +18,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
           if (param1 > 66) {
             return;
           }
-          field_j = (as) null;
+          field_j = (OpenGlTextureCombineMode) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -140,7 +140,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
 
     final void a(boolean param0, byte param1) {
         if (param1 < 2) {
-          field_j = (as) null;
+          field_j = (OpenGlTextureCombineMode) null;
           HardwareCubeTexture var3 = this.field_b.O(29190);
           if (this.field_g) {
             if (var3 != null) {
@@ -205,6 +205,6 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
     }
 
     static {
-        field_j = new as();
+        field_j = new OpenGlTextureCombineMode();
     }
 }

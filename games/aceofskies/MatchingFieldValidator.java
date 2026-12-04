@@ -67,13 +67,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_f instanceof FieldValidatorProvider) {
             FieldValidator var3 = ((FieldValidatorProvider) ((Object) this.field_f)).getFieldValidator(0);
             if (var3 != null &&
-              var3.getValidationStatus(true) != fd.field_a) {
+              var3.getValidationStatus(true) != OpenGlVolumeTextureData.field_a) {
               pt stackIn_8_0 = bt.field_a;
               return stackIn_8_0;
             }
           }
           if (param0.equals(this.field_f.field_f)) {
-            stackIn_12_0 = fd.field_a;
+            stackIn_12_0 = OpenGlVolumeTextureData.field_a;
           } else {
             stackIn_12_0 = bt.field_a;
           }
@@ -120,7 +120,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_f instanceof FieldValidatorProvider) {
             FieldValidator var3 = ((FieldValidatorProvider) ((Object) this.field_f)).getFieldValidator(param1 ^ 72);
             if (var3 != null) {
-              if (var3.getValidationStatus(true) == fd.field_a &&
+              if (var3.getValidationStatus(true) == OpenGlVolumeTextureData.field_a &&
                 !param0.equals(this.field_f.field_f)) {
                 String stackIn_8_0 = HardwareRenderSprite.field_c;
                 return stackIn_8_0;

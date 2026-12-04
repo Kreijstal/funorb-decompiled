@@ -33,7 +33,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (var2_int >= 0) {
               int var3 = 127 & 1 + SpriteState.field_w;
-              if (var3 != ch.field_a) {
+              if (var3 != KeyboardEventReadIndex.field_a) {
                 ArchiveIndex.field_e[SpriteState.field_w] = var2_int;
                 qb.field_o[SpriteState.field_w] = (char)0;
                 SpriteState.field_w = var3;
@@ -170,7 +170,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int != 65535 &&
               mr.isSupportedCp1252KeyCharacter((char) var2_int, 2004352972)) {
               int var3 = 1 + SpriteState.field_w & 127;
-              if (var3 != ch.field_a) {
+              if (var3 != KeyboardEventReadIndex.field_a) {
                 ArchiveIndex.field_e[SpriteState.field_w] = -1;
                 qb.field_o[SpriteState.field_w] = (char)var2_int;
                 SpriteState.field_w = var3;

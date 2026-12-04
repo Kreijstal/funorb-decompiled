@@ -28,7 +28,7 @@ final class ScoreSubmission extends IntrusiveNode {
           if (hr.aircraftSprites == null) {
             hr.aircraftSprites = new RenderSprite[SteeringMode.aircraftSpriteData.length][];
             is.backgroundSprites = new RenderSprite[ProgressMessageDialog.backgroundSpriteData.length];
-            sd.cloudSprites = new RenderSprite[na.cloudSpriteData.length];
+            OpenGlWaterReflectionEffect.cloudSprites = new RenderSprite[na.cloudSpriteData.length];
             SecondaryKeyHashTable.smokeSprites = new RenderSprite[tq.smokeSpriteData.length];
             SectorCacheStore.explosionSprites = new RenderSprite[ud.explosionSpriteData.length];
             SoftwareDepthBuffer.keySprites = new RenderSprite[qa.keySpriteData.length];
@@ -37,8 +37,8 @@ final class ScoreSubmission extends IntrusiveNode {
             RegistrationAgreementPane.medalSprites = new RenderSprite[ByteStorage.medalSpriteData.length];
             GameKeyHandler.upgradeSprites = new RenderSprite[qq.upgradeSpriteData.length];
             HighscoreQuery.powerBulbSprites = new RenderSprite[tt.powerBulbSpriteData.length];
-            OpenGlBuffer.counterPanelSprites = new RenderSprite[eb.counterPanelSpriteData.length];
-            in.scoreDigitSprites = new RenderSprite[ValidationStatusWidget.scoreDigitSpriteData.length];
+            OpenGlBuffer.counterPanelSprites = new RenderSprite[OpenGlTextureCache.counterPanelSpriteData.length];
+            OpenGlRendererShaderProgram.scoreDigitSprites = new RenderSprite[ValidationStatusWidget.scoreDigitSpriteData.length];
             ConfirmedEmailAvailabilityValidator.gaugeSprites = new RenderSprite[ArchiveIndex.gaugeSpriteData.length][];
             Pickup.powerchuteSprites = new RenderSprite[ol.powerchuteSpriteData.length];
             po.powerIconSprites = new RenderSprite[nu.powerIconSpriteData.length];
@@ -46,7 +46,7 @@ final class ScoreSubmission extends IntrusiveNode {
             ec.radarSprites = new RenderSprite[FlightBody.radarSpriteData.length];
             SoftCacheReference.brassButtonSprites = new RenderSprite[vl.brassButtonSpriteData.length];
             CipherPacketBuffer.brassSliderSprites = new RenderSprite[qk.brassSliderSpriteData.length];
-            ko.brassFrameSprites = new RenderSprite[gu.brassFrameSpriteData.length];
+            ko.brassFrameSprites = new RenderSprite[LoginIdentifierKind.brassFrameSpriteData.length];
             for (int var2 = 0; ConfirmedEmailAvailabilityValidator.gaugeSprites.length > var2; var2++) {
               RenderSprite[] array$0 = new RenderSprite[ArchiveIndex.gaugeSpriteData[var2].length];
               ConfirmedEmailAvailabilityValidator.gaugeSprites[var2] = array$0;
@@ -65,7 +65,7 @@ final class ScoreSubmission extends IntrusiveNode {
             is.backgroundSprites[var2Lifetime2] = var6.createSprite(ProgressMessageDialog.backgroundSpriteData[var2Lifetime2], false);
           }
           for (int var2Lifetime3 = 0; na.cloudSpriteData.length > var2Lifetime3; var2Lifetime3++) {
-            sd.cloudSprites[var2Lifetime3] = var6.createSprite(na.cloudSpriteData[var2Lifetime3], false);
+            OpenGlWaterReflectionEffect.cloudSprites[var2Lifetime3] = var6.createSprite(na.cloudSpriteData[var2Lifetime3], false);
           }
           for (int var2Lifetime4 = 0; tq.smokeSpriteData.length > var2Lifetime4; var2Lifetime4++) {
             SecondaryKeyHashTable.smokeSprites[var2Lifetime4] = var6.createSprite(tq.smokeSpriteData[var2Lifetime4], false);
@@ -89,8 +89,8 @@ final class ScoreSubmission extends IntrusiveNode {
           if (obfuscationGuard <= 38) {
             ScoreSubmission.createRendererResources(65);
           }
-          while (var2Lifetime10 < gu.brassFrameSpriteData.length) {
-            ko.brassFrameSprites[var2Lifetime10] = var6.createSprite(gu.brassFrameSpriteData[var2Lifetime10], false);
+          while (var2Lifetime10 < LoginIdentifierKind.brassFrameSpriteData.length) {
+            ko.brassFrameSprites[var2Lifetime10] = var6.createSprite(LoginIdentifierKind.brassFrameSpriteData[var2Lifetime10], false);
             var2Lifetime10++;
           }
           for (int var2Lifetime11 = 0; var2Lifetime11 < vl.brassButtonSpriteData.length; var2Lifetime11++) {
@@ -120,11 +120,11 @@ final class ScoreSubmission extends IntrusiveNode {
           for (int var2Lifetime17 = 0; hq.levelRingSpriteData.length > var2Lifetime17; var2Lifetime17++) {
             SocketConnector.levelRingSprites[var2Lifetime17] = var6.createSprite(hq.levelRingSpriteData[var2Lifetime17], false);
           }
-          for (int var2Lifetime18 = 0; var2Lifetime18 < eb.counterPanelSpriteData.length; var2Lifetime18++) {
-            OpenGlBuffer.counterPanelSprites[var2Lifetime18] = var6.createSprite(eb.counterPanelSpriteData[var2Lifetime18], false);
+          for (int var2Lifetime18 = 0; var2Lifetime18 < OpenGlTextureCache.counterPanelSpriteData.length; var2Lifetime18++) {
+            OpenGlBuffer.counterPanelSprites[var2Lifetime18] = var6.createSprite(OpenGlTextureCache.counterPanelSpriteData[var2Lifetime18], false);
           }
           for (int var2Lifetime19 = 0; var2Lifetime19 < ValidationStatusWidget.scoreDigitSpriteData.length; var2Lifetime19++) {
-            in.scoreDigitSprites[var2Lifetime19] = var6.createSprite(ValidationStatusWidget.scoreDigitSpriteData[var2Lifetime19], false);
+            OpenGlRendererShaderProgram.scoreDigitSprites[var2Lifetime19] = var6.createSprite(ValidationStatusWidget.scoreDigitSpriteData[var2Lifetime19], false);
           }
           AccountNameAvailabilityValidator.titleImage = var6.createSprite(BoundedRandomAccessFile.titleImageData, false);
           OpenGlTextureMask.bulletSprite = var6.createSprite(RendererManager.bulletSpriteData, false);

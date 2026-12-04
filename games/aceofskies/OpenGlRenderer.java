@@ -22,13 +22,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private lu field_pc;
     int field_Ab;
     private jk field_q;
-    private vr field_vb;
+    private OpenGlMaterialEffectManager field_vb;
     private hp field_yb;
     int field_Hb;
-    private eb field_X;
+    private OpenGlTextureCache field_X;
     private boolean field_S;
     jaclib.memory.heap.NativeHeap field_mb;
-    cs field_cc;
+    OpenGlNormalMapGenerator field_cc;
     private IntrusiveDeque field_jb;
     int field_hb;
     private OpenGlFramebuffer field_y;
@@ -456,9 +456,9 @@ final class OpenGlRenderer extends GraphicsRenderer {
             }
             AccountServiceResult.a(false, 0, true);
             this.field_S = true;
-            this.field_X = new eb(this, this.field_a);
+            this.field_X = new OpenGlTextureCache(this, this.field_a);
             this.x(-26394);
-            this.field_cc = new cs(this);
+            this.field_cc = new OpenGlNormalMapGenerator(this);
             this.field_pc = new lu(this);
             if (this.field_pc.b(1)) {
               this.field_yb = new hp(this);
@@ -467,7 +467,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
                 this.field_yb = null;
               }
             }
-            this.field_vb = new vr(this);
+            this.field_vb = new OpenGlMaterialEffectManager(this);
             this.f((byte) -66);
             this.s(-11103);
             this.e();
@@ -684,7 +684,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     final void a(za param0) {
         String stackIn_10_2 = null;
         try {
-          this.field_mb = ((im) (param0)).field_g;
+          this.field_mb = ((OpenGlRendererNativeHeap) (param0)).field_g;
           if (null == this.field_gb) {
             du var3 = new du(80);
             if (!this.field_V) {
@@ -844,7 +844,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           int stackIn_14_0 = (this.field_qc) ? 3 : 0;
           int var9 = stackIn_14_0;
           if (param1 >= 0) {
-            var5 = this.field_X.a(param1, (byte) 14);
+            var5 = this.field_X.getOrCreateOpenGlTexture(param1, (byte) 14);
             uh var10 = this.field_a.a(false, param1);
             if (0 == var10.field_n &&
               0 == var10.field_j) {
@@ -864,7 +864,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           } else {
             this.q(116);
           }
-          this.field_vb.a(var9, param3, 2147483647, var8, param0, var7);
+          this.field_vb.selectMaterialEffect(var9, param3, 2147483647, var8, param0, var7);
           if (!this.field_vb.a(var6, -1896, (rt) (var5))) {
             this.a((rt) (var5), 1);
             this.a(var6, (byte) -39);
@@ -1235,63 +1235,63 @@ final class OpenGlRenderer extends GraphicsRenderer {
           iq var5 = (iq) (this.field_nb.removeFirst(123));
           int incrementValue$3 = var2;
           var2++;
-          in.field_b[incrementValue$3] = (int)var5.key;
+          OpenGlRendererShaderProgram.field_b[incrementValue$3] = (int)var5.key;
           this.field_ib = this.field_ib - var5.field_f;
           if (1000 != var2) {
             continue;
           }
-          jaggl.OpenGL.glDeleteBuffersARB(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteBuffersARB(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         if (var2 > 0) {
-          jaggl.OpenGL.glDeleteBuffersARB(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteBuffersARB(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         while (!this.field_Ac.isEmpty(true)) {
           iq var6 = (iq) (this.field_Ac.removeFirst(121));
           int incrementValue$2 = var2;
           var2++;
-          in.field_b[incrementValue$2] = (int)var6.key;
+          OpenGlRendererShaderProgram.field_b[incrementValue$2] = (int)var6.key;
           this.field_lb = this.field_lb - var6.field_f;
           if (var2 != 1000) {
             continue;
           }
-          jaggl.OpenGL.glDeleteTextures(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteTextures(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         if (0 < var2) {
-          jaggl.OpenGL.glDeleteTextures(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteTextures(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         while (!this.field_zb.isEmpty(true)) {
           iq var7 = (iq) (this.field_zb.removeFirst(124));
           int incrementValue$1 = var2;
           var2++;
-          in.field_b[incrementValue$1] = var7.field_f;
+          OpenGlRendererShaderProgram.field_b[incrementValue$1] = var7.field_f;
           if (1000 != var2) {
             continue;
           }
-          jaggl.OpenGL.glDeleteFramebuffersEXT(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteFramebuffersEXT(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         if (var2 > 0) {
-          jaggl.OpenGL.glDeleteFramebuffersEXT(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteFramebuffersEXT(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         while (!this.field_Gb.isEmpty(true)) {
           iq var8 = (iq) (this.field_Gb.removeFirst(127));
           int incrementValue$0 = var2;
           var2++;
-          in.field_b[incrementValue$0] = (int)var8.key;
+          OpenGlRendererShaderProgram.field_b[incrementValue$0] = (int)var8.key;
           this.field_yc = this.field_yc - var8.field_f;
           if (var2 != 1000) {
             continue;
           }
-          jaggl.OpenGL.glDeleteRenderbuffersEXT(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteRenderbuffersEXT(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         if (var2 > 0) {
-          jaggl.OpenGL.glDeleteRenderbuffersEXT(var2, in.field_b, 0);
+          jaggl.OpenGL.glDeleteRenderbuffersEXT(var2, OpenGlRendererShaderProgram.field_b, 0);
           var2 = 0;
         }
         while (!this.field_Gc.isEmpty(true)) {
@@ -1310,7 +1310,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           iq var12 = (iq) (this.field_Gc.removeFirst(124));
           jaggl.OpenGL.glDeleteLists((int)var12.key, var12.field_f);
         }
-        this.field_X.a(64);
+        this.field_X.ageTextureCache(64);
         if (this.w(8705) > 100663296 &&
           60000L + this.field_l < kh.correctedCurrentTimeMillis(-57)) {
           System.gc();
@@ -1320,11 +1320,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
     }
 
     final void c(int param0, int param1) {
-        bg.field_a[0] = (float)pg.bitwiseAnd(16711680, param1) / 16711680.0f;
-        bg.field_a[1] = (float)pg.bitwiseAnd(65280, param1) / 65280.0f;
-        bg.field_a[param0] = (float)pg.bitwiseAnd(255, param1) / 255.0f;
-        bg.field_a[3] = (float)(param1 >>> 24) / 255.0f;
-        jaggl.OpenGL.glTexEnvfv(8960, 8705, bg.field_a, 0);
+        MenuTransitionAndNameHash.field_a[0] = (float)pg.bitwiseAnd(16711680, param1) / 16711680.0f;
+        MenuTransitionAndNameHash.field_a[1] = (float)pg.bitwiseAnd(65280, param1) / 65280.0f;
+        MenuTransitionAndNameHash.field_a[param0] = (float)pg.bitwiseAnd(255, param1) / 255.0f;
+        MenuTransitionAndNameHash.field_a[3] = (float)(param1 >>> 24) / 255.0f;
+        jaggl.OpenGL.glTexEnvfv(8960, 8705, MenuTransitionAndNameHash.field_a, 0);
     }
 
     private final void i(int param0) {
@@ -1399,7 +1399,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         IntrusiveNode var1 = this.field_jb.first(268435455);
         while (var1 != null) {
-          ((im) (var1)).a(-125);
+          ((OpenGlRendererNativeHeap) (var1)).closeOpenGlRendererHeap(-125);
           var1 = this.field_jb.next((byte) 103);
         }
         if (this.field_pc != null) {
@@ -1711,10 +1711,10 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
         jaggl.OpenGL.glFogf(2915, this.field_Tb);
         jaggl.OpenGL.glFogf(2916, this.field_t);
-        bg.field_a[2] = (float)pg.bitwiseAnd(255, this.field_F) / 255.0f;
-        bg.field_a[1] = (float)pg.bitwiseAnd(this.field_F, 65280) / 65280.0f;
-        bg.field_a[0] = (float)pg.bitwiseAnd(this.field_F, 16711680) / 16711680.0f;
-        jaggl.OpenGL.glFogfv(2918, bg.field_a, 0);
+        MenuTransitionAndNameHash.field_a[2] = (float)pg.bitwiseAnd(255, this.field_F) / 255.0f;
+        MenuTransitionAndNameHash.field_a[1] = (float)pg.bitwiseAnd(this.field_F, 65280) / 65280.0f;
+        MenuTransitionAndNameHash.field_a[0] = (float)pg.bitwiseAnd(this.field_F, 16711680) / 16711680.0f;
+        jaggl.OpenGL.glFogfv(2918, MenuTransitionAndNameHash.field_a, 0);
     }
 
     final void a(boolean param0, int param1) {
@@ -1782,7 +1782,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           }
           try {
             if (EditableTextField.field_z == 0) {
-              wu.field_l = cs.field_d.requestDirectSocket(2, AlphaWidgetContainer.field_x, RendererManager.field_f);
+              wu.field_l = OpenGlNormalMapGenerator.field_d.requestDirectSocket(2, AlphaWidgetContainer.field_x, RendererManager.field_f);
               EditableTextField.field_z = EditableTextField.field_z + 1;
             }
             if (EditableTextField.field_z == 1) {
@@ -1799,7 +1799,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
               return stackIn_20_0;
             }
             if (2 == EditableTextField.field_z) {
-              du.field_m = new BufferedSocket((java.net.Socket) (wu.field_l.result), cs.field_d);
+              du.field_m = new BufferedSocket((java.net.Socket) (wu.field_l.result), OpenGlNormalMapGenerator.field_d);
               PacketBuffer var2 = new PacketBuffer(13);
               tr.a(var2, uk.field_g, SoundCache.field_e, IntKeyLookup.field_b, 0);
               var2.writeByte(-1336879960, 15);
@@ -1860,14 +1860,14 @@ final class OpenGlRenderer extends GraphicsRenderer {
     }
 
     final void a(float param0, float param1, float param2, float param3, byte param4) {
-        bg.field_a[1] = param1;
-        bg.field_a[2] = param0;
-        bg.field_a[0] = param2;
+        MenuTransitionAndNameHash.field_a[1] = param1;
+        MenuTransitionAndNameHash.field_a[2] = param0;
+        MenuTransitionAndNameHash.field_a[0] = param2;
         if (param4 != 35) {
           return;
         }
-        bg.field_a[3] = param3;
-        jaggl.OpenGL.glTexEnvfv(8960, 8705, bg.field_a, 0);
+        MenuTransitionAndNameHash.field_a[3] = param3;
+        jaggl.OpenGL.glTexEnvfv(8960, 8705, MenuTransitionAndNameHash.field_a, 0);
     }
 
     final void a(int param0, int param1, int param2, byte param3) {
@@ -2207,7 +2207,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_i = this.field_kc.a("GL_EXT_framebuffer_blit");
         this.field_Nb = this.field_kc.a("GL_EXT_framebuffer_multisample");
         this.field_eb = rr.field_b.startsWith("mac");
-        jaggl.OpenGL.glGetFloatv(2834, bg.field_a, 0);
+        jaggl.OpenGL.glGetFloatv(2834, MenuTransitionAndNameHash.field_a, 0);
         int stackIn_29_0 = (var2 == 0) ? 0 : var2;
         return stackIn_29_0;
     }
@@ -2270,7 +2270,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     }
 
     final za c(int param0) {
-        im var2 = new im(param0);
+        OpenGlRendererNativeHeap var2 = new OpenGlRendererNativeHeap(param0);
         this.field_jb.addLast(87, var2);
         return (za) ((Object) var2);
     }

@@ -29,7 +29,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    final void uploadByteTextureRegion(int param0, int param1, int param2, int param3, byte param4, byte[] param5, hd param6, int param7, int param8) {
+    final void uploadByteTextureRegion(int param0, int param1, int param2, int param3, byte param4, byte[] param5, TextureComponentLayout param6, int param7, int param8) {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -61,7 +61,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    final void uploadFloatTextureRegion(float[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, hd param7, int param8) {
+    final void uploadFloatTextureRegion(float[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, TextureComponentLayout param7, int param8) {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -91,7 +91,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    OpenGlTexture2D(HardwareOpenGlRenderer param0, hd param1, int param2, int param3, boolean param4, byte[] param5, int param6, int param7) {
+    OpenGlTexture2D(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, boolean param4, byte[] param5, int param6, int param7) {
         super(param0, 3553, param1, BufferElementType.field_h, param2 * param3, param4);
         String stackIn_17_2 = null;
         String stackIn_21_2 = null;
@@ -180,7 +180,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    OpenGlTexture2D(HardwareOpenGlRenderer param0, hd param1, int param2, int param3, boolean param4, float[] param5, int param6, int param7) {
+    OpenGlTexture2D(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, boolean param4, float[] param5, int param6, int param7) {
         super(param0, 3553, param1, BufferElementType.field_i, param3 * param2, param4);
         String stackIn_16_2 = null;
         String stackIn_20_2 = null;
@@ -227,7 +227,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    OpenGlTexture2D(HardwareOpenGlRenderer param0, hd param1, BufferElementType param2, int param3, int param4) {
+    OpenGlTexture2D(HardwareOpenGlRenderer param0, TextureComponentLayout param1, BufferElementType param2, int param3, int param4) {
         super(param0, 3553, param1, param2, param3 * param4, false);
         String stackIn_7_2 = null;
         String stackIn_11_2 = null;
@@ -370,10 +370,10 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
                     if (-2147483648 != var14) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
                       int stackIn_33_0 = -1;
-                      int stackIn_33_1 = gi.field_i.length;
+                      int stackIn_33_1 = HardwareRendererNativeHeap.field_i.length;
                       stackIn_34_2 = (var7 < 0) ? (var15 << -var7) : (var15 >> var7);
                       var16 = stackIn_33_0 + (stackIn_33_1 - stackIn_34_2);
-                      var17 = gi.field_i[var16];
+                      var17 = HardwareRendererNativeHeap.field_i[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -383,14 +383,14 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = gi.field_i[var16];
+                          var17 = HardwareRendererNativeHeap.field_i[var16];
                           continue;
                         }
                         int stackIn_44_0Lifetime1 = var16 << 4;
                         int stackIn_44_1Lifetime1 = -var17;
                         int var18 = stackIn_44_0Lifetime1 - stackIn_44_1Lifetime1;
                         jr.field_n[var18] = var8;
-                        gi.field_i[var16] = var17 + 1;
+                        HardwareRendererNativeHeap.field_i[var16] = var17 + 1;
                         if (0 < param1.field_f &&
                           null != param1.field_x) {
                           byte dupTemp$0 = param1.field_x[var8];

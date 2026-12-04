@@ -16,7 +16,7 @@ final class sn {
           return;
         }
         try {
-          hh.a(param3.capitalXAscent + param3.maxDescent, param0.maxDescent + param0.capitalXAscent, -79, param3.capitalXAscent, param0.capitalXAscent);
+          OpenGlMaterialEffect.a(param3.capitalXAscent + param3.maxDescent, param0.maxDescent + param0.capitalXAscent, -79, param3.capitalXAscent, param0.capitalXAscent);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sn.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

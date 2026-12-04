@@ -26,8 +26,8 @@ final class se {
           CipherPacketBuffer var1 = IntKeyLookup.incomingPacket;
           int var2 = var1.readUnsignedByte(-58);
           if (var2 == 0) {
-            if (gi.field_g == null) {
-              gi.field_g = new SecondaryKeyHashTable(128);
+            if (HardwareRendererNativeHeap.field_g == null) {
+              HardwareRendererNativeHeap.field_g = new SecondaryKeyHashTable(128);
               hl.field_a = 0;
             }
             boolean stackIn_15_0 = !(1 != var1.readUnsignedByte(-60));
@@ -45,12 +45,12 @@ final class se {
             if (null == var5) {
               var5 = CachedArchiveProvider.a(var6, 17680);
               if (null != var5) {
-                gi.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
+                HardwareRendererNativeHeap.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
               }
             }
             if (var5 == null) {
               var5 = new cl();
-              gi.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
+              HardwareRendererNativeHeap.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
               int fieldTemp$0 = hl.field_a;
               hl.field_a = hl.field_a + 1;
               var5.field_cb = fieldTemp$0;
@@ -118,7 +118,7 @@ final class se {
           cl var7_ref = (cl) (SoundPlayback.field_f.first(268435455));
           scanLoop1: while (true) {
             if (var7_ref != null) {
-              boolean stackOut_56_0 = cs.a(var7_ref, -115, var6_ref);
+              boolean stackOut_56_0 = OpenGlNormalMapGenerator.a(var7_ref, -115, var6_ref);
               stackIn_67_0 = stackOut_56_0 ? 1 : 0;
               boolean stackIn_57_0 = stackOut_56_0;
               if (var8) {

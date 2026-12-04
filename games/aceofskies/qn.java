@@ -19,8 +19,8 @@ final class qn {
         if (2 > SectorCacheStore.field_c) {
           return ji.field_a;
         }
-        if (ij.field_h != null) {
-          if (!ij.field_h.ensureIndexLoaded((byte) 94)) {
+        if (OpenGlAnimatedDepthTextureEffect.field_h != null) {
+          if (!OpenGlAnimatedDepthTextureEffect.field_h.ensureIndexLoaded((byte) 94)) {
             return ModalDialog.field_w;
           }
           return dt.field_b;
@@ -32,7 +32,7 @@ final class qn {
           return lm.field_b + " - " + oi.field_a.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
         }
         if (!uj.field_b.ensureIndexLoaded((byte) -21)) {
-          return bk.field_g;
+          return OpenGlAnimatedTextureProgramEffect.field_g;
         }
         if (!uj.field_b.tryLoadGroupByName("commonui", -14012)) {
           return ks.field_c + " - " + uj.field_b.getGroupLoadPercentByName("commonui", (byte) -79) + "%";

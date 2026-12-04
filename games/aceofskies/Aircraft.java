@@ -375,7 +375,7 @@ final class Aircraft extends FlightBody {
         String stackIn_17_2 = null;
         try {
           sn.a(param9, param7, 24097, param2);
-          hh.a(param6, param18, -92, param20, param5);
+          OpenGlMaterialEffect.a(param6, param18, -92, param20, param5);
           SoftCacheReference.a(param8, param15, (byte) 121);
           int var21_int = -4 / ((46 - param10) / 53);
           ViewportSizingController.configureMenuEntryFrames(119, param17, param4, param16, param13, param0);
@@ -506,9 +506,9 @@ final class Aircraft extends FlightBody {
               }
               if (OpenGlIndexBuffer.field_u == this.definition) {
                 IntrusiveDeque.field_a.setPolar256(10.0, (double)this.headingOffset + this.heading, 121);
-                rc.field_d.setFrom(this.position, true);
-                rc.field_d.subtract(target.position, obfuscationGuard ^ -30562);
-                double targetAlignment = IntrusiveDeque.field_a.dot(rc.field_d, (byte) -118) / rc.field_d.length((byte) -74);
+                OpenGlScrollingTextureEffect.field_d.setFrom(this.position, true);
+                OpenGlScrollingTextureEffect.field_d.subtract(target.position, obfuscationGuard ^ -30562);
+                double targetAlignment = IntrusiveDeque.field_a.dot(OpenGlScrollingTextureEffect.field_d, (byte) -118) / OpenGlScrollingTextureEffect.field_d.length((byte) -74);
                 if (9.5 < targetAlignment) {
                   this.fireRequested = true;
                   this.aimStallTicks = 0;

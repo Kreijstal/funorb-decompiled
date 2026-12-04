@@ -59,7 +59,7 @@ final class bu {
           if (Vector2.a(param1, 26035)) {
             return false;
           }
-          if (vr.a(param1, 2)) {
+          if (OpenGlMaterialEffectManager.a(param1, 2)) {
             return false;
           }
           if (param2.length() == 0) {

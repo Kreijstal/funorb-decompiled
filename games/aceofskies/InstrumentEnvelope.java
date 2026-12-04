@@ -56,7 +56,7 @@ final class InstrumentEnvelope {
             return;
           }
           if (var2 == 1) {
-            AchievementSubmission var12 = (AchievementSubmission) (ci.field_j.first(268435455));
+            AchievementSubmission var12 = (AchievementSubmission) (OpenGlFoamWaterReflectionEffect.field_j.first(268435455));
             if (var12 == null) {
               te.b(true);
               return;

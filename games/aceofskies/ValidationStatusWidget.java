@@ -94,7 +94,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (HardwareOpenGlRenderer.field_Pc == var6 ||
             var6 == LoginPanel.field_t) {
-            Sprite var19 = gu.field_c[0];
+            Sprite var19 = LoginIdentifierKind.field_c[0];
             int var11 = var19.fullWidth << 1;
             int var12 = var19.fullHeight << 1;
             if (this.field_F == null) {
@@ -129,12 +129,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (var6 == bt.field_a) {
-            Sprite var20 = gu.field_c[2];
+            Sprite var20 = LoginIdentifierKind.field_c[2];
             var20.drawAdditive(var9, -(var20.height >> 1) + var10, 256);
             return;
           }
-          if (fd.field_a == var6) {
-            Sprite var21 = gu.field_c[1];
+          if (OpenGlVolumeTextureData.field_a == var6) {
+            Sprite var21 = LoginIdentifierKind.field_c[1];
             var21.drawAdditive(var9, -(var21.height >> 1) + var10, 256);
             return;
           }
@@ -159,7 +159,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (HardwareOpenGlRenderer.field_Pc == var6 ||
             var6 == LoginPanel.field_t) {
-            Sprite var23 = gu.field_c[0];
+            Sprite var23 = LoginIdentifierKind.field_c[0];
             int var11Lifetime1 = var23.fullWidth << 1;
             int var12Lifetime1 = var23.fullHeight << 1;
             if (this.field_F == null) {
@@ -194,12 +194,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (var6 == bt.field_a) {
-            Sprite var24 = gu.field_c[2];
+            Sprite var24 = LoginIdentifierKind.field_c[2];
             var24.drawAdditive(var9Lifetime1, -(var24.height >> 1) + var10Lifetime1, 256);
             return;
           }
-          if (fd.field_a == var6) {
-            Sprite var25 = gu.field_c[1];
+          if (OpenGlVolumeTextureData.field_a == var6) {
+            Sprite var25 = LoginIdentifierKind.field_c[1];
             var25.drawAdditive(var9Lifetime1, -(var25.height >> 1) + var10Lifetime1, 256);
             return;
           }
@@ -217,7 +217,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         if (HardwareOpenGlRenderer.field_Pc == var6 ||
           var6 == LoginPanel.field_t) {
-          Sprite var27 = gu.field_c[0];
+          Sprite var27 = LoginIdentifierKind.field_c[0];
           int var11Lifetime2 = var27.fullWidth << 1;
           int var12Lifetime2 = var27.fullHeight << 1;
           if (this.field_F == null) {
@@ -252,14 +252,14 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6 == bt.field_a) {
-          Sprite var28 = gu.field_c[2];
+          Sprite var28 = LoginIdentifierKind.field_c[2];
           var28.drawAdditive(var9Lifetime2, -(var28.height >> 1) + var10Lifetime2, 256);
           return;
         }
-        if (fd.field_a != var6) {
+        if (OpenGlVolumeTextureData.field_a != var6) {
           return;
         }
-        Sprite var29 = gu.field_c[1];
+        Sprite var29 = LoginIdentifierKind.field_c[1];
         var29.drawAdditive(var9Lifetime2, -(var29.height >> 1) + var10Lifetime2, 256);
     }
 

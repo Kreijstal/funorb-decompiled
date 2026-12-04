@@ -56,13 +56,13 @@ final class kg {
         try {
           ArchiveProvider.field_c = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_top");
           HighscoreQuery.field_k = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_bottom");
-          eo.field_b = ij.a(param1, "jagex_logo_grey", "commonui", 1);
+          eo.field_b = OpenGlAnimatedDepthTextureEffect.a(param1, "jagex_logo_grey", "commonui", 1);
           u.field_i = MouseWheelInput.a((byte) 3, param1, "commonui", "button");
-          gu.field_c = tj.a("validation", "commonui", 1, param1);
-          oi.field_c = (BitmapFont) ((Object) as.a(param3, -119, param1, "arezzo12", "commonui"));
-          qo.field_b = (BitmapFont) ((Object) as.a(param3, -104, param1, "arezzo14", "commonui"));
-          b.field_c = (BitmapFont) ((Object) as.a(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
-          Sprite var17 = new Sprite(param2.getFileByName("button.gif", (byte) -71, ""), (java.awt.Component) ((Object) ci.field_f));
+          LoginIdentifierKind.field_c = tj.a("validation", "commonui", 1, param1);
+          oi.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -119, param1, "arezzo12", "commonui"));
+          qo.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -104, param1, "arezzo14", "commonui"));
+          b.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
+          Sprite var17 = new Sprite(param2.getFileByName("button.gif", (byte) -71, ""), (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f));
           cd.a(param1, "commonui", "dropdown", param0 - 116);
           IndexedSprite[] var5 = iu.a(param1, "commonui", (byte) -86, "screen_options");
           MenuInputState.field_i = new IndexedSprite[param0];
@@ -167,7 +167,7 @@ final class kg {
         PacketBuffer.field_k = of.a(var5 * var2, -19, var4 * var2);
     }
 
-    final static aq a(String param0, int param1, boolean param2, OpenGlRenderer param3) {
+    final static OpenGlRendererShader a(String param0, int param1, boolean param2, OpenGlRenderer param3) {
         String stackIn_18_2 = null;
         String stackIn_21_2 = null;
         try {
@@ -191,10 +191,10 @@ final class kg {
             if (OpenGlRenderer.field_m[0] == 0) {
               jaggl.OpenGL.glDeleteObjectARB(var4_long);
               Object stackIn_12_0 = null;
-              return (aq) (stackIn_12_0);
+              return (OpenGlRendererShader) (stackIn_12_0);
             }
           }
-          aq stackIn_14_0 = new aq(param3, var4_long, param1);
+          OpenGlRendererShader stackIn_14_0 = new OpenGlRendererShader(param3, var4_long, param1);
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

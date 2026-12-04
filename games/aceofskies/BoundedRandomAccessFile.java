@@ -7,7 +7,7 @@ final class BoundedRandomAccessFile {
     private long field_b;
     private long field_i;
     static long field_a;
-    static as field_d;
+    static OpenGlTextureCombineMode field_d;
     private RandomAccessFile field_h;
     static SpriteData titleImageData;
     static String field_f;
@@ -85,7 +85,7 @@ final class BoundedRandomAccessFile {
 
     final void close(int param0) throws IOException {
         if (param0 != 19260) {
-          field_d = (as) null;
+          field_d = (OpenGlTextureCombineMode) null;
         }
         if (null != this.field_h) {
           this.field_h.close();
@@ -254,6 +254,6 @@ final class BoundedRandomAccessFile {
 
     static {
         field_f = "Friends can be added in multiplayer<nbsp>games";
-        field_d = new as();
+        field_d = new OpenGlTextureCombineMode();
     }
 }

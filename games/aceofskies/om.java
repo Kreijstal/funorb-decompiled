@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om extends bn implements fq {
+final class om extends OpenGlClientMemoryBuffer implements fq {
     static ArchiveSourceManager field_c;
 
     public final int a(int param0) {

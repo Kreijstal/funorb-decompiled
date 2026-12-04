@@ -21,13 +21,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != -112) {
           return (ModalDialog) null;
         }
-        an var2 = new an(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1372));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-1372));
         while (var3 != null) {
           if (var3.field_z) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a(-122));
+          var3 = (ModalDialog) (var2.nextBackward(-122));
         }
         return null;
     }
@@ -37,23 +37,23 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != 0) {
           this.getFocusedChild(92);
         }
-        an var2 = new an(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1372));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-1372));
         while (var3 != null) {
           if (var3.snapDialogAnimation(param0 - 72)) {
             var3.unlink(-125);
           }
-          var3 = (ModalDialog) (var2.a(param0 + 59));
+          var3 = (ModalDialog) (var2.nextBackward(param0 + 59));
         }
     }
 
     final void closeAllDialogs(byte param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
-        an var2 = new an(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1372));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-1372));
         while (var3 != null) {
           var3.field_z = false;
-          var3 = (ModalDialog) (var2.a(67));
+          var3 = (ModalDialog) (var2.nextBackward(67));
         }
         if (param0 < 19) {
           return;
@@ -80,13 +80,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final UiWidget getFocusedChild(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
-        an var2 = new an(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1372));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-1372));
         while (var3 != null) {
           if (var3.field_z) {
             return var3.getFocusedChild(0);
           }
-          var3 = (ModalDialog) (var2.a(107));
+          var3 = (ModalDialog) (var2.nextBackward(107));
         }
         if (param0 == 0) {
           return null;
@@ -98,13 +98,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final void advanceDialogs(byte param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var3 = 96 % ((-31 - param0) / 58);
-        an var2 = new an(this.field_w);
-        ModalDialog var4 = (ModalDialog) (var2.c(-1372));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        ModalDialog var4 = (ModalDialog) (var2.beginBackward(-1372));
         while (var4 != null) {
           if (var4.advanceDialogAnimation(11)) {
             var4.unlink(-127);
           }
-          var4 = (ModalDialog) (var2.a(-127));
+          var4 = (ModalDialog) (var2.nextBackward(-127));
         }
         this.field_s = (UiWidget) ((Object) this.getTopOpenDialog((byte) -112));
     }
@@ -114,14 +114,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_e != null) {
           this.field_e.paintWidget(true, -7592, param3, (UiWidget) (this), param2);
         }
-        an var5 = new an(this.field_w);
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_w);
         if (param0 < 64) {
           field_u = 45;
         }
-        UiWidget var6 = (UiWidget) (var5.b(true));
+        UiWidget var6 = (UiWidget) (var5.beginForward(true));
         while (var6 != null) {
           var6.drawWidget((byte) 112, param1, this.field_h + param2, this.field_p + param3);
-          var6 = (UiWidget) (var5.a((byte) 120));
+          var6 = (UiWidget) (var5.nextForward((byte) 120));
         }
     }
 

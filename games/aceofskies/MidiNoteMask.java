@@ -14,11 +14,11 @@ final class MidiNoteMask extends IntrusiveNode {
           if (null != InstrumentPatch.field_m) {
             InstrumentPatch.field_m.closeDialog((byte) -31);
           }
-          vr.field_b = new LoginPanel(param0, param1, false, true, true);
+          OpenGlMaterialEffectManager.field_b = new LoginPanel(param0, param1, false, true, true);
           if (param2 >= -82) {
             basePlayerDefinition = (AircraftDefinition) null;
           }
-          ClientException.field_d.replaceContent(vr.field_b, -30244);
+          ClientException.field_d.replaceContent(OpenGlMaterialEffectManager.field_b, -30244);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,7 +141,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "ticketing_gotowebsite");
                 if (null != var2) {
-                  ne.field_f = UiWidget.a(0, var2);
+                  OpenGlReflectionCubeMapEffect.field_f = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "ticketing_waitingformessages");
                 if (null != var2) {
@@ -1490,7 +1490,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "create_optin_news");
                 if (null != var2) {
-                  as.field_a = UiWidget.a(0, var2);
+                  OpenGlTextureCombineMode.field_a = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "create_agreeterms");
                 if (null != var2) {
@@ -1510,7 +1510,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "login_email");
                 if (var2 != null) {
-                  hu.field_b = UiWidget.a(0, var2);
+                  CurrentAppletReference.field_b = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "login_username_tooltip");
                 if (var2 != null) {
@@ -1626,7 +1626,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "create_alert_nameleadingspace");
                 if (null != var2) {
-                  hd.field_a = UiWidget.a(0, var2);
+                  TextureComponentLayout.field_a = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "create_alert_doublespace");
                 if (null != var2) {
@@ -1662,7 +1662,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "create_alert_invalidemail");
                 if (null != var2) {
-                  fd.field_e = UiWidget.a(0, var2);
+                  OpenGlVolumeTextureData.field_e = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "create_alert_email_unavailable");
                 if (null != var2) {
@@ -1798,7 +1798,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "waitingfor_fonts");
                 if (var2 != null) {
-                  bk.field_g = UiWidget.a(0, var2);
+                  OpenGlAnimatedTextureProgramEffect.field_g = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "waitingfor_soundeffects");
                 if (var2 != null) {
@@ -1962,7 +1962,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "quit");
                 if (var2 != null) {
-                  ne.field_h = UiWidget.a(0, var2);
+                  OpenGlReflectionCubeMapEffect.field_h = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "login_createaccount");
                 if (var2 != null) {
@@ -2592,15 +2592,15 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "members_expansion_benefits,0");
                 if (null != var2) {
-                  vr.field_c[0] = UiWidget.a(0, var2);
+                  OpenGlMaterialEffectManager.field_c[0] = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  vr.field_c[1] = UiWidget.a(0, var2);
+                  OpenGlMaterialEffectManager.field_c[1] = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "members_expansion_benefits,2");
                 if (null != var2) {
-                  vr.field_c[2] = UiWidget.a(0, var2);
+                  OpenGlMaterialEffectManager.field_c[2] = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "members_expansion_price_top");
                 if (null != var2) {
@@ -2696,7 +2696,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "fs_accept_countdown_sing");
                 if (null != var2) {
-                  ij.field_i = UiWidget.a(0, var2);
+                  OpenGlAnimatedDepthTextureEffect.field_i = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "fs_accept_countdown_pl");
                 if (null != var2) {
@@ -2708,7 +2708,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "fs_button_close");
                 if (var2 != null) {
-                  ne.field_e = UiWidget.a(0, var2);
+                  OpenGlReflectionCubeMapEffect.field_e = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "fs_button_members");
                 if (null != var2) {
@@ -2728,7 +2728,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "fs_focus_or_resolution");
                 if (null != var2) {
-                  bi.field_o = UiWidget.a(0, var2);
+                  CachedArchiveBytes.field_o = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "fs_timeout");
                 if (null != var2) {
@@ -2800,11 +2800,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "rating_mode_name,0");
                 if (null != var2) {
-                  gi.field_f[0] = UiWidget.a(0, var2);
+                  HardwareRendererNativeHeap.field_f[0] = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "rating_mode_name,1");
                 if (var2 != null) {
-                  gi.field_f[1] = UiWidget.a(0, var2);
+                  HardwareRendererNativeHeap.field_f[1] = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "rating_mode_long_name,0");
                 if (var2 != null) {

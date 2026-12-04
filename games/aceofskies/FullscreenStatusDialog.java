@@ -19,7 +19,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             this.field_n = this.field_n + 10;
             if (uf.a(false)) {
               this.field_n = this.field_n + 20;
-              var3 = bi.field_o;
+              var3 = CachedArchiveBytes.field_o;
             }
           } else if (ArchiveNetworkClient.field_o == param1) {
             var3 = ur.field_c;
@@ -32,7 +32,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_p = 0;
           var4.field_e = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(oi.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, 1);
-          this.field_J = this.createCloseButton(ne.field_e, -83, (WidgetEventListener) (this));
+          this.field_J = this.createCloseButton(OpenGlReflectionCubeMapEffect.field_e, -83, (WidgetEventListener) (this));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

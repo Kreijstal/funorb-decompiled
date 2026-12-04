@@ -106,7 +106,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           String var5 = var4;
-          if (vr.a(var5, param1 ^ 74)) {
+          if (OpenGlMaterialEffectManager.a(var5, param1 ^ 74)) {
             String stackIn_9_0 = TextLineMetrics.field_a;
             return stackIn_9_0;
           }
@@ -172,7 +172,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent(param0, -1)) {
-            pt stackIn_14_0 = fd.field_a;
+            pt stackIn_14_0 = OpenGlVolumeTextureData.field_a;
             return stackIn_14_0;
           }
           pt stackIn_12_0 = bt.field_a;

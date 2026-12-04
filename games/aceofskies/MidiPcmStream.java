@@ -675,7 +675,7 @@ final class MidiPcmStream extends PcmStream {
             if (!var11) {
               boolean decompiledFrameRemainder0 = true;
               if (var12 == null) {
-                InstrumentPatch var13 = gu.loadMusicPatch(var9, param3, 16652);
+                InstrumentPatch var13 = LoginIdentifierKind.loadMusicPatch(var9, param3, 16652);
                 if (var13 == null) {
                   var6_int = false;
                   decompiledFrameRemainder0 = false;

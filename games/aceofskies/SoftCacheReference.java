@@ -65,7 +65,7 @@ final class SoftCacheReference extends CacheReference {
             return;
           }
           while (NameSuggestionsPanel.a((byte) -127)) {
-            hr.field_e.processKeyInput(108, AccountServiceResult.field_e, bk.lastKeyCode);
+            hr.field_e.processKeyInput(108, AccountServiceResult.field_e, OpenGlAnimatedTextureProgramEffect.lastKeyCode);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

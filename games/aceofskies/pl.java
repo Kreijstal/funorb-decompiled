@@ -8,7 +8,7 @@ final class pl {
     final static void a(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int[] var5 = gi.field_i;
+          int[] var5 = HardwareRendererNativeHeap.field_i;
           int[] var1 = var5;
           int var2 = param0;
           int var3 = var5.length;

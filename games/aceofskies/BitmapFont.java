@@ -46,7 +46,7 @@ abstract class BitmapFont extends DualLinkNode {
         try {
           if (tag.startsWith("col=")) {
             CharSequence var3 = (CharSequence) ((Object) tag.substring(4));
-            currentTextColor = np.a(var3, 4, 16);
+            currentTextColor = OpenGlUnlitMaterialEffect.a(var3, 4, 16);
           } else if (tag.equals("/col")) {
             currentTextColor = defaultTextColor;
           } else if (tag.startsWith("trans=")) {
@@ -56,21 +56,21 @@ abstract class BitmapFont extends DualLinkNode {
             currentAlpha256 = defaultAlpha256;
           } else if (tag.startsWith("str=")) {
             CharSequence var5 = (CharSequence) ((Object) tag.substring(4));
-            strikethroughColor = np.a(var5, 4, 16);
+            strikethroughColor = OpenGlUnlitMaterialEffect.a(var5, 4, 16);
           } else if (tag.equals("str")) {
             strikethroughColor = 8388608;
           } else if (tag.equals("/str")) {
             strikethroughColor = -1;
           } else if (tag.startsWith("u=")) {
             CharSequence var6 = (CharSequence) ((Object) tag.substring(2));
-            underlineColor = np.a(var6, 4, 16);
+            underlineColor = OpenGlUnlitMaterialEffect.a(var6, 4, 16);
           } else if (tag.equals("u")) {
             underlineColor = 0;
           } else if (tag.equals("/u")) {
             underlineColor = -1;
           } else if (tag.startsWith("shad=")) {
             CharSequence var7 = (CharSequence) ((Object) tag.substring(5));
-            currentShadowColor = np.a(var7, 4, 16);
+            currentShadowColor = OpenGlUnlitMaterialEffect.a(var7, 4, 16);
           } else if (tag.equals("shad")) {
             currentShadowColor = 0;
           } else if (tag.equals("/shad")) {
@@ -245,7 +245,7 @@ abstract class BitmapFont extends DualLinkNode {
         if (text == null) {
           return 0;
         }
-        aq.resizeBuilderWithPadding(' ', -2, 0, wrappingBuffer);
+        OpenGlRendererShader.resizeBuilderWithPadding(' ', -2, 0, wrappingBuffer);
         int var4 = 0;
         int var5 = 0;
         int var6 = -1;

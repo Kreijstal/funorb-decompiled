@@ -15,9 +15,9 @@ final class qq {
     final static int a(int param0, int param1) {
         if (param0 != 20) {
           upgradeSpriteData = (SpriteData[]) null;
-          return GameKeyHandler.a(-1, ci.gameRandom, param1);
+          return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
         }
-        return GameKeyHandler.a(-1, ci.gameRandom, param1);
+        return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -36,7 +36,7 @@ final class qq {
         }
         du.menuActionLabels = new String[23];
         du.menuActionLabels[4] = DiskCacheWorker.field_b;
-        du.menuActionLabels[11] = ne.field_h;
+        du.menuActionLabels[11] = OpenGlReflectionCubeMapEffect.field_h;
         du.menuActionLabels[0] = HighscoreNameEntry.field_c;
         du.menuActionLabels[16] = q.field_l;
         du.menuActionLabels[1] = s.field_h;

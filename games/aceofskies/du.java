@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class du extends PacketBuffer {
-    static as field_l;
+    static OpenGlTextureCombineMode field_l;
     static String field_n;
     static String[] field_o;
     static BufferedSocket field_m;
@@ -16,9 +16,9 @@ final class du extends PacketBuffer {
           tr.a(param3, (byte) -88);
           lp.a(false);
           if (param1 <= 17) {
-            field_l = (as) null;
+            field_l = (OpenGlTextureCombineMode) null;
           }
-          aq.b(540);
+          OpenGlRendererShader.b(540);
           it.field_c = 0 - BufferElementType.field_k;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "du.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -121,6 +121,6 @@ final class du extends PacketBuffer {
     static {
         field_o = new String[]{"Waiting for text", "Warte auf Text", "En attente du texte", "Aguardando textos", "Op tekst wachten", "Esperando a texto"};
         field_n = "Accept";
-        field_l = new as();
+        field_l = new OpenGlTextureCombineMode();
     }
 }

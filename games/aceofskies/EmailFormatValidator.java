@@ -19,7 +19,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             String var4 = (String) null;
             this.getValidationMessage((String) null, (byte) 9);
           }
-          pt stackIn_9_0 = fd.field_a;
+          pt stackIn_9_0 = OpenGlVolumeTextureData.field_a;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -39,7 +39,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         try {
           if (this.getValidationStatus(param0, param1 ^ 8264) == bt.field_a) {
-            String stackIn_2_0 = fd.field_e;
+            String stackIn_2_0 = OpenGlVolumeTextureData.field_e;
             return stackIn_2_0;
           }
           if (param1 == 72) {

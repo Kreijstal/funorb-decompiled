@@ -5,7 +5,7 @@ import java.io.*;
 import java.util.*;
 
 final class IterableNodeHashTable implements Iterable {
-    static hd field_g;
+    static TextureComponentLayout field_g;
     private int nextBucketIndex;
     int bucketCount;
     private IntrusiveNode iterationCursor;
@@ -73,28 +73,28 @@ final class IterableNodeHashTable implements Iterable {
         field_b = null;
     }
 
-    final static gu readRememberedLoginMethod(int param0, java.applet.Applet param1) {
+    final static LoginIdentifierKind readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String stackIn_19_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          String var2 = bg.getCookieValue(param1, "jagex-last-login-method", (byte) -18);
+          String var2 = MenuTransitionAndNameHash.getCookieValue(param1, "jagex-last-login-method", (byte) -18);
           if (var2 == null) {
-            gu stackIn_3_0 = NetworkGameClient.field_t;
+            LoginIdentifierKind stackIn_3_0 = NetworkGameClient.field_t;
             return stackIn_3_0;
           }
-          gu[] var3 = ci.d((byte) 106);
+          LoginIdentifierKind[] var3 = OpenGlFoamWaterReflectionEffect.d((byte) 106);
           if (param0 != 17123) {
-            gu stackIn_6_0 = (gu) null;
+            LoginIdentifierKind stackIn_6_0 = (LoginIdentifierKind) null;
             return stackIn_6_0;
           }
           for (int var4 = 0; var4 < var3.length; var4++) {
-            gu var5 = var3[var4];
+            LoginIdentifierKind var5 = var3[var4];
             if (var5.a(param0 ^ 17127, var2)) {
-              gu stackIn_12_0 = var5;
+              LoginIdentifierKind stackIn_12_0 = var5;
               return stackIn_12_0;
             }
           }
-          gu stackIn_15_0 = NetworkGameClient.field_t;
+          LoginIdentifierKind stackIn_15_0 = NetworkGameClient.field_t;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -121,10 +121,10 @@ final class IterableNodeHashTable implements Iterable {
           try {
             var6 = null;
             Object var7 = null;
-            if (cs.field_d.field_n != null) {
-              eq.field_e = new BufferedRandomAccessFile(cs.field_d.field_n, 5200, 0);
-              cs.field_d.field_n = null;
-              var6 = new SectorCacheStore(255, eq.field_e, new BufferedRandomAccessFile(cs.field_d.field_a, 12000, 0), 2097152);
+            if (OpenGlNormalMapGenerator.field_d.field_n != null) {
+              eq.field_e = new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_n, 5200, 0);
+              OpenGlNormalMapGenerator.field_d.field_n = null;
+              var6 = new SectorCacheStore(255, eq.field_e, new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_a, 12000, 0), 2097152);
             }
             if (param3 != -65) {
               ResourceArchive stackIn_4_0 = (ResourceArchive) null;
@@ -132,11 +132,11 @@ final class IterableNodeHashTable implements Iterable {
             }
             if (eq.field_e != null) {
               if (WhirlpoolHasher.field_i == null) {
-                WhirlpoolHasher.field_i = new BufferedRandomAccessFile[cs.field_d.field_r.length];
+                WhirlpoolHasher.field_i = new BufferedRandomAccessFile[OpenGlNormalMapGenerator.field_d.field_r.length];
               }
               if (WhirlpoolHasher.field_i[param5] == null) {
-                WhirlpoolHasher.field_i[param5] = new BufferedRandomAccessFile(cs.field_d.field_r[param5], 12000, 0);
-                cs.field_d.field_r[param5] = null;
+                WhirlpoolHasher.field_i[param5] = new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_r[param5], 12000, 0);
+                OpenGlNormalMapGenerator.field_d.field_r[param5] = null;
               }
               var7 = new SectorCacheStore(param5, eq.field_e, WhirlpoolHasher.field_i[param5], 2097152);
             }
@@ -214,7 +214,7 @@ final class IterableNodeHashTable implements Iterable {
     }
 
     static {
-        field_g = new hd(4);
+        field_g = new TextureComponentLayout(4);
         field_b = new ej(14, 0, 4, 1);
     }
 }

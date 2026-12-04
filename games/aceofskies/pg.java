@@ -12,7 +12,7 @@ final class pg {
         try {
           OpenGlRenderer.detachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) -3);
           int var2_int = 59 / ((9 - param1) / 59);
-          g.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
+          OpenGlWaterFogVertexEffect.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
           if (null == SteeringMode.field_c) {
             return;
           }

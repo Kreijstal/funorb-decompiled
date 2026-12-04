@@ -12,7 +12,7 @@ final class Bzip2State {
     int[][] field_l;
     boolean[] field_n;
     int[] field_o;
-    static as field_C;
+    static OpenGlTextureCombineMode field_C;
     int field_A;
     byte field_f;
     int field_z;
@@ -67,7 +67,7 @@ final class Bzip2State {
 
     static {
         field_D = "bd.A(";
-        field_C = new as();
+        field_C = new OpenGlTextureCombineMode();
         field_I = "Waiting for extra data";
     }
 }

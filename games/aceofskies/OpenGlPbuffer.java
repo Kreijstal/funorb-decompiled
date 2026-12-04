@@ -104,8 +104,8 @@ final class OpenGlPbuffer extends DualLinkNode {
             return;
           }
           int stackIn_6_0 = 111;
-          boolean stackIn_7_1 = !(sd.field_h >= 13);
-          GameAppletShell.field_l = in.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
+          boolean stackIn_7_1 = !(OpenGlWaterReflectionEffect.field_h >= 13);
+          GameAppletShell.field_l = OpenGlRendererShaderProgram.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
           String[] var6 = (String[]) null;
           ArchiveIndex.a((String[]) null, (byte) -120);
           return;

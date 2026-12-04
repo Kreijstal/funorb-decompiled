@@ -37,7 +37,7 @@ final class qa {
               var2 = 0;
             }
           }
-          for (int var3 = 0; ne.field_g.length > var3; var3++) {
+          for (int var3 = 0; OpenGlReflectionCubeMapEffect.field_g.length > var3; var3++) {
             int var4 = rn.field_a[var3];
             if (var4 < 0) {
               var5 = SpriteState.field_t;
@@ -46,7 +46,7 @@ final class qa {
             } else {
               var5 = hn.field_a;
             }
-            String var6 = ne.field_g[var3];
+            String var6 = OpenGlReflectionCubeMapEffect.field_g[var3];
             if (ol.field_c == 2 &&
               var2 == 1) {
               if (SecondaryKeyHashTable.field_a.length >= RadialSelectorWidget.field_z.length) {
@@ -97,13 +97,13 @@ final class qa {
               }
               mg var9 = stackIn_47_0;
               if (var9 != null) {
-                var9.a(-652, (ud.field_g << 1) + var7Lifetime1, lp.field_h + (as.field_c << 1), var1_int, -ud.field_g + var8Lifetime1);
+                var9.a(-652, (ud.field_g << 1) + var7Lifetime1, lp.field_h + (OpenGlTextureCombineMode.field_c << 1), var1_int, -ud.field_g + var8Lifetime1);
               }
-              var1_int = var1_int + as.field_c;
+              var1_int = var1_int + OpenGlTextureCombineMode.field_c;
             }
             if (var4 >= 0) {
               FlightSession.field_e.drawText(var6, var8Lifetime1, ke.field_b + var1_int, var5, -1);
-              var1_int = var1_int + (TextLayout.field_a + as.field_c + lp.field_h);
+              var1_int = var1_int + (TextLayout.field_a + OpenGlTextureCombineMode.field_c + lp.field_h);
             } else {
               nh.field_c.drawText(var6, var8Lifetime1, FrameTimer.field_b + var1_int, var5, -1);
               var1_int = var1_int + LoginPanel.field_u;

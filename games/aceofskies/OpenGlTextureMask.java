@@ -4,7 +4,7 @@
 final class OpenGlTextureMask extends GlyphMask {
     static int field_f;
     static RenderSprite bulletSprite;
-    el field_e;
+    OpenGlSpriteTexture field_e;
 
     public static void clearTextureMaskStatics(int param0) {
         bulletSprite = null;

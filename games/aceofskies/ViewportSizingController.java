@@ -6,7 +6,7 @@ final class ViewportSizingController {
     private int field_n;
     private int field_f;
     private boolean field_b;
-    static gu field_k;
+    static LoginIdentifierKind field_k;
     private int field_v;
     private ViewportResizeListener field_l;
     private int field_a;
@@ -46,7 +46,7 @@ final class ViewportSizingController {
           rj.field_b = param2;
           SectorCacheStore.field_g = "";
           if (param0 <= 93) {
-            field_k = (gu) null;
+            field_k = (LoginIdentifierKind) null;
           }
           EditableTextField.field_I = param1;
           if (rr.field_b.startsWith("win")) {
@@ -126,7 +126,7 @@ final class ViewportSizingController {
               if (td.field_b != var2) {
                 this.field_l.resizeViewport(var3, false, var2);
                 if (this.field_e > 0) {
-                  ci.field_g = (-td.field_b + this.field_e) / 2;
+                  OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
                 }
                 return;
               }
@@ -136,7 +136,7 @@ final class ViewportSizingController {
               if (this.field_e <= 0) {
                 return;
               }
-              ci.field_g = (-td.field_b + this.field_e) / 2;
+              OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
               return;
             }
           }
@@ -156,7 +156,7 @@ final class ViewportSizingController {
               this.field_l.resizeViewport(var3, false, var2);
             }
             if (this.field_e > 0) {
-              ci.field_g = (-td.field_b + this.field_e) / 2;
+              OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
             }
             return;
           }
@@ -178,7 +178,7 @@ final class ViewportSizingController {
         if (this.field_e <= 0) {
           return;
         }
-        ci.field_g = (-td.field_b + this.field_e) / 2;
+        OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
         return;
     }
 
@@ -209,7 +209,7 @@ final class ViewportSizingController {
           float[] var5 = var6;
           return var6[1] * param3 + var6[0] * param0 + var6[2] * param1;
         }
-        field_k = (gu) null;
+        field_k = (LoginIdentifierKind) null;
         float[] var6Lifetime1 = uj.field_a[param4];
         float[] var5Lifetime1 = var6Lifetime1;
         return var6Lifetime1[1] * param3 + var6Lifetime1[0] * param0 + var6Lifetime1[2] * param1;
@@ -237,7 +237,7 @@ final class ViewportSizingController {
           if (param0 < 15) {
             field_g = (String) null;
           }
-          as.field_c = param3;
+          OpenGlTextureCombineMode.field_c = param3;
           ej.field_a = param2;
           TextLayout.field_a = param5;
           u.field_g = param1;
@@ -289,9 +289,9 @@ final class ViewportSizingController {
               return;
             }
             if (this.field_e > td.field_b) {
-              ci.field_g = (this.field_e - td.field_b) / 2;
+              OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
             } else if (0 < this.field_e) {
-              ci.field_g = 0;
+              OpenGlFoamWaterReflectionEffect.field_g = 0;
             }
             if (this.field_t == td.field_b &&
               this.field_h == ArchiveIndex.field_h) {
@@ -316,9 +316,9 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_e > td.field_b) {
-            ci.field_g = (this.field_e - td.field_b) / 2;
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
           } else if (0 < this.field_e) {
-            ci.field_g = 0;
+            OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
         } else if (qr.field_a <= 0) {
           this.field_b = false;
@@ -337,9 +337,9 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_e > td.field_b) {
-            ci.field_g = (this.field_e - td.field_b) / 2;
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
           } else if (0 < this.field_e) {
-            ci.field_g = 0;
+            OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
         } else {
           if (this.field_b) {
@@ -357,7 +357,7 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_e > td.field_b) {
-            ci.field_g = (this.field_e - td.field_b) / 2;
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
           } else {
             if (0 >= this.field_e) {
               if (this.field_t == td.field_b &&
@@ -367,7 +367,7 @@ final class ViewportSizingController {
               this.field_l.resizeViewport(this.field_h, false, this.field_t);
               return;
             }
-            ci.field_g = 0;
+            OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
         }
         if (this.field_t != td.field_b) {
@@ -384,7 +384,7 @@ final class ViewportSizingController {
     static {
         field_i = "Menu";
         field_g = "Achievements are awarded in classic mode only";
-        field_k = new gu("email");
+        field_k = new LoginIdentifierKind("email");
         field_m = 0;
     }
 }

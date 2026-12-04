@@ -72,7 +72,7 @@ abstract class RendererBitmapFont {
           try {
             if (tag.startsWith("col=")) {
               CharSequence var6 = (CharSequence) ((Object) tag.substring(4));
-              MouseWheelInput.rendererCurrentTextColor = -16777216 & MouseWheelInput.rendererCurrentTextColor | 16777215 & np.a(var6, 4, 16);
+              MouseWheelInput.rendererCurrentTextColor = -16777216 & MouseWheelInput.rendererCurrentTextColor | 16777215 & OpenGlUnlitMaterialEffect.a(var6, 4, 16);
             } else if (tag.equals("/col")) {
               MouseWheelInput.rendererCurrentTextColor = FrameTimer.rendererDefaultTextColor & 16777215 | MouseWheelInput.rendererCurrentTextColor & -16777216;
             }
@@ -82,19 +82,19 @@ abstract class RendererBitmapFont {
             }
             if (tag.startsWith("argb=")) {
               CharSequence var10 = (CharSequence) ((Object) tag.substring(5));
-              MouseWheelInput.rendererCurrentTextColor = np.a(var10, 4, 16);
+              MouseWheelInput.rendererCurrentTextColor = OpenGlUnlitMaterialEffect.a(var10, 4, 16);
             } else if (tag.equals("/argb")) {
               MouseWheelInput.rendererCurrentTextColor = FrameTimer.rendererDefaultTextColor;
             } else if (tag.startsWith("str=")) {
               CharSequence var9 = (CharSequence) ((Object) tag.substring(4));
-              RegistrationAgreementPane.rendererStrikethroughColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | np.a(var9, 4, 16);
+              RegistrationAgreementPane.rendererStrikethroughColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | OpenGlUnlitMaterialEffect.a(var9, 4, 16);
             } else if (tag.equals("str")) {
               RegistrationAgreementPane.rendererStrikethroughColor = -16777216 & MouseWheelInput.rendererCurrentTextColor | 8388608;
             } else if (tag.equals("/str")) {
               RegistrationAgreementPane.rendererStrikethroughColor = -1;
             } else if (tag.startsWith("u=")) {
               CharSequence var8 = (CharSequence) ((Object) tag.substring(2));
-              PacketBuffer.rendererUnderlineColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | np.a(var8, obfuscationGuard ^ -16777212, 16);
+              PacketBuffer.rendererUnderlineColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | OpenGlUnlitMaterialEffect.a(var8, obfuscationGuard ^ -16777212, 16);
             } else if (tag.equals("u")) {
               PacketBuffer.rendererUnderlineColor = -16777216 & MouseWheelInput.rendererCurrentTextColor;
             } else if (tag.equals("/u")) {
@@ -103,7 +103,7 @@ abstract class RendererBitmapFont {
               SecondaryKeyHashTable.rendererCurrentShadowColor = 0;
             } else if (tag.startsWith("shad=")) {
               CharSequence var7 = (CharSequence) ((Object) tag.substring(5));
-              SecondaryKeyHashTable.rendererCurrentShadowColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | np.a(var7, 4, 16);
+              SecondaryKeyHashTable.rendererCurrentShadowColor = MouseWheelInput.rendererCurrentTextColor & -16777216 | OpenGlUnlitMaterialEffect.a(var7, 4, 16);
             } else if (tag.equals("shad")) {
               SecondaryKeyHashTable.rendererCurrentShadowColor = MouseWheelInput.rendererCurrentTextColor & -16777216;
             } else if (tag.equals("/shad")) {

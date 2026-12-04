@@ -18,7 +18,7 @@ final class MenuInputState {
         if (obfuscationGuard) {
           this.pressedButton = 0;
           if (this.heldButton == 0 &&
-            98 == bk.lastKeyCode) {
+            98 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
             if (this.selectedIndex <= 0) {
               this.selectedIndex = this.itemCount;
             }
@@ -26,10 +26,10 @@ final class MenuInputState {
             this.pointerSelection = false;
           }
           if (this.heldButton == 0) {
-            this.keyCode = bk.lastKeyCode;
+            this.keyCode = OpenGlAnimatedTextureProgramEffect.lastKeyCode;
           }
           if (0 == this.heldButton) {
-            if (99 != bk.lastKeyCode) {
+            if (99 != OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
               return;
             }
             this.selectedIndex = this.selectedIndex + 1;
@@ -44,7 +44,7 @@ final class MenuInputState {
         this.handleVerticalKey(true);
         this.pressedButton = 0;
         if (this.heldButton == 0) {
-          if (98 == bk.lastKeyCode) {
+          if (98 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
             if (this.selectedIndex <= 0) {
               this.selectedIndex = this.itemCount;
             }
@@ -52,11 +52,11 @@ final class MenuInputState {
             this.pointerSelection = false;
           }
           if (this.heldButton == 0) {
-            this.keyCode = bk.lastKeyCode;
+            this.keyCode = OpenGlAnimatedTextureProgramEffect.lastKeyCode;
             if (0 != this.heldButton) {
               return;
             }
-            if (99 == bk.lastKeyCode) {
+            if (99 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
               this.selectedIndex = this.selectedIndex + 1;
               this.pointerSelection = false;
               if (this.itemCount > this.selectedIndex) {
@@ -67,12 +67,12 @@ final class MenuInputState {
             return;
           }
         } else if (this.heldButton == 0) {
-          this.keyCode = bk.lastKeyCode;
+          this.keyCode = OpenGlAnimatedTextureProgramEffect.lastKeyCode;
         }
         if (0 != this.heldButton) {
           return;
         }
-        if (99 != bk.lastKeyCode) {
+        if (99 != OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
           return;
         }
         this.selectedIndex = this.selectedIndex + 1;
@@ -139,7 +139,7 @@ final class MenuInputState {
         this.pressedButton = 0;
         this.keyCode = 0;
         if (this.heldButton == 0) {
-          this.keyCode = bk.lastKeyCode;
+          this.keyCode = OpenGlAnimatedTextureProgramEffect.lastKeyCode;
           if (obfuscationGuard <= 122) {
             field_b = (SystemTask) null;
             return;
@@ -159,10 +159,10 @@ final class MenuInputState {
         }
         this.pressedButton = 0;
         if (this.heldButton == 0) {
-          this.keyCode = bk.lastKeyCode;
+          this.keyCode = OpenGlAnimatedTextureProgramEffect.lastKeyCode;
         }
         if (0 == this.heldButton &&
-          bk.lastKeyCode == 96) {
+          OpenGlAnimatedTextureProgramEffect.lastKeyCode == 96) {
           if (this.selectedIndex <= 0) {
             this.selectedIndex = this.itemCount;
           }
@@ -172,7 +172,7 @@ final class MenuInputState {
         if (this.heldButton != 0) {
           return;
         }
-        if (bk.lastKeyCode != 97) {
+        if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 97) {
           return;
         }
         this.selectedIndex = this.selectedIndex + 1;

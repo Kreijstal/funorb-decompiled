@@ -5,7 +5,7 @@ import java.util.*;
 
 final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffer {
     static AircraftDefinition field_u;
-    static hd field_o;
+    static TextureComponentLayout field_o;
     private BufferElementType field_s;
     static String field_p;
     static FullscreenNoticeType field_r;
@@ -17,7 +17,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         if (param0 != -3992) {
           OpenGlIndexBuffer.c((byte) 102);
         }
-        bi var2 = (bi) (hh.field_b.a((byte) -27, (long)param1));
+        CachedArchiveBytes var2 = (CachedArchiveBytes) (OpenGlMaterialEffect.field_b.a((byte) -27, (long)param1));
         if (var2 == null) {
           byte[] var11 = new byte[512];
           byte[] var10 = var11;
@@ -34,8 +34,8 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
             var3[511 - var5Lifetime1] = (byte) var8;
             var3[var6] = (byte) var8;
           }
-          var2 = new bi(var11);
-          hh.field_b.a(var2, 2, (long)param1);
+          var2 = new CachedArchiveBytes(var11);
+          OpenGlMaterialEffect.field_b.a(var2, 2, (long)param1);
         }
         return var2.field_n;
     }
@@ -157,7 +157,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
     static {
         field_u = new AircraftDefinition(4.0, 20, 3, 100, 25, 2.0, 20.0, 32, 2);
         field_p = "ACHIEVEMENTS";
-        field_o = new hd(1);
+        field_o = new TextureComponentLayout(1);
         field_r = new FullscreenNoticeType();
         field_t = new int[8192];
     }

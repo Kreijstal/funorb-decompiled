@@ -24,7 +24,7 @@ final class AgeValidator extends TextFieldValidator {
           int var3_int = td.a(var6, (byte) 38);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            pt stackIn_12_0 = fd.field_a;
+            pt stackIn_12_0 = OpenGlVolumeTextureData.field_a;
             return stackIn_12_0;
           }
           pt stackIn_10_0 = bt.field_a;

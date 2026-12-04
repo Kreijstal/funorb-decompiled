@@ -26,13 +26,13 @@ public final class AceOfSkies extends NetworkGameClient {
             if (DraggableWidgetContainer.sharedSpriteArchive.ensureIndexLoaded((byte) 95) &&
               DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("basic", -14012)) {
               if (!DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("arialbold14", -14012)) {
-                PasswordValidator.setLoadingProgress(-124, 4.0f, qo.a(bk.field_g, "arialbold14", DraggableWidgetContainer.sharedSpriteArchive, 13525, ks.field_c));
+                PasswordValidator.setLoadingProgress(-124, 4.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", DraggableWidgetContainer.sharedSpriteArchive, 13525, ks.field_c));
                 return false;
               }
               if (CachedArchiveProvider.sharedFontMetricsArchive.ensureIndexLoaded((byte) -119) &&
                 CachedArchiveProvider.sharedFontMetricsArchive.tryLoadGroupByName("arialbold14", -14012)) {
                 if (!DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("arial13", -14012)) {
-                  PasswordValidator.setLoadingProgress(-65, 4.0f, qo.a(bk.field_g, "arial13", DraggableWidgetContainer.sharedSpriteArchive, 13525, ks.field_c));
+                  PasswordValidator.setLoadingProgress(-65, 4.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", DraggableWidgetContainer.sharedSpriteArchive, 13525, ks.field_c));
                   return false;
                 }
                 if (CachedArchiveProvider.sharedFontMetricsArchive.ensureIndexLoaded((byte) -127) &&
@@ -57,7 +57,7 @@ public final class AceOfSkies extends NetworkGameClient {
                               }
                             }
                             if (decompiledFrameRemainder0) {
-                              PasswordValidator.setLoadingProgress(-117, 55.0f, qo.a(bk.field_g, "", iq.gameFontMetricsArchive, 13525, ks.field_c));
+                              PasswordValidator.setLoadingProgress(-117, 55.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "", iq.gameFontMetricsArchive, 13525, ks.field_c));
                               return false;
                             }
                           }
@@ -87,12 +87,12 @@ public final class AceOfSkies extends NetworkGameClient {
                   }
                 }
                 if (decompiledFrameRemainder0) {
-                  PasswordValidator.setLoadingProgress(-46, 5.0f, qo.a(bk.field_g, "arial13", CachedArchiveProvider.sharedFontMetricsArchive, 13525, ks.field_c));
+                  PasswordValidator.setLoadingProgress(-46, 5.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", CachedArchiveProvider.sharedFontMetricsArchive, 13525, ks.field_c));
                   return false;
                 }
               }
               if (decompiledFrameRemainder0) {
-                PasswordValidator.setLoadingProgress(-86, 5.0f, qo.a(bk.field_g, "arialbold14", CachedArchiveProvider.sharedFontMetricsArchive, 13525, ks.field_c));
+                PasswordValidator.setLoadingProgress(-86, 5.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", CachedArchiveProvider.sharedFontMetricsArchive, 13525, ks.field_c));
                 return false;
               }
             }
@@ -102,7 +102,7 @@ public final class AceOfSkies extends NetworkGameClient {
             }
           }
           if (jk.synthesizedSoundArchive != null) {
-            as.a(-110);
+            OpenGlTextureCombineMode.a(-110);
             qn.loadingSoundCache = new SoundCache(jk.synthesizedSoundArchive, MidiNoteMask.vorbisSoundArchive);
             jf.a(-4, MidiNoteMask.vorbisSoundArchive, jk.synthesizedSoundArchive);
             jk.synthesizedSoundArchive = null;
@@ -130,7 +130,7 @@ public final class AceOfSkies extends NetworkGameClient {
               te.resetFrameTiming(62);
               return false;
             }
-            if (av.a(true)) {
+            if (ReflectionCheckQueueAndPalette.a(true)) {
               int var4 = 0;
               while (true) {
                 if (var4 < 8) {
@@ -209,8 +209,8 @@ public final class AceOfSkies extends NetworkGameClient {
           if (param4 != -12209) {
             return;
           }
-          EditableTextField.field_w[0] = vr.field_h.nextInt();
-          EditableTextField.field_w[1] = vr.field_h.nextInt();
+          EditableTextField.field_w[0] = OpenGlMaterialEffectManager.field_h.nextInt();
+          EditableTextField.field_w[1] = OpenGlMaterialEffectManager.field_h.nextInt();
           fa.field_c.position = 0;
           EditableTextField.field_w[3] = (int)of.field_a;
           EditableTextField.field_w[2] = (int)(of.field_a >> 32);
@@ -292,12 +292,12 @@ public final class AceOfSkies extends NetworkGameClient {
               MenuScreen.field_g.removeFirst(obfuscationGuard ^ 9001);
             }
           }
-          if (bg.field_b == 0) {
+          if (MenuTransitionAndNameHash.field_b == 0) {
             FlightSession stackIn_23_0 = sg.flightSession;
             boolean stackIn_23_1 = true;
             boolean stackIn_24_2 = (po.activeMenuId == -1);
             ((FlightSession) (Object) stackIn_23_0).advanceSession(stackIn_23_1, stackIn_24_2);
-            if (po.activeMenuId != ci.nextMenuId) {
+            if (po.activeMenuId != OpenGlFoamWaterReflectionEffect.nextMenuId) {
               ec.menuTransitionTicks = ec.menuTransitionTicks + 1;
               if (ec.menuTransitionTicks != 40) {
                 return;
@@ -305,7 +305,7 @@ public final class AceOfSkies extends NetworkGameClient {
               if (po.activeMenuId == 2) {
                 ql.activeHighscoreQuery = null;
               }
-              po.activeMenuId = ci.nextMenuId;
+              po.activeMenuId = OpenGlFoamWaterReflectionEffect.nextMenuId;
               ec.menuTransitionTicks = 0;
               if (!var3) {
                 return;
@@ -319,12 +319,12 @@ public final class AceOfSkies extends NetworkGameClient {
               return;
             }
           }
-          if (bg.field_b == 1) {
+          if (MenuTransitionAndNameHash.field_b == 1) {
             ec.menuTransitionTicks = ec.menuTransitionTicks + 1;
             if (40 != ec.menuTransitionTicks) {
               return;
             }
-            if (gi.a(true)) {
+            if (HardwareRendererNativeHeap.a(true)) {
               OpenGlAssemblyProgram.beginLoginFromGuest(-1316);
               if (var3) {
                 StrongCacheReference.c((byte) 9);
@@ -332,17 +332,17 @@ public final class AceOfSkies extends NetworkGameClient {
             } else {
               StrongCacheReference.c((byte) 9);
             }
-            bg.field_b = 2;
+            MenuTransitionAndNameHash.field_b = 2;
             if (!var3) {
               return;
             }
           }
-          if (bg.field_b != 2) {
+          if (MenuTransitionAndNameHash.field_b != 2) {
             ec.menuTransitionTicks = ec.menuTransitionTicks - 1;
             if (ec.menuTransitionTicks != 0) {
               return;
             }
-            bg.field_b = 0;
+            MenuTransitionAndNameHash.field_b = 0;
             if (!var3) {
               return;
             }
@@ -364,8 +364,8 @@ public final class AceOfSkies extends NetworkGameClient {
             po.activeMenuId = ru.field_b;
           }
           ec.menuTransitionTicks = 39;
-          ci.nextMenuId = po.activeMenuId;
-          bg.field_b = 3;
+          OpenGlFoamWaterReflectionEffect.nextMenuId = po.activeMenuId;
+          MenuTransitionAndNameHash.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -381,7 +381,7 @@ public final class AceOfSkies extends NetworkGameClient {
           MidiPcmStream var3 = new MidiPcmStream();
           var2.setChannelProgram(128, false, 9);
           var3.setChannelProgram(128, false, 9);
-          wu.a(22050, true, (java.awt.Component) ((Object) ci.field_f), pt.field_b, 32767, new CrossfadingMidiPcmStream(var2, var3));
+          wu.a(22050, true, (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), pt.field_b, 32767, new CrossfadingMidiPcmStream(var2, var3));
           if (obfuscationGuard != 28060) {
             AceOfSkies.a(-33, true, (fn) null, true, 99);
           }
@@ -411,7 +411,7 @@ public final class AceOfSkies extends NetworkGameClient {
           ru.clearStaticReferences((byte) 76);
           jp.clearStaticReferences(true);
           oi.clearStaticReferences(2801);
-          hu.clearStaticReferences((byte) -118);
+          CurrentAppletReference.clearStaticReferences((byte) -118);
           GameKeyHandler.clearStaticReferences(127);
           tr.clearStaticReferences(-79);
           NetworkGameClient.clearStaticReferences(obfuscationGuard ^ -31983);
@@ -435,7 +435,7 @@ public final class AceOfSkies extends NetworkGameClient {
           kg.a(18567);
           s.clearStaticReferences((byte) 125);
           fj.resetStaticState(obfuscationGuard - 31434);
-          at.clearStaticReferences(-7978);
+          RenderbufferIdScratch.clearStaticReferences(-7978);
           RasterBuffer.clearStaticReferences((byte) 48);
           ca.clearStaticReferences(0);
           ViewportSizingController.clearViewportStaticReferences(0);
@@ -463,7 +463,7 @@ public final class AceOfSkies extends NetworkGameClient {
           mg.clearStaticReferences(0);
           mf.clearStaticReferences((byte) -56);
           BitmapFont.releaseTextScratchStorage();
-          fd.clearStaticReferences((byte) 89);
+          OpenGlVolumeTextureData.clearStaticReferences((byte) 89);
           mm.clearStaticReferences((byte) 104);
           ArchiveIndex.clearStaticReferences(0);
           GzipInflater.clearStaticReferences(false);
@@ -507,7 +507,7 @@ public final class AceOfSkies extends NetworkGameClient {
           pr.clearStaticReferences(obfuscationGuard - 19552);
           mr.clearStaticReferences(0);
           ve.clearStaticReferences((byte) 64);
-          hb.a(-12029);
+          ReflectionAndCountryListState.a(-12029);
           PcmOutputWorker.resetStaticState(9);
           SynthesizedSoundInstrument.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
@@ -540,7 +540,7 @@ public final class AceOfSkies extends NetworkGameClient {
           ByteStorage.clearStaticReferences(-124);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(16);
-          bb.clearStaticReferences(-15388);
+          ReflectionCheckRequest.clearStaticReferences(-15388);
           kn.clearStaticReferences(-1);
           lj.a(true);
           vi.clearStaticReferences(false);
@@ -549,8 +549,8 @@ public final class AceOfSkies extends NetworkGameClient {
           ResizableModalDialog.clearStaticReferences(true);
           ModalDialog.clearStaticReferences((byte) -76);
           DequeWidgetContainer.c(true);
-          an.clearStaticReferences(32041);
-          bg.a(2334);
+          IntrusiveDequeCursor.clearStaticReferences(32041);
+          MenuTransitionAndNameHash.a(2334);
           wc.a(false);
           jr.clearStaticReferences(false);
           op.a(6337);
@@ -586,12 +586,12 @@ public final class AceOfSkies extends NetworkGameClient {
           SoftwareFramebuffer.clearStaticReferences(24);
           ao.clearDeclaredStaticReferences(obfuscationGuard - 19411);
           OpenGlRenderer.clearStaticReferences(32598);
-          eb.clearStaticReferences(64);
-          vr.clearStaticReferences(116);
+          OpenGlTextureCache.clearStaticReferences(64);
+          OpenGlMaterialEffectManager.clearStaticReferences(116);
           lu.clearStaticReferences((byte) -3);
           hp.clearStaticReferences((byte) -66);
           jk.a(obfuscationGuard ^ 14407);
-          cs.clearStaticReferences(true);
+          OpenGlNormalMapGenerator.clearStaticReferences(true);
           OpenGlRenderSprite.a(-128);
           tj.clearStaticReferences((byte) -95);
           rt.clearStaticReferences((byte) -63);
@@ -603,14 +603,14 @@ public final class AceOfSkies extends NetworkGameClient {
           ec.clearStaticReferences(0);
           qo.clearStaticReferences((byte) 23);
           st.clearDeclaredStaticReferences((byte) -112);
-          as.resetStaticState(obfuscationGuard - 19344);
+          OpenGlTextureCombineMode.resetStaticState(obfuscationGuard - 19344);
           sb.a(126);
           RenderEffect.clearDeclaredStaticReferences((byte) 91);
           hr.clearStaticReferences(true);
           lm.clearStaticReferences(-8192);
           fa.clearStaticReferences(false);
           po.resetStaticState(-30534);
-          hd.clearStaticReferences(30714);
+          TextureComponentLayout.clearStaticReferences(30714);
           TextureCombineSource.clearTextureCombineSourceStatics(obfuscationGuard - 46603);
           ia.a(-6411);
           HardwareOpenGlRenderer.clearStaticReferences(obfuscationGuard ^ 19581);
@@ -626,7 +626,7 @@ public final class AceOfSkies extends NetworkGameClient {
           CacheReference.resetStaticState(obfuscationGuard ^ obfuscationGuard);
           StrongCacheReference.clearStaticReferences((byte) -122);
           SoftCacheReference.clearStaticReferences(255);
-          av.clearStaticReferences((byte) -44);
+          ReflectionCheckQueueAndPalette.clearStaticReferences((byte) -44);
           iu.resetStaticState((byte) 119);
           ff.a((byte) 8);
           ui.clearStaticReferences();
@@ -634,9 +634,9 @@ public final class AceOfSkies extends NetworkGameClient {
           ka.clearStaticReferences((byte) -126);
           r.f(27354);
           du.clearStaticReferences(obfuscationGuard - 19583);
-          in.clearStaticReferences(true);
+          OpenGlRendererShaderProgram.clearStaticReferences(true);
           eq.clearStaticReferences(-118);
-          hh.clearStaticReferences(30);
+          OpenGlMaterialEffect.clearStaticReferences(30);
           qe.clearStaticReferences(5575);
           nb.clearStaticReferences(126);
           OpenGlPbuffer.clearPbufferStatics(obfuscationGuard ^ -19569);
@@ -645,22 +645,22 @@ public final class AceOfSkies extends NetworkGameClient {
           lk.clearStaticReferences(34962);
           fu.b((byte) 89);
           om.clearStaticReferences(-21649);
-          bk.resetStaticState(66);
+          OpenGlAnimatedTextureProgramEffect.resetStaticState(66);
           ud.clearStaticReferences(false);
           ql.clearStaticReferences((byte) -58);
           uf.clearStaticReferences((byte) -77);
-          ij.clearDeclaredStaticReferences(1822);
+          OpenGlAnimatedDepthTextureEffect.clearDeclaredStaticReferences(1822);
           ju.clearStaticReferences(122);
-          rc.clearDeclaredStaticReferences(obfuscationGuard ^ -15995);
-          np.c(9216);
-          ne.clearDeclaredStaticReferences(obfuscationGuard - 19447);
-          g.clearDeclaredStaticReferences(103);
-          sd.b(0);
-          ci.resetStaticState((byte) -47);
-          aq.clearStaticReferences(32683);
+          OpenGlScrollingTextureEffect.clearDeclaredStaticReferences(obfuscationGuard ^ -15995);
+          OpenGlUnlitMaterialEffect.c(9216);
+          OpenGlReflectionCubeMapEffect.clearDeclaredStaticReferences(obfuscationGuard - 19447);
+          OpenGlWaterFogVertexEffect.clearDeclaredStaticReferences(103);
+          OpenGlWaterReflectionEffect.b(0);
+          OpenGlFoamWaterReflectionEffect.resetStaticState((byte) -47);
+          OpenGlRendererShader.clearStaticReferences(32683);
           pg.clearStaticReferences(true);
           ke.clearStaticReferences(obfuscationGuard - 19345);
-          gi.a(-12085);
+          HardwareRendererNativeHeap.a(-12085);
           ns.clearStaticReferences(-24169);
           ol.clearDeclaredStaticReferences(127);
           HardwareRenderSprite.a(16523);
@@ -711,7 +711,7 @@ public final class AceOfSkies extends NetworkGameClient {
           m.clearStaticReferences(256);
           DialogMessagePane.h(-89);
           SteeringMode.clearStaticReferences(false);
-          gu.clearStaticReferences(false);
+          LoginIdentifierKind.clearStaticReferences(false);
           pm.clearStaticReferences(93);
           ko.c(0);
           ki.clearStaticReferences(64);
@@ -734,7 +734,7 @@ public final class AceOfSkies extends NetworkGameClient {
           ms.clearStaticReferences((byte) -15);
           od.d((byte) -96);
           aj.clearStaticReferences((byte) 113);
-          bi.clearStaticReferences(false);
+          CachedArchiveBytes.clearStaticReferences(false);
           this.field_w = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -763,7 +763,7 @@ public final class AceOfSkies extends NetworkGameClient {
           if (obfuscationGuard <= 43) {
             return;
           }
-          ci.gameRandom = new Random(kh.correctedCurrentTimeMillis(-99));
+          OpenGlFoamWaterReflectionEffect.gameRandom = new Random(kh.correctedCurrentTimeMillis(-99));
           FlightSession.rendererManager = new RendererManager(11, 12, (d) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -862,7 +862,7 @@ public final class AceOfSkies extends NetworkGameClient {
             java.awt.Canvas var2 = fa.a(-8213);
             SoftwareRasterizer.clearFramebuffer();
             boolean var3 = false;
-            if (im.a(true)) {
+            if (OpenGlRendererNativeHeap.a(true)) {
               pu.a((byte) 21, var2, FullscreenNoticeType.a((byte) -94));
               return;
             }
@@ -880,18 +880,18 @@ public final class AceOfSkies extends NetworkGameClient {
             }
             GraphicsRenderer var4 = FlightSession.rendererManager.a((byte) 127);
             sg.flightSession.renderSession(-16711936, false, var4);
-            if (~po.activeMenuId != ~ci.nextMenuId) {
+            if (~po.activeMenuId != ~OpenGlFoamWaterReflectionEffect.nextMenuId) {
               if (po.activeMenuId != -1 &&
                 ec.menuTransitionTicks < 30) {
                 int var5_int = ec.menuTransitionTicks;
                 var5_int = (int)(480.0 * Math.cos(3.141592653589793 * (double)var5_int / 2.0 / 30.0));
                 GlyphMask.menuScreens[po.activeMenuId].drawMenu(-var5_int + 480, var4, -4);
               }
-              if (ci.nextMenuId != -1 &&
+              if (OpenGlFoamWaterReflectionEffect.nextMenuId != -1 &&
                 !(ec.menuTransitionTicks <= 10)) {
                 int var5_intLifetime2 = ec.menuTransitionTicks - 40;
                 var5_intLifetime2 = (int)(480.0 * Math.cos(3.141592653589793 * (double)var5_intLifetime2 / 2.0 / 30.0));
-                GlyphMask.menuScreens[ci.nextMenuId].drawMenu(-var5_intLifetime2 + 480, var4, obfuscationGuard - 154);
+                GlyphMask.menuScreens[OpenGlFoamWaterReflectionEffect.nextMenuId].drawMenu(-var5_intLifetime2 + 480, var4, obfuscationGuard - 154);
                 if (var10 &&
                   po.activeMenuId != -1) {
                   GlyphMask.menuScreens[po.activeMenuId].drawMenu(0, var4, -4);
@@ -900,12 +900,12 @@ public final class AceOfSkies extends NetworkGameClient {
             } else if (po.activeMenuId != -1) {
               GlyphMask.menuScreens[po.activeMenuId].drawMenu(0, var4, -4);
             }
-            if (gi.a(true)) {
+            if (HardwareRendererNativeHeap.a(true)) {
               var3 = true;
               SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight);
               ee.c((byte) 14);
             }
-            if (0 != bg.field_b) {
+            if (0 != MenuTransitionAndNameHash.field_b) {
               var3 = true;
               int var5_intLifetime1 = 256 * ec.menuTransitionTicks / 40;
               if (var5_intLifetime1 > 0) {
@@ -913,18 +913,18 @@ public final class AceOfSkies extends NetworkGameClient {
               }
             }
             if (jf.a(obfuscationGuard + 14850) &&
-              !gi.a(true)) {
+              !HardwareRendererNativeHeap.a(true)) {
               var3 = true;
               if (jf.field_a != null) {
                 stackIn_54_0 = true;
               } else {
-                stackIn_54_0 = im.field_e;
+                stackIn_54_0 = OpenGlRendererNativeHeap.field_e;
               }
               ProxyAuthenticationRequiredException.a(stackIn_54_0, (byte) -37);
             }
             if (ln.field_d >= 2 &&
               SoftwareFramebuffer.field_e) {
-              PacketBuffer.gameFont.drawText(16777215, 1, 20, Integer.toString(wk.field_f), obfuscationGuard ^ 18877, 20);
+              PacketBuffer.gameFont.drawText(16777215, 1, 20, Integer.toString(OpenGlNormalCubeMapEffect.field_f), obfuscationGuard ^ 18877, 20);
             }
             iq var5 = (iq) (MenuScreen.field_g.first(268435455));
             if (null != var5) {
@@ -963,21 +963,21 @@ public final class AceOfSkies extends NetworkGameClient {
               PacketBuffer.gameFont.drawParagraph(0, DropTargetWidgetContainer.field_u - 180, 16777215 | var6_int << 24, true, -1, 1, var8, 18, 0, (RenderSprite[]) null, (GlyphMask) null, 0, (int[]) null, 170, 150, var9);
             }
             if (var3) {
-              if (0 == bg.field_b && (!jf.a(15000) ||
-                gi.a(true))) {
+              if (0 == MenuTransitionAndNameHash.field_b && (!jf.a(15000) ||
+                HardwareRendererNativeHeap.a(true))) {
                 mg.a(var4, obfuscationGuard ^ 1150040055);
                 if (var10) {
-                  hh.a(obfuscationGuard ^ 105, var4);
+                  OpenGlMaterialEffect.a(obfuscationGuard ^ 105, var4);
                 }
               } else {
-                hh.a(obfuscationGuard ^ 105, var4);
+                OpenGlMaterialEffect.a(obfuscationGuard ^ 105, var4);
               }
             }
             if (mj.field_b &&
               ln.field_d >= 2) {
               String var6 = (Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory()) / 1024L + "kb/" + Runtime.getRuntime().totalMemory() / 1024L + "kb";
               PacketBuffer.gameFont.drawRightAlignedText(var6, -1, -16777216, DropTargetWidgetContainer.field_u - 10, 45, (byte) 92);
-              PacketBuffer.gameFont.drawRightAlignedText(Integer.toString(wk.field_f), -1, -16777216, DropTargetWidgetContainer.field_u - 10, 60, (byte) 92);
+              PacketBuffer.gameFont.drawRightAlignedText(Integer.toString(OpenGlNormalCubeMapEffect.field_f), -1, -16777216, DropTargetWidgetContainer.field_u - 10, 60, (byte) 92);
             }
             if (obfuscationGuard != 150) {
               field_J = false;
@@ -1020,9 +1020,9 @@ public final class AceOfSkies extends NetworkGameClient {
             this.initializeGameResources((byte) 124);
             DialogMessagePane.field_t = false;
           }
-          if (im.a(true)) {
+          if (OpenGlRendererNativeHeap.a(true)) {
             this.updateLoginFlow(4);
-            if (im.a(true)) {
+            if (OpenGlRendererNativeHeap.a(true)) {
               if (jr.a((byte) 32)) {
                 boolean discarded$0 = this.advanceResourceLoading((byte) 59, false);
               }
@@ -1041,8 +1041,8 @@ public final class AceOfSkies extends NetworkGameClient {
           if (decompiledFrameRemainder0) {
             boolean decompiledSharedTail0 = !(b.b((byte) -119));
             if (!decompiledSharedTail0) {
-              if (gi.a(true)) {
-                if (0 == bg.field_b) {
+              if (HardwareRendererNativeHeap.a(true)) {
+                if (0 == MenuTransitionAndNameHash.field_b) {
                   var2_int = oj.f(5);
                   switch (var2_int) {
                     case 3:
@@ -1058,7 +1058,7 @@ public final class AceOfSkies extends NetworkGameClient {
                       tt.b(-32546);
                       break;
                   }
-                  if (!gi.a(true)) {
+                  if (!HardwareRendererNativeHeap.a(true)) {
                     GlyphMask.menuScreens[po.activeMenuId].open(true, 1);
                   }
                   decompiledFrameRemainder0 = ((var3));
@@ -1100,7 +1100,7 @@ public final class AceOfSkies extends NetworkGameClient {
                   po.activeMenuId = 2;
                   Bullet.requestMenu((byte) -92, 2, false);
                 }
-                if (gi.a(true)) {
+                if (HardwareRendererNativeHeap.a(true)) {
                   ql.a((byte) -88, true);
                 }
               }
@@ -1126,7 +1126,7 @@ public final class AceOfSkies extends NetworkGameClient {
           if (ContentTransitionDialog.j(obfuscationGuard ^ 31428)) {
             var2_int = this.reconnectAndResendRequests(16637);
             if (var2_int == 2) {
-              rc.c((byte) 127);
+              OpenGlScrollingTextureEffect.c((byte) 127);
             }
           }
           return;

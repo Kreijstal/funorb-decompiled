@@ -3,7 +3,7 @@
  */
 class IntrusiveNode {
     long key;
-    static hd field_d;
+    static TextureComponentLayout field_d;
     IntrusiveNode previous;
     IntrusiveNode next;
 
@@ -46,22 +46,22 @@ class IntrusiveNode {
           return;
         }
         if (param0 % 10L != 0L) {
-          ci.sleepIgnoringInterrupts(param0, (byte) 105);
+          OpenGlFoamWaterReflectionEffect.sleepIgnoringInterrupts(param0, (byte) 105);
           if (param1) {
-            field_d = (hd) null;
+            field_d = (TextureComponentLayout) null;
             return;
           }
           return;
         }
-        ci.sleepIgnoringInterrupts(param0 - 1L, (byte) 127);
-        ci.sleepIgnoringInterrupts(1L, (byte) 104);
+        OpenGlFoamWaterReflectionEffect.sleepIgnoringInterrupts(param0 - 1L, (byte) 127);
+        OpenGlFoamWaterReflectionEffect.sleepIgnoringInterrupts(1L, (byte) 104);
         if (param1) {
-          field_d = (hd) null;
+          field_d = (TextureComponentLayout) null;
           return;
         }
     }
 
     static {
-        field_d = new hd(1);
+        field_d = new TextureComponentLayout(1);
     }
 }

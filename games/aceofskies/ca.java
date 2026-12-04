@@ -90,7 +90,7 @@ final class ca {
             for (int rowIndex = 0; rowIndex < rowCount; rowIndex++) {
               boolean allValuesMatch = true;
               if (~submission.submissionToken == ~query.submissionTokensByView[viewIndex][rowIndex] &&
-                fd.isCurrentPlayerName(query.namesByView[viewIndex][rowIndex], (byte) -6)) {
+                OpenGlVolumeTextureData.isCurrentPlayerName(query.namesByView[viewIndex][rowIndex], (byte) -6)) {
                 for (int valueIndex = 0; valueIndex < valuesPerEntry; valueIndex++) {
                   if (submission.scores[valueIndex] != query.valuesByView[viewIndex][valueIndex + rowIndex * valuesPerEntry]) {
                     allValuesMatch = false;

@@ -70,8 +70,8 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
           this.field_l = (java.awt.image.ColorModel) ((Object) new java.awt.image.DirectColorModel(32, 16711680, 65280, 255));
           this.field_j = this.field_i.createImage((java.awt.image.ImageProducer) (this));
           if (param0 != -12189) {
-            aq[] var6 = (aq[]) null;
-            ImageProducerCanvasImageBuffer.a((OpenGlRenderer) null, (aq[]) null, (byte) -2);
+            OpenGlRendererShader[] var6 = (OpenGlRendererShader[]) null;
+            ImageProducerCanvasImageBuffer.a((OpenGlRenderer) null, (OpenGlRendererShader[]) null, (byte) -2);
           }
           this.e(param0 + 12078);
           this.field_i.prepareImage(this.field_j, (java.awt.image.ImageObserver) ((Object) this.field_i));
@@ -84,7 +84,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         }
     }
 
-    final static in a(OpenGlRenderer param0, aq[] param1, byte param2) {
+    final static OpenGlRendererShaderProgram a(OpenGlRenderer param0, OpenGlRendererShader[] param1, byte param2) {
         String stackIn_29_2 = null;
         String stackIn_32_2 = null;
         try {
@@ -122,10 +122,10 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
               }
               jaggl.OpenGL.glDeleteObjectARB(var3_long);
               Object stackIn_23_0 = null;
-              return (in) (stackIn_23_0);
+              return (OpenGlRendererShaderProgram) (stackIn_23_0);
             }
           }
-          in stackIn_25_0 = new in(param0, var3_long, param1);
+          OpenGlRendererShaderProgram stackIn_25_0 = new OpenGlRendererShaderProgram(param0, var3_long, param1);
           return stackIn_25_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

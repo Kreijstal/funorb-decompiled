@@ -5,7 +5,7 @@ final class aj extends qd {
     static eg field_u;
     private byte[] field_q;
     static ViewportSizingController field_s;
-    static hd field_r;
+    static TextureComponentLayout field_r;
     static qo field_v;
     static long[] field_w;
     static long[][] field_t;
@@ -25,7 +25,7 @@ final class aj extends qd {
     final void b(int param0, int param1, byte param2) {
         param2 = (byte)(((param2 & 255) >> 1) + 127);
         if (param0 != 255) {
-          field_r = (hd) null;
+          field_r = (TextureComponentLayout) null;
         }
         int var4 = param1 * 2;
         int incrementValue$0 = var4;
@@ -58,7 +58,7 @@ final class aj extends qd {
         int var14 = 0;
         field_u = new eg();
         field_s = null;
-        field_r = new hd(1);
+        field_r = new TextureComponentLayout(1);
         field_v = new qo();
         field_t = new long[8][256];
         field_w = new long[11];

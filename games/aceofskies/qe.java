@@ -37,12 +37,12 @@ final class qe {
           if (!this.field_d) {
             this.field_h = new nr[16];
             for (int var2_int = 0; 16 > var2_int; var2_int++) {
-              byte[] var23 = cs.a(false, var2_int * 32768, 32768, OpenGlRenderer.field_Kb);
+              byte[] var23 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_int * 32768, 32768, OpenGlRenderer.field_Kb);
               this.field_h[var2_int] = new nr(param0, 3553, 6410, 128, 128, true, var23, 6410, false);
             }
             this.field_c = new nr[16];
             for (int var2_intLifetime1 = 0; var2_intLifetime1 < 16; var2_intLifetime1++) {
-              byte[] var24 = cs.a(false, var2_intLifetime1 * 32768, 32768, mq.field_e);
+              byte[] var24 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_intLifetime1 * 32768, 32768, mq.field_e);
               this.field_c[var2_intLifetime1] = new nr(param0, 3553, 6410, 128, 128, true, var24, 6410, false);
             }
             return;
@@ -51,12 +51,12 @@ final class qe {
           this.field_j = new sr(param0, 6410, 128, 128, 16, var20, 6410);
           byte[] var21 = PacketBuffer.extractByteArray(false, mq.field_e, -77);
           this.field_g = new sr(param0, 6410, 128, 128, 16, var21, 6410);
-          cs var10 = param0.field_cc;
-          if (var10.b(true)) {
+          OpenGlNormalMapGenerator var10 = param0.field_cc;
+          if (var10.prepareNormalMapShader(true)) {
             byte[] var22 = PacketBuffer.extractByteArray(false, ho.field_a, -88);
             this.field_b = new sr(param0, 6408, 128, 128, 16);
             sr var4 = new sr(param0, 6409, 128, 128, 16, var22, 6409);
-            if (var10.a((byte) 97, this.field_b, var4, 2.0f)) {
+            if (var10.generateNormalMapSlices((byte) 97, this.field_b, var4, 2.0f)) {
               this.field_b.a(false);
             } else {
               this.field_b.b((byte) -50);

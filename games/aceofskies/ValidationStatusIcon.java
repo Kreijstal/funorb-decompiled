@@ -51,18 +51,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (HardwareOpenGlRenderer.field_Pc != var8 &&
           LoginPanel.field_t != var8) {
           if (var8 == bt.field_a) {
-            Sprite var13 = gu.field_c[2];
+            Sprite var13 = LoginIdentifierKind.field_c[2];
             var13.drawAdditive(var5 - (var13.width >> 1), -(var13.height >> 1) + var6, 256);
             return;
           }
-          if (fd.field_a != var8) {
+          if (OpenGlVolumeTextureData.field_a != var8) {
             return;
           }
-          Sprite var14 = gu.field_c[1];
+          Sprite var14 = LoginIdentifierKind.field_c[1];
           var14.drawAdditive(-(var14.width >> 1) + var5, var6 - (var14.height >> 1), 256);
           return;
         }
-        Sprite var15 = gu.field_c[0];
+        Sprite var15 = LoginIdentifierKind.field_c[0];
         int var9 = var15.fullWidth << 1;
         int var10 = var15.fullHeight << 1;
         if (ms.field_c != null &&
@@ -121,7 +121,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 AccountRequestState.field_a = op.a(param4, false, param1, false);
               } else {
                 String var10 = (String) null;
-                AccountRequestState.field_a = WhirlpoolHasher.a(false, (String) null, param4, as.field_b, true);
+                AccountRequestState.field_a = WhirlpoolHasher.a(false, (String) null, param4, OpenGlTextureCombineMode.field_b, true);
               }
               q.outgoingPacket.position = 0;
               q.outgoingPacket.writeByte(param2 - 1336879960, 14);
@@ -176,7 +176,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             if (ScorchMark.field_a == ca.field_f &&
               DisplayMode.a(0)) {
-              as.field_b = IntKeyLookup.incomingPacket.readLong((byte) -87);
+              OpenGlTextureCombineMode.field_b = IntKeyLookup.incomingPacket.readLong((byte) -87);
               ln.field_d = IntKeyLookup.incomingPacket.readUnsignedByte(37);
               IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 103);
               qr.field_a = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
@@ -189,7 +189,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 boolean stackIn_41_0 = ((var7 & 8) != 0);
                 MusicPatchPcmStream.field_j = stackIn_41_0;
                 boolean stackIn_44_0 = ((var7 & 4) != 0);
-                g.field_k = stackIn_44_0;
+                OpenGlWaterFogVertexEffect.field_k = stackIn_44_0;
                 if (!MusicPatchPcmStream.field_j) {
                 }
               }
@@ -218,7 +218,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 sf.writeAppletSettingsCookie((byte) -122, EditableTextField.m(123), var11);
               }
               if (qr.field_a <= 0 &&
-                !g.field_k) {
+                !OpenGlWaterFogVertexEffect.field_k) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", (byte) -108, EditableTextField.m(115));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -227,7 +227,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.decodeBase37DisplayName(as.field_b, 28304)}, EditableTextField.m(119));
+                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.decodeBase37DisplayName(OpenGlTextureCombineMode.field_b, 28304)}, EditableTextField.m(119));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

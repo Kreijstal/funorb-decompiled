@@ -19,12 +19,12 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         }
     }
 
-    Direct3DTexture2D(HardwareDirect3DRenderer param0, hd param1, int param2, int param3, boolean param4, byte[] param5, int param6, int param7) {
+    Direct3DTexture2D(HardwareDirect3DRenderer param0, TextureComponentLayout param1, int param2, int param3, boolean param4, byte[] param5, int param6, int param7) {
         super(null, null, null, false, param2 * param3);
         boolean decompiledFrameRemainder0 = true;
         Object stackIn_3_0 = this;
         HardwareDirect3DRenderer stackIn_3_1 = (HardwareDirect3DRenderer) (param0);
-        hd stackIn_3_2 = (hd) (param1);
+        TextureComponentLayout stackIn_3_2 = (TextureComponentLayout) (param1);
         BufferElementType stackIn_3_3 = BufferElementType.field_h;
         if (param4) {
           Object stackIn_3_0Lifetime1 = this;
@@ -121,7 +121,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         return param1 / (float)this.field_f;
     }
 
-    Direct3DTexture2D(HardwareDirect3DRenderer param0, hd param1, BufferElementType param2, int param3, int param4) {
+    Direct3DTexture2D(HardwareDirect3DRenderer param0, TextureComponentLayout param1, BufferElementType param2, int param3, int param4) {
         super(param0, param1, param2, false, param3 * param4);
         if (!this.field_c.field_Dc) {
           this.field_f = fk.roundUpPowerOfTwo(param3, 118);
@@ -138,7 +138,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         boolean decompiledFrameRemainder0 = true;
         Object stackIn_3_0 = this;
         HardwareDirect3DRenderer stackIn_3_1 = (HardwareDirect3DRenderer) (param0);
-        hd stackIn_3_2 = IterableNodeHashTable.field_g;
+        TextureComponentLayout stackIn_3_2 = IterableNodeHashTable.field_g;
         BufferElementType stackIn_3_3 = BufferElementType.field_h;
         if (param3) {
           Object stackIn_3_0Lifetime1 = this;

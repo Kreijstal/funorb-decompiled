@@ -142,7 +142,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return true;
           }
           pt var4 = var3.getValidationStatus(true);
-          boolean stackIn_7_0 = (var4 == fd.field_a);
+          boolean stackIn_7_0 = (var4 == OpenGlVolumeTextureData.field_a);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

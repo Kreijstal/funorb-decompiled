@@ -180,7 +180,7 @@ abstract class fa {
         if (param0 != -8213) {
           fa.clearStaticReferences(false);
         }
-        return jf.field_a == null ? ci.field_f : (java.awt.Canvas) ((Object) jf.field_a);
+        return jf.field_a == null ? OpenGlFoamWaterReflectionEffect.field_f : (java.awt.Canvas) ((Object) jf.field_a);
     }
 
     static {

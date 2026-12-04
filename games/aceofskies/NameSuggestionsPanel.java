@@ -34,15 +34,15 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         Throwable decompiledCaughtException = null;
         Object var1 = OpenGlBuffer.field_d;
         synchronized (var1) {
-          if (ch.field_a == ModalDialogHost.field_u) {
+          if (KeyboardEventReadIndex.field_a == ModalDialogHost.field_u) {
             return false;
           }
           if (param0 >= -125) {
             NameSuggestionsPanel.a((byte) 107);
           }
-          bk.lastKeyCode = ArchiveIndex.field_e[ch.field_a];
-          AccountServiceResult.field_e = qb.field_o[ch.field_a];
-          ch.field_a = ch.field_a + 1 & 127;
+          OpenGlAnimatedTextureProgramEffect.lastKeyCode = ArchiveIndex.field_e[KeyboardEventReadIndex.field_a];
+          AccountServiceResult.field_e = qb.field_o[KeyboardEventReadIndex.field_a];
+          KeyboardEventReadIndex.field_a = KeyboardEventReadIndex.field_a + 1 & 127;
           stackIn_8_0 = true;
         }
         return stackIn_8_0;

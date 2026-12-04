@@ -56,7 +56,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
     final static cl a(String param0, int param1) {
         String stackIn_21_2 = null;
         try {
-          if (gi.field_g == null) {
+          if (HardwareRendererNativeHeap.field_g == null) {
             return null;
           }
           if (param1 != 17680) {
@@ -67,7 +67,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           if (var2 == null) {
             var2 = param0;
           }
-          cl var3 = (cl) (gi.field_g.firstWithKey(param1 - 17556, (long)var2.hashCode()));
+          cl var3 = (cl) (HardwareRendererNativeHeap.field_g.firstWithKey(param1 - 17556, (long)var2.hashCode()));
           while (var3 != null) {
             CharSequence var6 = (CharSequence) ((Object) var3.field_I);
             String var4 = vu.normalizePlayerName(125, var6);
@@ -78,7 +78,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               cl stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (cl) (gi.field_g.nextWithLookupKey(false));
+            var3 = (cl) (HardwareRendererNativeHeap.field_g.nextWithLookupKey(false));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -457,9 +457,9 @@ final class CachedArchiveProvider extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              aq.field_d.reset();
-              aq.field_d.update(var5, 0, var18.length - 2);
-              var6_int = (int)aq.field_d.getValue();
+              OpenGlRendererShader.field_d.reset();
+              OpenGlRendererShader.field_d.update(var5, 0, var18.length - 2);
+              var6_int = (int)OpenGlRendererShader.field_d.getValue();
               if (var6_int != this.field_m.field_g[param2]) {
                 throw new RuntimeException();
               }
@@ -508,9 +508,9 @@ final class CachedArchiveProvider extends ArchiveProvider {
         try {
           if (var5 != null &&
             2 < var18.length) {
-            aq.field_d.reset();
-            aq.field_d.update(var5, 0, -2 + var18.length);
-            var6_int = (int)aq.field_d.getValue();
+            OpenGlRendererShader.field_d.reset();
+            OpenGlRendererShader.field_d.update(var5, 0, -2 + var18.length);
+            var6_int = (int)OpenGlRendererShader.field_d.getValue();
             if (var6_int != this.field_m.field_g[param2]) {
               throw new RuntimeException();
             }

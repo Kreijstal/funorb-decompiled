@@ -16,7 +16,7 @@ final class OpenGlRectangleTexture extends OpenGlTexture implements HardwareText
         return false;
     }
 
-    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, hd param1, BufferElementType param2, int param3, int param4) {
+    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, TextureComponentLayout param1, BufferElementType param2, int param3, int param4) {
         super(param0, 34037, param1, param2, param4 * param3, false);
         try {
           this.field_j = param3;
@@ -28,7 +28,7 @@ final class OpenGlRectangleTexture extends OpenGlTexture implements HardwareText
         }
     }
 
-    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, hd param1, int param2, int param3, float[] param4, int param5, int param6) {
+    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, float[] param4, int param5, int param6) {
         super(param0, 34037, param1, BufferElementType.field_i, param3 * param2, false);
         try {
           this.field_j = param2;
@@ -56,7 +56,7 @@ final class OpenGlRectangleTexture extends OpenGlTexture implements HardwareText
         }
     }
 
-    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, hd param1, int param2, int param3, byte[] param4, int param5, int param6) {
+    OpenGlRectangleTexture(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, byte[] param4, int param5, int param6) {
         super(param0, 34037, param1, BufferElementType.field_h, param3 * param2, false);
         try {
           this.field_i = param3;

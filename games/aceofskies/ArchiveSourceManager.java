@@ -20,7 +20,7 @@ final class ArchiveSourceManager {
         field_i = null;
     }
 
-    final static el a(OpenGlRenderer param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte[] param7) {
+    final static OpenGlSpriteTexture a(OpenGlRenderer param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte[] param7) {
         String stackIn_16_2 = null;
         String stackIn_19_2 = null;
         try {
@@ -30,13 +30,13 @@ final class ArchiveSourceManager {
           if (!param0.field_Cc && (!mg.a(param1, (byte) -26) ||
             !mg.a(param2, (byte) 124))) {
             if (param0.field_u) {
-              el stackIn_10_0 = new el(param0, 34037, param4, param1, param2, param3, param7, param5);
+              OpenGlSpriteTexture stackIn_10_0 = new OpenGlSpriteTexture(param0, 34037, param4, param1, param2, param3, param7, param5);
               return stackIn_10_0;
             }
-            el stackIn_8_0 = new el(param0, param4, param1, param2, fk.roundUpPowerOfTwo(param1, 87), fk.roundUpPowerOfTwo(param2, 61), param7, param5);
+            OpenGlSpriteTexture stackIn_8_0 = new OpenGlSpriteTexture(param0, param4, param1, param2, fk.roundUpPowerOfTwo(param1, 87), fk.roundUpPowerOfTwo(param2, 61), param7, param5);
             return stackIn_8_0;
           }
-          el stackIn_12_0 = new el(param0, 3553, param4, param1, param2, param3, param7, param5);
+          OpenGlSpriteTexture stackIn_12_0 = new OpenGlSpriteTexture(param0, 3553, param4, param1, param2, param3, param7, param5);
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

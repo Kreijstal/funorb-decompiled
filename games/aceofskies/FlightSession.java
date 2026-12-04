@@ -383,7 +383,7 @@ final class FlightSession {
               this.lightningCountdown = qq.a(20, 20) + 10;
             }
           }
-          int var3_int = np.a(-5, 5, (byte) 75);
+          int var3_int = OpenGlUnlitMaterialEffect.a(-5, 5, (byte) 75);
           int var5 = 125 / ((-14 - obfuscationGuard) / 43);
           FlightBody[] var4 = this.backgroundBodies;
           int var6 = 0;
@@ -507,7 +507,7 @@ final class FlightSession {
               }
               int[] stackIn_19_0 = this.musicChannelVolumes;
               int stackIn_19_1 = var2_int;
-              int stackIn_20_2 = (sd.musicLayerPresets[this.musicLayerPresetIndex][var2_int]) ? 255 : 0;
+              int stackIn_20_2 = (OpenGlWaterReflectionEffect.musicLayerPresets[this.musicLayerPresetIndex][var2_int]) ? 255 : 0;
               stackIn_19_0[stackIn_19_1] = stackIn_20_2;
               this.gameMusic.setChannelGain((byte) -120, this.musicChannelVolumes[var2_int], var2_int);
               var2_int++;
@@ -1123,7 +1123,7 @@ final class FlightSession {
           }
           Bullet var4 = this.bullets[this.bulletCount];
           int var5 = aircraft.definition.aimSpread;
-          double var6 = (double)np.a(-var5, var5, (byte) 83) / 300.0;
+          double var6 = (double)OpenGlUnlitMaterialEffect.a(-var5, var5, (byte) 83) / 300.0;
           if (var3_int != 1) {
             if (var4 == null) {
               Bullet dupTemp$0 = new Bullet();
@@ -1140,7 +1140,7 @@ final class FlightSession {
             this.rightHeldLastTick = true;
           }
           if (0 < var3_int) {
-            double var6Lifetime1 = (double)np.a(-var5, var5, (byte) 83) / 100.0;
+            double var6Lifetime1 = (double)OpenGlUnlitMaterialEffect.a(-var5, var5, (byte) 83) / 100.0;
             Bullet var4Lifetime1 = this.bullets[this.bulletCount];
             if (var4Lifetime1 == null) {
               Bullet dupTemp$1 = new Bullet();
@@ -1154,7 +1154,7 @@ final class FlightSession {
             ((Bullet) (Object) stackIn_31_0).spawn(stackIn_31_1, stackIn_31_2, (double)stackIn_32_3 + var6Lifetime1, aircraft);
             this.bulletCount = this.bulletCount + 1;
             Bullet var4Lifetime1Lifetime1 = this.bullets[this.bulletCount];
-            double var6Lifetime1Lifetime1 = (double)np.a(-var5, var5, (byte) -67) / 100.0;
+            double var6Lifetime1Lifetime1 = (double)OpenGlUnlitMaterialEffect.a(-var5, var5, (byte) -67) / 100.0;
             if (var4Lifetime1Lifetime1 == null) {
               Bullet dupTemp$2 = new Bullet();
               this.bullets[this.bulletCount] = dupTemp$2;
@@ -1176,29 +1176,29 @@ final class FlightSession {
           }
           if (OpenGlIndexBuffer.field_u != aircraft.definition) {
             if (aircraft.temporaryWeapon == 3) {
-              RenderStateStack.playRandomSample(fd.field_b[3], var8, 23187);
+              RenderStateStack.playRandomSample(OpenGlVolumeTextureData.field_b[3], var8, 23187);
               if (!var9) {
                 return;
               }
             }
             if (var3_int == 2) {
-              RenderStateStack.playRandomSample(fd.field_b[2], var8, 23187);
+              RenderStateStack.playRandomSample(OpenGlVolumeTextureData.field_b[2], var8, 23187);
               if (!var9) {
                 return;
               }
             }
             if (1 != var3_int) {
-              RenderStateStack.playRandomSample(fd.field_b[0], var8, 23187);
+              RenderStateStack.playRandomSample(OpenGlVolumeTextureData.field_b[0], var8, 23187);
               if (!var9) {
                 return;
               }
             }
-            RenderStateStack.playRandomSample(fd.field_b[1], var8, 23187);
+            RenderStateStack.playRandomSample(OpenGlVolumeTextureData.field_b[1], var8, 23187);
             if (!var9) {
               return;
             }
           }
-          RenderStateStack.playRandomSample(fd.field_b[4], var8, 23187);
+          RenderStateStack.playRandomSample(OpenGlVolumeTextureData.field_b[4], var8, 23187);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException var3 = decompiledCaughtParameter0;
@@ -1284,18 +1284,18 @@ final class FlightSession {
               }
             }
             skipZeroSuppression = false;
-            in.scoreDigitSprites[targetGlyphIndex].draw(right, top);
-            in.scoreDigitSprites[settledGlyphIndex + 11].draw(right, 10 + top);
+            OpenGlRendererShaderProgram.scoreDigitSprites[targetGlyphIndex].draw(right, top);
+            OpenGlRendererShaderProgram.scoreDigitSprites[settledGlyphIndex + 11].draw(right, 10 + top);
             do {
               if (~targetGlyphIndex != ~settledGlyphIndex) {
                 boolean drawSettledFold = !(foldHeight >= 0);
                 if (!drawSettledFold) {
-                  in.scoreDigitSprites[11 + targetGlyphIndex].drawScaledPlain(right, 10 + top, 16, foldHeight);
+                  OpenGlRendererShaderProgram.scoreDigitSprites[11 + targetGlyphIndex].drawScaledPlain(right, 10 + top, 16, foldHeight);
                   renderer.fillRectAlpha(foldHeight, 16, top + 10, -5782, shadeAlpha << 24 | 16777215, right);
                   drawSettledFold = ((obfuscationControl));
                 }
                 if (drawSettledFold) {
-                  in.scoreDigitSprites[settledGlyphIndex].drawScaledPlain(right, foldHeight + 10 + top, 16, -foldHeight);
+                  OpenGlRendererShaderProgram.scoreDigitSprites[settledGlyphIndex].drawScaledPlain(right, foldHeight + 10 + top, 16, -foldHeight);
                   renderer.fillRectAlpha(-foldHeight, 16, top + 10 + foldHeight, -5782, (shadeAlpha | -739482368) << 24, right);
                 }
               }
@@ -1387,12 +1387,12 @@ final class FlightSession {
           NetworkGameClient.field_x = NetworkGameClient.field_x + 10;
           if (!this.attractMode) {
             if (!this.arcadeMode &&
-              bk.lastKeyCode >= 16 &&
-              22 >= bk.lastKeyCode) {
-              this.purchaseUpgrade(1, bk.lastKeyCode - 16);
+              OpenGlAnimatedTextureProgramEffect.lastKeyCode >= 16 &&
+              22 >= OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
+              this.purchaseUpgrade(1, OpenGlAnimatedTextureProgramEffect.lastKeyCode - 16);
               return;
             }
-            if (bk.lastKeyCode == 13 &&
+            if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 13 &&
               !this.paused) {
               this.paused = true;
               Bullet.requestMenu((byte) 111, 1, false);
@@ -1400,48 +1400,48 @@ final class FlightSession {
             }
             if (this.debugControlsEnabled &&
               lp.heldKeys[81]) {
-              if (bk.lastKeyCode == 5) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 5) {
                 tt.field_a = true;
                 this.manualMusicLayers = false;
               }
-              if (bk.lastKeyCode == 7) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 7) {
                 this.manualMusicLayers = true;
-                if (this.musicLayerPresetIndex < -1 + sd.musicLayerPresets.length) {
+                if (this.musicLayerPresetIndex < -1 + OpenGlWaterReflectionEffect.musicLayerPresets.length) {
                   this.musicLayerPresetIndex = this.musicLayerPresetIndex + 1;
                 }
                 tt.field_a = true;
               }
-              if (bk.lastKeyCode == 6) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 6) {
                 this.manualMusicLayers = true;
                 if (this.musicLayerPresetIndex > 0) {
                   this.musicLayerPresetIndex = this.musicLayerPresetIndex - 1;
                 }
                 tt.field_a = true;
               }
-              if (bk.lastKeyCode == 1) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 1) {
                 this.displayedTemporaryWeaponType = 1;
                 tt.field_a = true;
                 this.playerAircraft.temporaryWeaponTicks = 100;
                 this.playerAircraft.temporaryWeapon = 1;
               }
-              if (bk.lastKeyCode == 2) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 2) {
                 tt.field_a = true;
                 this.displayedTemporaryWeaponType = 2;
                 this.playerAircraft.temporaryWeapon = 2;
                 this.playerAircraft.temporaryWeaponTicks = 100;
               }
-              if (bk.lastKeyCode == 3) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 3) {
                 tt.field_a = true;
                 this.playerAircraft.temporaryWeaponTicks = 100;
                 this.displayedTemporaryWeaponType = 3;
                 this.playerAircraft.temporaryWeapon = 3;
               }
-              if (8 == bk.lastKeyCode) {
+              if (8 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
                 this.lives = this.lives + 1;
                 tt.field_a = true;
                 this.playerAircraft.hitPoints = 0;
               }
-              if (bk.lastKeyCode == 4) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 4) {
                 this.playerAircraft.temporaryWeaponTicks = 100;
                 this.displayedTemporaryWeaponType = 4;
                 tt.field_a = true;
@@ -1449,7 +1449,7 @@ final class FlightSession {
               }
               boolean decompiledFrameRemainder1 = true;
               boolean decompiledFrameCompleted1 = true;
-              if (70 == bk.lastKeyCode) {
+              if (70 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
                 this.upgradeCredits = 400;
                 tt.field_a = true;
                 AccountRegistrationPanel.hudMessages.clear(268435455);
@@ -1464,31 +1464,31 @@ final class FlightSession {
                 }
               }
               if (decompiledFrameCompleted1 &&
-                (decompiledFrameRemainder1 = (bk.lastKeyCode == 38))) {
+                (decompiledFrameRemainder1 = (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 38))) {
                 tt.field_a = true;
               }
               if (decompiledFrameRemainder1) {
                 int discarded$0 = this.spawnAircraft((byte) 108, OpenGlIndexBuffer.field_u, 1, 0);
               }
-              if (bk.lastKeyCode == 51) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 51) {
                 tt.field_a = true;
                 or.score = or.score + 13;
               }
-              if (bk.lastKeyCode == 65) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 65) {
                 tt.field_a = true;
                 this.scoreMultiplier = this.scoreMultiplier + 1;
               }
-              if (bk.lastKeyCode == 49) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 49) {
                 tt.field_a = true;
                 int discarded$1 = this.spawnAircraft((byte) -123, ju.field_k, 1, 0);
               }
-              if (bk.lastKeyCode == 41) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 41) {
                 tt.field_a = true;
                 this.emitPickup(new Vector2(100.0, 100.0), 32597, 2);
               }
               boolean decompiledFrameRemainder0 = true;
               boolean decompiledFrameCompleted0 = true;
-              if (bk.lastKeyCode == 33) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 33) {
                 tt.field_a = true;
                 Aircraft[] var2 = this.aircraft;
                 int var3 = 0;
@@ -1507,20 +1507,20 @@ final class FlightSession {
                 }
               }
               if (decompiledFrameCompleted0) {
-                decompiledFrameRemainder0 = (56 == bk.lastKeyCode);
+                decompiledFrameRemainder0 = (56 == OpenGlAnimatedTextureProgramEffect.lastKeyCode);
               }
               if (decompiledFrameRemainder0 &&
                 this.backgroundTintBlendTicks > 1) {
                 this.backgroundTintBlendTicks = 1;
               }
-              if (bk.lastKeyCode == 52) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 52) {
                 this.invulnerabilityCheat = this.invulnerabilityCheat ^ true;
                 tt.field_a = true;
               }
-              if (bk.lastKeyCode == 50) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 50) {
                 mj.field_b = mj.field_b ^ true;
               }
-              if (bk.lastKeyCode == 65) {
+              if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 65) {
                 this.emitScorchMark(0, -14630, 0, 64);
                 tt.field_a = true;
               }
@@ -2855,7 +2855,7 @@ final class FlightSession {
             sg.flightSession.submitFinalScore(-8);
             ql.activeHighscoreQuery = null;
             int stackIn_19_0 = (!this.arcadeMode) ? 0 : 1;
-            cs.highscoreMode = stackIn_19_0;
+            OpenGlNormalMapGenerator.highscoreMode = stackIn_19_0;
             if (0 == r.field_n) {
               Bullet.requestMenu((byte) -105, 2, screenFlag);
               decompiledFrameRemainder0 = ((var5));
@@ -3213,7 +3213,7 @@ final class FlightSession {
           if (!this.arcadeMode) {
             int particleIndex = 0;
             while (particleIndex < 80) {
-              this.emitBurstScreenParticle(2560, 5888, np.a(25, 80, (byte) -65) >> 1, 80, 23 + upgradeCode * 38 << 8, 800, (byte) -108);
+              this.emitBurstScreenParticle(2560, 5888, OpenGlUnlitMaterialEffect.a(25, 80, (byte) -65) >> 1, 80, 23 + upgradeCode * 38 << 8, 800, (byte) -108);
               particleIndex++;
               if (obfuscationControl) {
                 decompiledFrameCompleted0 = false;
@@ -3473,9 +3473,9 @@ final class FlightSession {
                   FlightBody var22_ref2 = this.backgroundBodies[var21Lifetime2];
                   var23Lifetime2 = (int)((var22_ref2.position.x + this.cameraLookAheadX) * var3 * 0.9 + var13);
                   var24Lifetime1 = (int)((var22_ref2.position.y + this.cameraLookAheadY) * var3 * 0.9 + var15);
-                  var25Lifetime1 = (int)((double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getWidth() * var3 * 0.9);
-                  var26 = (int)(0.9 * ((double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getHeight() * var3));
-                  sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].drawScaled(-(var25Lifetime1 >> 1) + var23Lifetime2, -(var26 >> 1) + var24Lifetime1, var25Lifetime1, var26, 0, var17, 1);
+                  var25Lifetime1 = (int)((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getWidth() * var3 * 0.9);
+                  var26 = (int)(0.9 * ((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getHeight() * var3));
+                  OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].drawScaled(-(var25Lifetime1 >> 1) + var23Lifetime2, -(var26 >> 1) + var24Lifetime1, var25Lifetime1, var26, 0, var17, 1);
                   var21Lifetime2 += 2;
                   break scanLoop3;
                 }
@@ -3515,9 +3515,9 @@ final class FlightSession {
                 FlightBody var22_ref2Lifetime3 = this.backgroundBodies[var21Lifetime2];
                 int var23Lifetime2Lifetime1 = (int)((var22_ref2Lifetime3.position.x + this.cameraLookAheadX) * var3 * 0.9 + var13);
                 int var24Lifetime1Lifetime1 = (int)((var22_ref2Lifetime3.position.y + this.cameraLookAheadY) * var3 * 0.9 + var15);
-                int var25Lifetime1Lifetime1 = (int)((double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getWidth() * var3 * 0.9);
-                int var26Lifetime4 = (int)(0.9 * ((double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getHeight() * var3));
-                sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].drawScaled(-(var25Lifetime1Lifetime1 >> 1) + var23Lifetime2Lifetime1, -(var26Lifetime4 >> 1) + var24Lifetime1Lifetime1, var25Lifetime1Lifetime1, var26Lifetime4, 0, var17, 1);
+                int var25Lifetime1Lifetime1 = (int)((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getWidth() * var3 * 0.9);
+                int var26Lifetime4 = (int)(0.9 * ((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getHeight() * var3));
+                OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].drawScaled(-(var25Lifetime1Lifetime1 >> 1) + var23Lifetime2Lifetime1, -(var26Lifetime4 >> 1) + var24Lifetime1Lifetime1, var25Lifetime1Lifetime1, var26Lifetime4, 0, var17, 1);
                 var21Lifetime2 += 2;
                 if (var28) {
                   break scanLoop3;
@@ -3636,9 +3636,9 @@ final class FlightSession {
                 FlightBody var22_ref2Lifetime1 = this.backgroundBodies[var21Lifetime2];
                 int var23Lifetime4 = (int)(var3 * (this.cameraLookAheadX + var22_ref2Lifetime1.position.x) + var13);
                 int var24Lifetime3 = (int)(var15 + (this.cameraLookAheadY + var22_ref2Lifetime1.position.y) * var3);
-                int var25Lifetime3 = (int)(var3 * (double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getWidth());
-                int var26Lifetime2 = (int)((double)sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].getHeight() * var3);
-                sd.cloudSprites[var21Lifetime2 % sd.cloudSprites.length].drawScaled(-(var25Lifetime3 >> 1) + var23Lifetime4, var24Lifetime3 - (var26Lifetime2 >> 1), var25Lifetime3, var26Lifetime2, 0, var17, 1);
+                int var25Lifetime3 = (int)(var3 * (double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getWidth());
+                int var26Lifetime2 = (int)((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].getHeight() * var3);
+                OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime2 % OpenGlWaterReflectionEffect.cloudSprites.length].drawScaled(-(var25Lifetime3 >> 1) + var23Lifetime4, var24Lifetime3 - (var26Lifetime2 >> 1), var25Lifetime3, var26Lifetime2, 0, var17, 1);
                 var21Lifetime2 += 2;
                 return;
               }
@@ -3676,9 +3676,9 @@ final class FlightSession {
             FlightBody var22_ref2Lifetime2 = this.backgroundBodies[var21Lifetime3];
             int var23Lifetime5 = (int)(var3 * (this.cameraLookAheadX + var22_ref2Lifetime2.position.x) + var13);
             int var24Lifetime4 = (int)(var15 + (this.cameraLookAheadY + var22_ref2Lifetime2.position.y) * var3);
-            int var25Lifetime4 = (int)(var3 * (double)sd.cloudSprites[var21Lifetime3 % sd.cloudSprites.length].getWidth());
-            int var26Lifetime3 = (int)((double)sd.cloudSprites[var21Lifetime3 % sd.cloudSprites.length].getHeight() * var3);
-            sd.cloudSprites[var21Lifetime3 % sd.cloudSprites.length].drawScaled(-(var25Lifetime4 >> 1) + var23Lifetime5, var24Lifetime4 - (var26Lifetime3 >> 1), var25Lifetime4, var26Lifetime3, 0, var17, 1);
+            int var25Lifetime4 = (int)(var3 * (double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime3 % OpenGlWaterReflectionEffect.cloudSprites.length].getWidth());
+            int var26Lifetime3 = (int)((double)OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime3 % OpenGlWaterReflectionEffect.cloudSprites.length].getHeight() * var3);
+            OpenGlWaterReflectionEffect.cloudSprites[var21Lifetime3 % OpenGlWaterReflectionEffect.cloudSprites.length].drawScaled(-(var25Lifetime4 >> 1) + var23Lifetime5, var24Lifetime4 - (var26Lifetime3 >> 1), var25Lifetime4, var26Lifetime3, 0, var17, 1);
             var21Lifetime3 += 2;
             if (var28) {
               return;
@@ -3800,7 +3800,7 @@ final class FlightSession {
             int var3_int = 0;
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (16 <= var3_int))) {
-              boolean stackOut_10_0 = sd.musicLayerPresets[this.musicLayerPresetIndex][var3_int];
+              boolean stackOut_10_0 = OpenGlWaterReflectionEffect.musicLayerPresets[this.musicLayerPresetIndex][var3_int];
               stackIn_33_0 = stackOut_10_0 ? 1 : 0;
               boolean stackIn_11_0 = stackOut_10_0;
               if (!var5) {
@@ -3925,7 +3925,7 @@ final class FlightSession {
           this.backgroundTintBlendTicks = 255;
           this.previousBackgroundTint = this.backgroundTint;
           this.targetBackgroundTint = mr.field_b[this.classicWaveIndex];
-          this.lightningRandomBound = gi.field_e[this.classicWaveIndex];
+          this.lightningRandomBound = HardwareRendererNativeHeap.field_e[this.classicWaveIndex];
           if (this.lightningCountdown == -1) {
             this.lightningCountdown = this.lightningRandomBound;
           }
@@ -3974,8 +3974,8 @@ final class FlightSession {
           int var5_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var5_int >= count))) {
-            int var6 = 3200 + (int)this.playerAircraft.position.x + np.a(-1600, 1600, (byte) -42);
-            int var7 = (int)this.playerAircraft.position.y + (2400 + np.a(-1200, 1200, (byte) -46));
+            int var6 = 3200 + (int)this.playerAircraft.position.x + OpenGlUnlitMaterialEffect.a(-1600, 1600, (byte) -42);
+            int var7 = (int)this.playerAircraft.position.y + (2400 + OpenGlUnlitMaterialEffect.a(-1200, 1200, (byte) -46));
             Aircraft var8 = new Aircraft(new Vector2((double)var6, (double)var7), definition);
             int incrementValue$1 = pickupCount;
             pickupCount--;
@@ -4054,7 +4054,7 @@ final class FlightSession {
               var2_int = (int)(-Math.cos((double)this.hudHidePhase * 3.141592653589793 / 200.0) * 128.0) + 128;
               int var3 = var2_int * 80 >> 8;
               int var4 = var3 + 623;
-              this.emitGrowingScreenParticle(80, var4 << 8, 2560, (byte) -115, np.a(20, 40, (byte) 99) * (this.playerAircraft.weaponHeat - 100) / 100, 117760, (-12800 + 128 * this.playerAircraft.weaponHeat) / 100);
+              this.emitGrowingScreenParticle(80, var4 << 8, 2560, (byte) -115, OpenGlUnlitMaterialEffect.a(20, 40, (byte) 99) * (this.playerAircraft.weaponHeat - 100) / 100, 117760, (-12800 + 128 * this.playerAircraft.weaponHeat) / 100);
             }
             break;
           }

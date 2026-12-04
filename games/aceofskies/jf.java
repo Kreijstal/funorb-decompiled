@@ -28,12 +28,12 @@ final class jf implements WidgetRenderer {
         try {
           boolean[] var6 = (boolean[]) null;
           lp.field_g = nc.a(param1, -114, param2, iq.field_g, (boolean[]) null);
-          fd.field_b = dt.a(param1, 19501, StandardContentDialog.field_T, param2, tt.field_d);
+          OpenGlVolumeTextureData.field_b = dt.a(param1, 19501, StandardContentDialog.field_T, param2, tt.field_d);
           uh.upgradeSounds = nc.a(param1, -76, param2, DualLinkNode.field_k, ht.field_j);
           hp.field_i = nc.a(param1, -114, param2, DualLinkNode.field_g, rj.field_c);
           OpenGlVolumeTexture.field_o = SynthesizedSoundEffect.loadByName(param2, "", wg.field_c).toPcmSample();
           gg.field_a = SynthesizedSoundEffect.loadByName(param2, "", ResizableModalDialog.field_C).toPcmSample();
-          kq.field_b = SynthesizedSoundEffect.loadByName(param2, "", np.field_e).toPcmSample();
+          kq.field_b = SynthesizedSoundEffect.loadByName(param2, "", OpenGlUnlitMaterialEffect.field_e).toPcmSample();
           SynthesizedSoundEffect.loadByName(param2, "", ArchiveNetworkClient.field_q).toPcmSample();
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -49,7 +49,7 @@ final class jf implements WidgetRenderer {
           int var6_int = param2 + param3.field_p;
           int var7 = param4 + param3.field_h;
           nn.a(var7, (byte) 70, var6_int, param3.field_q, param3.field_n);
-          Sprite var8 = gu.field_c[1];
+          Sprite var8 = LoginIdentifierKind.field_c[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_s) {
             var8.drawAdditive(var6_int + (1 + (param3.field_q - var8.fullWidth >> 1)), (param3.field_n - var8.fullHeight >> 1) + var7 + 1, 256);

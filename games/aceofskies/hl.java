@@ -8,10 +8,10 @@ final class hl {
     final static void a(int param0) {
         if (param0 != -1889) {
           hl.a(78);
-          as.a(4);
+          OpenGlTextureCombineMode.a(4);
           return;
         }
-        as.a(4);
+        OpenGlTextureCombineMode.a(4);
     }
 
     hl(fq param0, int param1, int param2, int param3) {

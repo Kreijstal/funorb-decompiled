@@ -52,10 +52,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 if (var5 <= 0) {
                   return null;
                 }
-                String stackIn_35_0 = hd.field_a;
+                String stackIn_35_0 = TextureComponentLayout.field_a;
                 return stackIn_35_0;
               }
-              String stackIn_19_0 = hd.field_a;
+              String stackIn_19_0 = TextureComponentLayout.field_a;
               return stackIn_19_0;
             }
             String stackIn_14_0 = rn.field_c;

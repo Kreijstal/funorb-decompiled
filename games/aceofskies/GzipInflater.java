@@ -19,7 +19,7 @@ final class GzipInflater {
             int fieldTemp$0 = var2.position + 1;
             var2.position = var2.position + 1;
             int var3 = fieldTemp$0;
-            hb.a(var2, 24732);
+            ReflectionAndCountryListState.writeReflectionCheckResults(var2, 24732);
             q.outgoingPacket.patchByteLength(var2.position - var3, (byte) 118);
           }
           return;

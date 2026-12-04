@@ -43,7 +43,7 @@ abstract class za extends IntrusiveNode {
           dt.menuLeft[screenId] = left;
           int var7_int = -99 % ((24 - obfuscationGuard) / 63);
           ClientException.menuRight[screenId] = right;
-          bk.menuTop[screenId] = top;
+          OpenGlAnimatedTextureProgramEffect.menuTop[screenId] = top;
           ProgressMessageDialog.menuRowSpacing[screenId] = rowSpacing;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "za.B(" + rowSpacing + ',' + (actions != null ? "{...}" : "null") + ',' + top + ',' + left + ',' + screenId + ',' + right + ',' + obfuscationGuard + ')');

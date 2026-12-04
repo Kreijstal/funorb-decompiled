@@ -11,8 +11,8 @@ final class vl {
           return;
         }
         tt.b(-32546);
-        if (ci.field_f != null) {
-          pg.a(ci.field_f, 116);
+        if (OpenGlFoamWaterReflectionEffect.field_f != null) {
+          pg.a(OpenGlFoamWaterReflectionEffect.field_f, 116);
           ic.a(0);
           SingleChildWidgetContainer.h(param0 ^ -26318);
           SectorCacheStore.c(-18535);

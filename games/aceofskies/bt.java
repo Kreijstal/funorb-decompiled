@@ -33,22 +33,22 @@ final class bt {
     final static void a(int param0) {
         if (null != InstrumentPatch.field_m) {
           InstrumentPatch.field_m.closeDialog((byte) -23);
-          fd.field_f = new DisplayNameSelectionPanel();
+          OpenGlVolumeTextureData.field_f = new DisplayNameSelectionPanel();
           if (param0 != 10) {
             field_a = (pt) null;
-            ClientException.field_d.replaceContent(fd.field_f, -30244);
+            ClientException.field_d.replaceContent(OpenGlVolumeTextureData.field_f, -30244);
             return;
           }
-          ClientException.field_d.replaceContent(fd.field_f, -30244);
+          ClientException.field_d.replaceContent(OpenGlVolumeTextureData.field_f, -30244);
           return;
         }
-        fd.field_f = new DisplayNameSelectionPanel();
+        OpenGlVolumeTextureData.field_f = new DisplayNameSelectionPanel();
         if (param0 == 10) {
-          ClientException.field_d.replaceContent(fd.field_f, -30244);
+          ClientException.field_d.replaceContent(OpenGlVolumeTextureData.field_f, -30244);
           return;
         }
         field_a = (pt) null;
-        ClientException.field_d.replaceContent(fd.field_f, -30244);
+        ClientException.field_d.replaceContent(OpenGlVolumeTextureData.field_f, -30244);
     }
 
     static {

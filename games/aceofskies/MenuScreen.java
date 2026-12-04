@@ -76,23 +76,23 @@ final class MenuScreen {
         if (this.screenId == 2 &&
           !RadialSelectorWidget.b(true)) {
           if (3 > itemIndex) {
-            return -6 + bk.menuTop[this.screenId];
+            return -6 + OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId];
           }
-          return -6 + (bk.menuTop[this.screenId] + ProgressMessageDialog.menuRowSpacing[this.screenId]);
+          return -6 + (OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId] + ProgressMessageDialog.menuRowSpacing[this.screenId]);
         }
         if (2 == this.screenId &&
           RadialSelectorWidget.b(true)) {
-          return -6 + (ProgressMessageDialog.menuRowSpacing[this.screenId] * itemIndex + bk.menuTop[this.screenId]);
+          return -6 + (ProgressMessageDialog.menuRowSpacing[this.screenId] * itemIndex + OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId]);
         }
         if (3 == this.screenId) {
-          return bk.menuTop[this.screenId] - 32;
+          return OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId] - 32;
         }
         if (4 != this.screenId &&
           this.screenId != 5) {
           if (!obfuscationGuard) {
             this.handleAction(true, -26, -69);
           }
-          return ProgressMessageDialog.menuRowSpacing[this.screenId] * itemIndex + bk.menuTop[this.screenId];
+          return ProgressMessageDialog.menuRowSpacing[this.screenId] * itemIndex + OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId];
         }
         if (OpenGlBuffer.menuActions[this.screenId].length > 1) {
           return 382 + itemIndex * (12 + ProgressMessageDialog.menuRowSpacing[this.screenId]) - 4;
@@ -133,7 +133,7 @@ final class MenuScreen {
               GraphicsRenderer stackIn_18_3 = (GraphicsRenderer) (renderer);
               stackIn_19_4 = !(var8 != 20);
               Object stackIn_21_0 = this;
-              if (cs.highscoreMode != 0) {
+              if (OpenGlNormalMapGenerator.highscoreMode != 0) {
                 stackIn_22_0 = this;
                 stackIn_22_5 = false;
               } else {
@@ -231,7 +231,7 @@ final class MenuScreen {
           this.a(verticalOffset, (byte) -122, var11);
           if (!RadialSelectorWidget.b(true)) {
             if (null == ql.activeHighscoreQuery) {
-              ql.activeHighscoreQuery = TextFieldValidator.requestHighscores((byte) 127, 3, 10, 1, cs.highscoreMode);
+              ql.activeHighscoreQuery = TextFieldValidator.requestHighscores((byte) 127, 3, 10, 1, OpenGlNormalMapGenerator.highscoreMode);
             }
             HighscoreQuery var13_ref_uc = ql.activeHighscoreQuery;
             if (var13_ref_uc.completed) {
@@ -249,7 +249,7 @@ final class MenuScreen {
                 int var21 = var5;
                 PacketBuffer.gameFont.drawText(var21, -1, 20 + var19, SoundCache.field_f, 18731, var17);
                 PacketBuffer.gameFont.drawCenteredText(101, var21, -1, var17, var18 + (var20 - 320) / 4, ao.field_a);
-                PacketBuffer.gameFont.drawRightAlignedText(fd.field_c, var21, -1, var20, var17, (byte) 92);
+                PacketBuffer.gameFont.drawRightAlignedText(OpenGlVolumeTextureData.field_c, var21, -1, var20, var17, (byte) 92);
                 var17 += 20;
                 int var29 = 0;
                 int var4Lifetime1 = var29;
@@ -403,7 +403,7 @@ final class MenuScreen {
           }
           int var13 = param0;
           RenderSprite[] var14 = ko.brassFrameSprites;
-          hb.a(var11, 0, var10, 1, 1, var12, var13, var9, (byte) 104, var14);
+          ReflectionAndCountryListState.a(var11, 0, var10, 1, 1, var12, var13, var9, (byte) 104, var14);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nk.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
@@ -472,19 +472,19 @@ final class MenuScreen {
             case 12:
               if (this.input.isHomePressed(55)) {
                 rt.b(0, (byte) -117);
-                lq.a(fd.field_b[3], 110);
+                lq.a(OpenGlVolumeTextureData.field_b[3], 110);
               }
               if (this.input.isEndPressed(-99)) {
                 rt.b(256, (byte) 59);
-                lq.a(fd.field_b[3], obfuscationGuard ^ -10);
+                lq.a(OpenGlVolumeTextureData.field_b[3], obfuscationGuard ^ -10);
               }
               if (this.input.isLeftPressed(-78)) {
                 r.e(obfuscationGuard - 14601);
-                lq.a(fd.field_b[3], 70);
+                lq.a(OpenGlVolumeTextureData.field_b[3], 70);
               }
               if (this.input.isRightPressed((byte) -102)) {
                 AccountRequestState.a((byte) -2);
-                lq.a(fd.field_b[3], -126);
+                lq.a(OpenGlVolumeTextureData.field_b[3], -126);
               }
               if (this.input.isPointerHeld((byte) 98)) {
                 var5 = 137 + FullscreenStatusDialog.field_K;
@@ -498,7 +498,7 @@ final class MenuScreen {
                   rt.b(var7, (byte) -123);
                 }
                 if (!(this.soundPreviewCooldown > 0)) {
-                  lq.a(fd.field_b[3], 81);
+                  lq.a(OpenGlVolumeTextureData.field_b[3], 81);
                   this.soundPreviewCooldown = 10;
                 }
               }
@@ -514,7 +514,7 @@ final class MenuScreen {
                 lj.a(100);
               }
               if (this.input.isRightPressed((byte) -102)) {
-                wk.c((byte) -118);
+                OpenGlNormalCubeMapEffect.c((byte) -118);
               }
               if (this.input.isPointerHeld((byte) 119)) {
                 var5 = 128 + FullscreenStatusDialog.field_K + 9;
@@ -587,13 +587,13 @@ final class MenuScreen {
                 break;
               }
               ql.activeHighscoreQuery = null;
-              cs.highscoreMode = 1;
+              OpenGlNormalMapGenerator.highscoreMode = 1;
               break;
             default:
               break;
             case 21:
               if (this.input.isActivated((byte) 110)) {
-                cs.highscoreMode = 0;
+                OpenGlNormalMapGenerator.highscoreMode = 0;
                 ql.activeHighscoreQuery = null;
               }
               break;
@@ -723,12 +723,12 @@ final class MenuScreen {
           this.soundPreviewCooldown = this.soundPreviewCooldown - 1;
         }
         while (NameSuggestionsPanel.a((byte) -126)) {
-          if (bk.lastKeyCode == 50 &&
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 50 &&
             lp.heldKeys[81] &&
             ln.field_d >= 2) {
             mj.field_b = mj.field_b ^ true;
           }
-          if (bk.lastKeyCode != 13) {
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 13) {
             this.handleNavigationKey(obfuscationGuard + 29185);
             if (this.input.selectedIndex == -1) {
               continue;
@@ -836,7 +836,7 @@ final class MenuScreen {
           int var14 = param5;
           int var16 = -25 % ((-20 - param0) / 40);
           RenderSprite[] var15 = ko.brassFrameSprites;
-          hb.a(var12, 0, var11, 1, 1, var13, var14, var10, (byte) 98, var15);
+          ReflectionAndCountryListState.a(var12, 0, var11, 1, 1, var13, var14, var10, (byte) 98, var15);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nk.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
@@ -853,7 +853,7 @@ final class MenuScreen {
           if (this.screenId == 0 ||
             1 == this.screenId ||
             this.screenId == 7) {
-            this.a(ProgressMessageDialog.menuRowSpacing[this.screenId] * OpenGlBuffer.menuActions[this.screenId].length + 2 * var5, (byte) 86, -var4_int + dt.menuLeft[this.screenId], ClientException.menuRight[this.screenId] - (dt.menuLeft[this.screenId] - var4_int * 2), renderer, bk.menuTop[this.screenId] + (-var5 + verticalOffset));
+            this.a(ProgressMessageDialog.menuRowSpacing[this.screenId] * OpenGlBuffer.menuActions[this.screenId].length + 2 * var5, (byte) 86, -var4_int + dt.menuLeft[this.screenId], ClientException.menuRight[this.screenId] - (dt.menuLeft[this.screenId] - var4_int * 2), renderer, OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId] + (-var5 + verticalOffset));
           }
           boolean stackIn_9_0 = !(ln.field_d < 2);
           boolean var6 = stackIn_9_0;
@@ -863,7 +863,7 @@ final class MenuScreen {
           if (this.screenId == 1) {
             this.a(verticalOffset, (byte) 81, kg.field_c);
           } else if (this.screenId == 7) {
-            this.a(verticalOffset, (byte) -89, sd.field_m);
+            this.a(verticalOffset, (byte) -89, OpenGlWaterReflectionEffect.field_m);
           } else if (this.screenId == 2) {
             this.drawHighscores(-9621, verticalOffset);
           } else if (this.screenId == 3) {
@@ -873,7 +873,7 @@ final class MenuScreen {
           } else if (this.screenId == 5) {
             this.drawAchievements(true, verticalOffset, obfuscationGuard - 120);
           } else if (this.screenId == 6) {
-            bk.menuTop[this.screenId] = 230;
+            OpenGlAnimatedTextureProgramEffect.menuTop[this.screenId] = 230;
             int var7 = verticalOffset - 40 + (kn.bigFontMetrics.maxAscent + 200);
             int var8 = 255;
             int var9 = kn.bigFontMetrics.maxDescent + kn.bigFontMetrics.field_a + 4;
@@ -897,7 +897,7 @@ final class MenuScreen {
             boolean stackIn_30_6 = (r.field_n != 0);
             int stackIn_32_7 = 121;
             boolean stackIn_33_8 = (or.score != 0);
-            ((RendererBitmapFont) (Object) stackIn_29_0).drawCenteredText(stackIn_29_1, stackIn_29_2, stackIn_29_3, stackIn_29_4, stackIn_29_5, ci.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_30_6, stackIn_32_7, stackIn_33_8, false));
+            ((RendererBitmapFont) (Object) stackIn_29_0).drawCenteredText(stackIn_29_1, stackIn_29_2, stackIn_29_3, stackIn_29_4, stackIn_29_5, OpenGlFoamWaterReflectionEffect.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_30_6, stackIn_32_7, stackIn_33_8, false));
             RendererBitmapFont stackIn_35_0 = PacketBuffer.gameFont;
             int stackIn_35_1 = 119;
             int stackIn_35_2 = 16777215 | var8 << 24;
@@ -907,7 +907,7 @@ final class MenuScreen {
             int stackIn_35_6 = -93;
             boolean stackIn_36_7 = (r.field_n != 0);
             boolean stackIn_39_8 = (or.score != 0);
-            ((RendererBitmapFont) (Object) stackIn_35_0).drawCenteredText(stackIn_35_1, stackIn_35_2, stackIn_35_3, stackIn_35_4, stackIn_35_5, av.getDiscardResultsPromptSuffixWithIntGuard(stackIn_35_6, stackIn_36_7, stackIn_39_8, false));
+            ((RendererBitmapFont) (Object) stackIn_35_0).drawCenteredText(stackIn_35_1, stackIn_35_2, stackIn_35_3, stackIn_35_4, stackIn_35_5, ReflectionCheckQueueAndPalette.getDiscardResultsPromptSuffixWithIntGuard(stackIn_35_6, stackIn_36_7, stackIn_39_8, false));
           }
           if (!var6 ||
             !lp.heldKeys[70] &&
@@ -1056,7 +1056,7 @@ final class MenuScreen {
           PacketBuffer.gameFont.drawCenteredText(124, var5, var6, var15Lifetime1, var7Lifetime2, var18_ref_String);
           int var15Lifetime1Lifetime1 = 280 + verticalOffset;
           int var7Lifetime2Lifetime1 = 470;
-          PacketBuffer.gameFont.drawCenteredText(127, -5622785, -16777216, var15Lifetime1Lifetime1, var7Lifetime2Lifetime1, sd.field_e);
+          PacketBuffer.gameFont.drawCenteredText(127, -5622785, -16777216, var15Lifetime1Lifetime1, var7Lifetime2Lifetime1, OpenGlWaterReflectionEffect.field_e);
           if (var13[var17] &&
             0 == (1 << var17 & var16)) {
             var15Lifetime1Lifetime1 += 32;
@@ -1114,14 +1114,14 @@ final class MenuScreen {
           return 56;
         }
         if (0 != fb.field_e) {
-          if (ij.field_h != null) {
-            if (!ij.field_h.ensureIndexLoaded((byte) -105)) {
+          if (OpenGlAnimatedDepthTextureEffect.field_h != null) {
+            if (!OpenGlAnimatedDepthTextureEffect.field_h.ensureIndexLoaded((byte) -105)) {
               return 14;
             }
-            if (!ij.field_h.hasGroupName("", param0 - 168)) {
+            if (!OpenGlAnimatedDepthTextureEffect.field_h.hasGroupName("", param0 - 168)) {
               return 29;
             }
-            if (!ij.field_h.tryLoadGroupByName("", -14012)) {
+            if (!OpenGlAnimatedDepthTextureEffect.field_h.tryLoadGroupByName("", -14012)) {
               return 29;
             }
           }
@@ -1227,36 +1227,36 @@ final class MenuScreen {
           if (ol.field_c == 0) {
             var3_int = ff.a(qk.field_g, StandardContentDialog.field_V, st.field_b, -3, nh.field_c);
             var4 = 3 + var3_int;
-            ne.field_g = new String[var4];
+            OpenGlReflectionCubeMapEffect.field_g = new String[var4];
             rn.field_a = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
               rn.field_a[var5] = -1;
             }
             DisplayMode.field_g = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              ne.field_g[var5] = st.field_b[var5];
+              OpenGlReflectionCubeMapEffect.field_g[var5] = st.field_b[var5];
             }
-            ne.field_g[var4 - 3] = "";
-            ne.field_g[-2 + var4] = rj.field_a;
+            OpenGlReflectionCubeMapEffect.field_g[var4 - 3] = "";
+            OpenGlReflectionCubeMapEffect.field_g[-2 + var4] = rj.field_a;
             rn.field_a[-2 + var4] = 0;
             DisplayMode.field_g[0] = 4;
-            ne.field_g[-1 + var4] = ne.field_e;
+            OpenGlReflectionCubeMapEffect.field_g[-1 + var4] = OpenGlReflectionCubeMapEffect.field_e;
             rn.field_a[-1 + var4] = 1;
             DisplayMode.field_g[1] = 5;
           } else if (ol.field_c == 1) {
             var3_int = ff.a(qk.field_g, StandardContentDialog.field_V, st.field_b, -3, nh.field_c);
             var4 = 2 + var3_int;
-            ne.field_g = new String[var4];
+            OpenGlReflectionCubeMapEffect.field_g = new String[var4];
             rn.field_a = new int[var4];
             for (var5 = 0; var4 > var5; var5++) {
               rn.field_a[var5] = -1;
             }
             DisplayMode.field_g = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
-              ne.field_g[var5] = st.field_b[var5];
+              OpenGlReflectionCubeMapEffect.field_g[var5] = st.field_b[var5];
             }
-            ne.field_g[var4 - 2] = "";
-            ne.field_g[-1 + var4] = ne.field_e;
+            OpenGlReflectionCubeMapEffect.field_g[var4 - 2] = "";
+            OpenGlReflectionCubeMapEffect.field_g[-1 + var4] = OpenGlReflectionCubeMapEffect.field_e;
             rn.field_a[var4 - 1] = 0;
             DisplayMode.field_g[0] = 5;
           } else if (ol.field_c != 2) {
@@ -1267,33 +1267,33 @@ final class MenuScreen {
                 var3_int = ff.a(qk.field_g, ht.field_h, st.field_b, -3, nh.field_c);
               }
               var4 = var3_int + 2;
-              ne.field_g = new String[var4];
+              OpenGlReflectionCubeMapEffect.field_g = new String[var4];
               rn.field_a = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 rn.field_a[var5] = -1;
               }
               DisplayMode.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                ne.field_g[var5] = st.field_b[var5];
+                OpenGlReflectionCubeMapEffect.field_g[var5] = st.field_b[var5];
               }
-              ne.field_g[var4 - 2] = "";
-              ne.field_g[var4 - 1] = ne.field_e;
+              OpenGlReflectionCubeMapEffect.field_g[var4 - 2] = "";
+              OpenGlReflectionCubeMapEffect.field_g[var4 - 1] = OpenGlReflectionCubeMapEffect.field_e;
               rn.field_a[var4 - 1] = 0;
               DisplayMode.field_g[0] = 5;
             } else if (4 == ol.field_c) {
               var3_int = ff.a(qk.field_g, tt.field_b, st.field_b, -3, nh.field_c);
               var4 = 2 + var3_int;
               rn.field_a = new int[var4];
-              ne.field_g = new String[var4];
+              OpenGlReflectionCubeMapEffect.field_g = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 rn.field_a[var5] = -1;
               }
               DisplayMode.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                ne.field_g[var5] = st.field_b[var5];
+                OpenGlReflectionCubeMapEffect.field_g[var5] = st.field_b[var5];
               }
-              ne.field_g[-2 + var4] = "";
-              ne.field_g[-1 + var4] = ne.field_e;
+              OpenGlReflectionCubeMapEffect.field_g[-2 + var4] = "";
+              OpenGlReflectionCubeMapEffect.field_g[-1 + var4] = OpenGlReflectionCubeMapEffect.field_e;
               rn.field_a[var4 - 1] = 0;
               DisplayMode.field_g[0] = 5;
             } else {
@@ -1303,24 +1303,24 @@ final class MenuScreen {
               var3_int = ff.a(qk.field_g, ur.field_c, st.field_b, -3, nh.field_c);
               var4 = 3 + var3_int;
               rn.field_a = new int[var4];
-              ne.field_g = new String[var4];
+              OpenGlReflectionCubeMapEffect.field_g = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 rn.field_a[var5] = -1;
               }
               DisplayMode.field_g = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ne.field_g[var5] = st.field_b[var5];
+                OpenGlReflectionCubeMapEffect.field_g[var5] = st.field_b[var5];
               }
-              ne.field_g[-3 + var4] = "";
-              ne.field_g[var4 - 2] = lj.field_a;
+              OpenGlReflectionCubeMapEffect.field_g[-3 + var4] = "";
+              OpenGlReflectionCubeMapEffect.field_g[var4 - 2] = lj.field_a;
               rn.field_a[var4 - 2] = 0;
               DisplayMode.field_g[0] = 3;
-              ne.field_g[var4 - 1] = ne.field_e;
+              OpenGlReflectionCubeMapEffect.field_g[var4 - 1] = OpenGlReflectionCubeMapEffect.field_e;
               rn.field_a[var4 - 1] = 1;
               DisplayMode.field_g[1] = 5;
             }
           } else {
-            var3_int = ff.a(qk.field_g, sn.substituteIndexedPlaceholders(ij.field_i, 123, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
+            var3_int = ff.a(qk.field_g, sn.substituteIndexedPlaceholders(OpenGlAnimatedDepthTextureEffect.field_i, 123, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(st.field_b[var5])) {
@@ -1365,24 +1365,24 @@ final class MenuScreen {
             }
             int var6 = stackIn_68_0;
             int var7 = 7 + var5 + var6;
-            ne.field_g = new String[var7];
+            OpenGlReflectionCubeMapEffect.field_g = new String[var7];
             rn.field_a = new int[var7];
             for (int var8 = 0; var7 > var8; var8++) {
               rn.field_a[var8] = -1;
             }
-            ne.field_g[1] = du.field_n;
-            ne.field_g[0] = MouseWheelInput.field_b;
+            OpenGlReflectionCubeMapEffect.field_g[1] = du.field_n;
+            OpenGlReflectionCubeMapEffect.field_g[0] = MouseWheelInput.field_b;
             DisplayMode.field_g = new int[2];
             rn.field_a[1] = 0;
             DisplayMode.field_g[1] = 2;
-            ne.field_g[5] = "";
+            OpenGlReflectionCubeMapEffect.field_g[5] = "";
             DisplayMode.field_g[0] = 5;
             rn.field_a[3] = 1;
-            ne.field_g[2] = DiskCacheWorker.field_a;
-            ne.field_g[4] = DebouncedFieldValidator.field_b;
-            ne.field_g[3] = vl.field_a;
+            OpenGlReflectionCubeMapEffect.field_g[2] = DiskCacheWorker.field_a;
+            OpenGlReflectionCubeMapEffect.field_g[4] = DebouncedFieldValidator.field_b;
+            OpenGlReflectionCubeMapEffect.field_g[3] = vl.field_a;
             for (int var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              String[] stackIn_75_0 = ne.field_g;
+              String[] stackIn_75_0 = OpenGlReflectionCubeMapEffect.field_g;
               int stackIn_75_1 = 6 + var8Lifetime2;
               if (-var5 + (RadialSelectorWidget.field_z.length + var8Lifetime2) < 0) {
                 stackIn_76_2 = "";
@@ -1391,10 +1391,10 @@ final class MenuScreen {
               }
               stackIn_75_0[stackIn_75_1] = stackIn_76_2;
             }
-            ne.field_g[6 + var5] = null;
+            OpenGlReflectionCubeMapEffect.field_g[6 + var5] = null;
             rn.field_a[var5 + 6] = -2;
             for (int var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
-              String[] stackIn_80_0 = ne.field_g;
+              String[] stackIn_80_0 = OpenGlReflectionCubeMapEffect.field_g;
               int stackIn_80_1 = var5 + (7 + var8Lifetime3);
               int stackIn_80_2 = ~NetworkArchiveRequest.field_v.length;
               int stackIn_80_3 = ~var8Lifetime3;
@@ -1412,9 +1412,9 @@ final class MenuScreen {
             return;
           }
           int var3_intLifetime1 = 0;
-          for (int var4Lifetime1 = 0; var4Lifetime1 < ne.field_g.length; var4Lifetime1++) {
+          for (int var4Lifetime1 = 0; var4Lifetime1 < OpenGlReflectionCubeMapEffect.field_g.length; var4Lifetime1++) {
             boolean stackIn_91_0 = true;
-            String stackIn_91_1 = ne.field_g[var4Lifetime1];
+            String stackIn_91_1 = OpenGlReflectionCubeMapEffect.field_g[var4Lifetime1];
             boolean stackIn_92_2 = !(rn.field_a[var4Lifetime1] < 0);
             int var5Lifetime1 = IntrusiveDeque.a(stackIn_91_0, stackIn_91_1, stackIn_92_2);
             if (var3_intLifetime1 < var5Lifetime1) {
@@ -1441,9 +1441,9 @@ final class MenuScreen {
             }
           }
           SoftwareDepthBuffer.field_c = ri.field_a - (var3_intLifetime1 >> 1);
-          OpenGlIndexBuffer.field_q = (TextLayout.field_a + as.field_c << 1) * pr.field_b.itemCount;
+          OpenGlIndexBuffer.field_q = (TextLayout.field_a + OpenGlTextureCombineMode.field_c << 1) * pr.field_b.itemCount;
           je.field_a = -(var3_intLifetime1 >> 1) + (ri.field_a + var3_intLifetime1);
-          for (int var4Lifetime2 = 0; var4Lifetime2 < ne.field_g.length; var4Lifetime2++) {
+          for (int var4Lifetime2 = 0; var4Lifetime2 < OpenGlReflectionCubeMapEffect.field_g.length; var4Lifetime2++) {
             int stackIn_115_0 = OpenGlIndexBuffer.field_q;
             if (0 > rn.field_a[var4Lifetime2]) {
               stackIn_116_1 = LoginPanel.field_u;
@@ -1453,21 +1453,21 @@ final class MenuScreen {
             OpenGlIndexBuffer.field_q = stackIn_115_0 + stackIn_116_1;
           }
           pt.field_a = -(OpenGlIndexBuffer.field_q >> 1) + Aircraft.field_o;
-          nb.field_b = new int[ne.field_g.length][];
+          nb.field_b = new int[OpenGlReflectionCubeMapEffect.field_g.length][];
           int var4Lifetime3 = 0;
           int var5Lifetime3 = pt.field_a;
-          while (ne.field_g.length > var4Lifetime3) {
+          while (OpenGlReflectionCubeMapEffect.field_g.length > var4Lifetime3) {
             int var6Lifetime1 = rn.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              int var7Lifetime2 = IntrusiveDeque.a(true, ne.field_g[var4Lifetime3], true);
+              int var7Lifetime2 = IntrusiveDeque.a(true, OpenGlReflectionCubeMapEffect.field_g[var4Lifetime3], true);
               int var8Lifetime1 = -(var7Lifetime2 >> 1) + ri.field_a;
               var5Lifetime3 = var5Lifetime3 + TextLayout.field_a;
               nb.field_b[var4Lifetime3] = new int[4];
               nb.field_b[var4Lifetime3][0] = var8Lifetime1 - ud.field_g;
               nb.field_b[var4Lifetime3][1] = var5Lifetime3;
               nb.field_b[var4Lifetime3][2] = var7Lifetime2 + (ud.field_g << 1);
-              var5Lifetime3 = var5Lifetime3 + (lp.field_h + (as.field_c << 1) + TextLayout.field_a);
-              nb.field_b[var4Lifetime3][3] = lp.field_h + (as.field_c << 1);
+              var5Lifetime3 = var5Lifetime3 + (lp.field_h + (OpenGlTextureCombineMode.field_c << 1) + TextLayout.field_a);
+              nb.field_b[var4Lifetime3][3] = lp.field_h + (OpenGlTextureCombineMode.field_c << 1);
             } else {
               var5Lifetime3 = var5Lifetime3 + LoginPanel.field_u;
             }
@@ -1476,7 +1476,7 @@ final class MenuScreen {
           if (ol.field_c == 2) {
             pr.field_b.resetSelection(param2, -1, 0, -1);
           } else {
-            pr.field_b.resetSelection(param2, rc.b((byte) -80, ic.field_b, cf.field_g), 0, 0);
+            pr.field_b.resetSelection(param2, OpenGlScrollingTextureEffect.b((byte) -80, ic.field_b, cf.field_g), 0, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1531,7 +1531,7 @@ final class MenuScreen {
           !RadialSelectorWidget.b(true)) {
           if (!kh.field_a &&
             ln.field_d < 2) {
-            if (bk.lastKeyCode == 96) {
+            if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 96) {
               if (this.input.selectedIndex >= 0 &&
                 this.input.selectedIndex != 4) {
                 if (this.input.selectedIndex == 0) {
@@ -1545,7 +1545,7 @@ final class MenuScreen {
                 this.input.setSelectedIndex((byte) -101, 0);
               }
             }
-            if (bk.lastKeyCode == 97) {
+            if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 97) {
               if (this.input.selectedIndex >= 0 &&
                 this.input.selectedIndex != 4) {
                 if (this.input.selectedIndex < 2) {
@@ -1559,7 +1559,7 @@ final class MenuScreen {
                 this.input.setSelectedIndex((byte) -128, 2);
               }
             }
-            if (99 == bk.lastKeyCode) {
+            if (99 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
               if (0 <= this.input.selectedIndex &&
                 this.input.selectedIndex <= 2) {
                 this.input.setSelectedIndex((byte) -119, 4);
@@ -1567,7 +1567,7 @@ final class MenuScreen {
                 this.input.setSelectedIndex((byte) -122, AchievementSubmission.highscoreView);
               }
             }
-            if (bk.lastKeyCode == 98) {
+            if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 98) {
               if (this.input.selectedIndex == 4) {
                 this.input.setSelectedIndex((byte) -108, AchievementSubmission.highscoreView);
               } else {
@@ -1577,14 +1577,14 @@ final class MenuScreen {
             this.input.captureKey((byte) 126);
             return;
           }
-          if (bk.lastKeyCode == 96) {
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 96) {
             if (this.input.selectedIndex < 0) {
               this.input.setSelectedIndex((byte) -117, 3);
             } else {
               this.input.setSelectedIndex((byte) -101, MouseWheelInput.a((byte) -60, 3, this.input.selectedIndex - 1) + this.input.selectedIndex / 3 * 3);
             }
           }
-          if (bk.lastKeyCode == 97) {
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 97) {
             if (this.input.selectedIndex < 0) {
               this.input.setSelectedIndex((byte) -114, 5);
             }
@@ -1593,7 +1593,7 @@ final class MenuScreen {
             }
             this.input.setSelectedIndex((byte) -126, MouseWheelInput.a((byte) -98, 3, 1 + this.input.selectedIndex) + this.input.selectedIndex / 3 * 3);
           }
-          if (99 == bk.lastKeyCode) {
+          if (99 == OpenGlAnimatedTextureProgramEffect.lastKeyCode) {
             if (this.input.selectedIndex < 0) {
               this.input.setSelectedIndex((byte) -99, 1);
             }
@@ -1602,7 +1602,7 @@ final class MenuScreen {
             }
             this.input.setSelectedIndex((byte) -113, MouseWheelInput.a((byte) 118, 6, this.input.selectedIndex + 3));
           }
-          if (bk.lastKeyCode == 98) {
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 98) {
             if (0 > this.input.selectedIndex) {
               this.input.setSelectedIndex((byte) -121, 4);
             }
@@ -1616,8 +1616,8 @@ final class MenuScreen {
         }
         if (this.screenId == 3) {
           this.input.handleHorizontalKey((byte) -74);
-          if (bk.lastKeyCode != 96 &&
-            bk.lastKeyCode != 97) {
+          if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 96 &&
+            OpenGlAnimatedTextureProgramEffect.lastKeyCode != 97) {
             return;
           }
           while (!this.isItemEnabled(this.input.selectedIndex, (byte) -17)) {
@@ -1629,8 +1629,8 @@ final class MenuScreen {
         if (obfuscationGuard != 4146) {
           int discarded$0 = this.getItemLeft(-33, 41);
         }
-        if (bk.lastKeyCode == 98 ||
-          bk.lastKeyCode == 99) {
+        if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 98 ||
+          OpenGlAnimatedTextureProgramEffect.lastKeyCode == 99) {
           while (!this.isItemEnabled(this.input.selectedIndex, (byte) -17)) {
             this.input.handleVerticalKey(true);
           }

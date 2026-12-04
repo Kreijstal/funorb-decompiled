@@ -122,9 +122,9 @@ final class NodeHashTableIterator implements Iterator {
           ArchiveIndex.gaugeSpriteData[2] = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "supergauge");
           qq.upgradeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "upgrades");
           FlightBody.radarSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "radar");
-          eb.counterPanelSpriteData = new SpriteData[2];
-          eb.counterPanelSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "scorecounter");
-          eb.counterPanelSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "multiplier");
+          OpenGlTextureCache.counterPanelSpriteData = new SpriteData[2];
+          OpenGlTextureCache.counterPanelSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "scorecounter");
+          OpenGlTextureCache.counterPanelSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "multiplier");
           ValidationStatusWidget.scoreDigitSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "scorenumbers");
           hq.levelRingSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "levelring");
           qa.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
@@ -135,7 +135,7 @@ final class NodeHashTableIterator implements Iterator {
           nc.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
           ImageProducerRasterBuffer.titleFontMetrics = tg.a(fontMetricsArchive, 8191, "", "titlefont");
           ModalDialogHost.woodenTileSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "woodentile");
-          gu.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
+          LoginIdentifierKind.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
           vl.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");
           qk.brassSliderSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassslider");
           ol.powerchuteSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powerchutes");
@@ -204,10 +204,10 @@ final class NodeHashTableIterator implements Iterator {
 
     final static DefaultTextWidgetRenderer a(byte param0) {
         int var1 = 33 / ((14 - param0) / 58);
-        if (ij.field_j == null) {
-          ij.field_j = new DefaultTextWidgetRenderer(oi.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, oi.field_c.maxAscent, -1, 2147483647, true);
+        if (OpenGlAnimatedDepthTextureEffect.field_j == null) {
+          OpenGlAnimatedDepthTextureEffect.field_j = new DefaultTextWidgetRenderer(oi.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, oi.field_c.maxAscent, -1, 2147483647, true);
         }
-        return ij.field_j;
+        return OpenGlAnimatedDepthTextureEffect.field_j;
     }
 
     static {

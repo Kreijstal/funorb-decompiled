@@ -84,7 +84,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           int var3_int = -1 / ((param0 - 21) / 45);
         } catch (NumberFormatException numberFormatException) {
         }
-        return wk.a(this.field_D.field_f, var2, this.field_y.field_f, this.field_E.field_f, this, 0, this.field_z.field_s);
+        return OpenGlNormalCubeMapEffect.a(this.field_D.field_f, var2, this.field_y.field_f, this.field_E.field_f, this, 0, this.field_z.field_s);
     }
 
     final void updatePointer(byte param0, UiWidget param1, int param2, int param3) {
@@ -297,7 +297,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(nq.field_b, var3, this.field_F, tj.field_n, -2791, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(SecondaryKeyHashTable.field_g, var3, this.field_D, sc.field_b, -2791, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(false, dd.field_b, this.field_x, var3, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_q, 25, this.field_z, true, this.field_q - 120, 5, oi.field_c, 11579568, as.field_a);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_q, 25, this.field_z, true, this.field_q - 120, 5, oi.field_c, 11579568, OpenGlTextureCombineMode.field_a);
         this.addChild(var4, 1);
         var3 = var3 + var4.field_n;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(qo.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, qo.field_b.maxAscent, -1, 2147483647, true);

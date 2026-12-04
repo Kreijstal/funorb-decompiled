@@ -76,8 +76,8 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
           this.field_u = param2;
           this.field_t = param0;
           this.field_s = param1;
-          jaggl.OpenGL.glGenRenderbuffersEXT(1, at.field_a, 0);
-          this.field_p = at.field_a[0];
+          jaggl.OpenGL.glGenRenderbuffersEXT(1, RenderbufferIdScratch.field_a, 0);
+          this.field_p = RenderbufferIdScratch.field_a[0];
           jaggl.OpenGL.glBindRenderbufferEXT(36161, this.field_p);
           jaggl.OpenGL.glRenderbufferStorageEXT(36161, this.field_s, this.field_u, this.field_v);
           this.field_o = this.field_v * this.field_u * this.field_t.e(-32334, this.field_s);

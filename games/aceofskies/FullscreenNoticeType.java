@@ -12,7 +12,7 @@ final class FullscreenNoticeType {
         if (param0 >= -28) {
           return false;
         }
-        return null != jf.field_a ? true : im.field_e;
+        return null != jf.field_a ? true : OpenGlRendererNativeHeap.field_e;
     }
 
     final static GraphicsRenderer a(java.awt.Canvas param0, byte param1, int param2, d param3) {

@@ -14,7 +14,7 @@ final class OpenGlVolumeTexture extends OpenGlTexture implements HardwareVolumeT
         super.a(param0);
     }
 
-    OpenGlVolumeTexture(HardwareOpenGlRenderer param0, hd param1, int param2, int param3, int param4, byte[] param5) {
+    OpenGlVolumeTexture(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, int param4, byte[] param5) {
         super(param0, 32879, param1, BufferElementType.field_h, param3 * param2 * param4, false);
         try {
           this.field_m = param4;

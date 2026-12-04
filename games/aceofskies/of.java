@@ -12,7 +12,7 @@ final class of {
         if (param0) {
           return -107;
         }
-        return sd.field_h;
+        return OpenGlWaterReflectionEffect.field_h;
     }
 
     final static void a(int param0) {

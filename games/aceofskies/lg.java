@@ -122,9 +122,9 @@ class lg extends gg {
         if (pf.field_z > param1) {
           pf.field_z = 2;
         }
-        fd.field_d = (15 & param0) >> 2;
-        if (fd.field_d > 2) {
-          fd.field_d = 2;
+        OpenGlVolumeTextureData.field_d = (15 & param0) >> 2;
+        if (OpenGlVolumeTextureData.field_d > 2) {
+          OpenGlVolumeTextureData.field_d = 2;
         }
         b.field_a = param0 & 3;
         if (b.field_a > 2) {

@@ -30,8 +30,8 @@ final class ArchiveIndex {
           if (null != qk.field_e) {
             qk.field_e.field_B.setNameSuggestions(args, true);
           }
-          if (null != fd.field_f) {
-            fd.field_f.field_t.setNameSuggestions(args, true);
+          if (null != OpenGlVolumeTextureData.field_f) {
+            OpenGlVolumeTextureData.field_f.field_t.setNameSuggestions(args, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -49,7 +49,7 @@ final class ArchiveIndex {
     }
 
     final static void a(boolean param0) {
-        aq.field_b = null;
+        OpenGlRendererShader.field_b = null;
         if (!param0) {
           ArchiveIndex.b(111);
         }

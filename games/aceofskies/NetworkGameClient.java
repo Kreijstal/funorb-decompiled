@@ -3,7 +3,7 @@
  */
 abstract class NetworkGameClient extends GameAppletShell {
     private int field_F;
-    static gu field_t;
+    static LoginIdentifierKind field_t;
     private int field_E;
     private int field_y;
     private int field_s;
@@ -29,11 +29,11 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            int var5_int = bb.a(OpenGlPbuffer.snapshotLoginIdentifier((byte) -46), (byte) 127, ju.e(123));
+            int var5_int = ReflectionCheckRequest.a(OpenGlPbuffer.snapshotLoginIdentifier((byte) -46), (byte) 127, ju.e(123));
             if (-1 != var5_int) {
-              OpenGlPbuffer.completeAccountCreation(param0 + 115, HardwareRenderSprite.field_m, var5_int, sd.field_j);
+              OpenGlPbuffer.completeAccountCreation(param0 + 115, HardwareRenderSprite.field_m, var5_int, OpenGlWaterReflectionEffect.field_j);
               HardwareRenderSprite.field_m = null;
-              sd.field_j = null;
+              OpenGlWaterReflectionEffect.field_j = null;
             }
             Boolean var11 = NetworkGameClient.h(122);
             if (var11 != null) {
@@ -43,8 +43,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             int var5_intLifetime1 = mj.a(BufferElementType.a(4), param0 ^ 11, this.field_E, ve.a(true), LoginPanel.g(-3), sa.b(-25752), of.a(false));
             if (-1 != var5_intLifetime1) {
-              TextLayout.a(sd.field_j, var5_intLifetime1, HardwareRenderSprite.field_m, param0 + 26318);
-              sd.field_j = null;
+              TextLayout.a(OpenGlWaterReflectionEffect.field_j, var5_intLifetime1, HardwareRenderSprite.field_m, param0 + 26318);
+              OpenGlWaterReflectionEffect.field_j = null;
               HardwareRenderSprite.field_m = null;
             }
           }
@@ -63,7 +63,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   DebouncedFieldValidator.a(param0 ^ 118, var5_intLifetime2, HardwareRenderSprite.field_m);
                   HardwareRenderSprite.field_m = null;
                 } else {
-                  CipherPacketBuffer.field_o = as.field_b;
+                  CipherPacketBuffer.field_o = OpenGlTextureCombineMode.field_b;
                   MusicPatchPcmStream.d(param0 ^ 9);
                   SoundCache.field_d = 10;
                   ks.field_b = false;
@@ -106,11 +106,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 13) {
             try {
-              if (null == hb.field_a) {
-                hb.field_a = new JaggrabDownloader(pt.field_b, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (null == ReflectionAndCountryListState.field_a) {
+                ReflectionAndCountryListState.field_a = new JaggrabDownloader(pt.field_b, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (hb.field_a.pollDownloadCompletion((byte) 118)) {
-                PacketBuffer var12 = hb.field_a.getDownloadedResponse(true);
+              if (ReflectionAndCountryListState.field_a.pollDownloadCompletion((byte) 118)) {
+                PacketBuffer var12 = ReflectionAndCountryListState.field_a.getDownloadedResponse(true);
                 if (var12 != null) {
                   String var7 = SocketArchiveNetworkClient.decodeCp1252String(65, var12.position, 0, var12.payload);
                   hp.a((byte) -121, var7);
@@ -118,7 +118,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   String var9 = (String) null;
                   hp.a((byte) -117, (String) null);
                 }
-                hb.field_a = null;
+                ReflectionAndCountryListState.field_a = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               Throwable decompiledCaughtException = decompiledCaughtParameter0;
@@ -126,7 +126,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               v.a("S1", (byte) -52, (Throwable) ((Object) var5));
               String var10 = (String) null;
               hp.a((byte) -112, (String) null);
-              hb.field_a = null;
+              ReflectionAndCountryListState.field_a = null;
             }
           }
           if (15 == var4) {
@@ -341,7 +341,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (!v.field_a) {
             this.showErrorPage(-103, "reconnect");
           }
-          rc.c((byte) 124);
+          OpenGlScrollingTextureEffect.c((byte) 124);
           DebouncedFieldValidator.a(-2, var2, HardwareRenderSprite.field_m);
           BitmapFontMetrics.field_f = true;
           wg.field_b = kh.correctedCurrentTimeMillis(-76) + 15000L;
@@ -378,10 +378,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         fb.field_e = this.field_D;
         DefaultTextWidgetRenderer.a(fb.field_e, (byte) -44);
         ka.a(-31808, this.field_z, this.field_w, 5000, this.field_F, param1, this.field_A, 5000, fb.field_e, this.field_s, this.field_y, this.field_u, pt.field_b, param2);
-        hh.a(this.field_F, this.field_w, this.field_y, param2, (byte) -36, pt.field_b, fb.field_e, this.field_u, this.field_s);
+        OpenGlMaterialEffect.initializeArchiveNetwork(this.field_F, this.field_w, this.field_y, param2, (byte) -36, pt.field_b, fb.field_e, this.field_u, this.field_s);
         du.initializePunctuationKeyMappings(-128);
         SteeringMode.field_c = StrongCacheReference.createMouseWheelInput(param6 + 8180);
-        cd.a(ci.field_f, 42);
+        cd.a(OpenGlFoamWaterReflectionEffect.field_f, 42);
         SocketArchiveNetworkClient.field_r = param0;
         ks.field_a = param7;
         ju.field_m = param5;
@@ -412,7 +412,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         Vector2.a(0);
         fb.a(92);
-        if (!im.a(true) &&
+        if (!OpenGlRendererNativeHeap.a(true) &&
           SoundCache.field_d != 11) {
           SoftCacheReference.c((byte) 125);
         }
@@ -426,9 +426,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(OpenGlIndexBuffer.c((byte) -37) <= var3)) {
             this.field_q = false;
             te.b(true);
-            rc.c((byte) -110);
+            OpenGlScrollingTextureEffect.c((byte) -110);
             DebouncedFieldValidator.a(11, 2, oi.field_b);
-            np.b(34066);
+            OpenGlUnlitMaterialEffect.b(34066);
             BitmapFontMetrics.field_f = true;
             wg.field_b = 15000L + kh.correctedCurrentTimeMillis(-105);
           }
@@ -453,7 +453,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           RenderEffect.field_a != 0) {
           if (SectorCacheStore.field_c >= 10) {
             if (SoundCache.field_d >= 10) {
-              rc.c((byte) 122);
+              OpenGlScrollingTextureEffect.c((byte) 122);
               if (RenderEffect.field_a == 3) {
                 DebouncedFieldValidator.a(122, 256, PasswordValidator.field_f);
               } else if (RenderEffect.field_a == 4) {
@@ -503,27 +503,27 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (SectorCacheStore.field_c == 1) {
           if (fb.field_e != 0) {
-            ij.field_h = GrowableIntArray.a(-86, ju.field_m);
+            OpenGlAnimatedDepthTextureEffect.field_h = GrowableIntArray.a(-86, ju.field_m);
           }
-          oi.field_a = sd.a(false, 1, true, false, uk.field_e);
-          uj.field_b = sd.a(false, 1, true, false, ks.field_a);
-          cf.field_f = sd.a(false, 1, true, false, SoftCacheReference.field_q);
+          oi.field_a = OpenGlWaterReflectionEffect.a(false, 1, true, false, uk.field_e);
+          uj.field_b = OpenGlWaterReflectionEffect.a(false, 1, true, false, ks.field_a);
+          cf.field_f = OpenGlWaterReflectionEffect.a(false, 1, true, false, SoftCacheReference.field_q);
           CachedArchiveProvider.sharedFontMetricsArchive = uj.field_b;
           SectorCacheStore.field_c = 2;
           DraggableWidgetContainer.sharedSpriteArchive = oi.field_a;
         }
         if (SectorCacheStore.field_c == 2) {
-          if (ij.field_h != null &&
-            ij.field_h.ensureIndexLoaded((byte) 104)) {
-            if (!ij.field_h.hasGroupName("", 116)) {
-              ij.field_h = null;
-            } else if (ij.field_h.tryLoadGroupByName("", -14012)) {
-              MidiNoteMask.loadSharedInterfaceText((byte) -125, ij.field_h);
-              ij.field_h = null;
+          if (OpenGlAnimatedDepthTextureEffect.field_h != null &&
+            OpenGlAnimatedDepthTextureEffect.field_h.ensureIndexLoaded((byte) 104)) {
+            if (!OpenGlAnimatedDepthTextureEffect.field_h.hasGroupName("", 116)) {
+              OpenGlAnimatedDepthTextureEffect.field_h = null;
+            } else if (OpenGlAnimatedDepthTextureEffect.field_h.tryLoadGroupByName("", -14012)) {
+              MidiNoteMask.loadSharedInterfaceText((byte) -125, OpenGlAnimatedDepthTextureEffect.field_h);
+              OpenGlAnimatedDepthTextureEffect.field_h = null;
               te.resetFrameTiming(62);
             }
           }
-          if (null == ij.field_h) {
+          if (null == OpenGlAnimatedDepthTextureEffect.field_h) {
             SectorCacheStore.field_c = 3;
           }
         }
@@ -547,7 +547,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (rt.field_h == null) {
             rt.field_h = RasterBuffer.c((byte) -101);
-            TextLineMetrics.field_c = ci.b(15);
+            TextLineMetrics.field_c = OpenGlFoamWaterReflectionEffect.b(15);
           }
           du.a(TextLineMetrics.field_c, 37, rt.field_h, cf.field_f);
           oi.field_a = null;
@@ -591,9 +591,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           or.field_c) {
-          pg.a(ci.field_f, -69);
+          pg.a(OpenGlFoamWaterReflectionEffect.field_f, -69);
           this.b(-14829);
-          cd.a(ci.field_f, 37);
+          cd.a(OpenGlFoamWaterReflectionEffect.field_f, 37);
         }
         if (PasswordValidator.field_e[8]) {
           GzipInflater.a(-114);
@@ -657,7 +657,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else if (var2 == 5) {
             MouseInputHandler.a((byte) 126);
           } else if (var2 == 6) {
-            gu.a(4);
+            LoginIdentifierKind.a(4);
           } else if (7 == var2) {
             this.readSessionCookieUpdate((byte) -94);
           } else if (var2 == 8) {
@@ -696,7 +696,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     public static void clearStaticReferences(int param0) {
         field_H = null;
         if (param0 != -12516) {
-          field_t = (gu) null;
+          field_t = (LoginIdentifierKind) null;
         }
         field_v = null;
         field_C = null;
@@ -714,7 +714,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     static {
-        field_t = new gu("");
+        field_t = new LoginIdentifierKind("");
         field_H = new ej(13, 0, 1, 0);
         field_B = 250;
         field_C = "Music: ";

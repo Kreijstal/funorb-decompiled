@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class Direct3DTexture {
-    hd field_e;
+    TextureComponentLayout field_e;
     ke field_a;
     HardwareDirect3DRenderer field_c;
     BufferElementType field_d;
@@ -19,7 +19,7 @@ abstract class Direct3DTexture {
         this.field_a = param0;
     }
 
-    Direct3DTexture(HardwareDirect3DRenderer param0, hd param1, BufferElementType param2, boolean param3, int param4) {
+    Direct3DTexture(HardwareDirect3DRenderer param0, TextureComponentLayout param1, BufferElementType param2, boolean param3, int param4) {
         this.field_a = CachedArchiveProvider.field_A;
         this.field_e = param1;
         this.field_b = param3 ? true : false;

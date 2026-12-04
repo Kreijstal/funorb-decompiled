@@ -31,12 +31,12 @@ final class ByteArrayPoolSupport {
             }
             for (int var2 = 0; te.field_g.length > var2; var2++) {
               if (param0 == te.field_g[var2] &&
-                0 < bb.field_m[var2]) {
-                int dupTemp$27 = bb.field_m[var2] - 1;
+                0 < ReflectionCheckRequest.field_m[var2]) {
+                int dupTemp$27 = ReflectionCheckRequest.field_m[var2] - 1;
                 byte[][] arrayValue$28 = lm.field_c[var2];
-                bb.field_m[var2] = dupTemp$27;
+                ReflectionCheckRequest.field_m[var2] = dupTemp$27;
                 byte[] var3 = arrayValue$28[dupTemp$27];
-                lm.field_c[var2][bb.field_m[var2]] = null;
+                lm.field_c[var2][ReflectionCheckRequest.field_m[var2]] = null;
                 return var3;
               }
             }
@@ -63,12 +63,12 @@ final class ByteArrayPoolSupport {
             }
             for (int var2Lifetime5 = 0; te.field_g.length > var2Lifetime5; var2Lifetime5++) {
               if (param0 == te.field_g[var2Lifetime5] &&
-                0 < bb.field_m[var2Lifetime5]) {
-                int dupTemp$22 = bb.field_m[var2Lifetime5] - 1;
+                0 < ReflectionCheckRequest.field_m[var2Lifetime5]) {
+                int dupTemp$22 = ReflectionCheckRequest.field_m[var2Lifetime5] - 1;
                 byte[][] arrayValue$23 = lm.field_c[var2Lifetime5];
-                bb.field_m[var2Lifetime5] = dupTemp$22;
+                ReflectionCheckRequest.field_m[var2Lifetime5] = dupTemp$22;
                 byte[] var3Lifetime5 = arrayValue$23[dupTemp$22];
-                lm.field_c[var2Lifetime5][bb.field_m[var2Lifetime5]] = null;
+                lm.field_c[var2Lifetime5][ReflectionCheckRequest.field_m[var2Lifetime5]] = null;
                 return var3Lifetime5;
               }
             }
@@ -80,12 +80,12 @@ final class ByteArrayPoolSupport {
             }
             for (int var2Lifetime6 = 0; te.field_g.length > var2Lifetime6; var2Lifetime6++) {
               if (param0 == te.field_g[var2Lifetime6] &&
-                0 < bb.field_m[var2Lifetime6]) {
-                int dupTemp$16 = bb.field_m[var2Lifetime6] - 1;
+                0 < ReflectionCheckRequest.field_m[var2Lifetime6]) {
+                int dupTemp$16 = ReflectionCheckRequest.field_m[var2Lifetime6] - 1;
                 byte[][] arrayValue$17 = lm.field_c[var2Lifetime6];
-                bb.field_m[var2Lifetime6] = dupTemp$16;
+                ReflectionCheckRequest.field_m[var2Lifetime6] = dupTemp$16;
                 byte[] var3Lifetime6 = arrayValue$17[dupTemp$16];
-                lm.field_c[var2Lifetime6][bb.field_m[var2Lifetime6]] = null;
+                lm.field_c[var2Lifetime6][ReflectionCheckRequest.field_m[var2Lifetime6]] = null;
                 return var3Lifetime6;
               }
             }
@@ -103,12 +103,12 @@ final class ByteArrayPoolSupport {
           }
           for (int var2Lifetime7 = 0; te.field_g.length > var2Lifetime7; var2Lifetime7++) {
             if (param0 == te.field_g[var2Lifetime7] &&
-              0 < bb.field_m[var2Lifetime7]) {
-              int dupTemp$18 = bb.field_m[var2Lifetime7] - 1;
+              0 < ReflectionCheckRequest.field_m[var2Lifetime7]) {
+              int dupTemp$18 = ReflectionCheckRequest.field_m[var2Lifetime7] - 1;
               byte[][] arrayValue$19 = lm.field_c[var2Lifetime7];
-              bb.field_m[var2Lifetime7] = dupTemp$18;
+              ReflectionCheckRequest.field_m[var2Lifetime7] = dupTemp$18;
               byte[] var3Lifetime7 = arrayValue$19[dupTemp$18];
-              lm.field_c[var2Lifetime7][bb.field_m[var2Lifetime7]] = null;
+              lm.field_c[var2Lifetime7][ReflectionCheckRequest.field_m[var2Lifetime7]] = null;
               return var3Lifetime7;
             }
           }
@@ -144,12 +144,12 @@ final class ByteArrayPoolSupport {
           }
           for (int var2Lifetime1 = 0; te.field_g.length > var2Lifetime1; var2Lifetime1++) {
             if (param0 == te.field_g[var2Lifetime1] &&
-              0 < bb.field_m[var2Lifetime1]) {
-              int dupTemp$13 = bb.field_m[var2Lifetime1] - 1;
+              0 < ReflectionCheckRequest.field_m[var2Lifetime1]) {
+              int dupTemp$13 = ReflectionCheckRequest.field_m[var2Lifetime1] - 1;
               byte[][] arrayValue$14 = lm.field_c[var2Lifetime1];
-              bb.field_m[var2Lifetime1] = dupTemp$13;
+              ReflectionCheckRequest.field_m[var2Lifetime1] = dupTemp$13;
               byte[] var3Lifetime1 = arrayValue$14[dupTemp$13];
-              lm.field_c[var2Lifetime1][bb.field_m[var2Lifetime1]] = null;
+              lm.field_c[var2Lifetime1][ReflectionCheckRequest.field_m[var2Lifetime1]] = null;
               return var3Lifetime1;
             }
           }
@@ -176,12 +176,12 @@ final class ByteArrayPoolSupport {
           }
           for (int var2Lifetime2 = 0; te.field_g.length > var2Lifetime2; var2Lifetime2++) {
             if (param0 == te.field_g[var2Lifetime2] &&
-              0 < bb.field_m[var2Lifetime2]) {
-              int dupTemp$8 = bb.field_m[var2Lifetime2] - 1;
+              0 < ReflectionCheckRequest.field_m[var2Lifetime2]) {
+              int dupTemp$8 = ReflectionCheckRequest.field_m[var2Lifetime2] - 1;
               byte[][] arrayValue$9 = lm.field_c[var2Lifetime2];
-              bb.field_m[var2Lifetime2] = dupTemp$8;
+              ReflectionCheckRequest.field_m[var2Lifetime2] = dupTemp$8;
               byte[] var3Lifetime2 = arrayValue$9[dupTemp$8];
-              lm.field_c[var2Lifetime2][bb.field_m[var2Lifetime2]] = null;
+              lm.field_c[var2Lifetime2][ReflectionCheckRequest.field_m[var2Lifetime2]] = null;
               return var3Lifetime2;
             }
           }
@@ -193,12 +193,12 @@ final class ByteArrayPoolSupport {
           }
           for (int var2Lifetime3 = 0; te.field_g.length > var2Lifetime3; var2Lifetime3++) {
             if (param0 == te.field_g[var2Lifetime3] &&
-              0 < bb.field_m[var2Lifetime3]) {
-              int dupTemp$2 = bb.field_m[var2Lifetime3] - 1;
+              0 < ReflectionCheckRequest.field_m[var2Lifetime3]) {
+              int dupTemp$2 = ReflectionCheckRequest.field_m[var2Lifetime3] - 1;
               byte[][] arrayValue$3 = lm.field_c[var2Lifetime3];
-              bb.field_m[var2Lifetime3] = dupTemp$2;
+              ReflectionCheckRequest.field_m[var2Lifetime3] = dupTemp$2;
               byte[] var3Lifetime3 = arrayValue$3[dupTemp$2];
-              lm.field_c[var2Lifetime3][bb.field_m[var2Lifetime3]] = null;
+              lm.field_c[var2Lifetime3][ReflectionCheckRequest.field_m[var2Lifetime3]] = null;
               return var3Lifetime3;
             }
           }
@@ -216,12 +216,12 @@ final class ByteArrayPoolSupport {
         }
         for (int var2Lifetime4 = 0; te.field_g.length > var2Lifetime4; var2Lifetime4++) {
           if (param0 == te.field_g[var2Lifetime4] &&
-            0 < bb.field_m[var2Lifetime4]) {
-            int dupTemp$4 = bb.field_m[var2Lifetime4] - 1;
+            0 < ReflectionCheckRequest.field_m[var2Lifetime4]) {
+            int dupTemp$4 = ReflectionCheckRequest.field_m[var2Lifetime4] - 1;
             byte[][] arrayValue$5 = lm.field_c[var2Lifetime4];
-            bb.field_m[var2Lifetime4] = dupTemp$4;
+            ReflectionCheckRequest.field_m[var2Lifetime4] = dupTemp$4;
             byte[] var3Lifetime4 = arrayValue$5[dupTemp$4];
-            lm.field_c[var2Lifetime4][bb.field_m[var2Lifetime4]] = null;
+            lm.field_c[var2Lifetime4][ReflectionCheckRequest.field_m[var2Lifetime4]] = null;
             return var3Lifetime4;
           }
         }

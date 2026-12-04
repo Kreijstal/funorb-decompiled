@@ -51,18 +51,18 @@ final class tt {
           aj.field_s.restoreWindowedSize(1);
           if (param0 != -32546) {
             powerBulbSpriteData = (SpriteData[]) null;
-            ci.field_f.requestFocus();
+            OpenGlFoamWaterReflectionEffect.field_f.requestFocus();
             return;
           }
-          ci.field_f.requestFocus();
+          OpenGlFoamWaterReflectionEffect.field_f.requestFocus();
           return;
         }
         if (param0 == -32546) {
-          ci.field_f.requestFocus();
+          OpenGlFoamWaterReflectionEffect.field_f.requestFocus();
           return;
         }
         powerBulbSpriteData = (SpriteData[]) null;
-        ci.field_f.requestFocus();
+        OpenGlFoamWaterReflectionEffect.field_f.requestFocus();
     }
 
     final static boolean a(int param0, boolean param1, int param2) {

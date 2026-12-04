@@ -166,8 +166,8 @@ abstract class rt implements FramebufferAttachment {
           this.field_i = param3;
           this.field_j = param0;
           this.field_c = param4 ? true : false;
-          jaggl.OpenGL.glGenTextures(1, hd.field_c, 0);
-          this.field_d = hd.field_c[0];
+          jaggl.OpenGL.glGenTextures(1, TextureComponentLayout.field_c, 0);
+          this.field_d = TextureComponentLayout.field_c[0];
           this.a(0, (byte) 1);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rt.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');

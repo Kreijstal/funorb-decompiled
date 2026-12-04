@@ -28,7 +28,7 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
         boolean decompiledFrameRemainder0 = true;
         Object stackIn_3_0 = this;
         HardwareDirect3DRenderer stackIn_3_1 = (HardwareDirect3DRenderer) (param0);
-        hd stackIn_3_2 = IterableNodeHashTable.field_g;
+        TextureComponentLayout stackIn_3_2 = IterableNodeHashTable.field_g;
         BufferElementType stackIn_3_3 = BufferElementType.field_h;
         if (param2) {
           Object stackIn_3_0Lifetime1 = this;

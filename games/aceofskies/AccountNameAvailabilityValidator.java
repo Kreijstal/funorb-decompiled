@@ -35,7 +35,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!this.nameAvailable) {
             stackIn_17_0 = bt.field_a;
           } else {
-            stackIn_17_0 = fd.field_a;
+            stackIn_17_0 = OpenGlVolumeTextureData.field_a;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

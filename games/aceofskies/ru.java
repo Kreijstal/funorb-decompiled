@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ru {
-    static as field_a;
+    static OpenGlTextureCombineMode field_a;
     static int field_b;
     private static String field_z;
 
@@ -13,6 +13,6 @@ final class ru {
 
     static {
         field_z = "ru.A(";
-        field_a = new as();
+        field_a = new OpenGlTextureCombineMode();
     }
 }

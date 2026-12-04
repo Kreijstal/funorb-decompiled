@@ -56,7 +56,7 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param2 = param2.toLowerCase();
           CharSequence var6 = (CharSequence) ((Object) param0);
-          int var4_int = this.index.field_b.findIndex(false, bg.a(var6, (byte) 120));
+          int var4_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var6, (byte) 120));
           if (param1 >= -76) {
             this.getFileCapacity(((int[]) (this.packedGroups[0]))[0], -77);
           }
@@ -64,7 +64,7 @@ final class ResourceArchive {
             return false;
           }
           CharSequence var7 = (CharSequence) ((Object) param2);
-          int var5 = this.index.field_r[var4_int].findIndex(false, bg.a(var7, (byte) 120));
+          int var5 = this.index.field_r[var4_int].findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var7, (byte) 120));
           if (0 <= var5) {
             return true;
           }
@@ -138,7 +138,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           CharSequence var4 = (CharSequence) ((Object) param0);
-          int var3_int = this.index.field_b.findIndex(false, bg.a(var4, (byte) 120));
+          int var3_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var4, (byte) 120));
           int stackIn_7_0 = this.getGroupLoadPercent(var3_int, 100);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -178,7 +178,7 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param2 = param2.toLowerCase();
           CharSequence var6 = (CharSequence) ((Object) param0);
-          int var4_int = this.index.field_b.findIndex(false, bg.a(var6, (byte) 120));
+          int var4_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var6, (byte) 120));
           if (!this.validateGroupId(var4_int, (byte) 42)) {
             return null;
           }
@@ -187,7 +187,7 @@ final class ResourceArchive {
             return stackIn_8_0;
           }
           CharSequence var7 = (CharSequence) ((Object) param2);
-          int var5 = this.index.field_r[var4_int].findIndex(false, bg.a(var7, (byte) 120));
+          int var5 = this.index.field_r[var4_int].findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var7, (byte) 120));
           byte[] stackIn_10_0 = this.getFile(var4_int, param1 - 10399, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -369,7 +369,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           CharSequence var4 = (CharSequence) ((Object) param0);
-          int var3_int = this.index.field_b.findIndex(false, bg.a(var4, (byte) 120));
+          int var3_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var4, (byte) 120));
           if (param1 != 0) {
             int stackIn_6_0 = ((int[]) (this.packedGroups[5]))[9];
             return stackIn_6_0;
@@ -402,7 +402,7 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           int var3_int = 68 / ((param1 - 64) / 52);
           CharSequence var5 = (CharSequence) ((Object) param0);
-          int var4 = this.index.field_b.findIndex(false, bg.a(var5, (byte) 120));
+          int var4 = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var5, (byte) 120));
           if (var4 >= 0) {
             return true;
           }
@@ -652,12 +652,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param0 = param0.toLowerCase();
           CharSequence var6 = (CharSequence) ((Object) param2);
-          int var4_int = this.index.field_b.findIndex(false, bg.a(var6, (byte) 120));
+          int var4_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var6, (byte) 120));
           if (!this.validateGroupId(var4_int, (byte) 42)) {
             return false;
           }
           CharSequence var7 = (CharSequence) ((Object) param0);
-          int var5 = this.index.field_r[var4_int].findIndex(param1, bg.a(var7, (byte) 120));
+          int var5 = this.index.field_r[var4_int].findIndex(param1, MenuTransitionAndNameHash.hashEncodedArchiveName(var7, (byte) 120));
           boolean stackIn_7_0 = this.tryLoadFile(var5, (byte) 40, var4_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -699,7 +699,7 @@ final class ResourceArchive {
           }
           param2 = param2.toLowerCase();
           CharSequence var5 = (CharSequence) ((Object) param2);
-          int var4_int = this.index.field_r[param1].findIndex(false, bg.a(var5, (byte) 120));
+          int var4_int = this.index.field_r[param1].findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var5, (byte) 120));
           if (this.validateFileId(param1, 91, var4_int)) {
             return var4_int;
           }
@@ -745,7 +745,7 @@ final class ResourceArchive {
             return false;
           }
           CharSequence var4 = (CharSequence) ((Object) param0);
-          int var3_int = this.index.field_b.findIndex(false, bg.a(var4, (byte) 120));
+          int var3_int = this.index.field_b.findIndex(false, MenuTransitionAndNameHash.hashEncodedArchiveName(var4, (byte) 120));
           boolean stackIn_8_0 = this.tryLoadGroup(var3_int, 0);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

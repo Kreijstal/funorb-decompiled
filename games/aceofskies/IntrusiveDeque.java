@@ -48,7 +48,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static int a(int param0, as param1) {
+    final static int a(int param0, OpenGlTextureCombineMode param1) {
         String stackIn_20_2 = null;
         try {
           int var2_int = 80 / ((-18 - param0) / 45);
@@ -147,8 +147,8 @@ final class IntrusiveDeque {
           field_a = null;
           return;
         }
-        as var2 = (as) null;
-        IntrusiveDeque.a(-73, (as) null);
+        OpenGlTextureCombineMode var2 = (OpenGlTextureCombineMode) null;
+        IntrusiveDeque.a(-73, (OpenGlTextureCombineMode) null);
         field_d = null;
         field_a = null;
     }

@@ -96,14 +96,14 @@ final class mj {
     final static void a(byte param0, int param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          ht var5 = (ht) (an.field_b.first(268435455));
+          ht var5 = (ht) (IntrusiveDequeCursor.field_b.first(268435455));
           if (param0 != 84) {
             String var4 = (String) null;
             mj.a((String) null, 4, -49, (String) null, false, (String) null, 101);
           }
           while (var5 != null) {
             sg.a(param1, (byte) -92, var5);
-            var5 = (ht) (an.field_b.next((byte) 103));
+            var5 = (ht) (IntrusiveDequeCursor.field_b.next((byte) 103));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

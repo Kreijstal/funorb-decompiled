@@ -120,8 +120,8 @@ abstract class TextLayout {
           ht.field_k = uk.field_j;
           if (param1 == 255) {
             int stackIn_11_0 = 111;
-            boolean stackIn_12_1 = !(sd.field_h >= 13);
-            ld.field_c = in.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
+            boolean stackIn_12_1 = !(OpenGlWaterReflectionEffect.field_h >= 13);
+            ld.field_c = OpenGlRendererShaderProgram.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
           } else {
             if (param1 >= 100 &&
               param1 <= 105) {

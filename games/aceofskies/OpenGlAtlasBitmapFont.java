@@ -5,11 +5,11 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
     private OpenGlRenderer field_f;
     private si field_g;
     private boolean field_e;
-    private el field_h;
+    private OpenGlSpriteTexture field_h;
 
     final void drawGlyphWithMask(char glyph, int x, int y, int color, boolean shadowPass, GlyphMask mask, int maskX, int maskY) {
         OpenGlTextureMask var9 = (OpenGlTextureMask) (mask);
-        el var10 = var9.field_e;
+        OpenGlSpriteTexture var10 = var9.field_e;
         this.field_f.a((byte) 10);
         this.field_f.a(this.field_h, 1);
         if (!this.field_e &&

@@ -5,7 +5,7 @@ abstract class OpenGlTexture implements HardwareTexture {
     private boolean field_f;
     private int field_d;
     HardwareOpenGlRenderer field_g;
-    hd field_h;
+    TextureComponentLayout field_h;
     BufferElementType field_c;
     private int field_b;
     int field_e;
@@ -319,7 +319,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (this.field_h == IntrusiveNode.field_d) {
             return 6409;
           }
-          if (this.field_h == hh.field_c) {
+          if (this.field_h == OpenGlMaterialEffect.field_c) {
             return 6410;
           }
           if (this.field_h == aj.field_r) {
@@ -338,7 +338,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (this.field_h == IntrusiveNode.field_d) {
             return 34846;
           }
-          if (hh.field_c == this.field_h) {
+          if (OpenGlMaterialEffect.field_c == this.field_h) {
             return 34847;
           }
           if (this.field_h == aj.field_r) {
@@ -357,7 +357,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (IntrusiveNode.field_d == this.field_h) {
             return 34840;
           }
-          if (hh.field_c == this.field_h) {
+          if (OpenGlMaterialEffect.field_c == this.field_h) {
             return 34841;
           }
           if (this.field_h == aj.field_r) {
@@ -367,7 +367,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         throw new IllegalStateException();
     }
 
-    OpenGlTexture(HardwareOpenGlRenderer param0, int param1, hd param2, BufferElementType param3, int param4, boolean param5) {
+    OpenGlTexture(HardwareOpenGlRenderer param0, int param1, TextureComponentLayout param2, BufferElementType param3, int param4, boolean param5) {
         this.field_a = CachedArchiveProvider.field_A;
         try {
           this.field_e = param1;

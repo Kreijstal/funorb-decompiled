@@ -188,7 +188,7 @@ final class po extends ka {
           }
           if (param3 ||
             ta.a(this.field_g, this.field_d, (byte) 91)) {
-            this.field_b = new am(av.a(22847, this.field_d, this.field_g));
+            this.field_b = new am(ReflectionCheckQueueAndPalette.a(22847, this.field_d, this.field_g));
           }
           if (param3 ||
             si.a(this.field_d, 2, this.field_g)) {

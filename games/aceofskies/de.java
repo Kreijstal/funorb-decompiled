@@ -74,7 +74,7 @@ final class de implements WidgetRenderer {
           AgeValidator.field_f.processPointerInput(pd.field_b, true, qe.field_k, true);
           AgeValidator.field_f.advanceDialogs((byte) -117);
           while (NameSuggestionsPanel.a((byte) -127)) {
-            AgeValidator.field_f.processKeyInput(param0 - 42, AccountServiceResult.field_e, bk.lastKeyCode);
+            AgeValidator.field_f.processKeyInput(param0 - 42, AccountServiceResult.field_e, OpenGlAnimatedTextureProgramEffect.lastKeyCode);
           }
           if (-1 != InstrumentEnvelope.field_c) {
             int var1_int = InstrumentEnvelope.field_c;

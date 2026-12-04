@@ -45,7 +45,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     private float[] field_yb;
     private boolean field_Zb;
     private int field_O;
-    as[] field_w;
+    OpenGlTextureCombineMode[] field_w;
     private int field_ab;
     private float[] field_W;
     qr field_zb;
@@ -59,7 +59,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     int field_r;
     private int field_hc;
     private sb field_z;
-    as[] field_H;
+    OpenGlTextureCombineMode[] field_H;
     boolean field_Db;
     private int field_M;
     private hr field_kb;
@@ -269,7 +269,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return this.field_L[this.field_F];
     }
 
-    abstract HardwareVolumeTexture a(int param0, int param1, int param2, hd param3, int param4, byte[] param5);
+    abstract HardwareVolumeTexture a(int param0, int param1, int param2, TextureComponentLayout param3, int param4, byte[] param5);
 
     final ec t(int param0) {
         if (param0 != -11198) {
@@ -293,7 +293,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             var4 = 1;
             var3 = ValidationStatusIcon.field_x;
           } else if (param1 == 2) {
-            var3 = ne.field_i;
+            var3 = OpenGlReflectionCubeMapEffect.field_i;
             var5 = 0;
             var4 = 1;
           } else if (param1 == 128) {
@@ -425,9 +425,9 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    abstract HardwareTexture2D a(int param0, boolean param1, hd param2, int param3, byte param4, int param5, int param6, byte[] param7);
+    abstract HardwareTexture2D a(int param0, boolean param1, TextureComponentLayout param2, int param3, byte param4, int param5, int param6, byte[] param7);
 
-    final HardwareTexture2D a(byte[] param0, int param1, boolean param2, int param3, hd param4, boolean param5) {
+    final HardwareTexture2D a(byte[] param0, int param1, boolean param2, int param3, TextureComponentLayout param4, boolean param5) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {
@@ -587,7 +587,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void m(byte param0);
 
-    abstract boolean a(byte param0, BufferElementType param1, hd param2);
+    abstract boolean a(byte param0, BufferElementType param1, TextureComponentLayout param2);
 
     RenderEffect b(int param0, byte param1) {
         if (param1 <= 31) {
@@ -936,7 +936,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     abstract void a(TextureCombineSource param0, int param1, boolean param2, byte param3);
 
     final za c(int param0) {
-        gi var2 = new gi(param0);
+        HardwareRendererNativeHeap var2 = new HardwareRendererNativeHeap(param0);
         this.field_nc.addLast(107, var2);
         return (za) ((Object) var2);
     }
@@ -945,8 +945,8 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_u = new HardwareTexture[this.field_h];
         this.field_f = new st[this.field_h];
-        this.field_H = new as[this.field_h];
-        this.field_w = new as[this.field_h];
+        this.field_H = new OpenGlTextureCombineMode[this.field_h];
+        this.field_w = new OpenGlTextureCombineMode[this.field_h];
         this.field_L = new ec[this.field_h];
         for (int var2 = 0; this.field_h > var2; var2++) {
           this.field_w[var2] = ru.field_a;
@@ -956,7 +956,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
         this.field_D = new sf[-2 + this.field_fc];
         this.field_Kb = (HardwareTexture) ((Object) this.a(BufferElementType.field_h, 8, 1, 1, IterableNodeHashTable.field_g));
-        this.a(new gi(262144));
+        this.a(new HardwareRendererNativeHeap(262144));
         this.field_Eb = this.a(new pl[]{new pl(new rl[]{rl.field_b, rl.field_j})}, -127);
         this.a(new pl[]{new pl(new rl[]{rl.field_b, rl.field_c})}, param0 - 229);
         this.a(new pl[]{new pl(rl.field_b), new pl(rl.field_c), new pl(rl.field_j), new pl(rl.field_m)}, -127);
@@ -1309,7 +1309,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract fa a(pl[] param0, int param1);
 
-    final void a(as param0, boolean param1, as param2) {
+    final void a(OpenGlTextureCombineMode param0, boolean param1, OpenGlTextureCombineMode param2) {
         String stackIn_12_2 = null;
         String stackIn_15_2 = null;
         try {
@@ -1556,7 +1556,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    abstract boolean a(BufferElementType param0, int param1, hd param2);
+    abstract boolean a(BufferElementType param0, int param1, TextureComponentLayout param2);
 
     abstract void C(int param0);
 
@@ -1605,7 +1605,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void v(int param0);
 
-    final HardwareTexture2D a(boolean param0, int param1, float[] param2, hd param3, byte param4, int param5) {
+    final HardwareTexture2D a(boolean param0, int param1, float[] param2, TextureComponentLayout param3, byte param4, int param5) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {
@@ -1663,7 +1663,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         if (!this.field_qc) {
           IntrusiveNode var1 = this.field_nc.first(268435455);
           while (var1 != null) {
-            ((gi) (var1)).d(127);
+            ((HardwareRendererNativeHeap) (var1)).closeHardwareRendererHeap(127);
             var1 = this.field_nc.next((byte) 103);
           }
           Enumeration var1_ref = this.field_gb.keys();
@@ -1829,7 +1829,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     final void a(za param0) {
         try {
-          this.field_Qb = ((gi) (param0)).field_h;
+          this.field_Qb = ((HardwareRendererNativeHeap) (param0)).field_h;
           this.field_Q = this.field_Qb.allocate(32768, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "bf.NA(" + (param0 != null ? "{...}" : "null") + ')');
@@ -1960,7 +1960,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         int var2 = 23 % ((param0 + 65) / 51);
     }
 
-    abstract HardwareTexture2D a(BufferElementType param0, int param1, int param2, int param3, hd param4);
+    abstract HardwareTexture2D a(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4);
 
     final void a(st param0, byte param1) {
         try {
@@ -1989,7 +1989,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    abstract HardwareTexture2D a(float[] param0, int param1, hd param2, boolean param3, int param4, int param5, int param6, boolean param7);
+    abstract HardwareTexture2D a(float[] param0, int param1, TextureComponentLayout param2, boolean param3, int param4, int param5, int param6, boolean param7);
 
     abstract void w(byte param0);
 

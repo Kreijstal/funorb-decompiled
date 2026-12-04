@@ -20,8 +20,8 @@ final class nb extends ka {
           if (param0 != 8) {
             field_c = (AccountRequestState) null;
           }
-          cs var11 = param1.field_cc;
-          if (var11.b(true) &&
+          OpenGlNormalMapGenerator var11 = param1.field_cc;
+          if (var11.prepareNormalMapShader(true) &&
             null == ho.field_a) {
             byte[] var21 = gg.a(8, -93, 16.0f, new ol(419684), 128, 128, 4.0f, 4.0f, 0.5f, 16, 0.6000000238418579f);
             ho.field_a = sf.a(false, -137, var21);

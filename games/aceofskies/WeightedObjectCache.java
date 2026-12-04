@@ -233,7 +233,7 @@ final class WeightedObjectCache {
         this(param0, param0);
     }
 
-    final static int getGlPixelFormat(hd param0, int param1) {
+    final static int getGlPixelFormat(TextureComponentLayout param0, int param1) {
         String stackIn_25_2 = null;
         try {
           if (param0 == wo.field_n) {
@@ -252,7 +252,7 @@ final class WeightedObjectCache {
             int stackIn_16_0 = 6409;
             return stackIn_16_0;
           }
-          if (param0 == hh.field_c) {
+          if (param0 == OpenGlMaterialEffect.field_c) {
             int stackIn_10_0 = 6410;
             return stackIn_10_0;
           }

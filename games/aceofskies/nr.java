@@ -397,8 +397,8 @@ class nr extends rt {
             return;
           }
           int var5_int = 0;
-          while (var5_int < gi.field_i.length) {
-            param3 = gi.field_i[var5_int];
+          while (var5_int < HardwareRendererNativeHeap.field_i.length) {
+            param3 = HardwareRendererNativeHeap.field_i[var5_int];
             if (var7) {
               return;
             }

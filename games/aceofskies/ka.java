@@ -9,8 +9,8 @@ abstract class ka {
     final static String a(int param0) {
         if (param0 <= -94) {
           String var1 = "";
-          if (vr.field_b != null) {
-            var1 = vr.field_b.getAccountIdentifier(false);
+          if (OpenGlMaterialEffectManager.field_b != null) {
+            var1 = OpenGlMaterialEffectManager.field_b.getAccountIdentifier(false);
           }
           if (var1.length() == 0) {
             var1 = ec.b((byte) -128);
@@ -22,8 +22,8 @@ abstract class ka {
         }
         field_a = (Sprite[]) null;
         String var1Lifetime1 = "";
-        if (vr.field_b != null) {
-          var1Lifetime1 = vr.field_b.getAccountIdentifier(false);
+        if (OpenGlMaterialEffectManager.field_b != null) {
+          var1Lifetime1 = OpenGlMaterialEffectManager.field_b.getAccountIdentifier(false);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = ec.b((byte) -128);
@@ -104,8 +104,8 @@ abstract class ka {
               return true;
             }
             int var4 = tj.field_m;
-            if (0.0 != wk.field_g) {
-              var4 = (int)((double)var4 + vr.field_h.nextGaussian() * wk.field_g);
+            if (0.0 != OpenGlNormalCubeMapEffect.field_g) {
+              var4 = (int)((double)var4 + OpenGlMaterialEffectManager.field_h.nextGaussian() * OpenGlNormalCubeMapEffect.field_g);
               if (0 > var4) {
                 var4 = 0;
               }

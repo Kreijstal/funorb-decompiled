@@ -56,9 +56,9 @@ final class eg {
           int var21Lifetime1 = param5[0] - param1[0];
           int var22Lifetime1 = -param1[1] + param5[1];
           int var23Lifetime1 = -param1[2] + param5[2];
-          int var9 = param1[4] * var22Lifetime1 + (var21Lifetime1 * param1[3] + var23Lifetime1 * param1[5]) >> -im.field_f + 16;
+          int var9 = param1[4] * var22Lifetime1 + (var21Lifetime1 * param1[3] + var23Lifetime1 * param1[5]) >> -OpenGlRendererNativeHeap.field_f + 16;
           int var11 = param1[9] * var21Lifetime1 + var22Lifetime1 * param1[10] + var23Lifetime1 * param1[11] >> 16;
-          int var10 = var23Lifetime1 * param1[8] + var21Lifetime1 * param1[6] + var22Lifetime1 * param1[7] >> -im.field_f + 16;
+          int var10 = var23Lifetime1 * param1[8] + var21Lifetime1 * param1[6] + var22Lifetime1 * param1[7] >> -OpenGlRendererNativeHeap.field_f + 16;
           int var21Lifetime2 = re.field_d;
           int var23Lifetime2 = -97 % ((-16 - param2) / 59);
           int var22Lifetime2 = re.field_e;
@@ -69,8 +69,8 @@ final class eg {
               int var25Lifetime1 = param0.field_z[var24Lifetime1];
               int var26Lifetime1 = param0.field_P[var24Lifetime1];
               int var27Lifetime1 = param0.field_F[var24Lifetime1];
-              int var28Lifetime1 = (var27Lifetime1 * var18 + (var12 * var25Lifetime1 + var26Lifetime1 * var15) >> -im.field_f + 16) + var9;
-              int var29Lifetime1 = var10 + (var16 * var26Lifetime1 + var25Lifetime1 * var13 + var27Lifetime1 * var19 >> -im.field_f + 16);
+              int var28Lifetime1 = (var27Lifetime1 * var18 + (var12 * var25Lifetime1 + var26Lifetime1 * var15) >> -OpenGlRendererNativeHeap.field_f + 16) + var9;
+              int var29Lifetime1 = var10 + (var16 * var26Lifetime1 + var25Lifetime1 * var13 + var27Lifetime1 * var19 >> -OpenGlRendererNativeHeap.field_f + 16);
               int var30 = (var25Lifetime1 * var14 + var17 * var26Lifetime1 + var20 * var27Lifetime1 >> 16) + var11;
               int stackIn_57_0 = 50;
               int stackIn_57_1 = var30;
@@ -96,8 +96,8 @@ final class eg {
                   lp.field_d[var24Lifetime1] = -2147483648;
                 }
                 if (param4) {
-                  wu.field_c[var24Lifetime1] = var28Lifetime1 >> im.field_f;
-                  OpenGlRenderSprite.field_l[var24Lifetime1] = var29Lifetime1 >> im.field_f;
+                  wu.field_c[var24Lifetime1] = var28Lifetime1 >> OpenGlRendererNativeHeap.field_f;
+                  OpenGlRenderSprite.field_l[var24Lifetime1] = var29Lifetime1 >> OpenGlRendererNativeHeap.field_f;
                   ur.field_b[var24Lifetime1] = var30;
                 }
                 var24Lifetime1++;

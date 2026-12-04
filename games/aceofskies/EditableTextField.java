@@ -163,13 +163,13 @@ class EditableTextField extends InteractiveWidget {
         if (param0 < 106) {
           PcmSample var2 = (PcmSample) null;
           EditableTextField.a((byte) -67, (PcmSample) null);
-          if (hu.field_a != null) {
-            return hu.field_a;
+          if (CurrentAppletReference.field_a != null) {
+            return CurrentAppletReference.field_a;
           }
           return (java.applet.Applet) ((Object) BufferedRandomAccessFile.field_f);
         }
-        if (hu.field_a != null) {
-          return hu.field_a;
+        if (CurrentAppletReference.field_a != null) {
+          return CurrentAppletReference.field_a;
         }
         return (java.applet.Applet) ((Object) BufferedRandomAccessFile.field_f);
     }

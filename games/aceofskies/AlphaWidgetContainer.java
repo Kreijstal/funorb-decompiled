@@ -38,7 +38,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
           boolean stackIn_20_0 = qr.a(param1, param0 - 22084, param2);
           boolean stackIn_21_1 = ((param1 & 36864) == 0) ? false : true;
-          if (stackIn_20_0 | stackIn_21_1 | hh.a(0, param1, param2)) {
+          if (stackIn_20_0 | stackIn_21_1 | OpenGlMaterialEffect.a(0, param1, param2)) {
             return true;
           }
           boolean stackIn_25_0 = (0 != (param1 & 8192));
@@ -52,7 +52,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         boolean stackIn_5_0 = qr.a(param1, param0 - 22084, param2);
         boolean stackIn_6_1 = ((param1 & 36864) == 0) ? false : true;
-        if (stackIn_5_0 | stackIn_6_1 | hh.a(0, param1, param2)) {
+        if (stackIn_5_0 | stackIn_6_1 | OpenGlMaterialEffect.a(0, param1, param2)) {
           return true;
         }
         boolean stackIn_10_0 = (0 != (param1 & 8192));
@@ -87,7 +87,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void j(int param0) {
-        if (!gi.a(true)) {
+        if (!HardwareRendererNativeHeap.a(true)) {
           return;
         }
         if (param0 == 8585) {

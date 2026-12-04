@@ -23,8 +23,8 @@ abstract class hr extends or {
         try {
           gg.b((byte) -98);
           AgeValidator.field_f.closeAllDialogs((byte) 74);
-          vr.field_b = new LoginPanel(se.field_a, (String) null, nf.field_a, param2, param0);
-          ClientException.field_d = new StandardContentDialog(AgeValidator.field_f, vr.field_b);
+          OpenGlMaterialEffectManager.field_b = new LoginPanel(se.field_a, (String) null, nf.field_a, param2, param0);
+          ClientException.field_d = new StandardContentDialog(AgeValidator.field_f, OpenGlMaterialEffectManager.field_b);
           if (param3 != -61) {
             String var5 = (String) null;
             hr.a(0.47493258118629456f, 21, false, (String) null);

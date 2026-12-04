@@ -127,7 +127,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, (byte) 79);
           }
           if (this.field_i) {
-            stackIn_13_0 = fd.field_a;
+            stackIn_13_0 = OpenGlVolumeTextureData.field_a;
           } else {
             stackIn_13_0 = bt.field_a;
           }
