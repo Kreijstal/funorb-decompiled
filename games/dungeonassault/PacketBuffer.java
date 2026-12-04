@@ -532,7 +532,7 @@ class PacketBuffer extends IntrusiveNode {
         IndexedSprite var1 = null;
         RuntimeException var1_ref = null;
         try {
-          var1 = new IndexedSprite(ce.field_x, tb.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
+          var1 = new IndexedSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
           sb.a(500);
           stackIn_1_0 = var1;
           return stackIn_1_0;
@@ -811,187 +811,187 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("achievement_names,0", false);
                 if (null != var2) {
-                  ce.field_o[0] = dj.a(var2, false);
+                  FindDragonDialog.field_o[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,1", param1);
                 if (var2 != null) {
-                  ce.field_o[1] = dj.a(var2, false);
+                  FindDragonDialog.field_o[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,2", false);
                 if (var2 != null) {
-                  ce.field_o[2] = dj.a(var2, false);
+                  FindDragonDialog.field_o[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,3", false);
                 if (var2 != null) {
-                  ce.field_o[3] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[3] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,4", param1);
                 if (var2 != null) {
-                  ce.field_o[4] = dj.a(var2, false);
+                  FindDragonDialog.field_o[4] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,5", param1);
                 if (null != var2) {
-                  ce.field_o[5] = dj.a(var2, false);
+                  FindDragonDialog.field_o[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,6", false);
                 if (null != var2) {
-                  ce.field_o[6] = dj.a(var2, false);
+                  FindDragonDialog.field_o[6] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,7", false);
                 if (var2 != null) {
-                  ce.field_o[7] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[7] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,8", false);
                 if (var2 != null) {
-                  ce.field_o[8] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[8] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,9", false);
                 if (var2 != null) {
-                  ce.field_o[9] = dj.a(var2, false);
+                  FindDragonDialog.field_o[9] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,10", param1);
                 if (var2 != null) {
-                  ce.field_o[10] = dj.a(var2, false);
+                  FindDragonDialog.field_o[10] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,11", param1);
                 if (var2 != null) {
-                  ce.field_o[11] = dj.a(var2, false);
+                  FindDragonDialog.field_o[11] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,12", false);
                 if (null != var2) {
-                  ce.field_o[12] = dj.a(var2, false);
+                  FindDragonDialog.field_o[12] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,13", false);
                 if (var2 != null) {
-                  ce.field_o[13] = dj.a(var2, false);
+                  FindDragonDialog.field_o[13] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,14", false);
                 if (null != var2) {
-                  ce.field_o[14] = dj.a(var2, false);
+                  FindDragonDialog.field_o[14] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,15", false);
                 if (null != var2) {
-                  ce.field_o[15] = dj.a(var2, false);
+                  FindDragonDialog.field_o[15] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,16", false);
                 if (null != var2) {
-                  ce.field_o[16] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[16] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,17", false);
                 if (var2 != null) {
-                  ce.field_o[17] = dj.a(var2, false);
+                  FindDragonDialog.field_o[17] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,18", param1);
                 if (null != var2) {
-                  ce.field_o[18] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[18] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,19", false);
                 if (var2 != null) {
-                  ce.field_o[19] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[19] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,20", false);
                 if (var2 != null) {
-                  ce.field_o[20] = dj.a(var2, false);
+                  FindDragonDialog.field_o[20] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,21", false);
                 if (null != var2) {
-                  ce.field_o[21] = dj.a(var2, false);
+                  FindDragonDialog.field_o[21] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,22", false);
                 if (var2 != null) {
-                  ce.field_o[22] = dj.a(var2, false);
+                  FindDragonDialog.field_o[22] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,23", false);
                 if (null != var2) {
-                  ce.field_o[23] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[23] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,24", false);
                 if (null != var2) {
-                  ce.field_o[24] = dj.a(var2, false);
+                  FindDragonDialog.field_o[24] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,25", false);
                 if (null != var2) {
-                  ce.field_o[25] = dj.a(var2, false);
+                  FindDragonDialog.field_o[25] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,26", false);
                 if (null != var2) {
-                  ce.field_o[26] = dj.a(var2, false);
+                  FindDragonDialog.field_o[26] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,27", param1);
                 if (var2 != null) {
-                  ce.field_o[27] = dj.a(var2, false);
+                  FindDragonDialog.field_o[27] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,28", false);
                 if (null != var2) {
-                  ce.field_o[28] = dj.a(var2, false);
+                  FindDragonDialog.field_o[28] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,29", false);
                 if (null != var2) {
-                  ce.field_o[29] = dj.a(var2, false);
+                  FindDragonDialog.field_o[29] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,30", param1);
                 if (var2 != null) {
-                  ce.field_o[30] = dj.a(var2, false);
+                  FindDragonDialog.field_o[30] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,31", param1);
                 if (var2 != null) {
-                  ce.field_o[31] = dj.a(var2, false);
+                  FindDragonDialog.field_o[31] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,32", false);
                 if (null != var2) {
-                  ce.field_o[32] = dj.a(var2, false);
+                  FindDragonDialog.field_o[32] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,33", false);
                 if (var2 != null) {
-                  ce.field_o[33] = dj.a(var2, false);
+                  FindDragonDialog.field_o[33] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,34", false);
                 if (var2 != null) {
-                  ce.field_o[34] = dj.a(var2, false);
+                  FindDragonDialog.field_o[34] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,35", param1);
                 if (var2 != null) {
-                  ce.field_o[35] = dj.a(var2, false);
+                  FindDragonDialog.field_o[35] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,36", false);
                 if (var2 != null) {
-                  ce.field_o[36] = dj.a(var2, false);
+                  FindDragonDialog.field_o[36] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,37", false);
                 if (null != var2) {
-                  ce.field_o[37] = dj.a(var2, false);
+                  FindDragonDialog.field_o[37] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,38", param1);
                 if (null != var2) {
-                  ce.field_o[38] = dj.a(var2, false);
+                  FindDragonDialog.field_o[38] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,39", param1);
                 if (var2 != null) {
-                  ce.field_o[39] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[39] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,40", param1);
                 if (null != var2) {
-                  ce.field_o[40] = dj.a(var2, false);
+                  FindDragonDialog.field_o[40] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,41", false);
                 if (var2 != null) {
-                  ce.field_o[41] = dj.a(var2, false);
+                  FindDragonDialog.field_o[41] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,42", false);
                 if (var2 != null) {
-                  ce.field_o[42] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[42] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,43", false);
                 if (null != var2) {
-                  ce.field_o[43] = dj.a(var2, false);
+                  FindDragonDialog.field_o[43] = dj.a(var2, false);
                 }
                 var2 = gm.a("achievement_names,44", false);
                 if (var2 != null) {
-                  ce.field_o[44] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[44] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_names,45", param1);
                 if (null != var2) {
-                  ce.field_o[45] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[45] = dj.a(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,0", false);
                 if (var2 != null) {
@@ -1619,7 +1619,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ogre_thug", false);
                 if (var2 != null) {
-                  lf.field_v = dj.a(var2, false);
+                  SaveChangesDialog.field_v = dj.a(var2, false);
                 }
                 var2 = gm.a("enchantress", false);
                 if (null != var2) {
@@ -1649,7 +1649,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             void loadAdventurerAndAbilityDescriptions() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  o.field_l = dj.a(var2, false);
+                  DungeonSoundEffectPlayback.field_l = dj.a(var2, false);
                 }
                 var2 = gm.a("zealot", false);
                 if (var2 != null) {
@@ -1661,7 +1661,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("berserker", false);
                 if (null != var2) {
-                  lf.field_p = dj.a(var2, false);
+                  SaveChangesDialog.field_p = dj.a(var2, false);
                 }
                 var2 = gm.a("ogre_brute", false);
                 if (var2 != null) {
@@ -1689,7 +1689,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("death_knight", param1);
                 if (var2 != null) {
-                  e.field_k = dj.a(var2, param1);
+                  PlainTextTooltip.field_k = dj.a(var2, param1);
                 }
                 var2 = gm.a("chaos_champion", false);
                 if (var2 != null) {
@@ -1729,7 +1729,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("snakes", param1);
                 if (var2 != null) {
-                  ce.field_m = dj.a(var2, false);
+                  FindDragonDialog.field_m = dj.a(var2, false);
                 }
                 var2 = gm.a("nails", false);
                 if (var2 != null) {
@@ -1893,7 +1893,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_priest", false);
                 if (null != var2) {
-                  fc.field_h = dj.a(var2, false);
+                  RaiderDetailsTooltip.field_h = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_orc_blademaster", param1);
                 if (var2 != null) {
@@ -2037,7 +2037,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_hidden_darts", false);
                 if (var2 != null) {
-                  e.field_i = dj.a(var2, false);
+                  PlainTextTooltip.field_i = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_whirling_blades", false);
                 if (var2 != null) {
@@ -2615,7 +2615,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("fatal_guardian", param1);
                 if (var2 != null) {
-                  lf.field_m = dj.a(var2, false);
+                  SaveChangesDialog.field_m = dj.a(var2, false);
                 }
                 var2 = gm.a("fatal_brief", false);
                 if (null != var2) {
@@ -3039,67 +3039,67 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("titles_purchased,0", param1);
                 if (null != var2) {
-                  ce.field_q[0] = dj.a(var2, false);
+                  FindDragonDialog.field_q[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,1", param1);
                 if (var2 != null) {
-                  ce.field_q[1] = dj.a(var2, false);
+                  FindDragonDialog.field_q[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,2", param1);
                 if (var2 != null) {
-                  ce.field_q[2] = dj.a(var2, false);
+                  FindDragonDialog.field_q[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,3", false);
                 if (null != var2) {
-                  ce.field_q[3] = dj.a(var2, false);
+                  FindDragonDialog.field_q[3] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,4", false);
                 if (null != var2) {
-                  ce.field_q[4] = dj.a(var2, false);
+                  FindDragonDialog.field_q[4] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,5", param1);
                 if (var2 != null) {
-                  ce.field_q[5] = dj.a(var2, false);
+                  FindDragonDialog.field_q[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,6", false);
                 if (var2 != null) {
-                  ce.field_q[6] = dj.a(var2, false);
+                  FindDragonDialog.field_q[6] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,7", false);
                 if (var2 != null) {
-                  ce.field_q[7] = dj.a(var2, false);
+                  FindDragonDialog.field_q[7] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,8", false);
                 if (var2 != null) {
-                  ce.field_q[8] = dj.a(var2, false);
+                  FindDragonDialog.field_q[8] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,9", false);
                 if (var2 != null) {
-                  ce.field_q[9] = dj.a(var2, param1);
+                  FindDragonDialog.field_q[9] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_purchased,10", false);
                 if (null != var2) {
-                  ce.field_q[10] = dj.a(var2, false);
+                  FindDragonDialog.field_q[10] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,11", param1);
                 if (var2 != null) {
-                  ce.field_q[11] = dj.a(var2, false);
+                  FindDragonDialog.field_q[11] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,12", false);
                 if (null != var2) {
-                  ce.field_q[12] = dj.a(var2, false);
+                  FindDragonDialog.field_q[12] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,13", false);
                 if (var2 != null) {
-                  ce.field_q[13] = dj.a(var2, false);
+                  FindDragonDialog.field_q[13] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,14", false);
                 if (var2 != null) {
-                  ce.field_q[14] = dj.a(var2, false);
+                  FindDragonDialog.field_q[14] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_purchased,15", false);
                 if (var2 != null) {
-                  ce.field_q[15] = dj.a(var2, false);
+                  FindDragonDialog.field_q[15] = dj.a(var2, false);
                 }
                 var2 = gm.a("text_initiate_raid", param1);
                 if (var2 != null) {
@@ -3549,7 +3549,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_monster_failed_to_trap", false);
                 if (null != var2) {
-                  fc.field_e = dj.a(var2, param1);
+                  RaiderDetailsTooltip.field_e = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_raider_detected", param1);
                 if (var2 != null) {
@@ -3813,7 +3813,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_revive_tooltip", param1);
                 if (null != var2) {
-                  e.field_g = dj.a(var2, false);
+                  PlainTextTooltip.field_g = dj.a(var2, false);
                 }
                 var2 = gm.a("text_heal_tooltip", false);
                 if (null != var2) {

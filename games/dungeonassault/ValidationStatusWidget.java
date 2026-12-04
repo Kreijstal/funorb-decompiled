@@ -345,7 +345,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           jc.field_f = new int[dk.field_d];
           RichTextLayout.field_g = new int[dk.field_d];
           var17.position = -7 + (param1.length - dk.field_d * 8);
-          ce.field_x = var17.readUnsignedShort(0);
+          FindDragonDialog.field_x = var17.readUnsignedShort(0);
           tb.field_i = var17.readUnsignedShort(0);
           var3 = 1 + (255 & var17.readUnsignedByte(true));
           for (var4 = 0; dk.field_d > var4; var4++) {

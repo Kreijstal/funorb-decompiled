@@ -26,7 +26,7 @@ final class mn {
 
     final static int a(byte param0) {
         int var1 = -123 / ((param0 - 62) / 34);
-        return fc.field_m;
+        return RaiderDetailsTooltip.field_m;
     }
 
     static {

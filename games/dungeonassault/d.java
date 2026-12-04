@@ -49,10 +49,10 @@ final class d {
         ScreenPoint.field_d = var8.readLong((byte) 69);
         if (GzipDecompressor.field_a != 2) {
           RenownRankingEntry.field_d = 0;
-          ce.field_w = 0;
+          FindDragonDialog.field_w = 0;
         } else {
           RenownRankingEntry.field_d = var8.readUnsignedShort(0);
-          ce.field_w = var8.readUnsignedMedium(-114);
+          FindDragonDialog.field_w = var8.readUnsignedMedium(-114);
         }
         stackIn_11_0 = (var8.readUnsignedByte(true) != 1) ? 0 : 1;
         var4 = stackIn_11_0;

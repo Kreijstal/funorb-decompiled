@@ -26,7 +26,7 @@ class DungeonModalDialog {
           this.field_g.h(this.field_k, this.field_j);
           var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
-            var4.d(0);
+            var4.drawWidgetAtHorizontalOffset(0);
             var4 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           return;
@@ -35,7 +35,7 @@ class DungeonModalDialog {
         this.field_g.h(this.field_k, this.field_j);
         var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
-          var4Lifetime1.d(0);
+          var4Lifetime1.drawWidgetAtHorizontalOffset(0);
           var4Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
     }
@@ -50,17 +50,17 @@ class DungeonModalDialog {
         this.field_j = param0;
         this.field_a = param1;
         this.field_k = param2;
-        this.b((byte) 37);
+        this.buildDialogBackground((byte) 37);
         FullscreenStatusDialog.field_ib = new int[this.field_i * this.field_a];
         if (param3 == -23241) {
           this.field_g = new NormalMappedSprite(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
           return;
         }
-        this.a(true);
+        this.processDialogPointerInput(true);
         this.field_g = new NormalMappedSprite(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
     }
 
-    void b(byte param0) {
+    void buildDialogBackground(byte param0) {
         int var3_int = 0;
         int[] var4 = null;
         RgbSprite var5 = null;
@@ -89,8 +89,8 @@ class DungeonModalDialog {
         }
     }
 
-    void a(boolean param0) {
-        eg.a(this.field_f, true);
+    void processDialogPointerInput(boolean param0) {
+        eg.processWidgetPointerInput(this.field_f, true);
         if (param0) {
           field_c = (String[]) null;
         }
@@ -107,7 +107,7 @@ class DungeonModalDialog {
         }
     }
 
-    void c(int param0) {
+    void disposeDialogWidgets(int param0) {
         DungeonWidget var4 = null;
         int var3 = DungeonAssault.field_K;
         DungeonWidget var4Lifetime1;
@@ -116,14 +116,14 @@ class DungeonModalDialog {
         } else {
           var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
-            var4.b((byte) 30);
+            var4.detachWidget((byte) 30);
             var4 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           return;
         }
         var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
-          var4Lifetime1.b((byte) 30);
+          var4Lifetime1.detachWidget((byte) 30);
           var4Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
     }
@@ -133,18 +133,18 @@ class DungeonModalDialog {
         this.centerDialogInGameArea(param0, 0, param1);
     }
 
-    void c(byte param0) {
+    void advanceDialogAnimation(byte param0) {
         int var2 = -121 % ((-34 - param0) / 57);
     }
 
     final void centerDialogInGameArea(int param0, int param1, int param2) {
         this.setDialogBounds(-param2 + 480 >> 1, param0, 640 - param0 >> 1, -23241, param2);
         if (param1 != 0) {
-          this.b(-9);
+          this.drawDialog(-9);
         }
     }
 
-    final void a(byte param0) {
+    final void renderDialogBackgroundBuffer(byte param0) {
         DungeonWidget var2 = null;
         int var3 = DungeonAssault.field_K;
         DungeonWidget var2Lifetime1;
@@ -155,7 +155,7 @@ class DungeonModalDialog {
           this.field_l.b(0, 0);
           var2 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var2 != null) {
-            var2.a(-this.field_k, -this.field_j, (byte) -96);
+            var2.drawWidgetBackground(-this.field_k, -this.field_j, (byte) -96);
             var2 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           jh.b();
@@ -164,18 +164,18 @@ class DungeonModalDialog {
         this.field_l.b(0, 0);
         var2Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var2Lifetime1 != null) {
-          var2Lifetime1.a(-this.field_k, -this.field_j, (byte) -96);
+          var2Lifetime1.drawWidgetBackground(-this.field_k, -this.field_j, (byte) -96);
           var2Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
         jh.b();
     }
 
-    void b(int param0) {
+    void drawDialog(int param0) {
         int var2 = -91 / ((param0 - 41) / 63);
         this.drawDialogAndChildren(false);
     }
 
-    void b(boolean param0) {
+    void handleDialogKey(boolean param0) {
         if (param0) {
           this.field_g = (NormalMappedSprite) null;
         }

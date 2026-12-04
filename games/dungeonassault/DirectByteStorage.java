@@ -96,7 +96,7 @@ final class DirectByteStorage extends ByteStorage {
           var3 = 97 % ((param0 - 67) / 59);
           var2 = OverheadDungeonViewport.field_c.beginBackward(-24172);
           while (var2 != null) {
-            bd.a(param1, (byte) 113);
+            RoomDetailsTooltip.a(param1, (byte) 113);
             var2 = OverheadDungeonViewport.field_c.nextBackward(4);
           }
           return;

@@ -112,7 +112,7 @@ final class f {
           var2_int = -12 / ((param1 + 9) / 36);
           var3 = (jd) (ta.field_f.beginBackward(-24172));
           while (var3 != null) {
-            o.a(param0, 62, var3);
+            DungeonSoundEffectPlayback.a(param0, 62, var3);
             var3 = (jd) (ta.field_f.nextBackward(4));
           }
           return;

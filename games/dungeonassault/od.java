@@ -84,7 +84,7 @@ final class od {
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            eg.a(pp.field_K, true);
+            eg.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
@@ -94,25 +94,25 @@ final class od {
                 KeyboardInput.a(false, 0, (gn) null);
                 return true;
               }
-              fieldTemp$14 = fc.field_d - 1;
-              fc.field_d = fc.field_d - 1;
+              fieldTemp$14 = RaiderDetailsTooltip.field_d - 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
               if (0 > fieldTemp$14) {
-                fc.field_d = -1 + uo.field_f.length;
+                RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
               }
-              KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             } else {
-              fieldTemp$15 = fc.field_d + 1;
-              fc.field_d = fc.field_d + 1;
+              fieldTemp$15 = RaiderDetailsTooltip.field_d + 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$15 >= uo.field_f.length) {
-                fc.field_d = 0;
+                RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.a(pp.field_K, true);
+            eg.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -120,31 +120,31 @@ final class od {
                   KeyboardInput.a(false, 0, (gn) null);
                 }
               } else {
-                fieldTemp$18 = fc.field_d - 1;
-                fc.field_d = fc.field_d - 1;
+                fieldTemp$18 = RaiderDetailsTooltip.field_d - 1;
+                RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
                 if (0 > fieldTemp$18) {
-                  fc.field_d = -1 + uo.field_f.length;
+                  RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
                 }
-                KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+                KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
-              fieldTemp$19 = fc.field_d + 1;
-              fc.field_d = fc.field_d + 1;
+              fieldTemp$19 = RaiderDetailsTooltip.field_d + 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$19 >= uo.field_f.length) {
-                fc.field_d = 0;
+                RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
-          eg.a(pp.field_K, true);
+          eg.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
-            fieldTemp$17 = fc.field_d + 1;
-            fc.field_d = fc.field_d + 1;
+            fieldTemp$17 = RaiderDetailsTooltip.field_d + 1;
+            RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
             if (fieldTemp$17 >= uo.field_f.length) {
-              fc.field_d = 0;
+              RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+            KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -155,12 +155,12 @@ final class od {
             KeyboardInput.a(false, 0, (gn) null);
             return true;
           }
-          fieldTemp$16 = fc.field_d - 1;
-          fc.field_d = fc.field_d - 1;
+          fieldTemp$16 = RaiderDetailsTooltip.field_d - 1;
+          RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
           if (0 > fieldTemp$16) {
-            fc.field_d = -1 + uo.field_f.length;
+            RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
           }
-          KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (null != jn.field_l) {
@@ -202,7 +202,7 @@ final class od {
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            eg.a(pp.field_K, true);
+            eg.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -210,26 +210,26 @@ final class od {
                   KeyboardInput.a(false, 0, (gn) null);
                 }
               } else {
-                fieldTemp$8 = fc.field_d - 1;
-                fc.field_d = fc.field_d - 1;
+                fieldTemp$8 = RaiderDetailsTooltip.field_d - 1;
+                RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
                 if (0 > fieldTemp$8) {
-                  fc.field_d = -1 + uo.field_f.length;
+                  RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
                 }
-                KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+                KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
-              fieldTemp$9 = fc.field_d + 1;
-              fc.field_d = fc.field_d + 1;
+              fieldTemp$9 = RaiderDetailsTooltip.field_d + 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$9 >= uo.field_f.length) {
-                fc.field_d = 0;
+                RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.a(pp.field_K, true);
+            eg.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -237,31 +237,31 @@ final class od {
                   KeyboardInput.a(false, 0, (gn) null);
                 }
               } else {
-                fieldTemp$12 = fc.field_d - 1;
-                fc.field_d = fc.field_d - 1;
+                fieldTemp$12 = RaiderDetailsTooltip.field_d - 1;
+                RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
                 if (0 > fieldTemp$12) {
-                  fc.field_d = -1 + uo.field_f.length;
+                  RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
                 }
-                KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+                KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
-              fieldTemp$13 = fc.field_d + 1;
-              fc.field_d = fc.field_d + 1;
+              fieldTemp$13 = RaiderDetailsTooltip.field_d + 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$13 >= uo.field_f.length) {
-                fc.field_d = 0;
+                RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
-          eg.a(pp.field_K, true);
+          eg.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
-            fieldTemp$11 = fc.field_d + 1;
-            fc.field_d = fc.field_d + 1;
+            fieldTemp$11 = RaiderDetailsTooltip.field_d + 1;
+            RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
             if (fieldTemp$11 >= uo.field_f.length) {
-              fc.field_d = 0;
+              RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+            KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -272,19 +272,19 @@ final class od {
             KeyboardInput.a(false, 0, (gn) null);
             return true;
           }
-          fieldTemp$10 = fc.field_d - 1;
-          fc.field_d = fc.field_d - 1;
+          fieldTemp$10 = RaiderDetailsTooltip.field_d - 1;
+          RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
           if (0 > fieldTemp$10) {
-            fc.field_d = -1 + uo.field_f.length;
+            RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
           }
-          KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (no.field_d != 0) {
           if (!VerticalScrollbar.c(AchievementIconEntry.field_k, SoundCache.field_c, (byte) 67)) {
             return false;
           }
-          KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (la.field_g == 0) {
@@ -324,7 +324,7 @@ final class od {
           a.field_i = AchievementIconEntry.field_k;
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.a(pp.field_K, true);
+            eg.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -332,31 +332,31 @@ final class od {
                   KeyboardInput.a(false, 0, (gn) null);
                 }
               } else {
-                fieldTemp$2 = fc.field_d - 1;
-                fc.field_d = fc.field_d - 1;
+                fieldTemp$2 = RaiderDetailsTooltip.field_d - 1;
+                RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
                 if (0 > fieldTemp$2) {
-                  fc.field_d = -1 + uo.field_f.length;
+                  RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
                 }
-                KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+                KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
-              fieldTemp$3 = fc.field_d + 1;
-              fc.field_d = fc.field_d + 1;
+              fieldTemp$3 = RaiderDetailsTooltip.field_d + 1;
+              RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$3 >= uo.field_f.length) {
-                fc.field_d = 0;
+                RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+              KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
-          eg.a(pp.field_K, true);
+          eg.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
-            fieldTemp$1 = fc.field_d + 1;
-            fc.field_d = fc.field_d + 1;
+            fieldTemp$1 = RaiderDetailsTooltip.field_d + 1;
+            RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
             if (fieldTemp$1 >= uo.field_f.length) {
-              fc.field_d = 0;
+              RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+            KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -367,23 +367,23 @@ final class od {
             KeyboardInput.a(false, 0, (gn) null);
             return true;
           }
-          fieldTemp$0 = fc.field_d - 1;
-          fc.field_d = fc.field_d - 1;
+          fieldTemp$0 = RaiderDetailsTooltip.field_d - 1;
+          RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
           if (0 > fieldTemp$0) {
-            fc.field_d = -1 + uo.field_f.length;
+            RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
           }
-          KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (param0 <= -50) {
-          eg.a(pp.field_K, true);
+          eg.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
-            fieldTemp$5 = fc.field_d + 1;
-            fc.field_d = fc.field_d + 1;
+            fieldTemp$5 = RaiderDetailsTooltip.field_d + 1;
+            RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
             if (fieldTemp$5 >= uo.field_f.length) {
-              fc.field_d = 0;
+              RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+            KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -394,23 +394,23 @@ final class od {
             KeyboardInput.a(false, 0, (gn) null);
             return true;
           }
-          fieldTemp$4 = fc.field_d - 1;
-          fc.field_d = fc.field_d - 1;
+          fieldTemp$4 = RaiderDetailsTooltip.field_d - 1;
+          RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
           if (0 > fieldTemp$4) {
-            fc.field_d = -1 + uo.field_f.length;
+            RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
           }
-          KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         field_b = (String[]) null;
-        eg.a(pp.field_K, true);
+        eg.processWidgetPointerInput(pp.field_K, true);
         if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
-          fieldTemp$7 = fc.field_d + 1;
-          fc.field_d = fc.field_d + 1;
+          fieldTemp$7 = RaiderDetailsTooltip.field_d + 1;
+          RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
           if (fieldTemp$7 >= uo.field_f.length) {
-            fc.field_d = 0;
+            RaiderDetailsTooltip.field_d = 0;
           }
-          KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -421,12 +421,12 @@ final class od {
           KeyboardInput.a(false, 0, (gn) null);
           return true;
         }
-        fieldTemp$6 = fc.field_d - 1;
-        fc.field_d = fc.field_d - 1;
+        fieldTemp$6 = RaiderDetailsTooltip.field_d - 1;
+        RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d - 1;
         if (0 > fieldTemp$6) {
-          fc.field_d = -1 + uo.field_f.length;
+          RaiderDetailsTooltip.field_d = -1 + uo.field_f.length;
         }
-        KeyboardInput.a(true, 0, uo.field_f[fc.field_d]);
+        KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
         return true;
     }
 

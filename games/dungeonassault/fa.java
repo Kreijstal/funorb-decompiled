@@ -11,11 +11,11 @@ final class fa extends IntrusiveNode {
     PcmSampleStream field_n;
 
     final static int a(byte param0, int param1, int param2) {
-        if (-1 == ce.field_p) {
+        if (-1 == FindDragonDialog.field_p) {
           return hc.field_b;
         }
         int var5 = 119 / ((-85 - param0) / 41);
-        double var3 = (double)ce.field_p / 50.0;
+        double var3 = (double)FindDragonDialog.field_p / 50.0;
         double var6 = (-Math.cos(3.141592653589793 * var3) + 1.0) / 2.0;
         return (int)(var6 * (double)(param2 - param1)) + param1;
     }

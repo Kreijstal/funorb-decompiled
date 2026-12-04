@@ -94,9 +94,9 @@ abstract class LoginCredentials {
         field_h = null;
     }
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeLoginCredentials(PacketBuffer param0, byte param1);
 
-    abstract fd b(int param0);
+    abstract fd getLoginRequestType(int param0);
 
     final static void a(boolean param0) {
         lg.field_w.closeAllDialogs(1);

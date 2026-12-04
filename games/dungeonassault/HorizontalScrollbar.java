@@ -11,11 +11,11 @@ final class HorizontalScrollbar extends DungeonWidget {
     private int field_D;
     static wh field_B;
 
-    final void a(boolean param0, int param1, int param2) {
+    final void resizeWidget(boolean param0, int param1, int param2) {
         if (param1 < 67) {
           param1 = 67;
         }
-        super.a(param0, param1, param2);
+        super.resizeWidget(param0, param1, param2);
         this.field_D = -20 + param1;
     }
 
@@ -76,7 +76,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         field_B = null;
     }
 
-    final void d(int param0, int param1, int param2) {
+    final void handleWidgetDrag(int param0, int param1, int param2) {
         if (this.field_D == 0) {
           return;
         }
@@ -85,7 +85,7 @@ final class HorizontalScrollbar extends DungeonWidget {
           var4 = this.field_G;
         }
         if (param1 != 128) {
-          this.a(41, -14);
+          this.handleWidgetMouseWheel(41, -14);
         }
         if (0 > var4) {
           var4 = 0;
@@ -93,7 +93,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         this.field_F = var4;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int stackIn_12_0 = 0;
         int var4;
         int var5;
@@ -132,7 +132,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         ml.field_a.draw(var4 + (10 + var6Lifetime3), 4 + var5);
     }
 
-    final void a(int param0, int param1) {
+    final void handleWidgetMouseWheel(int param0, int param1) {
         this.field_F = this.field_F + (param1 * this.field_G >> 5);
         if (this.field_F > this.field_G) {
           this.field_F = this.field_G;
@@ -190,7 +190,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void handleWidgetClick(int param0, byte param1, int param2) {
         if (this.field_D == 0) {
           return;
         }

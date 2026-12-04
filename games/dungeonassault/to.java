@@ -114,7 +114,7 @@ final class to {
             if (var7 == null) {
               return null;
             }
-            dupTemp$1 = var7.a(param3 - 115, param1, param0);
+            dupTemp$1 = var7.findWidgetAt(param3 - 115, param1, param0);
             var5 = dupTemp$1;
             if (null == dupTemp$1) {
               var7 = (DungeonWidget) (param2.nextBackward(4));

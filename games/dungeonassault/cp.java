@@ -10,7 +10,7 @@ final class cp extends DungeonImageButton {
     static int field_R;
     static String field_O;
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -32,7 +32,7 @@ final class cp extends DungeonImageButton {
           SoftwareRasterizer.field_j <= var6 &&
           var7 >= SoftwareRasterizer.field_f) {
           SoftwareRasterizer.fillRectangleAlpha(var4, var5, this.field_q + 5, this.field_x + 5, 0, 128);
-          super.b(param0, param1 + 0, param2);
+          super.drawWidget(param0, param1 + 0, param2);
           var8 = this.field_S.field_d.a(40, 0, 40, 0);
           var9 = this.field_x + var5 - 42;
           var10 = var4 + 5;
@@ -147,7 +147,7 @@ final class cp extends DungeonImageButton {
           var16 = rb.a(16, var12, 255, (byte) -95);
           var17 = rb.a(16, var12, 16711680, (byte) -75);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 126, var16);
-          this.field_n = (DungeonTooltip) ((Object) new bd(this.field_S));
+          this.field_n = (DungeonTooltip) ((Object) new RoomDetailsTooltip(this.field_S));
           if (var10 != 0) {
             this.field_w = false;
           }

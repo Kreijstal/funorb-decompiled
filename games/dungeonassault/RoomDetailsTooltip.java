@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd extends DungeonTooltip {
+final class RoomDetailsTooltip extends DungeonTooltip {
     static RgbSprite field_g;
     static int field_f;
     private DungeonTileState field_d;
     private ac field_h;
     static String[] field_e;
 
-    private final RgbSprite a(boolean param0, int param1) {
+    private final RgbSprite renderRoomDetailsSprite(boolean param0, int param1) {
         StatusEffectIndicator[] stackIn_3_0 = null;
         boolean stackIn_9_0 = false;
         int stackIn_13_0 = 0;
@@ -72,7 +72,7 @@ final class bd extends DungeonTooltip {
         var7 = var7 + la.field_b.field_H * 2;
         if (!param0) {
           var16 = (AnimatedTooltipDisplay) null;
-          this.a(80, (AnimatedTooltipDisplay) null);
+          this.showTooltipInDisplay(80, (AnimatedTooltipDisplay) null);
         }
         var18 = var4;
         for (var12 = 0; var12 < var18.length; var12++) {
@@ -87,7 +87,7 @@ final class bd extends DungeonTooltip {
           } else {
             if (this.field_h.field_g != 1) {
               if (3 == this.field_h.field_g) {
-                DungeonOverviewScreen.field_v.drawCentred(lf.field_m, param1 >> 1, var7, 16711680, -1);
+                DungeonOverviewScreen.field_v.drawCentred(SaveChangesDialog.field_m, param1 >> 1, var7, 16711680, -1);
               }
             } else {
               DungeonOverviewScreen.field_v.drawCentred(gm.field_a, param1 >> 1, var7, 16711680, -1);
@@ -115,7 +115,7 @@ final class bd extends DungeonTooltip {
 
     final static void a(int param0, byte param1) {
         if (param1 != 113) {
-          bd.a(123, (byte) 56);
+          RoomDetailsTooltip.a(123, (byte) 56);
         }
         CipherPacketBuffer var2 = ac.field_B;
         var2.writeCipheredByte((byte) -82, param0);
@@ -123,7 +123,7 @@ final class bd extends DungeonTooltip {
         var2.writeByte(6, 2);
     }
 
-    final RgbSprite b(byte param0) {
+    final RgbSprite renderTooltipSprite(byte param0) {
         int var8 = 0;
         int stackIn_8_0 = 0;
         int stackIn_9_1 = 0;
@@ -177,13 +177,13 @@ final class bd extends DungeonTooltip {
         return var5;
     }
 
-    final void a(int param0, AnimatedTooltipDisplay param1) {
+    final void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite var3 = null;
         try {
           if (param0 != 0) {
             this.field_d = (DungeonTileState) null;
           }
-          var3 = this.a(true, -40 + param1.field_b);
+          var3 = this.renderRoomDetailsSprite(true, -40 + param1.field_b);
           param1.showTooltipSprite(var3, 8 + var3.field_v, false, 111, -la.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -194,11 +194,11 @@ final class bd extends DungeonTooltip {
         field_g = null;
         field_e = null;
         if (param0 < 65) {
-          bd.clearDeclaredStaticReferences(64);
+          RoomDetailsTooltip.clearDeclaredStaticReferences(64);
         }
     }
 
-    bd(CombatState param0, DungeonTileState param1) {
+    RoomDetailsTooltip(CombatState param0, DungeonTileState param1) {
         try {
           this.field_d = param1;
           this.field_h = this.field_d.field_h;
@@ -207,7 +207,7 @@ final class bd extends DungeonTooltip {
         }
     }
 
-    bd(ac param0) {
+    RoomDetailsTooltip(ac param0) {
         try {
           this.field_h = param0;
           this.field_d = null;

@@ -108,7 +108,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("loginm2", 45);
                 if (null != var2) {
-                  fc.field_l = dj.a(var2, false);
+                  RaiderDetailsTooltip.field_l = dj.a(var2, false);
                 }
                 var2 = rp.a("loginm1", 100);
                 if (null != var2) {
@@ -1525,7 +1525,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_optin_news", 45);
                 if (null != var2) {
-                  lf.field_q = dj.a(var2, false);
+                  SaveChangesDialog.field_q = dj.a(var2, false);
                 }
                 var2 = rp.a("create_agreeterms", param0 ^ -27135);
                 if (var2 != null) {
@@ -1593,7 +1593,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_password_tooltip", 122);
                 if (var2 != null) {
-                  ce.field_t = dj.a(var2, false);
+                  FindDragonDialog.field_t = dj.a(var2, false);
                 }
                 var2 = rp.a("create_password_hint", 97);
                 if (var2 != null) {
@@ -2127,7 +2127,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("singleplayergame", 113);
                 if (null != var2) {
-                  o.field_q = dj.a(var2, false);
+                  DungeonSoundEffectPlayback.field_q = dj.a(var2, false);
                 }
                 var2 = rp.a("returntogame", 72);
                 if (null != var2) {
@@ -2647,19 +2647,19 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("reconnect_lost_seq,0", 122);
                 if (var2 != null) {
-                  bd.field_e[0] = dj.a(var2, false);
+                  RoomDetailsTooltip.field_e[0] = dj.a(var2, false);
                 }
                 var2 = rp.a("reconnect_lost_seq,1", 55);
                 if (null != var2) {
-                  bd.field_e[1] = dj.a(var2, false);
+                  RoomDetailsTooltip.field_e[1] = dj.a(var2, false);
                 }
                 var2 = rp.a("reconnect_lost_seq,2", param0 + 27207);
                 if (var2 != null) {
-                  bd.field_e[2] = dj.a(var2, false);
+                  RoomDetailsTooltip.field_e[2] = dj.a(var2, false);
                 }
                 var2 = rp.a("reconnect_lost_seq,3", 108);
                 if (var2 != null) {
-                  bd.field_e[3] = dj.a(var2, false);
+                  RoomDetailsTooltip.field_e[3] = dj.a(var2, false);
                 }
                 var2 = rp.a("reconnect_lost", 84);
                 if (var2 != null) {
@@ -2771,7 +2771,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("fs_button_tryagain", 114);
                 if (null != var2) {
-                  fc.field_j = dj.a(var2, false);
+                  RaiderDetailsTooltip.field_j = dj.a(var2, false);
                 }
                 var2 = rp.a("graphics_ui_fs_countdown", 108);
                 if (null != var2) {

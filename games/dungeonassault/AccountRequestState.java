@@ -46,7 +46,7 @@ final class AccountRequestState {
         }
         try {
           DiskArchiveRequest.field_G = null;
-          bd.field_f = 0;
+          RoomDetailsTooltip.field_f = 0;
           if (param0 < 5) {
             AccountRequestState.clearStaticReferences(37);
           }

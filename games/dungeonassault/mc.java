@@ -79,7 +79,7 @@ class mc extends DefaultTextWidgetRenderer {
           if (!gm.field_d.field_H) {
             ac.field_B.writeCipheredByte((byte) -89, 58);
           }
-          o.a(121);
+          DungeonSoundEffectPlayback.a(121);
           ac.field_B.writeCipheredByte((byte) -105, 61);
           var4_int = 0;
           for (var5 = 0; var5 < 8; var5++) {

@@ -154,7 +154,7 @@ class RichTextWidget extends InteractiveWidget {
           var9 = DungeonAssault.field_K;
           try {
             if (null == sp.field_c &&
-              !DungeonWidget.a((byte) 98, param4)) {
+              !DungeonWidget.pollLoginSocketConnection((byte) 98, param4)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -167,7 +167,7 @@ class RichTextWidget extends InteractiveWidget {
               }
               ac.field_B.position = 0;
               ac.field_B.writeByte(6, 14);
-              ac.field_B.writeByte(6, MatchingFieldValidator.field_n.b(-110).field_c);
+              ac.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
               op.a(0, -1);
               VerticalScrollbar.field_A = ik.field_b;
             }
@@ -185,7 +185,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (MouseInput.field_c == VerticalScrollbar.field_A &&
               DraggableWidgetContainer.a(-12929, 8)) {
-              o.field_j = IntHashTable.field_c.readLong((byte) 105);
+              DungeonSoundEffectPlayback.field_j = IntHashTable.field_c.readLong((byte) 105);
               IntHashTable.field_c.position = 0;
               ClientException.a(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
               VerticalScrollbar.field_A = rp.field_d;
@@ -234,7 +234,7 @@ class RichTextWidget extends InteractiveWidget {
                 stackIn_46_0 = (0 != (8 & var7));
                 field_M = stackIn_46_0;
                 stackIn_49_0 = ((var7 & 4) != 0);
-                e.field_l = stackIn_49_0;
+                PlainTextTooltip.field_l = stackIn_49_0;
                 if (field_M) {
                 }
               }
@@ -253,8 +253,8 @@ class RichTextWidget extends InteractiveWidget {
               nn.field_k = jm.a((byte) 59, var11);
               ContentTransitionDialog.field_sb = IntHashTable.field_c.readUnsignedByte(true);
               VerticalScrollbar.field_A = ArchiveProvider.field_c;
-              if (MatchingFieldValidator.field_n.b(65) != pe.field_j) {
-                if (MatchingFieldValidator.field_n.b(-104) == MidiPcmStream.field_w) {
+              if (MatchingFieldValidator.field_n.getLoginRequestType(65) != pe.field_j) {
+                if (MatchingFieldValidator.field_n.getLoginRequestType(-104) == MidiPcmStream.field_w) {
                   ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
                 }
               } else {
@@ -265,7 +265,7 @@ class RichTextWidget extends InteractiveWidget {
                 AccountCreationResultPanel.writeAppletSettingsCookie(true, var6, DebouncedFieldValidator.c(true));
               }
               if (pb.field_G <= 0 &&
-                !e.field_l) {
+                !PlainTextTooltip.field_l) {
                 try {
                   JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.c(true), "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -311,7 +311,7 @@ class RichTextWidget extends InteractiveWidget {
             if (null == sp.field_c) {
               if (ResourceArchive.field_e) {
                 if (ClientException.a(123) <= 30000L) {
-                  SocketArchiveNetworkClient.field_v = fc.field_l;
+                  SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;
                 } else {
                   SocketArchiveNetworkClient.field_v = lh.field_r;
                 }

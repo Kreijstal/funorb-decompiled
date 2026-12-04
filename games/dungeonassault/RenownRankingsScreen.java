@@ -31,20 +31,20 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         this.a(20, 84, 117);
         var8 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var8 != null) {
-          var8.a(126);
+          var8.drawWidgetBackgroundAtOrigin(126);
           var8 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         oe.field_m.h(24, 383);
         oe.field_m.j(560, 383);
         if (null != this.field_b) {
-          this.field_b.a((byte) -126);
+          this.field_b.renderDialogBackgroundBuffer((byte) -126);
         }
         RenownRankingsScreen.applyScreenLighting();
         this.field_r.d();
         this.field_w.d();
         var7 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var7 != null) {
-          var7.d(0);
+          var7.drawWidgetAtHorizontalOffset(0);
           var7 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         if (rb.field_N >= 0 &&
@@ -65,7 +65,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             SoftwareRasterizer.field_b[var6] = nb.bitwiseAnd(SoftwareRasterizer.field_b[var6], -50529028) >>> 2;
             var6++;
           }
-          this.field_b.b(111);
+          this.field_b.drawDialog(111);
         }
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
@@ -77,7 +77,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         int var4;
         int stackIn_24_0 = 0;
         int var2;
-        ce var5;
+        FindDragonDialog var5;
         DungeonConfirmationDialog var6;
         var4 = DungeonAssault.field_K;
         super.updateScreen(param0);
@@ -100,7 +100,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (this.field_b != null &&
           this.field_b.field_d) {
           var2 = 0;
-          if (!(this.field_b instanceof ce)) {
+          if (!(this.field_b instanceof FindDragonDialog)) {
             if (this.field_b instanceof DungeonConfirmationDialog) {
               var6 = (DungeonConfirmationDialog) (this.field_b);
               stackIn_24_0 = (!var6.field_r) ? 0 : 1;
@@ -110,12 +110,12 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
               }
             }
           } else {
-            var5 = (ce) (this.field_b);
+            var5 = (FindDragonDialog) (this.field_b);
             if (var5.field_u != null) {
               ri.a(var5.field_u.toString(), -109);
             }
           }
-          this.field_b.c(-123);
+          this.field_b.disposeDialogWidgets(-123);
           this.field_b = null;
           if (var2 != 0) {
             this.field_b = (DungeonModalDialog) ((Object) new DungeonLoginDialog(RaiderSelectionWidget.field_Q, li.field_j));
@@ -813,7 +813,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           if (DefaultTextWidgetRenderer.field_s != wf.field_w) {
             if (ic.field_y == DefaultTextWidgetRenderer.field_s &&
               !ScrollableWidgetContainer.c(true)) {
-              this.field_b = (DungeonModalDialog) ((Object) new ce(CrossfadingMidiPcmStream.field_u.toLowerCase()));
+              this.field_b = (DungeonModalDialog) ((Object) new FindDragonDialog(CrossfadingMidiPcmStream.field_u.toLowerCase()));
             }
           } else {
             if (ScrollableWidgetContainer.c(true)) {
@@ -849,7 +849,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         if (var2 != -1 &&
           0 != CombatState.field_r) {
-          hi.field_c.a(1, CombatState.field_r);
+          hi.field_c.handleWidgetMouseWheel(1, CombatState.field_r);
         }
         if (param0 != 5458) {
           var8 = (RenownRankingEntry) null;

@@ -28,7 +28,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var3 = TextLineMetrics.field_f[this.field_B][param1];
         var4 = RichTextWidget.b(param1, this.field_B, param0);
         var5 = qd.a(param1, 380, this.field_B);
-        var6 = o.a(this.field_B, (byte) 122, param1);
+        var6 = DungeonSoundEffectPlayback.a(this.field_B, (byte) 122, param1);
         var7 = ImageProducerRasterBuffer.a(param1, this.field_B, -96);
         if (!ke.a(105, var3) &&
           this.field_B != 3) {
@@ -60,7 +60,7 @@ final class MenuScreen extends DungeonAssaultScreen {
     final void handleScreenKeyPress() {
         int stackIn_10_0 = 0;
         if (this.field_b != null) {
-          this.field_b.b(false);
+          this.field_b.handleDialogKey(false);
           return;
         }
         if (DualLinkNode.field_k &&
@@ -75,7 +75,7 @@ final class MenuScreen extends DungeonAssaultScreen {
 
     private final int a(int param0, int param1) {
         int var3 = -74 % ((58 - param1) / 60);
-        return o.a(this.field_B, (byte) 109, param0);
+        return DungeonSoundEffectPlayback.a(this.field_B, (byte) 109, param0);
     }
 
     private final void c(int param0, int param1, int param2, int param3, int param4) {
@@ -126,7 +126,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (8 != mn.field_b &&
           mn.field_b != 9) {
           le.field_f.draw(4 + var3, -28 + var2);
-          e.field_j.draw(var3 + 198, -28 + var2);
+          PlainTextTooltip.field_j.draw(var3 + 198, -28 + var2);
           CipherPacketBuffer.field_w.draw(var3 + 214, (-3 + this.field_x.field_i) * TextLineMetrics.field_d[this.field_B] + (var2 - 5));
           oj.field_a.draw(var3 + 4, 293 + var2);
         } else {
@@ -155,7 +155,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           this.b(false, -11931);
         }
         if (this.field_b != null) {
-          this.field_b.a((byte) -61);
+          this.field_b.renderDialogBackgroundBuffer((byte) -61);
         }
         oe.field_m.h(24, 383);
         oe.field_m.j(560, 383);
@@ -185,7 +185,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         if (this.field_b != null) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
-          this.field_b.b(-113);
+          this.field_b.drawDialog(-113);
         }
         oh.a((byte) 113);
         this.field_r.d();
@@ -387,7 +387,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         IntroSequenceScreen.field_s = null;
         this.field_u = null;
         if (HorizontalScrollbar.field_E != null) {
-          HorizontalScrollbar.field_E.b((byte) 30);
+          HorizontalScrollbar.field_E.detachWidget((byte) 30);
           HorizontalScrollbar.field_E = null;
         }
         if (nj.field_f != null) {
@@ -578,7 +578,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         if (null != HorizontalScrollbar.field_E &&
           HorizontalScrollbar.field_E.field_w) {
-          HorizontalScrollbar.field_E.d(0);
+          HorizontalScrollbar.field_E.drawWidgetAtHorizontalOffset(0);
         }
         if (GameAppletShell.field_f == -1) {
           stackIn_31_0 = ak.field_n;
@@ -707,7 +707,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         var7 = RichTextWidget.b(param0, this.field_B, false);
         var8 = qd.a(param0, 380, this.field_B);
-        var9 = o.a(this.field_B, (byte) 105, param0);
+        var9 = DungeonSoundEffectPlayback.a(this.field_B, (byte) 105, param0);
         if (var4 == 13 ||
           var4 == 14) {
           var6 = 120 + IterableNodeHashTable.field_b;
@@ -805,12 +805,12 @@ final class MenuScreen extends DungeonAssaultScreen {
         var15 = DungeonAssault.field_K;
         super.initializeScreen(param0);
         if (this.field_B == 0) {
-          o.a(121);
+          DungeonSoundEffectPlayback.a(121);
           if (ScrollableWidgetContainer.c(true)) {
             gm.field_d = null;
           }
         }
-        DungeonLoginDialog.a((byte) 121, lf.field_w);
+        DungeonLoginDialog.a((byte) 121, SaveChangesDialog.field_w);
         stackIn_6_0 = (this.field_x.field_i > 0) ? 0 : -1;
         var2 = stackIn_6_0;
         if (-1 != this.field_x.field_b) {
@@ -988,7 +988,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           this.field_b.field_d) {
           var5 = (DungeonConfirmationDialog) (this.field_b);
           var3 = var5.field_r ? 1 : 0;
-          this.field_b.c(-121);
+          this.field_b.disposeDialogWidgets(-121);
           this.field_b = null;
           if (var3 == 0) {
             stackIn_44_0 = (!ve.a(false)) ? 0 : 12;

@@ -17,7 +17,7 @@ final class EmailValidationError {
         var2 = DungeonAssault.field_K;
         try {
           if (SecondaryNodeDequeIterator.field_l != null &&
-            fc.field_d == uo.field_f.length - 1) {
+            RaiderDetailsTooltip.field_d == uo.field_f.length - 1) {
             if (SecondaryNodeDequeIterator.field_l != bl.field_l) {
               RaiderDefinition.field_f = mf.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
               bl.field_l = SecondaryNodeDequeIterator.field_l;
@@ -33,7 +33,7 @@ final class EmailValidationError {
           SecondaryNodeDeque.a(32, ArchiveRequest.field_w, ProgressDialog.field_kb, MenuScreen.field_w);
           SoftwareRasterizer.saveClip(ib.field_a);
           SoftwareRasterizer.setClip(ArchiveRequest.field_w, MenuScreen.field_w, ArchiveRequest.field_w + 200, ProgressDialog.field_kb + MenuScreen.field_w + 3);
-          if (-1 == ce.field_p) {
+          if (-1 == FindDragonDialog.field_p) {
             bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!bl.field_k) {
@@ -55,7 +55,7 @@ final class EmailValidationError {
           SoftwareRasterizer.restoreClip(ib.field_a);
           var3 = (DungeonWidget) (pp.field_K.beginBackward(param0 ^ -24172));
           while (var3 != null) {
-            var3.d(0);
+            var3.drawWidgetAtHorizontalOffset(0);
             var3 = (DungeonWidget) (pp.field_K.nextBackward(4));
           }
           return;

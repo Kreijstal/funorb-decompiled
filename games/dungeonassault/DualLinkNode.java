@@ -115,10 +115,10 @@ class DualLinkNode extends IntrusiveNode {
           kd.field_c = 0;
         }
         uo.field_f = le.field_b[kd.field_c];
-        if (!(fc.field_d <= uo.field_f.length)) {
-          fc.field_d = 0;
+        if (!(RaiderDetailsTooltip.field_d <= uo.field_f.length)) {
+          RaiderDetailsTooltip.field_d = 0;
         }
-        KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+        KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
     }
 
     final void unlinkSecondary(byte param0) {

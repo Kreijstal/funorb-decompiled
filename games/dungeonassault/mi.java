@@ -120,7 +120,7 @@ final class mi {
     }
 
     final static void a(int param0) {
-        lf.field_w = dk.a(120, 1, "da_title3");
+        SaveChangesDialog.field_w = dk.a(120, 1, "da_title3");
         jd.field_o = dk.a(170, 1, "da_intro");
         CipherPacketBuffer.field_u = dk.a(150, 1, "da_highscores");
         gh.field_d = dk.a(110, 1, "da_ingame_battle");

@@ -95,7 +95,7 @@ final class ob extends ok {
           }
           if (0 < var8 &&
             0 < var7) {
-            o.a(var8, 0, SoftwareRasterizer.field_b, var6, param0.field_B, var7, param2, var5_int, 0, var9, var10);
+            DungeonSoundEffectPlayback.a(var8, 0, SoftwareRasterizer.field_b, var6, param0.field_B, var7, param2, var5_int, 0, var9, var10);
             return;
           }
           return;

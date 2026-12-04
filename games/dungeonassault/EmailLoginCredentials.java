@@ -7,7 +7,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     static int field_m;
     static String field_l;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeLoginCredentials(PacketBuffer param0, byte param1) {
         if (param1 >= -5) {
           return;
         }
@@ -51,7 +51,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int var3 = DungeonAssault.field_K;
         IndexedSprite[] var1 = new IndexedSprite[dk.field_d];
         for (var2 = 0; dk.field_d > var2; var2++) {
-          var1[var2] = new IndexedSprite(ce.field_x, tb.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], ub.field_q[var2], uo.field_b);
+          var1[var2] = new IndexedSprite(FindDragonDialog.field_x, tb.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], ub.field_q[var2], uo.field_b);
         }
         if (param0 <= -62) {
           sb.a(500);
@@ -62,7 +62,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return var1;
     }
 
-    final fd b(int param0) {
+    final fd getLoginRequestType(int param0) {
         int var2 = -64 / ((param0 + 56) / 41);
         return pe.field_j;
     }

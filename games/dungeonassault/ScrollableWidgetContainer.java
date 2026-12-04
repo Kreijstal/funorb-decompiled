@@ -86,7 +86,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawWidgetBackground(int param0, int param1, byte param2) {
         if (!this.field_N) {
           return;
         }
@@ -94,16 +94,16 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         this.field_U = fa.a(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
         this.field_Q = fa.a(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
         int var4 = 83 % ((param2 - 41) / 61);
-        super.a(param0, param1, (byte) -87);
+        super.drawWidgetBackground(param0, param1, (byte) -87);
         if (this.field_T.field_w) {
-          this.field_T.a(param0, param1, (byte) 122);
+          this.field_T.drawWidgetBackground(param0, param1, (byte) 122);
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
-        this.field_T.e(0, param1 - this.field_q, 105);
-        this.field_T.a(param0, 8, -4 + param2);
-        super.a(false, param1, param2);
+    final void resizeWidget(boolean param0, int param1, int param2) {
+        this.field_T.translateWidget(0, param1 - this.field_q, 105);
+        this.field_T.resizeWidget(param0, 8, -4 + param2);
+        super.resizeWidget(false, param1, param2);
     }
 
     private final void e(byte param0) {
@@ -161,7 +161,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
             if (this.field_J != null) {
               var5 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var5 != null) {
-                var5.e(var4, 0, 101);
+                var5.translateWidget(var4, 0, 101);
                 var5 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
@@ -171,7 +171,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
             if (null != this.field_J) {
               var7 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var7 != null) {
-                var7.e(this.field_O, 0, 77);
+                var7.translateWidget(this.field_O, 0, 77);
                 var7 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
@@ -195,15 +195,15 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         }
     }
 
-    final void e(int param0, int param1, int param2) {
-        this.field_T.e(param0, param1, 75);
+    final void translateWidget(int param0, int param1, int param2) {
+        this.field_T.translateWidget(param0, param1, 75);
         if (param2 <= 69) {
           return;
         }
-        super.e(param0, param1, 121);
+        super.translateWidget(param0, param1, 121);
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -214,9 +214,9 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           return;
         }
         this.e(66);
-        super.b(param0, param1, param2);
+        super.drawWidget(param0, param1, param2);
         if (this.field_T.field_w) {
-          this.field_T.b(param0, param1 + 0, param2);
+          this.field_T.drawWidget(param0, param1 + 0, param2);
         }
         var4 = param0 + this.field_t;
         var5 = this.field_i + param2;
@@ -236,13 +236,13 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         SoftwareRasterizer.restoreClip(this.field_B);
     }
 
-    final void a(int param0, int param1) {
-        this.field_T.a(param0, param1);
+    final void handleWidgetMouseWheel(int param0, int param1) {
+        this.field_T.handleWidgetMouseWheel(param0, param1);
     }
 
     final void a(DungeonWidget param0, byte param1) {
         try {
-          param0.e(10 + this.field_O, 0, 79);
+          param0.translateWidget(10 + this.field_O, 0, 79);
           if (param1 > -27) {
             String var4 = (String) null;
             ScrollableWidgetContainer.a(-69, (String) null);
@@ -526,19 +526,19 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         dm.field_a[var5].drawSilhouette(param1, param0 + 1, param4);
     }
 
-    final DungeonWidget a(int param0, int param1, int param2) {
+    final DungeonWidget findWidgetAt(int param0, int param1, int param2) {
         DungeonWidget var4 = null;
         if (param0 > -10) {
-          this.e(-111, 75, 17);
+          this.translateWidget(-111, 75, 17);
         }
         if (this.field_w &&
           this.field_T.field_w) {
-          var4 = this.field_T.a(-19, param1, param2);
+          var4 = this.field_T.findWidgetAt(-19, param1, param2);
           if (var4 != null) {
             return var4;
           }
         }
-        return super.a(-65, param1, param2);
+        return super.findWidgetAt(-65, param1, param2);
     }
 
     ScrollableWidgetContainer(int param0, int param1, int param2, int param3) {
@@ -547,9 +547,9 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         this.e((byte) -40);
     }
 
-    final void b(byte param0) {
-        this.field_T.b(param0);
-        super.b((byte) 30);
+    final void detachWidget(byte param0) {
+        this.field_T.detachWidget(param0);
+        super.detachWidget((byte) 30);
     }
 
     static {

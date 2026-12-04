@@ -96,32 +96,32 @@ abstract class DungeonWidget extends IntrusiveNode {
         return stackIn_10_0;
     }
 
-    void b(byte param0) {
+    void detachWidget(byte param0) {
         if (param0 != 30) {
-          this.d(-28, 91, -122);
+          this.handleWidgetDrag(-28, 91, -122);
         }
         this.unlink(false);
     }
 
-    final void d(int param0) {
-        this.b(param0, param0 ^ 8187, 0);
+    final void drawWidgetAtHorizontalOffset(int param0) {
+        this.drawWidget(param0, param0 ^ 8187, 0);
     }
 
-    final void a(int param0) {
+    final void drawWidgetBackgroundAtOrigin(int param0) {
         if (param0 < 60) {
           this.field_v = -29;
         }
-        this.a(0, 0, (byte) 124);
+        this.drawWidgetBackground(0, 0, (byte) 124);
     }
 
-    void a(boolean param0, int param1, int param2) {
-        this.c(2, param2, param1);
+    void resizeWidget(boolean param0, int param1, int param2) {
+        this.setAnchoredWidgetSize(2, param2, param1);
         if (param0) {
-          this.b(-54, -3, 63);
+          this.drawWidget(-54, -3, 63);
         }
     }
 
-    final void b(int param0, int param1, byte param2) {
+    final void moveWidgetTo(int param0, int param1, byte param2) {
         if (param0 == this.field_t &&
           param1 == this.field_i) {
           return;
@@ -132,7 +132,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         if (0 != (1 & this.field_v)) {
           this.field_t = this.field_t + this.field_q;
         }
-        this.e(-this.field_i + param1, param0 - this.field_t, 108);
+        this.translateWidget(-this.field_i + param1, param0 - this.field_t, 108);
         if (0 != (this.field_v & 2)) {
           this.field_i = this.field_i - this.field_x;
         }
@@ -144,7 +144,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         }
     }
 
-    void b(int param0, int param1, int param2) {
+    void drawWidget(int param0, int param1, int param2) {
         if (param1 != 8187) {
           this.field_p = 99;
         }
@@ -187,32 +187,32 @@ abstract class DungeonWidget extends IntrusiveNode {
         }
     }
 
-    void d(int param0, int param1, int param2) {
+    void handleWidgetDrag(int param0, int param1, int param2) {
         if (param1 != 128) {
           this.field_q = 96;
         }
     }
 
-    void a(int param0, int param1, byte param2) {
+    void drawWidgetBackground(int param0, int param1, byte param2) {
         int var4 = -24 % ((41 - param2) / 61);
     }
 
-    void a(int param0, int param1) {
+    void handleWidgetMouseWheel(int param0, int param1) {
         if (param0 != 1) {
-          DungeonWidget.a((byte) -122, true);
+          DungeonWidget.pollLoginSocketConnection((byte) -122, true);
         }
         if (null != this.field_r) {
-          this.field_r.a(1, param1);
+          this.field_r.handleWidgetMouseWheel(1, param1);
         }
     }
 
-    void a(int param0, byte param1, int param2) {
+    void handleWidgetClick(int param0, byte param1, int param2) {
         if (param1 > -59) {
           this.field_p = -18;
         }
     }
 
-    void e(int param0, int param1, int param2) {
+    void translateWidget(int param0, int param1, int param2) {
         this.field_i = this.field_i + param0;
         if (param2 <= 69) {
           this.field_p = -102;
@@ -220,7 +220,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         this.field_t = this.field_t + param1;
     }
 
-    private final void c(int param0, int param1, int param2) {
+    private final void setAnchoredWidgetSize(int param0, int param1, int param2) {
         if ((param0 & this.field_v) != 0) {
           this.field_i = this.field_i + (-param1 + this.field_x);
         }
@@ -256,7 +256,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         return var1;
     }
 
-    final static boolean a(byte param0, boolean param1) {
+    final static boolean pollLoginSocketConnection(byte param0, boolean param1) {
         try {
           CipherPacketBuffer var5 = null;
           CipherPacketBuffer var6 = null;
@@ -301,7 +301,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         }
     }
 
-    DungeonWidget a(int param0, int param1, int param2) {
+    DungeonWidget findWidgetAt(int param0, int param1, int param2) {
         if (this.containsPointer((byte) 114, param1, param2)) {
           return this;
         }
@@ -313,7 +313,7 @@ abstract class DungeonWidget extends IntrusiveNode {
 
     DungeonWidget(int param0, int param1, int param2, int param3, int param4) {
         this(param0, param1, param4);
-        this.c(2, param3, param2);
+        this.setAnchoredWidgetSize(2, param3, param2);
     }
 
     private DungeonWidget(int param0, int param1, int param2) {

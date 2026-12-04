@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc extends DungeonTooltip {
+final class RaiderDetailsTooltip extends DungeonTooltip {
     static int[] field_g;
     private Raider field_f;
     static String field_e;
@@ -13,7 +13,7 @@ final class fc extends DungeonTooltip {
     static String field_l;
     static String field_j;
 
-    private final RgbSprite a(int param0, int param1) {
+    private final RgbSprite renderRaiderDetailsSprite(int param0, int param1) {
         int var14 = 0;
         int var15 = 0;
         int stackIn_6_0 = 0;
@@ -193,8 +193,8 @@ final class fc extends DungeonTooltip {
         return 0 <= param0 ? true : false;
     }
 
-    final void a(int param0, AnimatedTooltipDisplay param1) {
-        RgbSprite var3 = this.a(16777215, -40 + param1.field_b);
+    final void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1) {
+        RgbSprite var3 = this.renderRaiderDetailsSprite(16777215, -40 + param1.field_b);
         if (param0 != 0) {
           return;
         }
@@ -205,7 +205,7 @@ final class fc extends DungeonTooltip {
         }
     }
 
-    final RgbSprite b(byte param0) {
+    final RgbSprite renderTooltipSprite(byte param0) {
         String var6_ref_String = null;
         String[] var13 = null;
         String var14 = null;
@@ -346,7 +346,7 @@ final class fc extends DungeonTooltip {
         }
     }
 
-    fc(CombatState param0, Raider param1) {
+    RaiderDetailsTooltip(CombatState param0, Raider param1) {
         try {
           this.field_f = param1;
           this.field_i = param0;
@@ -356,7 +356,7 @@ final class fc extends DungeonTooltip {
         }
     }
 
-    fc(RaiderDefinition param0) {
+    RaiderDetailsTooltip(RaiderDefinition param0) {
         try {
           this.field_k = param0;
           this.field_i = null;

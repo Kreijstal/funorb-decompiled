@@ -108,14 +108,14 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(int param0) {
-        super.b(-81);
+    final void drawDialog(int param0) {
+        super.drawDialog(-81);
         int var2 = 78 / ((41 - param0) / 63);
         int var3 = 60 + this.field_j;
         la.field_b.drawParagraph(this.field_m, 40 + this.field_k, var3, -80 + this.field_a, -16 + this.field_i + (this.field_j - var3 - (jm.field_i.field_v >> 1)), 16777215, -1, 1, 1, la.field_b.field_H);
     }
 
-    final void b(byte param0) {
+    final void buildDialogBackground(byte param0) {
         int var3_int = 0;
         NormalMappedSprite var16 = null;
         RgbSprite var14 = null;
@@ -242,9 +242,9 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         }
     }
 
-    final void a(boolean param0) {
+    final void processDialogPointerInput(boolean param0) {
         if (!param0) {
-          super.a(param0);
+          super.processDialogPointerInput(param0);
           if (DefaultTextWidgetRenderer.field_s != null) {
             this.field_d = true;
             this.field_r = this.field_n == DefaultTextWidgetRenderer.field_s ? true : false;
@@ -252,7 +252,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           return;
         }
         field_o = (RgbSprite) null;
-        super.a(param0);
+        super.processDialogPointerInput(param0);
         if (DefaultTextWidgetRenderer.field_s != null) {
           this.field_d = true;
           this.field_r = this.field_n == DefaultTextWidgetRenderer.field_s ? true : false;

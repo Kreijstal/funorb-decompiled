@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lf extends DungeonModalDialog {
+final class SaveChangesDialog extends DungeonModalDialog {
     private String field_r;
     static RgbSprite field_x;
     static u[] field_y;
@@ -16,12 +16,12 @@ final class lf extends DungeonModalDialog {
     static String field_m;
     static String field_q;
 
-    final void a(boolean param0) {
+    final void processDialogPointerInput(boolean param0) {
         boolean stackIn_7_1 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          super.a(param0);
+          super.processDialogPointerInput(param0);
           if (DefaultTextWidgetRenderer.field_s != null) {
             stackIn_7_1 = (DefaultTextWidgetRenderer.field_s == this.field_o);
             this.field_u = stackIn_7_1;
@@ -51,16 +51,16 @@ final class lf extends DungeonModalDialog {
         }
     }
 
-    lf(String param0, String param1) {
+    SaveChangesDialog(String param0, String param1) {
         this(param0, param1, 300);
     }
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         int var3 = 0;
         int var4 = 0;
         try {
           int var2_int = -31 / ((param0 - 41) / 63);
-          super.b(-91);
+          super.drawDialog(-91);
           var3 = this.field_k + (this.field_a >> 1);
           var4 = this.field_j + 10;
           IntrusiveNode.field_c.drawCentred(this.field_t, var3, IntrusiveNode.field_c.field_H + var4, 16777215, -1);
@@ -71,7 +71,7 @@ final class lf extends DungeonModalDialog {
         }
     }
 
-    private lf(String param0, String param1, int param2) {
+    private SaveChangesDialog(String param0, String param1, int param2) {
         RuntimeException runtimeException = null;
         int var4_int = 0;
         RuntimeException stackIn_6_0 = null;
@@ -175,7 +175,7 @@ final class lf extends DungeonModalDialog {
           }
           if (var2 != 1) {
             if (param0 != 123) {
-              lf.d((byte) 37);
+              SaveChangesDialog.d((byte) 37);
             }
             if (var2 == 2) {
               if (ke.field_d == 1) {
@@ -203,7 +203,7 @@ final class lf extends DungeonModalDialog {
           }
           if (DungeonLoginDialog.field_v == null) {
             DungeonLoginDialog.field_v = new tb(128);
-            o.field_m = 0;
+            DungeonSoundEffectPlayback.field_m = 0;
           }
           var3Lifetime1 = var1.readString(-127);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -221,8 +221,8 @@ final class lf extends DungeonModalDialog {
           if (null == var6_ref) {
             var6_ref = new bo();
             DungeonLoginDialog.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
-            fieldTemp$1 = o.field_m;
-            o.field_m = o.field_m + 1;
+            fieldTemp$1 = DungeonSoundEffectPlayback.field_m;
+            DungeonSoundEffectPlayback.field_m = DungeonSoundEffectPlayback.field_m + 1;
             var6_ref.field_Ib = fieldTemp$1;
             jm.field_f.addFirst(var6_ref, false);
           }

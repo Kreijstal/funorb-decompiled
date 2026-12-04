@@ -21,14 +21,14 @@ final class lk extends DungeonImageButton {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         if (param1 == 8187) {
           var4 = param0 + this.field_t;
           var5 = this.field_i + param2;
           SpriteAnimationPlayer.field_l[this.field_O].a(20 + var5, 30 + var4, true, 30);
-          super.b(param0, param1 ^ 0, param2);
+          super.drawWidget(param0, param1 ^ 0, param2);
           return;
         }
     }
@@ -415,7 +415,7 @@ final class lk extends DungeonImageButton {
         System.gc();
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawWidgetBackground(int param0, int param1, byte param2) {
         int var6 = 0;
         int var8 = DungeonAssault.field_K;
         int var4 = this.field_t + param0;

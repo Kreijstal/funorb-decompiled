@@ -76,9 +76,9 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         return -1;
     }
 
-    final void a(boolean param0) {
+    final void processDialogPointerInput(boolean param0) {
         int var2 = 0;
-        super.a(param0);
+        super.processDialogPointerInput(param0);
         if (null != DefaultTextWidgetRenderer.field_s) {
           this.field_s = DefaultTextWidgetRenderer.field_s == this.field_m ? true : false;
           this.field_d = true;
@@ -91,7 +91,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -103,7 +103,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         int var7Lifetime2;
         int var7Lifetime3;
         int var8Lifetime1;
-        super.b(117);
+        super.drawDialog(117);
         int var2 = (this.field_a >> 1) + this.field_k;
         int var3 = 10 + this.field_j;
         IntrusiveNode.field_c.drawCentred(this.field_p, var2, var3 + IntrusiveNode.field_c.field_H, 16777215, -1);

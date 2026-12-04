@@ -143,7 +143,7 @@ final class u extends DungeonImageButton {
           var16 = rb.a(16, var12, 255, (byte) 99);
           var17 = rb.a(16, var12, 16711680, (byte) -128);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 106, var16);
-          this.field_n = (DungeonTooltip) ((Object) new fc(this.field_Q));
+          this.field_n = (DungeonTooltip) ((Object) new RaiderDetailsTooltip(this.field_Q));
           if (var10 == 0) {
             return;
           }
@@ -212,7 +212,7 @@ final class u extends DungeonImageButton {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var4 = -3 + this.field_t + param0;
         int var5 = -3 + (param2 + this.field_i);
         int var6 = this.field_q + var4 + 5;
@@ -230,7 +230,7 @@ final class u extends DungeonImageButton {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(var4, var5, 5 + this.field_q, this.field_x + 5, 0, 128);
-        super.b(param0, param1, param2);
+        super.drawWidget(param0, param1, param2);
         RgbSprite var13 = null == this.field_Q.field_e ? null : this.field_Q.field_e.a(40, 0, 40, 0);
         RgbSprite var8 = var13;
         int var9 = this.field_x + var5 - 2 - 40;

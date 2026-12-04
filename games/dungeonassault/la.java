@@ -80,7 +80,7 @@ final class la {
         }
         this.field_a = ScreenPoint.field_d;
         this.field_d = AnimatedTooltipDisplay.field_t;
-        this.field_m = ce.field_w;
+        this.field_m = FindDragonDialog.field_w;
         this.field_k = ac.field_l;
     }
 

@@ -308,13 +308,13 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (!param0) {
             return 0;
           }
-          o.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
-          if (o.field_i.isActivationRequested(50)) {
-            if (o.field_i.field_b == 0) {
+          DungeonSoundEffectPlayback.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
+          if (DungeonSoundEffectPlayback.field_i.isActivationRequested(50)) {
+            if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               stackIn_64_0 = 3;
               return stackIn_64_0;
             }
-            if (o.field_i.field_b == 1) {
+            if (DungeonSoundEffectPlayback.field_i.field_b == 1) {
               stackIn_68_0 = 2;
               return stackIn_68_0;
             }
@@ -324,13 +324,13 @@ final class AchievementIconEntry extends IntrusiveNode {
               stackIn_84_0 = 0;
               return stackIn_84_0;
             }
-            o.field_i.handleArrowNavigation(0, (byte) -107);
-            if (o.field_i.isActivationRequested(-76)) {
-              if (o.field_i.field_b == 0) {
+            DungeonSoundEffectPlayback.field_i.handleArrowNavigation(0, (byte) -107);
+            if (DungeonSoundEffectPlayback.field_i.isActivationRequested(-76)) {
+              if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
                 stackIn_74_0 = 3;
                 return stackIn_74_0;
               }
-              if (o.field_i.field_b == 1) {
+              if (DungeonSoundEffectPlayback.field_i.field_b == 1) {
                 stackIn_78_0 = 1;
                 return stackIn_78_0;
               }
@@ -360,7 +360,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (DebouncedFieldValidator.field_e != null &&
             gn.field_h == 20 &&
             param0 != null) {
-            DebouncedFieldValidator.field_e.a(param1 + 21, param0);
+            DebouncedFieldValidator.field_e.showTooltipInDisplay(param1 + 21, param0);
           }
           if (null == DebouncedFieldValidator.field_e) {
             gn.field_h = 0;

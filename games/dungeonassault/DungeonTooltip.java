@@ -14,9 +14,9 @@ abstract class DungeonTooltip {
         field_b = null;
     }
 
-    abstract void a(int param0, AnimatedTooltipDisplay param1);
+    abstract void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1);
 
-    abstract RgbSprite b(byte param0);
+    abstract RgbSprite renderTooltipSprite(byte param0);
 
     final static void drawTextPanelBackdrop(byte param0, int param1, int param2, int param3, int param4) {
         int var5_int = 0;

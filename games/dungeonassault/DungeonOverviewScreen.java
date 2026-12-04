@@ -35,7 +35,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         regionExit1: {
           var11 = (int[]) null;
-          if (o.a(FrameTimer.field_c, (int[]) null, var3, gm.field_d, true)) {
+          if (DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var3, gm.field_d, true)) {
             var12 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{CombatState.formatPlayerNameWithTitle((byte) 66, gm.field_d.field_w, CrossfadingMidiPcmStream.field_u)}, DungeonAssault.field_G, 30496);
             la.field_b.drawParagraph(var12, 70, 338, 270, 180, 16760960, -1, 1, 0, la.field_b.field_H + la.field_b.field_E);
             if (var10 == 0) {
@@ -52,7 +52,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                   var7 = -ok.field_z + var6;
                   if (bl.field_n.length > var7) {
                     var8_int = bl.field_n[var7];
-                    var9 = ib.a((byte) 6, 16760960, ce.field_o[var8_int]);
+                    var9 = ib.a((byte) 6, 16760960, FindDragonDialog.field_o[var8_int]);
                     var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, TextLayout.field_c, 30496);
                   }
                   if (var10 == 0) {
@@ -175,7 +175,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var6 = IntrusiveNode.field_c.stringWidth(var5);
         var7 = RichTextWidget.b(param1, 3, false);
         var8 = qd.a(param1, 380, 3);
-        var9 = o.a(3, (byte) 101, param1);
+        var9 = DungeonSoundEffectPlayback.a(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
         if (!ke.a(97, var4)) {
           var9 += 4;
@@ -285,7 +285,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               DefaultTextWidgetRenderer.field_s.field_u instanceof Integer) {
               var2_int = ((Integer) (DefaultTextWidgetRenderer.field_s.field_u)).intValue();
               var7 = (int[]) null;
-              if (o.a(FrameTimer.field_c, (int[]) null, var2_int, gm.field_d, true)) {
+              if (DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var2_int, gm.field_d, true)) {
                 gm.field_d.field_w = var2_int;
                 ac.field_B.writeCipheredByte((byte) -106, 59);
                 ac.field_B.writeByte(6, var2_int);
@@ -306,7 +306,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                 this.a((byte) 111, var9.field_u);
               }
             }
-            this.field_b.c(-123);
+            this.field_b.disposeDialogWidgets(-123);
             this.field_b = null;
           }
           break;
@@ -368,7 +368,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (param0 < 60) {
           this.b((byte) -57);
         }
-        var6 = o.a(3, (byte) 110, param1);
+        var6 = DungeonSoundEffectPlayback.a(3, (byte) 110, param1);
         var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
         if (ke.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
@@ -456,7 +456,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         while (!(decompiledNaturalLoopExit1 = (!(bl.field_n.length > var5_int)))) {
           var6_int = ok.field_z + var5_int;
           var11 = (int[]) null;
-          stackIn_5_0 = (!o.a(FrameTimer.field_c, (int[]) null, var6_int, gm.field_d, true)) ? 0 : 1;
+          stackIn_5_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_int, gm.field_d, true)) ? 0 : 1;
           var7 = stackIn_5_0;
           var17 = this.a(var3, var6_int, 32, var7 != 0);
           var3 = var3 + (3 + var17.field_x);
@@ -484,7 +484,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (Bzip2State.field_p.length > var5_int) {
             var6_intLifetime1 = var5_int + PackedBitSet.field_a;
             var12 = (int[]) null;
-            stackIn_16_0 = (!o.a(FrameTimer.field_c, (int[]) null, var6_intLifetime1, gm.field_d, true)) ? 0 : 1;
+            stackIn_16_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime1, gm.field_d, true)) ? 0 : 1;
             var7Lifetime1 = stackIn_16_0;
             var19 = this.a(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
             var3 = var3 + (var19.field_x + 3);
@@ -511,7 +511,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (Raider.field_m.length > var5_intLifetime1) {
             var6_intLifetime2 = uf.field_a + var5_intLifetime1;
             var13 = (int[]) null;
-            stackIn_29_0 = (!o.a(FrameTimer.field_c, (int[]) null, var6_intLifetime2, gm.field_d, true)) ? 0 : 1;
+            stackIn_29_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime2, gm.field_d, true)) ? 0 : 1;
             var7Lifetime2 = stackIn_29_0;
             var21 = this.a(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
             var3 = var3 + (var21.field_x + 3);
@@ -538,7 +538,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (var5_intLifetime2 < TextHotspotBounds.field_s.length) {
             var6_intLifetime3 = var5_intLifetime2 + gn.field_d;
             var14 = (int[]) null;
-            stackIn_41_0 = (!o.a(FrameTimer.field_c, (int[]) null, var6_intLifetime3, gm.field_d, true)) ? 0 : 1;
+            stackIn_41_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime3, gm.field_d, true)) ? 0 : 1;
             var7Lifetime3 = stackIn_41_0;
             var23 = this.a(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
             var3 = var3 + (var23.field_x + 3);
@@ -565,7 +565,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         while (!(decompiledNaturalLoopExit0 = (!(SecondaryNodeDequeIterator.field_j.length > var5_intLifetime3)))) {
           var6_intLifetime4 = cp.field_R + var5_intLifetime3;
           var15 = (int[]) null;
-          stackIn_54_0 = (!o.a(FrameTimer.field_c, (int[]) null, var6_intLifetime4, gm.field_d, true)) ? 0 : 1;
+          stackIn_54_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime4, gm.field_d, true)) ? 0 : 1;
           var7Lifetime4 = stackIn_54_0;
           var25 = this.a(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
           var3 = var3 + (3 + var25.field_x);
@@ -817,7 +817,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         TextLineMetrics.field_f[3] = nb.field_e;
         this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
-        DungeonLoginDialog.a((byte) 121, lf.field_w);
+        DungeonLoginDialog.a((byte) 121, SaveChangesDialog.field_w);
         jh.a(this.field_e);
         bf.a(false, -128);
         var7 = new int[4];
@@ -945,7 +945,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var5 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         scanLoop1: while (true) {
           if (var5 != null) {
-            var5.a(102);
+            var5.drawWidgetBackgroundAtOrigin(102);
             var5 = (DungeonWidget) (this.field_p.nextBackward(4));
             if (var7 == 0) {
               continue;
@@ -955,7 +955,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               break scanLoop1;
             }
           }
-          this.field_b.a((byte) -118);
+          this.field_b.renderDialogBackgroundBuffer((byte) -118);
           break;
         }
         oe.field_m.h(24, 383);
@@ -990,14 +990,14 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         var5Lifetime1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var5Lifetime1 != null) {
-          var5Lifetime1.d(0);
+          var5Lifetime1.drawWidgetAtHorizontalOffset(0);
           var5Lifetime1 = (DungeonWidget) (this.field_p.nextBackward(4));
           if (var7 != 0) {
             return;
           }
         }
         if (null != this.field_b) {
-          this.field_b.b(117);
+          this.field_b.drawDialog(117);
         }
         bf.field_m.a(320, 25, 1699);
         return;
@@ -1092,7 +1092,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           ld.field_b = !ld.field_b ? true : false;
         }
         if (null != this.field_b) {
-          this.field_b.b(false);
+          this.field_b.handleDialogKey(false);
           return;
         }
         this.field_w.handleVerticalNavigation(0);
@@ -1103,7 +1103,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (DungeonAssault.field_K == 0) {
           return;
         }
-        this.field_b.b(false);
+        this.field_b.handleDialogKey(false);
     }
 
     private final int a(int param0, int param1, byte param2) {
@@ -1120,7 +1120,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (TextLineMetrics.field_f[3].length <= var4) {
             return -1;
           }
-          var5 = o.a(3, (byte) 95, var4);
+          var5 = DungeonSoundEffectPlayback.a(3, (byte) 95, var4);
           stackIn_7_0 = sg.a(3, 3, var4);
           if (var6 != 0) {
             return stackIn_7_0 ? 1 : 0;

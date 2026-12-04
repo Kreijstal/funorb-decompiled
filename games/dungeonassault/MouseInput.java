@@ -22,7 +22,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         try {
           if (ib.field_f != null) {
-            fc.field_m = 0;
+            RaiderDetailsTooltip.field_m = 0;
             ak.field_k = param0.getX();
             NetworkArchiveRequest.field_C = param0.getY();
             kd.correctedCurrentTimeMillis(-2456);
@@ -71,7 +71,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (ib.field_f == null) {
             return;
           }
-          fc.field_m = 0;
+          RaiderDetailsTooltip.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
           dj.field_d = param0.getY();
           IsometricDungeonViewport.field_g = true;
@@ -103,7 +103,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ib.field_f != null) {
-            fc.field_m = 0;
+            RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = param0.getX();
             dj.field_d = param0.getY();
             IsometricDungeonViewport.field_g = true;
@@ -131,7 +131,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (null != ib.field_f) {
-            fc.field_m = 0;
+            RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = -1;
             dj.field_d = -1;
             IsometricDungeonViewport.field_g = true;
@@ -203,7 +203,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null == ib.field_f) {
             return;
           }
-          fc.field_m = 0;
+          RaiderDetailsTooltip.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
           dj.field_d = param0.getY();
           IsometricDungeonViewport.field_g = true;
@@ -257,7 +257,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         try {
           if (ib.field_f != null) {
-            fc.field_m = 0;
+            RaiderDetailsTooltip.field_m = 0;
             ua.field_a = 0;
             IsometricDungeonViewport.field_g = true;
             var2_int = param0.getModifiers();

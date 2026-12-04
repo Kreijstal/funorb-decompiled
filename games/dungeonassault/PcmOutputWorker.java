@@ -81,11 +81,11 @@ final class PcmOutputWorker implements Runnable {
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
               pe.field_l.queueWrite(var2.payload, false, 0, 13);
               ba.field_f = ba.field_f + 1;
-              ce.field_s = kd.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
+              FindDragonDialog.field_s = kd.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
             }
             if (ba.field_f == 3) {
               if (0 >= pe.field_l.availableBytes(0)) {
-                if (kd.correctedCurrentTimeMillis(-2456) > ce.field_s) {
+                if (kd.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
                   stackIn_29_0 = dl.a(param0 - 5, -2);
                   return stackIn_29_0;
                 }

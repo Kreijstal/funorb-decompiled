@@ -34,7 +34,7 @@ class DungeonImageButton extends DungeonWidget {
         }
     }
 
-    void b(int param0, int param1, int param2) {
+    void drawWidget(int param0, int param1, int param2) {
         int stackIn_6_0 = 0;
         int stackIn_32_0 = 0;
         int var4;
@@ -190,11 +190,11 @@ class DungeonImageButton extends DungeonWidget {
         return;
     }
 
-    final static o playDungeonSoundEffect(int param0, cf param1) {
+    final static DungeonSoundEffectPlayback playDungeonSoundEffect(int param0, cf param1) {
         fa var2 = null;
         RuntimeException var2_ref = null;
         cf var3 = null;
-        o stackIn_3_0 = null;
+        DungeonSoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -205,7 +205,7 @@ class DungeonImageButton extends DungeonWidget {
             DungeonImageButton.playDungeonSoundEffect(119, (cf) null);
           }
           var2 = cf.a(100, param1.field_e, param1.field_a);
-          stackIn_3_0 = new o(var2, param1.field_a);
+          stackIn_3_0 = new DungeonSoundEffectPlayback(var2, param1.field_a);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -223,7 +223,7 @@ class DungeonImageButton extends DungeonWidget {
 
     final static void a(int param0, int param1, int param2, boolean param3) {
         g.field_Hb = param0;
-        if (fc.a(mn.field_b, (byte) -123)) {
+        if (RaiderDetailsTooltip.a(mn.field_b, (byte) -123)) {
           bf.field_f[mn.field_b].releaseScreenResources();
         }
         DungeonImageButton.playDungeonSoundEffect(64, MouseInput.field_f);
@@ -231,8 +231,8 @@ class DungeonImageButton extends DungeonWidget {
         DiskArchiveRequest.field_G = new vj(0, param1, 640, 480, 64);
         mn.field_b = param2;
         Bzip2State.field_z = param2;
-        bd.field_f = 0;
-        if (!fc.a(Bzip2State.field_z, (byte) -123)) {
+        RoomDetailsTooltip.field_f = 0;
+        if (!RaiderDetailsTooltip.a(Bzip2State.field_z, (byte) -123)) {
           if (Bzip2State.field_z != -1) {
             return;
           }
@@ -261,11 +261,11 @@ class DungeonImageButton extends DungeonWidget {
           this.field_z = param1;
           this.field_K = param1;
           stackIn_3_1 = !(param0);
-          super.a(stackIn_3_1, this.field_K.field_y, this.field_K.field_v);
+          super.resizeWidget(stackIn_3_1, this.field_K.field_y, this.field_K.field_v);
           if (param0) {
             return;
           }
-          this.a(127, (byte) 31, -35);
+          this.handleWidgetClick(127, (byte) 31, -35);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -281,7 +281,7 @@ class DungeonImageButton extends DungeonWidget {
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void resizeWidget(boolean param0, int param1, int param2) {
         if (param0) {
           this.field_F = true;
           throw new RuntimeException("Unsupported");
@@ -324,11 +324,11 @@ class DungeonImageButton extends DungeonWidget {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void handleWidgetClick(int param0, byte param1, int param2) {
         int var5 = DungeonAssault.field_K;
         if (param1 >= -59) {
           this.field_K = (RgbSprite) null;
-          super.a(param0, (byte) -113, param2);
+          super.handleWidgetClick(param0, (byte) -113, param2);
           if (this.field_B) {
             if (this.field_M == null) {
               this.field_L = mo.field_a;
@@ -346,7 +346,7 @@ class DungeonImageButton extends DungeonWidget {
           this.field_M.a(this, -256);
           return;
         }
-        super.a(param0, (byte) -113, param2);
+        super.handleWidgetClick(param0, (byte) -113, param2);
         if (this.field_B) {
           if (this.field_M == null) {
             this.field_L = mo.field_a;

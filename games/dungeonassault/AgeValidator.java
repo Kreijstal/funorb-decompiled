@@ -214,7 +214,7 @@ final class AgeValidator extends TextFieldValidator {
             return;
           }
           DualLinkNode.field_m = new String[29];
-          DualLinkNode.field_m[0] = o.field_q.toUpperCase();
+          DualLinkNode.field_m[0] = DungeonSoundEffectPlayback.field_q.toUpperCase();
           DualLinkNode.field_m[1] = t.field_b.toUpperCase();
           DualLinkNode.field_m[2] = me.field_c.toUpperCase();
           DualLinkNode.field_m[3] = t.field_b.toUpperCase();
@@ -356,7 +356,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[8].field_F = var3_ref_StringLifetime7;
           }
           var3_ref_StringLifetime8 = StandardContentDialog.field_Cb;
-          var4Lifetime8 = fc.field_h;
+          var4Lifetime8 = RaiderDetailsTooltip.field_h;
           if (hp.field_b[9] != null) {
             hp.field_b[9].field_G = var4Lifetime8;
             hp.field_b[9].field_F = var3_ref_StringLifetime8;
@@ -379,7 +379,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[12].field_G = var4Lifetime11;
             hp.field_b[12].field_F = var3_ref_StringLifetime11;
           }
-          var3_ref_StringLifetime12 = lf.field_v;
+          var3_ref_StringLifetime12 = SaveChangesDialog.field_v;
           var4Lifetime12 = ba.field_a;
           if (null != hp.field_b[13]) {
             hp.field_b[13].field_F = var3_ref_StringLifetime12;
@@ -421,7 +421,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[19].field_F = var3_ref_StringLifetime18;
             hp.field_b[19].field_G = var4Lifetime18;
           }
-          var3_ref_StringLifetime19 = o.field_l;
+          var3_ref_StringLifetime19 = DungeonSoundEffectPlayback.field_l;
           var4Lifetime19 = DungeonTileState.field_k;
           if (null != hp.field_b[20]) {
             hp.field_b[20].field_F = var3_ref_StringLifetime19;
@@ -439,7 +439,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[22].field_F = var3_ref_StringLifetime21;
             hp.field_b[22].field_G = var4Lifetime21;
           }
-          var3_ref_StringLifetime22 = lf.field_p;
+          var3_ref_StringLifetime22 = SaveChangesDialog.field_p;
           var4Lifetime22 = gh.field_b;
           if (null != hp.field_b[23]) {
             hp.field_b[23].field_G = var4Lifetime22;
@@ -481,7 +481,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[29].field_G = var4Lifetime28;
             hp.field_b[29].field_F = var3_ref_StringLifetime28;
           }
-          var3_ref_StringLifetime29 = e.field_k;
+          var3_ref_StringLifetime29 = PlainTextTooltip.field_k;
           var4Lifetime29 = kj.field_i;
           if (hp.field_b[30] != null) {
             hp.field_b[30].field_G = var4Lifetime29;
@@ -551,7 +551,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[4].field_z = var3_ref_StringLifetime38;
             gh.field_i[4].field_t = var4Lifetime38;
           }
-          var3_ref_StringLifetime39 = ce.field_m;
+          var3_ref_StringLifetime39 = FindDragonDialog.field_m;
           var4Lifetime39 = fj.field_b;
           var5Lifetime5 = (String) null;
           if (null != gh.field_i[5]) {
@@ -611,7 +611,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[11].field_t = var4Lifetime45;
           }
           var3_ref_StringLifetime46 = sm.field_a;
-          var4Lifetime46 = e.field_i;
+          var4Lifetime46 = PlainTextTooltip.field_i;
           var5Lifetime12 = fb.field_e;
           if (null != gh.field_i[12]) {
             gh.field_i[12].field_z = var3_ref_StringLifetime46;
@@ -1097,7 +1097,7 @@ final class AgeValidator extends TextFieldValidator {
             var5 = Bzip2State.field_e.maxLineWidth(var14, PackedBitSet.field_b);
             var6Lifetime1 = Bzip2State.field_e.textHeight(var14, PackedBitSet.field_b, Bzip2State.field_e.field_E + Bzip2State.field_e.field_H);
             var7Lifetime1 = (-var5 + PackedBitSet.field_b) / 2 + IsometricDungeonViewport.field_m;
-            var8 = (-var6Lifetime1 + e.field_d) / 2 + cb.field_b;
+            var8 = (-var6Lifetime1 + PlainTextTooltip.field_d) / 2 + cb.field_b;
             var5 += 6;
             var7Lifetime1 -= 3;
             var6Lifetime1 += 6;
@@ -1141,7 +1141,7 @@ final class AgeValidator extends TextFieldValidator {
             MenuScreen.field_z.normalizeCanvas();
             var9 = new RgbSprite(MenuScreen.field_z.field_E, MenuScreen.field_z.field_G);
             var9.bindAsRenderTarget();
-            Bzip2State.field_e.drawParagraph(var14, IsometricDungeonViewport.field_m, cb.field_b, PackedBitSet.field_b, e.field_d, 16777215, -1, 1, 1, Bzip2State.field_e.field_H + Bzip2State.field_e.field_E);
+            Bzip2State.field_e.drawParagraph(var14, IsometricDungeonViewport.field_m, cb.field_b, PackedBitSet.field_b, PlainTextTooltip.field_d, 16777215, -1, 1, 1, Bzip2State.field_e.field_H + Bzip2State.field_e.field_E);
             StripedProgressWidget.a(1, 3, var9.field_E, var9, 0, var9.field_G, 0, false);
             MenuScreen.field_z.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -1207,12 +1207,12 @@ final class AgeValidator extends TextFieldValidator {
             MouseWheelInput.field_g != null) {
             AsyncUrlDownload.field_i.draw(231, 390);
             var2_ref_cn = DirectByteStorage.field_g;
-            if (o.field_i.field_b == 0) {
+            if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               var2_ref_cn = IntrusiveNode.field_d;
             }
             var2_ref_cn.draw(0, 0);
             stackIn_50_0 = jc.field_e;
-            if (o.field_i.field_b == 0) {
+            if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               stackIn_51_1 = 4;
             } else {
               stackIn_51_1 = 3;
@@ -1228,17 +1228,17 @@ final class AgeValidator extends TextFieldValidator {
               var2_ref_cn.drawAdditive(1, -1, var3Lifetime4);
               var2_ref_cn.drawAdditive(-1, -1, var3Lifetime4);
             }
-            stackIn_57_0 = (o.field_i.field_b == 0);
+            stackIn_57_0 = (DungeonSoundEffectPlayback.field_i.field_b == 0);
             cf.a(stackIn_57_0, wk.field_h, 127, fo.field_b);
           }
           if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
             AsyncUrlDownload.field_i.draw(434, 390);
             lg.field_u.draw(0, 0);
-            if (1 == o.field_i.field_b) {
+            if (1 == DungeonSoundEffectPlayback.field_i.field_b) {
               jj.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }
-            stackIn_67_0 = (1 == o.field_i.field_b);
+            stackIn_67_0 = (1 == DungeonSoundEffectPlayback.field_i.field_b);
             cf.a(stackIn_67_0, EditableTextField.field_T, 126, mi.field_f);
           }
           if (DelegatingCanvas.field_c != null) {

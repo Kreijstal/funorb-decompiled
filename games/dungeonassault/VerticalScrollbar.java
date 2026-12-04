@@ -13,13 +13,13 @@ final class VerticalScrollbar extends DungeonWidget {
     static ef field_A;
     static String field_G;
 
-    final void a(int param0, int param1) {
+    final void handleWidgetMouseWheel(int param0, int param1) {
         this.field_z = this.field_z + this.field_H * param1;
         if (this.field_C < this.field_z) {
           this.field_z = this.field_C;
         }
         if (param0 != 1) {
-          this.a(-97, (byte) 28, -122);
+          this.handleWidgetClick(-97, (byte) 28, -122);
         }
         if (0 > this.field_z) {
           this.field_z = 0;
@@ -37,7 +37,7 @@ final class VerticalScrollbar extends DungeonWidget {
         field_J = null;
     }
 
-    final void d(int param0, int param1, int param2) {
+    final void handleWidgetDrag(int param0, int param1, int param2) {
         if (0 == this.field_F) {
           return;
         }
@@ -120,15 +120,15 @@ final class VerticalScrollbar extends DungeonWidget {
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void resizeWidget(boolean param0, int param1, int param2) {
         if (67 > param2) {
           param2 = 47;
         }
-        super.a(param0, param1, param2);
+        super.resizeWidget(param0, param1, param2);
         this.field_F = -20 + param2;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int stackIn_15_0 = 0;
         int stackIn_19_0 = 0;
         int var4;
@@ -189,7 +189,7 @@ final class VerticalScrollbar extends DungeonWidget {
         this.setScrollbarRange(4973, param4);
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void handleWidgetClick(int param0, byte param1, int param2) {
         int var4;
         if (param1 > -59) {
           return;
@@ -216,7 +216,7 @@ final class VerticalScrollbar extends DungeonWidget {
     private final int mapTrackCoordinateToScrollPosition(int param0, boolean param1) {
         int var3 = 0;
         if (!param1) {
-          this.b(34, -43, 108);
+          this.drawWidget(34, -43, 108);
         }
         if (qh.field_q.field_v * 2 > this.field_F) {
           var3 = (param0 - 16) * this.field_C / (-23 + this.field_F);

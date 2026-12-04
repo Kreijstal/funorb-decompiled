@@ -33,16 +33,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           me.field_f = 0;
           wf.field_x = am.field_g;
           jc.field_e = 0;
-          o.field_i = new MenuSelectionInput(2);
-          o.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
+          DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
+          DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
           return;
         }
         field_d = (ad) null;
         me.field_f = 0;
         wf.field_x = am.field_g;
         jc.field_e = 0;
-        o.field_i = new MenuSelectionInput(2);
-        o.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
+        DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
+        DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
     }
 
     public final od getValidationStatus(byte param0) {

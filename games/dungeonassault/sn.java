@@ -101,7 +101,7 @@ final class sn {
             }
             var19 = var15;
             var20 = var16;
-            SoftwareRasterizer.saveClip(fc.field_g);
+            SoftwareRasterizer.saveClip(RaiderDetailsTooltip.field_g);
             if (var20 < var19) {
               var20 = param4 + var9 * param1 / (var9 + var10);
               var19 = param4 + var9 * param1 / (var9 + var10);
@@ -109,22 +109,22 @@ final class sn {
             if (null != param2[0]) {
               SoftwareRasterizer.intersectClip(param3, param4, var17, var19);
               param2[0].draw(param3, param4);
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (null != param2[2]) {
               SoftwareRasterizer.intersectClip(var18, param4, var11, var19);
               param2[2].draw(var14, param4);
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (param2[6] != null) {
               SoftwareRasterizer.intersectClip(param3, var20, var17, var12);
               param2[6].draw(param3, var16);
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (param2[8] != null) {
               SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
               param2[8].draw(var14, var16);
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (param2[1] != null &&
               param2[1].field_E != 0) {
@@ -132,7 +132,7 @@ final class sn {
               for (var21 = var13; var14 > var21; var21 = var21 + param2[1].field_E) {
                 param2[1].draw(var21, param4);
               }
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (null != param2[7] &&
               param2[7].field_E != 0) {
@@ -140,7 +140,7 @@ final class sn {
               for (var21Lifetime1 = var13; var14 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param2[7].field_E) {
                 param2[7].draw(var21Lifetime1, var16);
               }
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (param2[3] != null &&
               0 != param2[3].field_G) {
@@ -148,7 +148,7 @@ final class sn {
               for (var21Lifetime2 = var15; var16 > var21Lifetime2; var21Lifetime2 = var21Lifetime2 + param2[3].field_G) {
                 param2[3].draw(param3, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (null != param2[5] &&
               0 != param2[5].field_G) {
@@ -156,7 +156,7 @@ final class sn {
               for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + param2[5].field_G) {
                 param2[5].draw(var14, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
             }
             if (param2[4] != null &&
               param2[4].field_E != 0 &&
@@ -167,7 +167,7 @@ final class sn {
                   param2[4].draw(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(fc.field_g);
+              SoftwareRasterizer.restoreClip(RaiderDetailsTooltip.field_g);
               return;
             }
             return;

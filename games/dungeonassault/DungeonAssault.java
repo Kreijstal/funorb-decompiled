@@ -59,13 +59,13 @@ public final class DungeonAssault extends NetworkGameClient {
                     }
                   }
                 } else {
-                  if (fc.a(mn.field_b, (byte) -120)) {
+                  if (RaiderDetailsTooltip.a(mn.field_b, (byte) -120)) {
                     bf.field_f[mn.field_b].updateScreen(true);
                   }
                 }
               } else {
-                bd.field_f = bd.field_f + 1;
-                if (bd.field_f == 64) {
+                RoomDetailsTooltip.field_f = RoomDetailsTooltip.field_f + 1;
+                if (RoomDetailsTooltip.field_f == 64) {
                   AccountRequestState.a((byte) 40);
                 }
               }
@@ -112,7 +112,7 @@ public final class DungeonAssault extends NetworkGameClient {
                       i.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 51, false);
                     }
                   }
-                  if (fc.a(Bzip2State.field_z, (byte) -120)) {
+                  if (RaiderDetailsTooltip.a(Bzip2State.field_z, (byte) -120)) {
                     AccountRequestState.a((byte) 114);
                   }
                 }
@@ -400,7 +400,7 @@ public final class DungeonAssault extends NetworkGameClient {
                   for (var5Lifetime2 = 0; 8 > var5Lifetime2; var5Lifetime2++) {
                     var11[var5Lifetime2] = nb.bitwiseAnd(var11[var5Lifetime2], ~var12[var5Lifetime2]);
                   }
-                  for (var3 = 0; var3 < ce.field_o.length; var3++) {
+                  for (var3 = 0; var3 < FindDragonDialog.field_o.length; var3++) {
                     stackIn_139_0 = EmailLoginCredentials.a(var3, -67, var22);
                     if (stackIn_139_0) {
                       ProxyAuthenticationRequiredException.field_a.addFirst(new a(var3), false);
@@ -883,7 +883,7 @@ public final class DungeonAssault extends NetworkGameClient {
           k.clearStaticReferences(true);
           fm.clearStaticReferences(param0);
           cf.clearStaticReferences(30);
-          o.clearDeclaredStaticReferences(0);
+          DungeonSoundEffectPlayback.clearDeclaredStaticReferences(0);
           wh.clearStaticReferences(96);
           na.clearDeclaredStaticReferences(-91);
           oa.clearStaticReferences((byte) 126);
@@ -906,9 +906,9 @@ public final class DungeonAssault extends NetworkGameClient {
           fl.resetStaticState((byte) 63);
           gn.clearStaticReferences(194);
           ie.d(-102);
-          lf.d(-121);
+          SaveChangesDialog.d(-121);
           DungeonConfirmationDialog.clearConfirmationDialogReferences(88);
-          ce.resetStaticState((byte) 58);
+          FindDragonDialog.resetStaticState((byte) 58);
           bf.clearStaticReferences((byte) 85);
           me.clearStaticReferences(36);
           ef.clearStaticReferences((byte) 111);
@@ -917,11 +917,11 @@ public final class DungeonAssault extends NetworkGameClient {
           UsernameLoginCredentials.clearStaticReferences(0);
           AlternateUsernameLoginCredentials.clearStaticReferences((byte) -94);
           EmailLoginCredentials.a((byte) -115);
-          e.clearStaticReferences((byte) 29);
+          PlainTextTooltip.clearStaticReferences((byte) 29);
           TextTooltip.b(-21);
           IconLabelTooltip.a(!param0);
-          fc.clearDeclaredStaticReferences(18677);
-          bd.clearDeclaredStaticReferences(76);
+          RaiderDetailsTooltip.clearDeclaredStaticReferences(18677);
+          RoomDetailsTooltip.clearDeclaredStaticReferences(76);
           cp.resetStaticState((byte) -66);
           u.clearStaticReferences((byte) 96);
           lk.h(25161);
@@ -1095,9 +1095,9 @@ public final class DungeonAssault extends NetworkGameClient {
           if (~fm.field_a != ~ViewportSizingController.field_n) {
             BoundedRandomAccessFile.a((byte) -24, mn.field_b, true);
             if (DiskArchiveRequest.field_G != null) {
-              DiskArchiveRequest.field_G.a(true, bd.field_f);
-              bd.field_f = bd.field_f + 1;
-              if (bd.field_f == 64) {
+              DiskArchiveRequest.field_G.a(true, RoomDetailsTooltip.field_f);
+              RoomDetailsTooltip.field_f = RoomDetailsTooltip.field_f + 1;
+              if (RoomDetailsTooltip.field_f == 64) {
                 AccountRequestState.a((byte) 127);
               }
             }
@@ -1165,16 +1165,16 @@ public final class DungeonAssault extends NetworkGameClient {
             if (40 <= ke.field_e) {
               if (80 <= ke.field_e) {
                 if (ke.field_e < 230) {
-                  IntrusiveNode.field_c.drawStringAlpha(ce.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, 128);
+                  IntrusiveNode.field_c.drawStringAlpha(FindDragonDialog.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, 128);
                 } else {
                   if (270 > ke.field_e) {
                     var5_intLifetime1 = (-ke.field_e + 270 << 8) / 40;
-                    IntrusiveNode.field_c.drawStringAlpha(ce.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, var5_intLifetime1 >> 1);
+                    IntrusiveNode.field_c.drawStringAlpha(FindDragonDialog.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, var5_intLifetime1 >> 1);
                   }
                 }
               } else {
                 var5_intLifetime1 = (-40 + ke.field_e << 8) / 40;
-                IntrusiveNode.field_c.drawStringAlpha(ce.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, var5_intLifetime1 >> 1);
+                IntrusiveNode.field_c.drawStringAlpha(FindDragonDialog.field_o[var3_ref.field_j], 48, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1, var5_intLifetime1 >> 1);
               }
             }
           }

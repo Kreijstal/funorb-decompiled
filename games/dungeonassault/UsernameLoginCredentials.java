@@ -7,12 +7,12 @@ class UsernameLoginCredentials extends LoginCredentials {
     static String field_l;
     private String field_o;
 
-    fd b(int param0) {
+    fd getLoginRequestType(int param0) {
         int var2 = 33 / ((-56 - param0) / 41);
         return MidiPcmStream.field_w;
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeLoginCredentials(PacketBuffer param0, byte param1) {
         try {
           param0.writeLong(71, this.field_m);
           param0.writeBase38String(this.field_o, (byte) 122);

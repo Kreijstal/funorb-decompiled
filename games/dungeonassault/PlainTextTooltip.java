@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e extends DungeonTooltip {
+final class PlainTextTooltip extends DungeonTooltip {
     static boolean field_l;
     static RgbSprite field_j;
     static int field_d;
@@ -13,7 +13,7 @@ final class e extends DungeonTooltip {
     static int field_e;
     private String field_f;
 
-    e(String param0) {
+    PlainTextTooltip(String param0) {
         this((String) null, param0, param0);
     }
 
@@ -23,11 +23,11 @@ final class e extends DungeonTooltip {
         field_j = null;
         field_g = null;
         if (param0 != 29) {
-          e.clearStaticReferences((byte) -101);
+          PlainTextTooltip.clearStaticReferences((byte) -101);
         }
     }
 
-    final RgbSprite b(byte param0) {
+    final RgbSprite renderTooltipSprite(byte param0) {
         int var2 = 0;
         int var3 = 0;
         RgbSprite var5 = null;
@@ -44,7 +44,7 @@ final class e extends DungeonTooltip {
         return null;
     }
 
-    e(String param0, String param1, String param2) {
+    PlainTextTooltip(String param0, String param1, String param2) {
         try {
           this.field_h = param1;
           this.field_m = param2;
@@ -54,7 +54,7 @@ final class e extends DungeonTooltip {
         }
     }
 
-    final void a(int param0, AnimatedTooltipDisplay param1) {
+    final void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1) {
         try {
           if (param0 != 0) {
             field_e = -78;

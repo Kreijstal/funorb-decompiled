@@ -87,7 +87,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         }
     }
 
-    final void a(int param0, AnimatedTooltipDisplay param1) {
+    final void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite var3 = null;
         try {
           var3 = this.renderIconLabelTooltip((byte) 44);
@@ -97,7 +97,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         }
     }
 
-    final RgbSprite b(byte param0) {
+    final RgbSprite renderTooltipSprite(byte param0) {
         int var2 = -24 / ((-58 - param0) / 35);
         return this.renderIconLabelTooltip((byte) 25);
     }

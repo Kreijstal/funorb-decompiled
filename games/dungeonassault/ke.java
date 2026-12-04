@@ -25,7 +25,7 @@ final class ke {
         var1 = ib.field_f;
         synchronized (var1) {
           la.field_g = ua.field_a;
-          fc.field_m = fc.field_m + 1;
+          RaiderDetailsTooltip.field_m = RaiderDetailsTooltip.field_m + 1;
           RaiderSelectionWidget.field_S = ProgressDialog.field_tb;
           eh.field_h = dj.field_d;
           cp.field_U = IsometricDungeonViewport.field_g;

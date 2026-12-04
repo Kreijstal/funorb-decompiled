@@ -23,7 +23,7 @@ final class ProxySocketConnector extends SocketConnector {
         hc.field_b = 0;
         RaiderDefinition.field_f = null;
         ui.field_a = 0;
-        ce.field_p = -1;
+        FindDragonDialog.field_p = -1;
         bl.field_l = null;
         pp.field_K = new IntrusiveDeque();
         CachedArchiveSource.field_A = ResizableModalDialog.a(SecondaryNodeDeque.field_a, 37);
@@ -34,7 +34,7 @@ final class ProxySocketConnector extends SocketConnector {
         pp.field_K.addFirst(CachedArchiveSource.field_A, false);
         pp.field_K.addFirst(tk.field_k, false);
         pp.field_K.addFirst(PacketBuffer.field_n, false);
-        o.field_n.clearAllBits(1);
+        DungeonSoundEffectPlayback.field_n.clearAllBits(1);
     }
 
     private final java.net.Socket openHttpProxyTunnel(int param0, byte param1, String param2, String param3) throws IOException {

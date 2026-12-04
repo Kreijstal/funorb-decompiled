@@ -25,7 +25,7 @@ abstract class DungeonAssaultScreen {
         if (this.field_p != null) {
           var1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
           while (var1 != null) {
-            var1.b((byte) 30);
+            var1.detachWidget((byte) 30);
             var1 = (DungeonWidget) (this.field_p.nextBackward(4));
           }
         }
@@ -243,12 +243,12 @@ abstract class DungeonAssaultScreen {
         DungeonWidget var1 = null;
         this.field_e = null;
         if (this.field_b != null) {
-          this.field_b.c(-121);
+          this.field_b.disposeDialogWidgets(-121);
         }
         if (this.field_p != null) {
           var1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
           while (var1 != null) {
-            var1.b((byte) 30);
+            var1.detachWidget((byte) 30);
             var1 = (DungeonWidget) (this.field_p.nextBackward(4));
           }
         }
@@ -381,10 +381,10 @@ abstract class DungeonAssaultScreen {
 
     final boolean dispatchModalOrPointerInput() {
         if (this.field_b != null) {
-          this.field_b.a(false);
+          this.field_b.processDialogPointerInput(false);
           return true;
         }
-        eg.a(this.field_p, true);
+        eg.processWidgetPointerInput(this.field_p, true);
         return false;
     }
 
@@ -478,7 +478,7 @@ abstract class DungeonAssaultScreen {
           ld.field_b = !ld.field_b ? true : false;
         }
         if (this.field_b != null) {
-          this.field_b.b(false);
+          this.field_b.handleDialogKey(false);
           return;
         }
     }
@@ -580,7 +580,7 @@ abstract class DungeonAssaultScreen {
         field_n = field_n + field_a;
         field_c = field_c + field_j;
         if (this.field_b != null) {
-          this.field_b.c((byte) 72);
+          this.field_b.advanceDialogAnimation((byte) 72);
         }
         if (this.field_q == null) {
           var5 = (AnimatedTooltipDisplay) null;

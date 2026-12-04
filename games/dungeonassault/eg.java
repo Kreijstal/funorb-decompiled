@@ -74,7 +74,7 @@ final class eg {
 
     final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7, int param8, BitmapFont param9, int param10) {
         ig.field_a = param6;
-        e.field_d = param10;
+        PlainTextTooltip.field_d = param10;
         PackedBitSet.field_b = param0;
         IntrusiveDeque.field_f = param8;
         cb.field_b = param3;
@@ -298,7 +298,7 @@ final class eg {
         }
     }
 
-    final static void a(IntrusiveDeque param0, boolean param1) {
+    final static void processWidgetPointerInput(IntrusiveDeque param0, boolean param1) {
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
         String stackIn_36_2 = null;
@@ -313,7 +313,7 @@ final class eg {
         try {
           if (!param1) {
             var5 = (IntrusiveDeque) null;
-            eg.a((IntrusiveDeque) null, true);
+            eg.processWidgetPointerInput((IntrusiveDeque) null, true);
           }
           var6 = to.a(RaiderSelectionWidget.field_S, eh.field_h, param0, 0);
           var2 = var6;
@@ -340,7 +340,7 @@ final class eg {
               }
               decompiledFrameRemainder0 = (null != DungeonWidgetContainer.field_M);
               if (decompiledFrameRemainder0) {
-                DungeonWidgetContainer.field_M.d(-DungeonWidgetContainer.field_M.field_t + RaiderSelectionWidget.field_S, 128, -DungeonWidgetContainer.field_M.field_i + eh.field_h);
+                DungeonWidgetContainer.field_M.handleWidgetDrag(-DungeonWidgetContainer.field_M.field_t + RaiderSelectionWidget.field_S, 128, -DungeonWidgetContainer.field_M.field_i + eh.field_h);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
             }
@@ -351,7 +351,7 @@ final class eg {
               } else {
                 DefaultTextWidgetRenderer.field_s = pa.field_c;
                 if (null != DefaultTextWidgetRenderer.field_s) {
-                  DefaultTextWidgetRenderer.field_s.a(-DefaultTextWidgetRenderer.field_s.field_i + eh.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
+                  DefaultTextWidgetRenderer.field_s.handleWidgetClick(-DefaultTextWidgetRenderer.field_s.field_i + eh.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
                   if (var4 != 0) {
                     DefaultTextWidgetRenderer.field_s = null;
                   }
@@ -371,7 +371,7 @@ final class eg {
           }
           if (CombatState.field_r != 0 &&
             null != ProgressDialog.field_ob) {
-            ProgressDialog.field_ob.a(1, CombatState.field_r);
+            ProgressDialog.field_ob.handleWidgetMouseWheel(1, CombatState.field_r);
             return;
           }
           return;

@@ -109,13 +109,13 @@ final class bl {
           ArchiveIndex.field_p = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_block");
           MusicPatchEnvelope.field_j = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_button");
           le.field_f = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_top_left");
-          e.field_j = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_top_right");
+          PlainTextTooltip.field_j = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_top_right");
           CipherPacketBuffer.field_w = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_1");
           oj.field_a = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_2");
           oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_bottom");
           am.field_a = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_frame");
-          lf.field_x = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_ext");
-          lf.field_n = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_line");
+          SaveChangesDialog.field_x = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_ext");
+          SaveChangesDialog.field_n = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_line");
           ContentTransitionDialog.field_Ab = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain");
           AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "cursor", -49);
           jg.field_c = new RgbSprite[AccountNameAvailabilityValidator.field_m.length];
@@ -453,12 +453,12 @@ final class bl {
         if (DefaultTextWidgetRenderer.field_s == SecondaryNodeDequeIterator.field_l) {
           SecondaryNodeDequeIterator.field_l = null;
         }
-        if (0 <= ce.field_p) {
-          fieldTemp$0 = ce.field_p + 1;
-          ce.field_p = ce.field_p + 1;
+        if (0 <= FindDragonDialog.field_p) {
+          fieldTemp$0 = FindDragonDialog.field_p + 1;
+          FindDragonDialog.field_p = FindDragonDialog.field_p + 1;
           if (fieldTemp$0 >= 50) {
             jn.field_l = DisplayNameSelectionPanel.field_L;
-            ce.field_p = -1;
+            FindDragonDialog.field_p = -1;
             ui.field_a = hc.field_b;
           }
         }
@@ -475,7 +475,7 @@ final class bl {
           stackIn_11_0 = 480 - ProgressDialog.field_kb >> 1;
         }
         MenuScreen.field_w = stackIn_11_0;
-        if (-1 != ce.field_p) {
+        if (-1 != FindDragonDialog.field_p) {
           if (jn.field_l == null) {
             stackIn_16_0 = 620;
           } else {
@@ -491,17 +491,17 @@ final class bl {
           ArchiveRequest.field_w = fa.a((byte) -127, var1, ArchiveRequest.field_w);
           MenuScreen.field_w = fa.a((byte) -128, var2, MenuScreen.field_w);
         }
-        CachedArchiveSource.field_A.b(204 + ArchiveRequest.field_w, MenuScreen.field_w - 28, (byte) 4);
-        tk.field_k.b(ArchiveRequest.field_w - 7, 20 + MenuScreen.field_w + ProgressDialog.field_kb, (byte) 4);
-        PacketBuffer.field_n.b(7 + (ArchiveRequest.field_w + 200), MenuScreen.field_w + (ProgressDialog.field_kb + 22), (byte) 4);
+        CachedArchiveSource.field_A.moveWidgetTo(204 + ArchiveRequest.field_w, MenuScreen.field_w - 28, (byte) 4);
+        tk.field_k.moveWidgetTo(ArchiveRequest.field_w - 7, 20 + MenuScreen.field_w + ProgressDialog.field_kb, (byte) 4);
+        PacketBuffer.field_n.moveWidgetTo(7 + (ArchiveRequest.field_w + 200), MenuScreen.field_w + (ProgressDialog.field_kb + 22), (byte) 4);
         stackIn_22_0 = CachedArchiveSource.field_A;
         stackIn_23_1 = (null == DisplayNameSelectionPanel.field_L) ? false : true;
         stackIn_22_0.field_w = stackIn_23_1;
         stackIn_25_0 = tk.field_k;
-        stackIn_26_1 = (param0 >= fc.field_d) ? false : true;
+        stackIn_26_1 = (param0 >= RaiderDetailsTooltip.field_d) ? false : true;
         stackIn_25_0.field_w = stackIn_26_1;
         stackIn_28_0 = PacketBuffer.field_n;
-        stackIn_29_1 = (fc.field_d >= uo.field_f.length - 1) ? false : true;
+        stackIn_29_1 = (RaiderDetailsTooltip.field_d >= uo.field_f.length - 1) ? false : true;
         stackIn_28_0.field_w = stackIn_29_1;
     }
 

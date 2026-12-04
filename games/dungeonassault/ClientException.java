@@ -196,15 +196,15 @@ final class ClientException extends RuntimeException {
           n.field_f[0] = bl.field_i.nextInt();
           n.field_f[1] = bl.field_i.nextInt();
           ta.field_c.position = 0;
-          n.field_f[2] = (int)(o.field_j >> 32);
-          n.field_f[3] = (int)o.field_j;
+          n.field_f[2] = (int)(DungeonSoundEffectPlayback.field_j >> 32);
+          n.field_f[3] = (int)DungeonSoundEffectPlayback.field_j;
           ta.field_c.writeInt((byte) 63, n.field_f[0]);
           ta.field_c.writeInt((byte) 63, n.field_f[1]);
           ta.field_c.writeInt((byte) 63, n.field_f[2]);
           ta.field_c.writeInt((byte) 63, n.field_f[3]);
           mf.appendCachedClientSeed(-30463, ta.field_c);
           ta.field_c.writeShort(param3, -112);
-          param0.a(ta.field_c, (byte) -79);
+          param0.writeLoginCredentials(ta.field_c, (byte) -79);
           ac.field_B.position = 0;
           if (param4) {
             ac.field_B.writeByte(6, 18);

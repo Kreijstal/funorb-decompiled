@@ -280,7 +280,7 @@ final class MenuSelectionInput {
                 DungeonRaidScreen.field_A[var5] = qj.field_e[var5];
               }
               DungeonRaidScreen.field_A[var4 - 3] = "";
-              DungeonRaidScreen.field_A[-2 + var4] = fc.field_j;
+              DungeonRaidScreen.field_A[-2 + var4] = RaiderDetailsTooltip.field_j;
               to.field_c[var4 - 2] = 0;
               n.field_g[0] = 3;
               DungeonRaidScreen.field_A[-1 + var4] = sp.field_b;
@@ -482,7 +482,7 @@ final class MenuSelectionInput {
           this.field_f = true;
           this.field_b = param1;
           this.field_k = no.field_d;
-          this.field_j = e.field_e;
+          this.field_j = PlainTextTooltip.field_e;
         }
         if (this.field_g != 0 &&
           la.field_g != 0) {

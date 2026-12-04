@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce extends DungeonModalDialog {
+final class FindDragonDialog extends DungeonModalDialog {
     private pp field_n;
     static eh field_v;
     static long field_s;
@@ -29,11 +29,11 @@ final class ce extends DungeonModalDialog {
         field_q = null;
     }
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         String var9 = null;
         String var7 = null;
         int var8 = 0;
-        super.b(-51);
+        super.drawDialog(-51);
         int var2 = (this.field_a >> 1) + this.field_k;
         int var3 = this.field_j + 10;
         IntrusiveNode.field_c.drawCentred(Raider.field_l.toUpperCase(), var2, var3 + IntrusiveNode.field_c.field_H, 16777215, -1);
@@ -55,7 +55,7 @@ final class ce extends DungeonModalDialog {
         }
     }
 
-    final void b(boolean param0) {
+    final void handleDialogKey(boolean param0) {
         StringBuilder discarded$0 = null;
         int var3;
         var3 = DungeonAssault.field_K;
@@ -108,8 +108,8 @@ final class ce extends DungeonModalDialog {
         return;
     }
 
-    final void a(boolean param0) {
-        super.a(param0);
+    final void processDialogPointerInput(boolean param0) {
+        super.processDialogPointerInput(param0);
         if (null != DefaultTextWidgetRenderer.field_s) {
           if (this.field_n == DefaultTextWidgetRenderer.field_s) {
             this.field_u = null;
@@ -118,7 +118,7 @@ final class ce extends DungeonModalDialog {
         }
     }
 
-    ce(String param0) {
+    FindDragonDialog(String param0) {
         int var2_int = 0;
         try {
           this.field_u = new StringBuilder(param0);

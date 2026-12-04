@@ -25,13 +25,13 @@ final class ba {
     final static void a(DungeonWidget param0, byte param1, int param2) {
         kd.field_c = param2;
         uo.field_f = le.field_b[kd.field_c];
-        fc.field_d = 0;
+        RaiderDetailsTooltip.field_d = 0;
         SecondaryNodeDequeIterator.field_l = param0;
         if (param1 < 40) {
           return;
         }
         try {
-          KeyboardInput.a(false, 0, uo.field_f[fc.field_d]);
+          KeyboardInput.a(false, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ba.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

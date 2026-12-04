@@ -92,7 +92,7 @@ final class op {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == sp.field_c &&
-            !DungeonWidget.a((byte) 83, false)) {
+            !DungeonWidget.pollLoginSocketConnection((byte) 83, false)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
@@ -216,7 +216,7 @@ final class op {
           if (null == sp.field_c) {
             if (ResourceArchive.field_e) {
               if (30000L >= ClientException.a(119)) {
-                SocketArchiveNetworkClient.field_v = fc.field_l;
+                SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;
               } else {
                 SocketArchiveNetworkClient.field_v = lh.field_r;
               }

@@ -17,10 +17,10 @@ final class ArchiveSourceManager {
     static PcmStreamMixer field_c;
     static String field_a;
 
-    final static o a(int param0, cf[] param1) {
+    final static DungeonSoundEffectPlayback a(int param0, cf[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        o stackIn_1_0 = null;
+        DungeonSoundEffectPlayback stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;

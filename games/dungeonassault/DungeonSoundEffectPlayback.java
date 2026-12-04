@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o extends IntrusiveNode {
+final class DungeonSoundEffectPlayback extends IntrusiveNode {
     static String field_l;
     static long field_j;
     static PackedBitSet field_n;
@@ -83,7 +83,7 @@ final class o extends IntrusiveNode {
     final static int a(int param0, int param1, boolean param2, int param3) {
         if (param0 != 16711680) {
           String var5 = (String) null;
-          o.a(-52, (String) null, 46);
+          DungeonSoundEffectPlayback.a(-52, (String) null, 46);
         }
         return wk.c(false);
     }
@@ -140,7 +140,7 @@ final class o extends IntrusiveNode {
           }
           if (!param4) {
             var8 = (int[]) null;
-            o.a(52, -4, (int[]) null, -63, (int[]) null, -53, -87, 107, -97, 7, 14);
+            DungeonSoundEffectPlayback.a(52, -4, (int[]) null, -63, (int[]) null, -53, -87, 107, -97, 7, 14);
           }
           if (gn.field_d <= param2) {
             stackIn_28_0 = !(TextHotspotBounds.field_s[param2 - gn.field_d] > param3.field_z);
@@ -185,7 +185,7 @@ final class o extends IntrusiveNode {
         }
     }
 
-    o(fa param0, int param1) {
+    DungeonSoundEffectPlayback(fa param0, int param1) {
         try {
           this.field_p = param1;
           this.field_k = param0;
@@ -250,7 +250,7 @@ final class o extends IntrusiveNode {
         ByteArrayPoolSupport.field_g = false;
         if (param0 <= 110) {
           String var2 = (String) null;
-          o.a(-101, (String) null, 102);
+          DungeonSoundEffectPlayback.a(-101, (String) null, 102);
         }
     }
 

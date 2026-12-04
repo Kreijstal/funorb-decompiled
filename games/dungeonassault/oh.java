@@ -115,7 +115,7 @@ final class oh implements WidgetRenderer {
         if (null != DebouncedFieldValidator.field_e &&
           20 <= gn.field_h) {
           if (DebouncedFieldValidator.field_e != ByteStorage.field_e) {
-            MusicPatchEnvelope.field_f = DebouncedFieldValidator.field_e.b((byte) -114);
+            MusicPatchEnvelope.field_f = DebouncedFieldValidator.field_e.renderTooltipSprite((byte) -114);
             if (MusicPatchEnvelope.field_f != null) {
               uo.field_a = HorizontalScrollbar.a((byte) -112, 8, MusicPatchEnvelope.field_f);
             }

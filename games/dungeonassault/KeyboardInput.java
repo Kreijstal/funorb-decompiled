@@ -71,7 +71,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           if (param2 != null) {
             param2.a((byte) -117);
           }
-          ce.field_p = param1;
+          FindDragonDialog.field_p = param1;
           DisplayNameSelectionPanel.field_L = param2;
           bl.field_k = param0 ? true : false;
           hc.field_b = param2 != null ? param2.field_a : 0;

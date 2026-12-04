@@ -44,7 +44,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
               }
             }
           }
-          this.b((byte) 37);
+          this.buildDialogBackground((byte) 37);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,7 +112,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         int stackIn_8_0 = 0;
         int var2;
         int var3;
@@ -141,11 +141,11 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         SoftwareRasterizer.setClip(0, 0, 640, am.field_a.field_G + var2 - 12);
         am.field_a.draw(-(am.field_a.field_E / 2) + 320, var2);
         SoftwareRasterizer.resetClip();
-        lf.field_n.drawOpaque(321 - lf.field_n.field_E / 2, 60 + var2);
-        lf.field_x.draw(320 - lf.field_x.field_E / 2, am.field_a.field_G + (var2 - 28));
+        SaveChangesDialog.field_n.drawOpaque(321 - SaveChangesDialog.field_n.field_E / 2, 60 + var2);
+        SaveChangesDialog.field_x.draw(320 - SaveChangesDialog.field_x.field_E / 2, am.field_a.field_G + (var2 - 28));
         var4Lifetime1 = -51 / ((41 - param0) / 63);
         SoftwareRasterizer.fillRectangleAlpha(37 + this.field_k, 57 + this.field_j, 155, 158, 65793, 64);
-        super.b(-64);
+        super.drawDialog(-64);
         this.e(-64);
         var5 = null;
         if (-1 != this.field_q) {
@@ -157,7 +157,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    final void a(boolean param0) {
+    final void processDialogPointerInput(boolean param0) {
         int var3_int = 0;
         String stackIn_19_0 = null;
         int stackIn_19_1 = 0;
@@ -172,7 +172,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         Raider[] var6;
         var5 = DungeonAssault.field_K;
         this.field_q = -1;
-        super.a(param0);
+        super.processDialogPointerInput(param0);
         this.field_q = this.b(RaiderSelectionWidget.field_S, 27403, eh.field_h);
         if (DefaultTextWidgetRenderer.field_s == this.field_p) {
           this.a(true, (byte) 22);
@@ -230,14 +230,14 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(boolean param0) {
+    final void handleDialogKey(boolean param0) {
         if (param0) {
           return;
         }
         if (mm.field_t == 13) {
           this.a(false, (byte) 22);
         } else {
-          super.b(param0);
+          super.handleDialogKey(param0);
         }
     }
 
@@ -401,14 +401,14 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    final void c(byte param0) {
+    final void advanceDialogAnimation(byte param0) {
         int var4 = 0;
         int var2;
         Raider[] var3;
         Raider var5;
         int var6;
         var6 = DungeonAssault.field_K;
-        super.c((byte) 44);
+        super.advanceDialogAnimation((byte) 44);
         var2 = -25 % ((-34 - param0) / 57);
         var3 = gm.field_d.field_a;
         for (var4 = 0; var4 < var3.length; var4++) {
@@ -421,12 +421,12 @@ final class DungeonLoginDialog extends DungeonModalDialog {
 
     private final void a(boolean param0, byte param1) {
         if (param1 != 22) {
-          this.b(true);
+          this.handleDialogKey(true);
         }
         this.field_d = true;
     }
 
-    final void b(byte param0) {
+    final void buildDialogBackground(byte param0) {
         int var3_int = 0;
         int var5 = DungeonAssault.field_K;
         int[] var6 = new int[64];

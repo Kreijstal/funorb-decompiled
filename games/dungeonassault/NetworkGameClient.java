@@ -369,7 +369,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                lf.d((byte) 123);
+                                SaveChangesDialog.d((byte) 123);
                                 return;
                               }
                               if (17 == var2) {
@@ -452,7 +452,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (param0) {
             discarded$0 = this.processAccountUiActions(false, false, false);
           }
-          var4 = o.a(16711680, hc.field_d, param1, CombatState.field_r);
+          var4 = DungeonSoundEffectPlayback.a(16711680, hc.field_d, param1, CombatState.field_r);
           if (var4 == 0) {
             throw new IllegalStateException();
           }

@@ -21,7 +21,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     private int field_D;
     private HorizontalScrollbar field_n;
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -53,7 +53,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         int var4Lifetime2Lifetime1;
         int var4Lifetime2Lifetime2;
         int var4Lifetime3Lifetime1;
-        super.b(-125);
+        super.drawDialog(-125);
         int var2 = (this.field_a - 200 >> 1) + this.field_k;
         int var3 = this.field_j + 80;
         SoftwareRasterizer.fillRectangle(var2 - 5, -5 + var3, 210, 210, 0);
@@ -326,10 +326,10 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.field_t = 4;
         this.field_D = 0;
         if (null != this.field_n) {
-          this.field_n.b((byte) 30);
+          this.field_n.detachWidget((byte) 30);
         }
         this.field_n = null;
-        this.field_s.b((byte) 30);
+        this.field_s.detachWidget((byte) 30);
         this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), -jm.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, jm.field_i, -124, tf.field_g);
         this.field_f.addFirst(this.field_s, false);
         this.field_y.a((byte) -19);
@@ -359,14 +359,14 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.field_D = param1;
         if (param0 == 101) {
           if (this.field_n != null) {
-            this.field_n.b((byte) 30);
+            this.field_n.detachWidget((byte) 30);
           }
           this.field_n = null;
           return;
         }
         this.field_w = (AnimatedTooltipDisplay) null;
         if (this.field_n != null) {
-          this.field_n.b((byte) 30);
+          this.field_n.detachWidget((byte) 30);
         }
         this.field_n = null;
     }
@@ -382,11 +382,11 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_n = null;
           return;
         }
-        this.field_n.b((byte) 30);
+        this.field_n.detachWidget((byte) 30);
         this.field_n = null;
     }
 
-    final void b(byte param0) {
+    final void buildDialogBackground(byte param0) {
         int var3_int = 0;
         int var9 = DungeonAssault.field_K;
         int[] var10 = new int[64];
@@ -445,10 +445,10 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         jh.b();
     }
 
-    final void c(int param0) {
+    final void disposeDialogWidgets(int param0) {
         eh var4 = null;
         int var5 = DungeonAssault.field_K;
-        super.c(-125);
+        super.disposeDialogWidgets(-125);
         eh[] var6 = AccountRegistrationPanel.field_M;
         eh[] var2 = var6;
         int var3 = 0;
@@ -461,7 +461,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           var3++;
         }
         bo.field_Lb.a((byte) -19);
-        ce.field_v.a((byte) -19);
+        FindDragonDialog.field_v.a((byte) -19);
         ImageProducerRasterBuffer.field_j.a((byte) -19);
     }
 
@@ -516,10 +516,10 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     }
 
     private final void d(byte param0) {
-        this.field_s.b((byte) 30);
+        this.field_s.detachWidget((byte) 30);
         this.field_s = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -jm.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, jm.field_i, -64, tf.field_g);
         if (param0 > -86) {
-          this.b((byte) -86);
+          this.buildDialogBackground((byte) -86);
           this.field_f.addFirst(this.field_s, false);
           bo.field_Lb.a((byte) -19);
           this.field_t = 3;
@@ -568,7 +568,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
     }
 
-    final void c(byte param0) {
+    final void advanceDialogAnimation(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -588,7 +588,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         int var3Lifetime1;
         int var7Lifetime1;
         var8 = DungeonAssault.field_K;
-        super.c((byte) -97);
+        super.advanceDialogAnimation((byte) -97);
         this.field_o.advanceAnimation((byte) 109, 20);
         if (null == this.field_w) {
           var2 = 93 % ((-34 - param0) / 57);
@@ -647,7 +647,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             if (2 == this.field_t) {
               if (ConfirmedEmailAvailabilityValidator.field_n == this.field_o.field_k) {
                 regionExit1: {
-                  this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, ce.field_v, -10872);
+                  this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
                   var3 = this.field_p.a(1, this.field_C);
                   var4 = NetworkGameClient.countSetBits(var3, 8);
                   if (var3 != 0) {
@@ -688,7 +688,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             } else {
               if (this.field_t == 4 &&
                 this.field_o.field_k == ConfirmedEmailAvailabilityValidator.field_n) {
-                this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, ce.field_v, -10872);
+                this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
                 this.d((byte) -108);
               }
             }
@@ -735,7 +735,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             if (ConfirmedEmailAvailabilityValidator.field_n != this.field_o.field_k) {
               return;
             }
-            this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, ce.field_v, -10872);
+            this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
             var3Lifetime1 = this.field_p.a(1, this.field_C);
             var4 = NetworkGameClient.countSetBits(var3Lifetime1, 8);
             if (var3Lifetime1 == 0) {
@@ -781,16 +781,16 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           }
           if (this.field_t == 4 &&
             this.field_o.field_k == ConfirmedEmailAvailabilityValidator.field_n) {
-            this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, ce.field_v, -10872);
+            this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
             this.d((byte) -108);
           }
         }
         return;
     }
 
-    final void a(boolean param0) {
+    final void processDialogPointerInput(boolean param0) {
         int var3 = DungeonAssault.field_K;
-        super.a(param0);
+        super.processDialogPointerInput(param0);
         if (DefaultTextWidgetRenderer.field_s != this.field_s) {
           return;
         }
@@ -869,7 +869,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         if (param3 == 4) {
           return;
         }
-        this.c((byte) 44);
+        this.advanceDialogAnimation((byte) 44);
     }
 
     final static void a(pm param0, int param1, int param2) {

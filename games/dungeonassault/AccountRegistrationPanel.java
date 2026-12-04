@@ -445,7 +445,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_R.field_i = ByteStorage.field_d;
         this.field_O.field_i = lk.field_Q;
         this.field_U.field_i = PcmOutputWorker.field_c;
-        this.field_K.field_i = ce.field_t;
+        this.field_K.field_i = FindDragonDialog.field_t;
         this.field_L.field_i = UiWidget.field_p;
         this.field_S.field_i = AccountServiceResult.field_h;
         this.field_T.field_i = AnimatedTooltipDisplay.field_h;
@@ -475,7 +475,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(qj.field_a, this.field_L, -126, td.field_b, 170, var3));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(wf.field_B, this.field_R, -123, an.field_z, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(fl.field_o, 170, var3, this.field_S, 3);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, ta.field_e, 11579568, lf.field_q);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, ta.field_e, 11579568, SaveChangesDialog.field_q);
         this.addChild((byte) -117, var4);
         var3 = var3 + var4.field_s;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(MusicPatchNode.field_C, 0, 0, 0, 0, 16777215, -1, 0, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);

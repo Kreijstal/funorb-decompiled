@@ -250,10 +250,10 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         this.a(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
         wk.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, ag.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
-          this.field_z.a((byte) -64);
+          this.field_z.renderDialogBackgroundBuffer((byte) -64);
           var2Lifetime2 = ProgressMessageDialog.field_Jb.field_i - 1;
           InstructionsScreen.applyScreenLighting();
-          this.field_z.b(106);
+          this.field_z.drawDialog(106);
           stackIn_33_1 = (ProgressMessageDialog.field_Jb.field_b == var2Lifetime2);
           this.a(stackIn_33_1, var2Lifetime2, 0);
           var3 = null;

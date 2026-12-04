@@ -53,9 +53,9 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         }
     }
 
-    final void c(byte param0) {
+    final void advanceDialogAnimation(byte param0) {
         int var2 = 87 % ((-34 - param0) / 57);
-        super.c((byte) -113);
+        super.advanceDialogAnimation((byte) -113);
         this.field_C = this.field_C + 1;
         if (this.field_C == 100) {
           this.d(126);
@@ -66,8 +66,8 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         this.field_p.advanceAnimation((byte) 109, 20);
     }
 
-    final void a(boolean param0) {
-        super.a(param0);
+    final void processDialogPointerInput(boolean param0) {
+        super.processDialogPointerInput(param0);
         if (this.field_z == DefaultTextWidgetRenderer.field_s) {
           if (this.field_C < 100) {
             this.field_C = 100;
@@ -116,7 +116,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(byte param0) {
+    final void buildDialogBackground(byte param0) {
         int var3_int = 0;
         int var9 = DungeonAssault.field_K;
         int[] var10 = new int[64];
@@ -137,7 +137,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         jh.a(this.field_l);
         var6.b(16, 16);
         if (param0 != 37) {
-          this.c((byte) -26);
+          this.advanceDialogAnimation((byte) -26);
         }
         DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
         jc.a(this.field_i - 26, 16, 14, 1, 2, 1);
@@ -268,7 +268,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
 
     private final void d(boolean param0) {
         if (!param0) {
-          this.c((byte) 56);
+          this.advanceDialogAnimation((byte) 56);
         }
         if (!this.field_x) {
           if (this.field_n.field_n.field_g != null) {
@@ -281,7 +281,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         }
     }
 
-    final void b(int param0) {
+    final void drawDialog(int param0) {
         int var9_int = 0;
         double var2;
         double var4;
@@ -301,7 +301,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         RgbSprite var20;
         int var6Lifetime1;
         var18 = DungeonAssault.field_K;
-        super.b(105);
+        super.drawDialog(105);
         var2 = Math.log(0.02) * -0.005;
         var4 = 0.5 / var2;
         var6 = (int)(-0.5 + var4 * (1.0 - Math.exp(-var2 * (double)this.field_C)) + (double)this.field_r);

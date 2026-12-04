@@ -28,7 +28,7 @@ final class pp extends DungeonWidget {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var7 = 0;
         int var8 = 0;
         int var9 = DungeonAssault.field_K;
@@ -116,7 +116,7 @@ final class pp extends DungeonWidget {
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void resizeWidget(boolean param0, int param1, int param2) {
         if (param0) {
           this.field_C = (RgbSprite) null;
           throw new RuntimeException("Unsupported");
@@ -135,7 +135,7 @@ final class pp extends DungeonWidget {
           if (param0 != -66) {
             this.field_D = true;
           }
-          super.a(false, this.field_B.field_y, this.field_B.field_v);
+          super.resizeWidget(false, this.field_B.field_y, this.field_B.field_v);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pp.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

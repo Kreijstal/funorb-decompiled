@@ -16,7 +16,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
     static String field_ab;
     static String[] field_P;
 
-    final void b(int param0, int param1, int param2) {
+    final void drawWidget(int param0, int param1, int param2) {
         int var4;
         int var5;
         RgbSprite var7;
@@ -56,7 +56,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         return;
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawWidgetBackground(int param0, int param1, byte param2) {
         int var4;
         int var5;
         int var6;
@@ -120,7 +120,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
           this.field_H = this.a(var6, var5_int, 16744448, 3, var7);
           jh.b();
           this.field_Y = true;
-          this.field_n = (DungeonTooltip) ((Object) new fc(this.field_R, this.field_V));
+          this.field_n = (DungeonTooltip) ((Object) new RaiderDetailsTooltip(this.field_R, this.field_V));
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

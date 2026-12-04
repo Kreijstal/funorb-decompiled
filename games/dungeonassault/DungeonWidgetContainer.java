@@ -16,7 +16,7 @@ class DungeonWidgetContainer extends DungeonWidget {
     static String[] field_C;
     static int field_K;
 
-    void a(int param0, int param1, byte param2) {
+    void drawWidgetBackground(int param0, int param1, byte param2) {
         int var4;
         DungeonWidget var5;
         int var6;
@@ -36,7 +36,7 @@ class DungeonWidgetContainer extends DungeonWidget {
           }
           var5 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var5 != null) {
-            var5.a(param0, param1, (byte) 122);
+            var5.drawWidgetBackground(param0, param1, (byte) 122);
             var5 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
           SoftwareRasterizer.restoreClip(this.field_L);
@@ -49,7 +49,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         if (null != this.field_J) {
           var5Lifetime1 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var5Lifetime1 != null) {
-            var5Lifetime1.a(param0, param1, (byte) 122);
+            var5Lifetime1.drawWidgetBackground(param0, param1, (byte) 122);
             var5Lifetime1 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
         }
@@ -88,18 +88,18 @@ class DungeonWidgetContainer extends DungeonWidget {
         }
     }
 
-    void b(byte param0) {
+    void detachWidget(byte param0) {
         int var3;
         DungeonWidget var4;
         var3 = DungeonAssault.field_K;
         if (null != this.field_J) {
           var4 = (DungeonWidget) (this.field_J.beginBackward(param0 ^ -24182));
           while (var4 != null) {
-            var4.b((byte) 30);
+            var4.detachWidget((byte) 30);
             var4 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
         }
-        super.b(param0);
+        super.detachWidget(param0);
     }
 
     void a(DungeonWidget param0, byte param1) {
@@ -117,7 +117,7 @@ class DungeonWidgetContainer extends DungeonWidget {
           if (0 != (param0.field_v & 2)) {
             var4 = var4 + this.field_x;
           }
-          param0.e(var4, var3_int, 100);
+          param0.translateWidget(var4, var3_int, 100);
           if (null == this.field_J) {
             this.field_J = new IntrusiveDeque();
           }
@@ -147,7 +147,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         }
     }
 
-    void e(int param0, int param1, int param2) {
+    void translateWidget(int param0, int param1, int param2) {
         int var5;
         DungeonWidget var6;
         var5 = DungeonAssault.field_K;
@@ -155,7 +155,7 @@ class DungeonWidgetContainer extends DungeonWidget {
           if (null != this.field_J) {
             var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6 != null) {
-              var6.e(param0, param1, 75);
+              var6.translateWidget(param0, param1, 75);
               var6 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
           }
@@ -166,19 +166,19 @@ class DungeonWidgetContainer extends DungeonWidget {
           if (null != this.field_J) {
             var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6 != null) {
-              var6.e(param0, param1, 75);
+              var6.translateWidget(param0, param1, 75);
               var6 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
           }
         }
         if (param2 < 69) {
-          this.b(-70, -8, 121);
+          this.drawWidget(-70, -8, 121);
         }
         this.field_i = this.field_i + param0;
         this.field_t = this.field_t + param1;
     }
 
-    void a(boolean param0, int param1, int param2) {
+    void resizeWidget(boolean param0, int param1, int param2) {
         int stackIn_5_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_14_0 = 0;
@@ -223,10 +223,10 @@ class DungeonWidgetContainer extends DungeonWidget {
             var6_ref = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6_ref != null) {
               if ((var6_ref.field_v & 4) != 0) {
-                var6_ref.e(0, var4, 111);
+                var6_ref.translateWidget(0, var4, 111);
               }
               if ((8 & var6_ref.field_v) != 0) {
-                var6_ref.e(var5, 0, 92);
+                var6_ref.translateWidget(var5, 0, 92);
               }
               var6_ref = (DungeonWidget) (this.field_J.nextBackward(4));
             }
@@ -242,7 +242,7 @@ class DungeonWidgetContainer extends DungeonWidget {
               stackIn_53_0 = -var5;
             }
             var7 = stackIn_53_0;
-            this.e(var7, var6_int, 115);
+            this.translateWidget(var7, var6_int, 115);
             this.field_q = param1;
             this.field_x = param2;
             return;
@@ -267,10 +267,10 @@ class DungeonWidgetContainer extends DungeonWidget {
               stackIn_29_0 = ~(var6_refLifetime1.field_v & 4);
               stackIn_29_1 = -1;
               if (stackIn_29_0 != stackIn_29_1) {
-                var6_refLifetime1.e(0, var4, 111);
+                var6_refLifetime1.translateWidget(0, var4, 111);
               }
               if ((8 & var6_refLifetime1.field_v) != 0) {
-                var6_refLifetime1.e(var5, 0, 92);
+                var6_refLifetime1.translateWidget(var5, 0, 92);
               }
               var6_refLifetime1 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
@@ -288,12 +288,12 @@ class DungeonWidgetContainer extends DungeonWidget {
             var7 = stackIn_17_0;
           }
         }
-        this.e(var7, var6_int, 115);
+        this.translateWidget(var7, var6_int, 115);
         this.field_q = param1;
         this.field_x = param2;
     }
 
-    void b(int param0, int param1, int param2) {
+    void drawWidget(int param0, int param1, int param2) {
         int var5;
         DungeonWidget var6;
         var5 = DungeonAssault.field_K;
@@ -307,18 +307,18 @@ class DungeonWidgetContainer extends DungeonWidget {
             if (null != this.field_J) {
               var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
-                var6.b(param0, 8187, param2);
+                var6.drawWidget(param0, 8187, param2);
                 var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
               SoftwareRasterizer.restoreClip(this.field_L);
               return;
             }
           } else {
-            this.a(-49, 0, 87);
+            this.findWidgetAt(-49, 0, 87);
             if (null != this.field_J) {
               var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
-                var6.b(param0, 8187, param2);
+                var6.drawWidget(param0, 8187, param2);
                 var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
@@ -331,16 +331,16 @@ class DungeonWidgetContainer extends DungeonWidget {
             if (null != this.field_J) {
               var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
-                var6.b(param0, 8187, param2);
+                var6.drawWidget(param0, 8187, param2);
                 var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
           } else {
-            this.a(-49, 0, 87);
+            this.findWidgetAt(-49, 0, 87);
             if (null != this.field_J) {
               var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
-                var6.b(param0, 8187, param2);
+                var6.drawWidget(param0, 8187, param2);
                 var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
@@ -349,7 +349,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         SoftwareRasterizer.restoreClip(this.field_L);
     }
 
-    DungeonWidget a(int param0, int param1, int param2) {
+    DungeonWidget findWidgetAt(int param0, int param1, int param2) {
         DungeonWidget dupTemp$1 = null;
         DungeonWidget dupTemp$2 = null;
         DungeonWidget var5;
@@ -368,7 +368,7 @@ class DungeonWidgetContainer extends DungeonWidget {
           }
           var8 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var8 != null) {
-            dupTemp$1 = var8.a(-31, param1, param2);
+            dupTemp$1 = var8.findWidgetAt(-31, param1, param2);
             var5 = dupTemp$1;
             if (dupTemp$1 != null) {
               return var5;
@@ -384,7 +384,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         }
         var8Lifetime1 = (DungeonWidget) (this.field_J.beginBackward(-24172));
         while (var8Lifetime1 != null) {
-          dupTemp$2 = var8Lifetime1.a(-31, param1, param2);
+          dupTemp$2 = var8Lifetime1.findWidgetAt(-31, param1, param2);
           var5Lifetime1 = dupTemp$2;
           if (dupTemp$2 != null) {
             return var5Lifetime1;

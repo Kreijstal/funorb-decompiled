@@ -121,7 +121,7 @@ final class TextTooltip extends DungeonTooltip {
         field_f = null;
     }
 
-    final RgbSprite b(byte param0) {
+    final RgbSprite renderTooltipSprite(byte param0) {
         int var9 = 0;
         String var10 = null;
         int var11 = DungeonAssault.field_K;
@@ -157,7 +157,7 @@ final class TextTooltip extends DungeonTooltip {
         }
     }
 
-    private final RgbSprite a(byte param0, int param1) {
+    private final RgbSprite renderWrappedTooltipText(byte param0, int param1) {
         int var9 = 0;
         String var10 = null;
         int var11 = DungeonAssault.field_K;
@@ -193,14 +193,14 @@ final class TextTooltip extends DungeonTooltip {
         this(param0, param1, param0);
     }
 
-    final void a(int param0, AnimatedTooltipDisplay param1) {
+    final void showTooltipInDisplay(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite discarded$0 = null;
         RgbSprite var3 = null;
         try {
           if (param0 != 0) {
-            discarded$0 = this.a((byte) -60, 34);
+            discarded$0 = this.renderWrappedTooltipText((byte) -60, 34);
           }
-          var3 = this.a((byte) 32, -40 + param1.field_b);
+          var3 = this.renderWrappedTooltipText((byte) 32, -40 + param1.field_b);
           param1.showTooltipSprite(var3, var3.field_v + 8, false, 112, -la.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "qf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

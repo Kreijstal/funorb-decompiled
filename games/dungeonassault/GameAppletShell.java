@@ -240,7 +240,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.d((byte) 114);
                 k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, eg.field_d);
                 this.initializeGame((byte) -80);
-                o.field_o = fd.b((byte) 108);
+                DungeonSoundEffectPlayback.field_o = fd.b((byte) 108);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (nj.field_e != 0L) {
@@ -252,7 +252,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ProgressMessageDialog.field_Kb = o.field_o.waitAndCountTicks(hk.field_e, -108);
+                    ProgressMessageDialog.field_Kb = DungeonSoundEffectPlayback.field_o.waitAndCountTicks(hk.field_e, -108);
                     stackIn_100_0 = 0;
                   }
                   var3 = stackIn_100_0;

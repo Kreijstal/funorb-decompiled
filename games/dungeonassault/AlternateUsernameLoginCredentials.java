@@ -13,7 +13,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         }
     }
 
-    final fd b(int param0) {
+    final fd getLoginRequestType(int param0) {
         int var2 = -126 % ((param0 + 56) / 41);
         return MusicPatchEnvelope.field_p;
     }
