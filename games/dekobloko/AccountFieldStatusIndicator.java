@@ -366,7 +366,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         stringState0401 = null;
     }
 
-    final static int computeInteger1205(int integerArgument1, int integerArgument2) {
+    final static int calculateMatchedTileGroupScore(int integerArgument1, int integerArgument2) {
         if (integerArgument1 < 4) {
           throw new IllegalArgumentException();
         }

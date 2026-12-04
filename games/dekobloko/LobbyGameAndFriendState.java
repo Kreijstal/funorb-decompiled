@@ -42,7 +42,7 @@ final class LobbyGameAndFriendState {
         secondaryNodeHashTableState0003 = null;
     }
 
-    final static void performAction1030(LobbyRoomRow sceneWidgetPart013Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4) {
+    final static void updateRoomOptionControls(LobbyRoomRow sceneWidgetPart013Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4) {
         IconLabelWidget cachedSceneWidgetPart009Local1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -286,7 +286,7 @@ final class LobbyGameAndFriendState {
           }
           if (byteArgument4 >= -121) {
             sceneWidgetPart013Local87 = (LobbyRoomRow) null;
-            LobbyGameAndFriendState.performAction1030((LobbyRoomRow) null, false, -56, (byte) 50);
+            LobbyGameAndFriendState.updateRoomOptionControls((LobbyRoomRow) null, false, -56, (byte) 50);
           }
           stackIntegerLocal26 = (!booleanArgument2) ? 1 : 0;
           for (integerLocal97 = stackIntegerLocal26; integerLocal97 < 3; integerLocal97++) {
@@ -678,7 +678,7 @@ final class LobbyGameAndFriendState {
           integerLocal3 = 1;
           if (byteArgument2 >= -99) {
             sceneWidgetPart013Local5 = (LobbyRoomRow) null;
-            LobbyGameAndFriendState.performAction1030((LobbyRoomRow) null, false, -98, (byte) -9);
+            LobbyGameAndFriendState.updateRoomOptionControls((LobbyRoomRow) null, false, -98, (byte) -9);
           }
           while (true) {
             if (stringArgument1.length() <= integerLocal3) {

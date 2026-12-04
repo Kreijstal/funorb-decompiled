@@ -47,7 +47,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void performAction0044(int integerArgument1, int integerArgument2) {
+    final static void writeAchievementStatusRequest(int integerArgument1, int integerArgument2) {
         if (integerArgument1 != -1) {
           sceneWidgetState0001 = (SceneWidget) null;
         }

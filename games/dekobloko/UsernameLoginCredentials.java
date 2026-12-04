@@ -93,7 +93,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         integerLocal1 = -84 / ((integerArgument1 - 5) / 54);
         integerLocal2 = integerArgument2;
         if (0 == integerLocal2) {
-          AccountTextUtilities.performAction0327(integerArgument3, true);
+          AccountTextUtilities.drawBasicsAndControlsGuidePage(integerArgument3, true);
           return;
         }
         if (integerLocal2 == 1) {
@@ -101,7 +101,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           return;
         }
         if (integerLocal2 == 2) {
-          ModalDialog.performAction0164(integerArgument3, 12618);
+          ModalDialog.drawSpecialItemsGuidePage(integerArgument3, 12618);
           return;
         }
         if (3 != integerLocal2) {

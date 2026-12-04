@@ -65,7 +65,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
           LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
           if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-            QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+            QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
           }
           MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
           MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
@@ -92,7 +92,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               PopupLayoutAndChatInputSupport.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
               LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-                QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+                QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
@@ -116,7 +116,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
               LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-                QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+                QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
@@ -154,7 +154,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 }
                 LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
                 if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-                  QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+                  QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
                 }
                 MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
                 MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
@@ -188,7 +188,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             PopupLayoutAndChatInputSupport.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
             LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-              QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+              QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
             }
             MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
             MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
@@ -212,7 +212,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
             LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
-              QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
+              QuickChatParameterKind.updateLobbyBrowserControls(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {

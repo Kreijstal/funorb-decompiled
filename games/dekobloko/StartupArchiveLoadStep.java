@@ -127,7 +127,7 @@ final class StartupArchiveLoadStep {
             rgbSpriteLocal23 = new RgbSprite(4 + SoundAndChatReportSupport.rgbSpriteState0017.integerState0258, SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 + 4);
             rgbSpriteLocal23.bindAsRenderTarget();
             SoundAndChatReportSupport.rgbSpriteState0017.drawGrayModulated(2, 2, PopupAndWidgetState.integerState0546);
-            MatchingFieldValidator.performAction1425(2, 1, 0, 2, rgbSpriteLocal23, 0, rgbSpriteLocal23.integerState0258, rgbSpriteLocal23.integerState0255);
+            MatchingFieldValidator.outlineSpriteRegion(2, 1, 0, 2, rgbSpriteLocal23, 0, rgbSpriteLocal23.integerState0258, rgbSpriteLocal23.integerState0255);
             SoundAndChatReportSupport.rgbSpriteState0017 = rgbSpriteLocal23;
             MatchSeedAndInterfaceState.rgbSpriteState0028 = SoundAndChatReportSupport.rgbSpriteState0017.copyMirroredHorizontally();
             rgbSpriteLocal24 = new RgbSprite(195, 221);
@@ -139,13 +139,13 @@ final class StartupArchiveLoadStep {
             LobbyActionsAndArtworkSupport.bitmapFontState0007.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(94, SocketFactory.stringState0611, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 130, 16777215, -1);
             AppletPageNavigation.bitmapFontState0002.drawCentred(SocketFactory.stringState0615, integerLocal17, 180, 16777215, -1);
             LobbyActionsAndArtworkSupport.bitmapFontState0007.drawCentred(ScorePopup.stringState0487, integerLocal17, 200, 16777215, -1);
-            MatchingFieldValidator.performAction1425(3, 1, 0, integerArgument1 ^ 388, rgbSpriteLocal24, 0, rgbSpriteLocal24.integerState0258, rgbSpriteLocal24.integerState0255);
+            MatchingFieldValidator.outlineSpriteRegion(3, 1, 0, integerArgument1 ^ 388, rgbSpriteLocal24, 0, rgbSpriteLocal24.integerState0258, rgbSpriteLocal24.integerState0255);
             LobbyPanelTransitions.rgbSpriteState0019.bindAsRenderTarget();
             rgbSpriteLocal24.draw(18 - LobbyPanelTransitions.rgbSpriteState0019.integerState0259, 241 - LobbyPanelTransitions.rgbSpriteState0019.integerState0256);
             for (integerLocal18 = 0; integerLocal18 < CheckboxWidget.stringArrayState0008.length; integerLocal18++) {
               ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].bindAsRenderTarget();
               LobbyActionsAndArtworkSupport.bitmapFontState0007.drawParagraph(CheckboxWidget.stringArrayState0008[integerLocal18], 3, 3, -6 + ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0258, -6 + ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0255, PopupAndWidgetState.integerState0546, -1, 1, 1, LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0518 + LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0523);
-              MatchingFieldValidator.performAction1425(3, 1, 0, 2, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18], 0, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0258, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0255);
+              MatchingFieldValidator.outlineSpriteRegion(3, 1, 0, 2, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18], 0, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0258, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0255);
             }
             CheckboxWidget.stringArrayState0008 = null;
             AsyncUrlDownload.rgbSpriteState0037 = NetworkArchiveRequest.rgbSpriteState0043.copy();
@@ -217,7 +217,7 @@ final class StartupArchiveLoadStep {
             rgbSpriteLocal21 = new RgbSprite(MouseInput.rgbSpriteState0073.integerState0254, MouseInput.rgbSpriteState0073.integerState0260);
             rgbSpriteLocal21.bindAsRenderTarget();
             AppletPageNavigation.bitmapFontState0002.drawParagraph(stringLocal25, PointerAndDialogHitTestState.integerState0591, BufferedSocket.integerState0668, UiComponent.integerState0106, SecondaryNodeHashTable.integerState0543, 16777215, -1, 1, 1, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
-            MatchingFieldValidator.performAction1425(3, 1, 0, 2, rgbSpriteLocal21, 0, rgbSpriteLocal21.integerState0254, rgbSpriteLocal21.integerState0260);
+            MatchingFieldValidator.outlineSpriteRegion(3, 1, 0, 2, rgbSpriteLocal21, 0, rgbSpriteLocal21.integerState0254, rgbSpriteLocal21.integerState0260);
             MouseInput.rgbSpriteState0073.bindAsRenderTarget();
             rgbSpriteLocal21.draw(0, 0);
             SceneWidget.rgbSpriteState0068 = new RgbSprite(640, 480);
@@ -239,7 +239,7 @@ final class StartupArchiveLoadStep {
             KeyboardInputHandler.stringState0358 = null;
             rgbSpriteLocal26.bindAsRenderTarget();
             LobbyActionsAndArtworkSupport.bitmapFontState0007.drawParagraph(stringLocal27, 3, 3, rgbSpriteLocal26.integerState0258 - 6, rgbSpriteLocal26.integerState0255 - 6, 16777215, -1, 0, 1, LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0518 + LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0523);
-            MatchingFieldValidator.performAction1425(3, 1, 0, 2, rgbSpriteLocal26, 0, rgbSpriteLocal26.integerState0258, rgbSpriteLocal26.integerState0255);
+            MatchingFieldValidator.outlineSpriteRegion(3, 1, 0, 2, rgbSpriteLocal26, 0, rgbSpriteLocal26.integerState0258, rgbSpriteLocal26.integerState0255);
             PlayerBoardUpdateQueue.rgbSpriteState0030.bindAsRenderTarget();
             rgbSpriteLocal26.draw(-PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0259 + 199, -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0256 + 83);
             SoftwareRaster.setRasterBuffer(integerArrayLocal30, integerLocal33, integerLocal38);
@@ -257,7 +257,7 @@ final class StartupArchiveLoadStep {
             integerLocal44 = 20 + (integerLocal42 + LobbyPacketAndAccountSupport.rgbSpriteState0040.integerState0254);
             PlayerBoardUpdateQueue.rgbSpriteState0030.bindAsRenderTarget();
             LobbyActionsAndArtworkSupport.bitmapFontState0007.drawString(ModalDialogHost.stringState0297, integerLocal44 - PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0259, LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0523 + (LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0518 + (-PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0256 + 155)), 16777215, -1);
-            MatchingFieldValidator.performAction1425(3, 1, -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0259 + (integerLocal44 - 4), integerArgument1 ^ 388, PlayerBoardUpdateQueue.rgbSpriteState0030, -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0256 + 155, integerLocal15, 50);
+            MatchingFieldValidator.outlineSpriteRegion(3, 1, -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0259 + (integerLocal44 - 4), integerArgument1 ^ 388, PlayerBoardUpdateQueue.rgbSpriteState0030, -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0256 + 155, integerLocal15, 50);
             integerLocal45 = -PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0256 + 155 - (-LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0518 - 3 + LobbyPacketAndAccountSupport.rgbSpriteState0040.integerState0260 - LobbyActionsAndArtworkSupport.bitmapFontState0007.integerState0523) / 2;
             LobbyPacketAndAccountSupport.rgbSpriteState0040.draw(integerLocal42 - PlayerBoardUpdateQueue.rgbSpriteState0030.integerState0259, integerLocal45);
             SoftwareRaster.setRasterBuffer(integerArrayLocal31, integerLocal34, integerLocal39);

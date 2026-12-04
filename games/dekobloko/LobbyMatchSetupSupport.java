@@ -451,7 +451,7 @@ final class LobbyMatchSetupSupport {
             if (GameSession.sceneWidgetState0099.integerState0891 != 0) {
               NanoFrameTimer.booleanState0028 = false;
             }
-            LobbyGameAndFriendState.performAction1030(AccountValidationResult.sceneWidgetPart013State0001, false, integerArgument5, (byte) -126);
+            LobbyGameAndFriendState.updateRoomOptionControls(AccountValidationResult.sceneWidgetPart013State0001, false, integerArgument5, (byte) -126);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal65) {

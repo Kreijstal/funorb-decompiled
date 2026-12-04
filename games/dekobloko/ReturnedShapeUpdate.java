@@ -62,7 +62,7 @@ final class ReturnedShapeUpdate extends HashNode {
         }
     }
 
-    final static void performAction1758(NineSliceSprite mixedSupport015Argument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void checkDialogThemeMetricsGuard(NineSliceSprite mixedSupport015Argument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         try {
           if (integerArgument4 != -11) {
             integerState0877 = -57;
@@ -96,7 +96,7 @@ final class ReturnedShapeUpdate extends HashNode {
           if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
           }
-          stackIntegerLocal4 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
+          stackIntegerLocal4 = (!VerticalScrollPane.handleFreeTextChatKey(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal4;
           if (KeyboardEventState.integerState0931 == 80 ||
             KeyboardEventState.integerState0931 == 84) {
@@ -129,7 +129,7 @@ final class ReturnedShapeUpdate extends HashNode {
           if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
           }
-          stackIntegerLocal3 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
+          stackIntegerLocal3 = (!VerticalScrollPane.handleFreeTextChatKey(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal3;
           if (KeyboardEventState.integerState0931 == 80) {
             LoginCredentials.booleanState0085 = false;

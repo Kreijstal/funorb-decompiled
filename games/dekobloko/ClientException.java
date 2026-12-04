@@ -30,7 +30,7 @@ final class ClientException {
           }
           AppletPageNavigation.bitmapFontState0003 = bitmapFontArgument9;
           UiTextAndColourSupport.setDialogRowSpacing(integerArgument15, integerArgument18, integerArgument20, 0, integerArgument11);
-          ReturnedShapeUpdate.performAction1758(mixedSupport015Argument5, integerArgument12, integerArgument2, -11);
+          ReturnedShapeUpdate.checkDialogThemeMetricsGuard(mixedSupport015Argument5, integerArgument12, integerArgument2, -11);
           ByteStorage.configureDialogButtonFrames(integerArgument10, integerArgument16, (byte) -118, mixedSupport015Argument6, integerArgument3, mixedSupport015Argument4);
           ValidationStatus.setClientMessageDialogCenter(integerArgument8, -25073, integerArgument19);
           QuickChatParameterKind.setDialogLabelLayoutMetrics(integerArgument17, -115, integerArgument7, integerArgument13);

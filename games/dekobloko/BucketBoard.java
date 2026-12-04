@@ -471,7 +471,7 @@ final class BucketBoard {
                 this.nodeDequeState0018.addFirst(new ScorePopup(false, this.getMarkedTileCenterX(0, integerLocal23, 81), this.getMarkedTileCenterY(true, integerLocal23, 0), integerLocal27, DefaultTextWidgetRenderer.integerArrayState0002, -1 + integerLocal23, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23), " = <b>", Integer.toString(integerLocal27)}), 2777);
               } else {
                 if (this.nodeDequeState0018 != null) {
-                  integerLocal27 = AccountFieldStatusIndicator.computeInteger1205(integerLocal26, 65);
+                  integerLocal27 = AccountFieldStatusIndicator.calculateMatchedTileGroupScore(integerLocal26, 65);
                   integerLocal28 = AbstractSprite.calculateShapeBonusScore(integerLocal23 - integerLocal26, 27935);
                   this.integerState0464 = this.integerState0464 + integerLocal27;
                   integerLocal29 = integerLocal27;

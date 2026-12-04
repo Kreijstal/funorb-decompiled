@@ -3787,7 +3787,7 @@ final class GameSession {
                   if (this.integerState0629 == -1) {
                     SoftwareRaster.fillRectangleAlpha(441, integerLocal177 + 4, 163, 140, 0, 150);
                     GameplayControls.drawNineSliceSprites(148, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 171, integerLocal177, 437);
-                    ClientPlatformUtilities.performAction0505(integerLocal177 + 10, (byte) 5, false, 452);
+                    ClientPlatformUtilities.drawKeyboardControlsLegend(integerLocal177 + 10, (byte) 5, false, 452);
                   } else {
                     if (this.integerState0629 == -2) {
                       SoftwareRaster.fillRectangleAlpha(441, integerLocal177 + 4, 163, 140, 0, 150);
@@ -4891,7 +4891,7 @@ final class GameSession {
                     integerLocal67 = (int)Math.floor((double)integerLocal60 * ((double)(integerLocal65 + 1) * doubleLocal48) + 0.5);
                     integerLocal68 = 8192 * returnedShapeLocal74.integerState0691 + integerLocal60 * (integerLocal64 - integerLocal58);
                     integerLocal69 = (int)Math.floor((double)integerLocal60 * ((double)(1 + integerLocal65) * doubleLocal53) * 256.0);
-                    LobbyPanelTransitions.performAction0635(114, integerLocal67, integerLocal66, integerLocal60, integerLocal69, integerLocal68);
+                    LobbyPanelTransitions.queueDepthSortedTileSprite(114, integerLocal67, integerLocal66, integerLocal60, integerLocal69, integerLocal68);
                   }
                 }
               }

@@ -7,7 +7,7 @@ final class DisplayNameAndMeshSupport extends HashNode {
     static String stringState0559;
     int integerState0801;
 
-    final static void performAction1653(VertexMesh mixedSupport138Argument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static void drawLitMeshFaces(VertexMesh mixedSupport138Argument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         int stackIntegerLocal1 = 0;
         int[] stackIntegerArrayLocal2 = null;
         int stackIntegerLocal3 = 0;

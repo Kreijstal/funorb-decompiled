@@ -59,7 +59,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void performAction1425(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, RgbSprite rgbSpriteArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static void outlineSpriteRegion(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, RgbSprite rgbSpriteArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;

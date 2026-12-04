@@ -804,7 +804,7 @@ final class GameMenuPanel {
         int integerLocal3 = !this.booleanState0094 ? 0 : 23;
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + (4 + this.integerState0374), -8 + (this.integerState0372 + this.integerState0375), -8 + this.integerState0368, integerLocal3 + 142, 0, 150);
         GameplayControls.drawNineSliceSprites(integerLocal3 + 150, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, -13 + this.integerState0375 + this.integerState0372, integerLocal1 + this.integerState0374);
-        ClientPlatformUtilities.performAction0505(this.integerState0372 + this.integerState0375, (byte) 5, this.booleanState0094, integerLocal1 + 185);
+        ClientPlatformUtilities.drawKeyboardControlsLegend(this.integerState0372 + this.integerState0375, (byte) 5, this.booleanState0094, integerLocal1 + 185);
         TextLineMetrics.drawDidYouKnowGuideCard(this.integerState0370, integerLocal1 + 333, (byte) 74, this.integerState0372 + this.integerState0375, this.integerState0371);
     }
 
@@ -1762,7 +1762,7 @@ final class GameMenuPanel {
             MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, integerLocal16).drawScaled(integerLocal5 + (-9 + integerLocal14) + integerLocal15, 6 + integerLocal8, 18, 18);
           }
           if (gameDomainSupport002Local6.integerState0179 == 2 && (!(DropTargetWidgetContainer.integerState0319 >= 3) ||
-            LocalPlayerAndMenuState.computeBoolean0607(false))) {
+            LocalPlayerAndMenuState.isMasterChallengeUnavailable(false))) {
             SoftwareRaster.grayscaleRectangle(8 + (integerLocal5 + gameDomainSupport002Local6.integerState0174), integerLocal8 + 3, gameDomainSupport002Local6.integerState0176 - 16, 2);
             SoftwareRaster.grayscaleRectangle(4 + (integerLocal5 + gameDomainSupport002Local6.integerState0174), integerLocal8 + 5, gameDomainSupport002Local6.integerState0176 - 8, -10 + integerLocal9);
             SoftwareRaster.grayscaleRectangle(8 + (integerLocal5 + gameDomainSupport002Local6.integerState0174), -5 + (integerLocal9 + integerLocal8), -16 + gameDomainSupport002Local6.integerState0176, 2);
@@ -1993,7 +1993,7 @@ final class GameMenuPanel {
             MatchOptionsAndSpecialTileArt.requestReturnToLobby((byte) -46);
           }
           if (MultiplayerSessionState.booleanState0042) {
-            EmailDomainLabelValidator.performAction0554(false, 0, 11);
+            EmailDomainLabelValidator.sendLobbyGameEntryRequest(false, 0, 11);
           }
           VerticalScrollPane.playMenuMoveSound(127);
           return true;
@@ -2299,7 +2299,7 @@ final class GameMenuPanel {
             MatchOptionsAndSpecialTileArt.requestReturnToLobby((byte) -115);
           }
           if (MultiplayerSessionState.booleanState0042) {
-            EmailDomainLabelValidator.performAction0554(false, 0, 11);
+            EmailDomainLabelValidator.sendLobbyGameEntryRequest(false, 0, 11);
           }
           AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.playMenuMoveSound(-42);

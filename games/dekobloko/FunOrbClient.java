@@ -147,10 +147,10 @@ abstract class FunOrbClient extends GameApplet {
                   packetBufferLocal15 = VertexMesh.networkSupport008State0001.getDownloadedResponse(false);
                   if (packetBufferLocal15 != null) {
                     stringLocal10 = ModelDecodingAndLobbyLabels.decodeCp1252(packetBufferLocal15.payload, 0, 0, packetBufferLocal15.position);
-                    ContextualClientException.performAction0766(stringLocal10, (byte) 45);
+                    ContextualClientException.onCountryListResponse(stringLocal10, (byte) 45);
                   } else {
                     stringLocal12 = (String) null;
-                    ContextualClientException.performAction0766((String) null, (byte) 45);
+                    ContextualClientException.onCountryListResponse((String) null, (byte) 45);
                   }
                   VertexMesh.networkSupport008State0001 = null;
                 }
@@ -159,7 +159,7 @@ abstract class FunOrbClient extends GameApplet {
                 exceptionLocal9 = (Exception) (Object) caughtExceptionLocal4;
                 NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exceptionLocal9), 16408, "S1");
                 stringLocal13 = (String) null;
-                ContextualClientException.performAction0766((String) null, (byte) 45);
+                ContextualClientException.onCountryListResponse((String) null, (byte) 45);
                 VertexMesh.networkSupport008State0001 = null;
               }
             }
@@ -886,7 +886,7 @@ abstract class FunOrbClient extends GameApplet {
         }
     }
 
-    final static boolean computeBoolean0115(byte byteArgument1) {
+    final static boolean allowsClientStartupToContinue(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -962,7 +962,7 @@ abstract class FunOrbClient extends GameApplet {
               QuickChatAndWidgetSupport.resendPendingLevelProgressRequests(3, 5);
             }
             if (PasswordValidator.booleanArrayState0010[5]) {
-              HashNode.performAction0145(6, -120);
+              HashNode.resendPendingAchievementRequests(6, -120);
             }
             if (PasswordValidator.booleanArrayState0010[6]) {
               CheckboxWidget.resendPendingRankingRequests(640, 7);

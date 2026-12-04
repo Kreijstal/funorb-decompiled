@@ -68,7 +68,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           mixedSupport129Local2 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.beginBackward((byte) 125));
           while (mixedSupport129Local2 != null) {
-            AnimatedTextPopup.performAction0748(mixedSupport129Local2, (byte) -70, integerArgument2);
+            AnimatedTextPopup.writePendingLookupRequest(mixedSupport129Local2, (byte) -70, integerArgument2);
             mixedSupport129Local2 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.nextBackward(true));
           }
           return;

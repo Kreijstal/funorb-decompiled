@@ -89,7 +89,7 @@ final class LocalPlayerAndMenuState {
         }
     }
 
-    final static boolean computeBoolean0607(boolean booleanArgument1) {
+    final static boolean isMasterChallengeUnavailable(boolean booleanArgument1) {
         boolean stackBooleanLocal1 = false;
         if (booleanArgument1) {
           return true;

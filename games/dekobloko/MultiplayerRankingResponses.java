@@ -142,7 +142,7 @@ final class MultiplayerRankingResponses {
 
     final static int getAccountBadgeType(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument3 != -28705) {
-          MultiplayerRankingResponses.performAction1671(55, 34);
+          MultiplayerRankingResponses.sendReturnToLobbyRequest(55, 34);
         }
         if (integerArgument2 < 2) {
           if (5 > integerArgument1) {
@@ -153,7 +153,7 @@ final class MultiplayerRankingResponses {
         return 2;
     }
 
-    final static void performAction1671(int integerArgument1, int integerArgument2) {
+    final static void sendReturnToLobbyRequest(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != 4) {
           mixedSupport106State0012 = (QuickChatParameterKind) null;
         }

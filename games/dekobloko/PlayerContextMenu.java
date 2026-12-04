@@ -95,7 +95,7 @@ final class PlayerContextMenu {
             return true;
           }
           if (integerArgument3 == 10) {
-            EmailDomainLabelValidator.performAction0554(false, this.integerState0581, integerArgument1);
+            EmailDomainLabelValidator.sendLobbyGameEntryRequest(false, this.integerState0581, integerArgument1);
             return true;
           }
           if (integerArgument3 == 15) {

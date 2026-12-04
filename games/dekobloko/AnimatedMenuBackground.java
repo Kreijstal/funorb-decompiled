@@ -14,7 +14,7 @@ final class AnimatedMenuBackground {
     }
 
     final static void drawAnimatedMenuBackground(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
-        PlayerMenuAndTooltipSupport.performAction1529(integerArgument2, -67, integerArgument3, integerArgument1);
+        PlayerMenuAndTooltipSupport.drawAnimatedMenuGradient(integerArgument2, -67, integerArgument3, integerArgument1);
         EmailLoginCredentials.drawFadedMenuBackdropSprite(integerArgument3, -299374302, integerArgument1, integerArgument2);
         MenuEffectsAndRankingRequests.drawMenuRadialParticles(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
         if (ComponentContainer.renderingSupport007State0006 != null) {

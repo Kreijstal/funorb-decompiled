@@ -81,7 +81,7 @@ final class AccountTextUtilities {
         booleanArrayState0004 = null;
     }
 
-    final static void performAction0327(int integerArgument1, boolean booleanArgument2) {
+    final static void drawBasicsAndControlsGuidePage(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1;
         UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, HighscoreTableRequest.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;

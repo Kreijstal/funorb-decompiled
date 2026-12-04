@@ -46,7 +46,7 @@ final class ContextualClientException extends RuntimeException {
         }
     }
 
-    final static void performAction0766(String stringArgument1, byte byteArgument2) {
+    final static void onCountryListResponse(String stringArgument1, byte byteArgument2) {
         try {
           if (byteArgument2 != 45) {
             ContextualClientException.resetStaticState((byte) 96);

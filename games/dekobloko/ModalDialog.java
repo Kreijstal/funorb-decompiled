@@ -380,7 +380,7 @@ abstract class ModalDialog extends ComponentContainer {
         }
     }
 
-    final static void performAction0164(int integerArgument1, int integerArgument2) {
+    final static void drawSpecialItemsGuidePage(int integerArgument1, int integerArgument2) {
         int integerLocal1;
         UiTextAndColourSupport.drawOutlinedText(130, integerArgument2 ^ 12362, 16694016, GrowableIntArray.stringState0339, 80 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;

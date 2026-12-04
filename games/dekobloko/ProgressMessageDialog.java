@@ -162,7 +162,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void performAction0590(int integerArgument1, int integerArgument2, byte byteArgument3, NineSliceSprite mixedSupport015Argument4) {
+    final static void checkDialogFrameStyleGuard(int integerArgument1, int integerArgument2, byte byteArgument3, NineSliceSprite mixedSupport015Argument4) {
         try {
           int integerLocal1 = -111 % ((byteArgument3 - 41) / 38);
         } catch (RuntimeException runtimeException) {

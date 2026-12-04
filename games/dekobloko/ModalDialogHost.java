@@ -89,7 +89,7 @@ final class ModalDialogHost extends ComponentDecorator {
         this.nodeDequeState0012 = new NodeDeque();
     }
 
-    final static void performAction0833(boolean booleanArgument1, int integerArgument2) {
+    final static void updateLobbyInterfaceAndFlushActions(boolean booleanArgument1, int integerArgument2) {
         int integerLocal1;
         int integerLocal2;
         int stackIntegerLocal3 = 0;

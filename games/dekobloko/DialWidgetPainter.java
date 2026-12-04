@@ -103,7 +103,7 @@ final class DialWidgetPainter implements WidgetRenderer {
         }
     }
 
-    final static int computeInteger0068(int integerArgument1, int integerArgument2) {
+    final static int recordArchiveSocketFailureAndRotatePort(int integerArgument1, int integerArgument2) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         ContactListState.asyncTaskState0001 = null;
         LobbyGameContextSupport.integerState0273 = integerArgument1;

@@ -18,7 +18,7 @@ final class ChatInputAndFrameSupport {
           return true;
         }
         if (!PacketBuffer.booleanState0228) {
-          return VerticalScrollPane.computeBoolean1121(integerArgument2, 1, integerArgument4);
+          return VerticalScrollPane.handleFreeTextChatKey(integerArgument2, 1, integerArgument4);
         }
         return false;
     }

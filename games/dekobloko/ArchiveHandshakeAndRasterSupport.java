@@ -369,7 +369,7 @@ final class ArchiveHandshakeAndRasterSupport {
             }
             if (LobbyGameContextSupport.integerState0273 == 1) {
               if (2 == ContactListState.asyncTaskState0001.integerState0510) {
-                stackIntegerLocal1 = DialWidgetPainter.computeInteger0068(0, -1);
+                stackIntegerLocal1 = DialWidgetPainter.recordArchiveSocketFailureAndRotatePort(0, -1);
                 return stackIntegerLocal1;
               }
               if (ContactListState.asyncTaskState0001.integerState0510 == 1) {
@@ -390,13 +390,13 @@ final class ArchiveHandshakeAndRasterSupport {
               if (EditableTextField.bufferedSocketState0003.availableBytes(0) > 0) {
                 integerLocal7 = EditableTextField.bufferedSocketState0003.readByteOrEof((byte) 8);
                 if (integerLocal7 != 0) {
-                  stackIntegerLocal3 = DialWidgetPainter.computeInteger0068(0, integerLocal7);
+                  stackIntegerLocal3 = DialWidgetPainter.recordArchiveSocketFailureAndRotatePort(0, integerLocal7);
                   return stackIntegerLocal3;
                 }
                 LobbyGameContextSupport.integerState0273 = LobbyGameContextSupport.integerState0273 + 1;
               } else {
                 if (QuickChatPhrase.longState0030 < ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument1 ^ 4)) {
-                  stackIntegerLocal2 = DialWidgetPainter.computeInteger0068(0, -2);
+                  stackIntegerLocal2 = DialWidgetPainter.recordArchiveSocketFailureAndRotatePort(0, -2);
                   return stackIntegerLocal2;
                 }
               }
@@ -414,7 +414,7 @@ final class ArchiveHandshakeAndRasterSupport {
           } catch (java.io.IOException caughtParameterLocal10) {
             caughtExceptionLocal6 = caughtParameterLocal10;
             iOExceptionLocal8 = (IOException) (Object) caughtExceptionLocal6;
-            return DialWidgetPainter.computeInteger0068(0, -3);
+            return DialWidgetPainter.recordArchiveSocketFailureAndRotatePort(0, -3);
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal11) {
           throw uncheckedExceptionLocal11;

@@ -14,7 +14,7 @@ final class LoginCredentialKind {
           Js5ArchiveManager.resetForAccountLoginPrompt(-5);
           StartupScreenshotAndLobbySupport.integerState0269 = 11;
         } else {
-          if (!FunOrbClient.computeBoolean0115((byte) -124)) {
+          if (!FunOrbClient.allowsClientStartupToContinue((byte) -124)) {
             Js5ArchiveManager.resetForAccountLoginPrompt(-5);
             StartupScreenshotAndLobbySupport.integerState0269 = 11;
           }

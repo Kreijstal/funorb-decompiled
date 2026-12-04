@@ -195,7 +195,7 @@ final class DelayedInboundPacket extends HashNode {
         GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, PopupLayoutAndChatInputSupport.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
     }
 
-    final static void performAction0138(int integerArgument1, int integerArgument2) {
+    final static void sendRatedMatchmakingRequest(int integerArgument1, int integerArgument2) {
         if (integerArgument1 != -20861) {
           return;
         }

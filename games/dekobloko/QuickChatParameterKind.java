@@ -10,7 +10,7 @@ final class QuickChatParameterKind {
     int integerState0672;
     static String stringState0457;
 
-    final static void performAction1386(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, byte byteArgument4) {
+    final static void updateLobbyBrowserControls(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, byte byteArgument4) {
         SceneWidget stackSceneWidgetLocal1 = null;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
@@ -55,14 +55,14 @@ final class QuickChatParameterKind {
           }
           if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
             if (LobbyOptionAndOverlaySupport.booleanState0191) {
-              DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+              DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {
-                DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+                DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776 &&
                   InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
-                  DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+                  DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
                 } else {
                   WidgetStateStyle.booleanState0181 = true;
                 }
@@ -92,14 +92,14 @@ final class QuickChatParameterKind {
           }
           if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
             if (LobbyOptionAndOverlaySupport.booleanState0191) {
-              DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+              DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {
-                DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+                DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776) {
                   if (InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
-                    DelayedInboundPacket.performAction0138(-20861, integerArgument2);
+                    DelayedInboundPacket.sendRatedMatchmakingRequest(-20861, integerArgument2);
                   } else {
                     WidgetStateStyle.booleanState0181 = true;
                   }

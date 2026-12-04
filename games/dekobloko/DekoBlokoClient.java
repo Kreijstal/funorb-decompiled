@@ -853,7 +853,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   LoginCredentialKind.advanceToAccountLoginStage(false);
                 }
               }
-              ArchiveProvider.advanceMenuTipCounters(0);
+              ArchiveProvider.advanceMenuBackgroundAnimation(0);
               if (GameAssets.booleanState0176 &&
                 !HighscoreTableRequests.booleanState0005 &&
                 LoginCredentials.musicTrackState0004 != PcmPlayerService.musicTrackState0005) {
@@ -1154,7 +1154,7 @@ public final class DekoBlokoClient extends FunOrbClient {
               LoginCredentials.booleanState0085) {
               integerLocal10 = 0;
             }
-            ModalDialogHost.performAction0833(integerLocal10 != 0, -3051);
+            ModalDialogHost.updateLobbyInterfaceAndFlushActions(integerLocal10 != 0, -3051);
             if (MultiplayerSessionState.booleanState0042) {
               UiComponent.gameSessionState0001.tickGameSession(2, integerLocal12 != 0);
             }
@@ -2533,7 +2533,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   sceneWidgetPart013Local46.booleanState0200)) {
                   TileSpriteRenderer.sendLobbyJoinOrSpectateRequest(sceneWidgetPart013Local46.getRoomId(-36), (byte) -9, integerArgument6);
                 } else {
-                  EmailDomainLabelValidator.performAction0554(false, sceneWidgetPart013Local46.getRoomId(-87), integerArgument6);
+                  EmailDomainLabelValidator.sendLobbyGameEntryRequest(false, sceneWidgetPart013Local46.getRoomId(-87), integerArgument6);
                 }
                 frameRemainderLocal113 = false;
               }

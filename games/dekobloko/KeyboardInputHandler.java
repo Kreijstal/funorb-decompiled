@@ -41,7 +41,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           LobbyListPane.setDialogFrameInsets(integerArgument7, integerArgument21, (byte) -91, integerArgument1, integerArgument17);
           NetworkArchiveRequest.setNoticePanelCenter(31004, integerArgument16, integerArgument15);
           ChatAndSpriteSupport.configureNoticePanelFramesAndSpacing(mixedSupport015Argument11, integerArgument14, integerArgument5, (byte) -63, integerArgument12, mixedSupport015Argument6);
-          ProgressMessageDialog.performAction0590(integerArgument20, integerArgument19, (byte) -75, mixedSupport015Argument2);
+          ProgressMessageDialog.checkDialogFrameStyleGuard(integerArgument20, integerArgument19, (byte) -75, mixedSupport015Argument2);
           SoftwareFramebuffer.configureChatLayoutMetrics(integerArgument18, integerArgument4, integerArgument10, true);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {

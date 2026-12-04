@@ -317,7 +317,7 @@ final class GameplayControls {
               PopupAndWidgetState.integerArrayState0171[integerLocal3] = PopupAndWidgetState.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
             LinkWidgetPainter.projectMeshAndBucketFaces(true, PopupActionMenu.integerArrayState0049, false, PopupAndWidgetState.integerArrayState0171, true, false, mixedSupport138Local21);
-            DisplayNameAndMeshSupport.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
+            DisplayNameAndMeshSupport.drawLitMeshFaces(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {

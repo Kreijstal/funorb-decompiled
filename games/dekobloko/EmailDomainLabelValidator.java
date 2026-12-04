@@ -28,7 +28,7 @@ final class EmailDomainLabelValidator implements QuickChatArchiveMarker {
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11 - integerLocal1, integerArgument3 + integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11, -integerLocal1 + integerArgument3, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           if (byteArgument9 > -123) {
-            EmailDomainLabelValidator.performAction0554(false, -18, 81);
+            EmailDomainLabelValidator.sendLobbyGameEntryRequest(false, -18, 81);
           }
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11, integerArgument3 + integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11 + integerLocal1, integerArgument3 - integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
@@ -84,7 +84,7 @@ final class EmailDomainLabelValidator implements QuickChatArchiveMarker {
         }
     }
 
-    final static void performAction0554(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
+    final static void sendLobbyGameEntryRequest(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
         if (booleanArgument1) {
           stringState0190 = (String) null;
         }

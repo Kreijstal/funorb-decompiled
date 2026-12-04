@@ -27,7 +27,7 @@ class HashNode {
         return true;
     }
 
-    final static void performAction0145(int integerArgument1, int integerArgument2) {
+    final static void resendPendingAchievementRequests(int integerArgument1, int integerArgument2) {
         Object objectLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException caughtExceptionLocal3 = null;
@@ -49,7 +49,7 @@ class HashNode {
             if (objectLocal1 == null) {
               return;
             }
-            ArchiveIndex.performAction0044(-1, integerArgument1);
+            ArchiveIndex.writeAchievementStatusRequest(-1, integerArgument1);
             objectLocal1 = WidgetThemeAndTooltipRenderer.nodeDequeState0002.nextBackward(true);
             if (integerLocal2 != 0) {
               return;

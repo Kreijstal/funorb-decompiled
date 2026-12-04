@@ -33,7 +33,7 @@ final class PlayerMenuAndTooltipSupport {
         stringState0514 = null;
     }
 
-    final static void performAction1529(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void drawAnimatedMenuGradient(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = LobbyGameAndFriendState.integerArrayState0153[PlayerNameAvailabilityValidator.integerState0354];
         int integerLocal2 = LobbyGameAndFriendState.integerArrayState0153[(PlayerNameAvailabilityValidator.integerState0354 + 1) % LobbyGameAndFriendState.integerArrayState0153.length];
         int integerLocal3 = UiTextAndColourSupport.interpolateRgbAndScaleBrightness(integerLocal2, LoginCredentials.integerState0348, integerArgument4, integerLocal1, 110);

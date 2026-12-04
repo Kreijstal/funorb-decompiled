@@ -141,7 +141,7 @@ final class VerticalScrollPane extends SceneWidget {
         return rgbSpriteLocal7;
     }
 
-    final static boolean computeBoolean1121(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static boolean handleFreeTextChatKey(int integerArgument1, int integerArgument2, int integerArgument3) {
         StringBuilder discarded$0 = null;
         int integerLocal2;
         int integerLocal3;

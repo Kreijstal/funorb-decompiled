@@ -323,7 +323,7 @@ final class VertexMesh {
           }
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             if (ComponentDecorator.sceneWidgetState0078.integerState0891 != 0) {
-              MultiplayerRankingResponses.performAction1671(integerArgument1, integerArgument4 ^ 52);
+              MultiplayerRankingResponses.sendReturnToLobbyRequest(integerArgument1, integerArgument4 ^ 52);
             }
             if (MusicTrackPlayback.sceneWidgetState0091.integerState0891 != 0) {
               if (ClientNoticeAndMenuFrameState.booleanState0047) {
@@ -332,7 +332,7 @@ final class VertexMesh {
                 MatchMusicAndLobbyRequests.sendMatchmakingPreferences(integerArgument1, true);
               }
             }
-            LobbyGameAndFriendState.performAction1030(ValidationStatusIcon.sceneWidgetPart013State0002, true, integerArgument1, (byte) -127);
+            LobbyGameAndFriendState.updateRoomOptionControls(ValidationStatusIcon.sceneWidgetPart013State0002, true, integerArgument1, (byte) -127);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal37) {
