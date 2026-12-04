@@ -358,13 +358,13 @@ final class LoadingProgressBar {
           CachedNoisePermutation.layoutSlidingLobbyPanels(202);
         }
         if (NumericDateInputWidget.field_P > 0) {
-          SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
+          SpriteSheetLoader.layoutSlidingLobbyPanels(NumericDateInputWidget.field_P, -128);
         }
         if (param0 <= 72) {
           field_a = (UiPanel) null;
         }
         if (NineSliceFrame.field_b > 0) {
-          SpriteSheetLoader.b(NineSliceFrame.field_b, -128);
+          SpriteSheetLoader.layoutSlidingLobbyPanels(NineSliceFrame.field_b, -128);
         }
     }
 

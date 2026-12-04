@@ -175,7 +175,7 @@ final class DiskCacheWorker implements Runnable {
         }
         if (ResizableModalDialog.field_V &&
           DisplayNameSuggestionSupport.field_h) {
-          GameHelpAndAccountText.a(468713154);
+          GameHelpAndAccountText.resetClientLoginWidgets(468713154);
           QuickChatPhraseArchive.a(param0 ^ 41);
           if (SpriteSheetDecoder.field_b == 9 &&
             TextureDrawingPrimitive.field_e == 0) {

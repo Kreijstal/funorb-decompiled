@@ -88,7 +88,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedCampaignProgress(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         CampaignProgressUpdate var4 = null;
@@ -98,7 +98,7 @@ final class PcmOutputWorker implements Runnable {
         try {
           var4 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
           while (var4 != null) {
-            UnderlinedLinkStyle.a(-14499, param0, var4);
+            UnderlinedLinkStyle.writeCampaignProgressPacket(-14499, param0, var4);
             var4 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.nextBackward(71));
           }
           var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);

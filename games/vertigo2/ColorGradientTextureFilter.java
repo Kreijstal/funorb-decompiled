@@ -12,7 +12,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
     static AnimationFrameSet field_B;
     static int field_G;
 
-    final static void d(int param0, int param1) {
+    final static void sendChatChannelFilterSettings(int param0, int param1) {
         BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 119);
         var2.writeByte(2, param0 ^ 108);
@@ -300,7 +300,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         field_B = null;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean dispatchChatKeyboardInput(int param0, int param1, int param2, int param3) {
         if (param2 != 915) {
           return true;
         }

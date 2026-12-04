@@ -7,7 +7,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
     static String[] field_y;
     static Archive field_z;
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void fillInBoundsCircle(int param0, int param1, byte param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -62,10 +62,10 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
         }
     }
 
-    final static void d(int param0, int param1, int param2) {
+    final static void configurePacketDelaySimulation(int param0, int param1, int param2) {
         ArchiveNetworkClient.a(-1, param2, param2, (double)param1, (double)param1);
         if (param0 <= 80) {
-          GrayscaleAverageTextureFilter.d(-49, -25, 24);
+          GrayscaleAverageTextureFilter.configurePacketDelaySimulation(-49, -25, 24);
         }
     }
 

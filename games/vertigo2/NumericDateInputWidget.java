@@ -134,7 +134,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         field_S = null;
     }
 
-    final static void a(boolean param0, int param1, int param2, boolean param3) {
+    final static void updateChatPanelTransitionAndInput(boolean param0, int param1, int param2, boolean param3) {
         int var4_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
@@ -155,7 +155,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           if (TextFieldValidator.field_i <= 0) {
             return;
           }
-          FractalNoiseTextureFilter.c((byte) 77);
+          FractalNoiseTextureFilter.positionChatPanelForTransition((byte) 77);
           DialWidgetStyle.field_c.layoutWidgetInRaster(0, param0);
           if (TextLineMetrics.field_a != null) {
             if (MusicPatchNode.field_r) {
@@ -168,7 +168,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             var5 = DelayedIncomingPacket.field_q[var4_int];
             if (var5 != null) {
               if (var5.field_tb != 0) {
-                ChatMenuActions.a(var5, (byte) 42, var4_int);
+                ChatMenuActions.populateChatVisibilityMenu(var5, (byte) 42, var4_int);
               }
               var6 = ArchiveProvider.getChatChannelVisibility(0, var4_int);
               VerticalGradientTextureFilter.field_C[var4_int].field_Db = CheckboxSpriteStyle.field_d[var6];

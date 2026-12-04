@@ -544,7 +544,7 @@ final class HuffmanCodec {
               }
               var3 = var3 + param1;
             }
-            PacketDelayAndLobbyResources.a(-8957, var3);
+            PacketDelayAndLobbyResources.printClientErrorWithLineBreaks(-8957, var3);
             var7 = MouseSnapshotSupport.replaceAllOccurrences(":", (byte) -48, "%3a", var3);
             var8 = MouseSnapshotSupport.replaceAllOccurrences("@", (byte) -48, "%40", var7);
             if (param2 != 0) {

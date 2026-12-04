@@ -166,7 +166,7 @@ final class GameMenuScreen {
                   EmailAndPasswordLoginRequest.field_f != FullscreenFocusCanvas.field_d.field_t) {
                   LobbyTabLayout.field_d.loadLevel((byte) 99, FullscreenFocusCanvas.field_d.field_t, CheckboxLabelStyle.field_h[0][FullscreenFocusCanvas.field_d.field_t]);
                   EmailAndPasswordLoginRequest.field_f = FullscreenFocusCanvas.field_d.field_t;
-                  AccountNameAndModeSupport.a(29, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(29, (byte) -55);
                 }
                 if (ChatPacketAndOverlaySupport.field_l != null &&
                   LobbyTabLayout.field_d != null) {
@@ -202,7 +202,7 @@ final class GameMenuScreen {
                     CanvasInputAndMusicPatchSupport.field_d.field_t != EmailAndPasswordLoginRequest.field_f) {
                     TextLineMetrics.field_b.loadLevel((byte) 74, CanvasInputAndMusicPatchSupport.field_d.field_t, CheckboxLabelStyle.field_h[0][CanvasInputAndMusicPatchSupport.field_d.field_t]);
                     EmailAndPasswordLoginRequest.field_f = CanvasInputAndMusicPatchSupport.field_d.field_t;
-                    AccountNameAndModeSupport.a(29, (byte) -55);
+                    AccountNameAndModeSupport.playIndexedGameSound(29, (byte) -55);
                   }
                   if (ChatPacketAndOverlaySupport.field_l != null &&
                     TextLineMetrics.field_b != null) {
@@ -295,7 +295,7 @@ final class GameMenuScreen {
     }
 
     private final void drawHighscoresScreen(int param0) {
-        TextureDrawingPrimitive.a(92, 20, 110, 360, 310);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(92, 20, 110, 360, 310);
         if (!QuickChatMenuBuilder.isGuestMode(49)) {
           this.drawCampaignHighscoreTable(2);
         } else {
@@ -316,7 +316,7 @@ final class GameMenuScreen {
         int var2Lifetime2;
         int var2Lifetime3;
         var3 = Vertigo2.field_L ? 1 : 0;
-        TextureDrawingPrimitive.a(87, 160, 180, 320, 140);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(87, 160, 180, 320, 140);
         if (null == SocketConnector.field_c) {
           return;
         }
@@ -896,7 +896,7 @@ final class GameMenuScreen {
         var3 = var4;
         var4Lifetime1 = var3;
         var3Lifetime1 = var4Lifetime1;
-        TextureDrawingPrimitive.a(63, 332, 270, 274, 150);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(63, 332, 270, 274, 150);
         DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 76, -1, 348, QuickChatAndAccountResources.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
         DefaultTextWidgetRenderer.field_s.renderRightAlignedText(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
         if (RegistrationAgreementPane.field_J.field_s) {
@@ -1166,7 +1166,7 @@ final class GameMenuScreen {
               var6_ref_String__ = var4.field_x[var5];
               var18 = var4.field_n[var5];
               var8 = 50 + (ArchiveNetworkClient.field_c.field_z + 110);
-              var9 = UiWidget.a(var5, var4, -1, LobbyRoom.field_Xb);
+              var9 = UiWidget.findMatchingLocalHighscoreRow(var5, var4, -1, LobbyRoom.field_Xb);
               for (var10 = 0; 10 > var10; var10++) {
                 if (var6_ref_String__[var10] != null) {
                   var11 = 16777215;
@@ -1291,7 +1291,7 @@ final class GameMenuScreen {
                 if (32 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     if (QuickChatMenuBuilder.isGuestMode(49)) {
-                      SoundCache.a(23);
+                      SoundCache.openLoginForGuestSession(23);
                     } else {
                       ColorGradientTextureFilter.field_E = new PlayerState[1];
                       ColorGradientTextureFilter.field_E[0] = new PlayerState(0, false, 0, false, false, false);
@@ -1467,36 +1467,36 @@ final class GameMenuScreen {
                       }
                       if (var8 == 21) {
                         if (this.field_a.isHomePressed((byte) 45)) {
-                          AudioAndDisplayState.a(0, (byte) 126);
+                          AudioAndDisplayState.setMusicPlaybackVolume(0, (byte) 126);
                         }
                         if (this.field_a.isEndPressed(0)) {
-                          AudioAndDisplayState.a(128, (byte) 124);
+                          AudioAndDisplayState.setMusicPlaybackVolume(128, (byte) 124);
                         }
                         if (this.field_a.isPointerHeld((byte) 85)) {
                           var8 = -120 + (this.getMenuOptionLeftEdge(param3, 49) + this.getMenuOptionRightEdge(param3, 127)) + GameShell.field_x >> 1;
                           var9Lifetime1 = -var8 + PacketBuffer.field_n;
                           var10Lifetime1Lifetime1 = var9Lifetime1 * 128 / 120;
                           if (0 >= var10Lifetime1Lifetime1) {
-                            AudioAndDisplayState.a(0, (byte) 122);
+                            AudioAndDisplayState.setMusicPlaybackVolume(0, (byte) 122);
                           } else {
                             if (var10Lifetime1Lifetime1 < 128) {
-                              AudioAndDisplayState.a(var10Lifetime1Lifetime1, (byte) 122);
+                              AudioAndDisplayState.setMusicPlaybackVolume(var10Lifetime1Lifetime1, (byte) 122);
                             } else {
-                              AudioAndDisplayState.a(128, (byte) 123);
+                              AudioAndDisplayState.setMusicPlaybackVolume(128, (byte) 123);
                             }
                           }
                         }
                         if (this.field_a.isLeftPressed(-90)) {
-                          AudioAndDisplayState.a(AlternateAccountNameLoginRequest.field_k - 16, (byte) 125);
+                          AudioAndDisplayState.setMusicPlaybackVolume(AlternateAccountNameLoginRequest.field_k - 16, (byte) 125);
                         }
                         if (this.field_a.isRightPressed(-98)) {
-                          AudioAndDisplayState.a(AlternateAccountNameLoginRequest.field_k + 16, (byte) 122);
+                          AudioAndDisplayState.setMusicPlaybackVolume(AlternateAccountNameLoginRequest.field_k + 16, (byte) 122);
                         }
                         if (AlternateAccountNameLoginRequest.field_k >= 128) {
-                          AudioAndDisplayState.a(128, (byte) 126);
+                          AudioAndDisplayState.setMusicPlaybackVolume(128, (byte) 126);
                         }
                         if (!(AlternateAccountNameLoginRequest.field_k > 0)) {
-                          AudioAndDisplayState.a(0, (byte) 122);
+                          AudioAndDisplayState.setMusicPlaybackVolume(0, (byte) 122);
                         }
                         break regionExit1;
                       }
@@ -1505,7 +1505,7 @@ final class GameMenuScreen {
                           if (CellularNoiseTextureFilter.field_L != null) {
                             FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 125);
                           } else {
-                            SocketConnector.a(9790, param2);
+                            SocketConnector.requestGameFullscreen(9790, param2);
                           }
                         }
                         break regionExit1;
@@ -1859,7 +1859,7 @@ final class GameMenuScreen {
                       var2 += 80;
                       stackIn_38_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_39_1 = (TextureDrawingPrimitive.field_e != 0);
-                      ((RasterTextOverlay) (Object) stackIn_38_0).renderTextAlignedByWidthDivisor(SoundCache.a(stackIn_39_1, 1342181375, true, true), 16777215, -1, 320, var2, 2);
+                      ((RasterTextOverlay) (Object) stackIn_38_0).renderTextAlignedByWidthDivisor(SoundCache.getUnsavedResultsDiscardPromptSuffix(stackIn_39_1, 1342181375, true, true), 16777215, -1, 320, var2, 2);
                     }
                   }
                 }
@@ -1912,7 +1912,7 @@ final class GameMenuScreen {
         int var3Lifetime1;
         int var3Lifetime1Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
-        TextureDrawingPrimitive.a(78, 20, 100, 600, 320);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(78, 20, 100, 600, 320);
         if (QuickChatMenuBuilder.isGuestMode(49)) {
           this.drawAccountRequiredNotice(126);
           return;

@@ -197,7 +197,7 @@ final class AnimatedMenuBackdrop {
         int var10Lifetime1;
         var12 = Vertigo2.field_L ? 1 : 0;
         try {
-          SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
+          SpriteSheetLoader.layoutSlidingLobbyPanels(NumericDateInputWidget.field_P, -128);
           if (MultiplayerRejectionOverlayState.field_d != null) {
             GameMenuScreen.field_f.field_db = 0;
             var15 = GameMenuScreen.field_f;
@@ -351,7 +351,7 @@ final class AnimatedMenuBackdrop {
           IterableNodeHashTable.field_e.field_b.updateTabSelection(0);
           if (null != MultiplayerRejectionOverlayState.field_d) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
-              AppletNavigationSupport.a(-74, param3);
+              AppletNavigationSupport.sendReturnToLobbyRequest(-74, param3);
             }
             if (0 != OutgoingPlayerInputQueue.field_g.field_tb) {
               if (!EmailLocalPartValidation.field_q) {
@@ -533,12 +533,12 @@ final class AnimatedMenuBackdrop {
           var8 = TextureOperator.field_p.field_t << 3;
           var9 = TickMarkSlider.field_M.field_y << 3;
           var10 = TickMarkSlider.field_M.field_t << 3;
-          MenuProjectionAndPointerState.a(this.field_h[0][1], TickMarkSlider.field_M, var10, this.field_h[0][0], this.field_d, this.field_h[0][2], var9, param0 - 128);
+          MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_h[0][1], TickMarkSlider.field_M, var10, this.field_h[0][0], this.field_d, this.field_h[0][2], var9, param0 - 128);
           for (var11 = 0; var11 < 1000; var11++) {
-            MenuProjectionAndPointerState.a(this.field_g[var11][1], var13, var4, this.field_g[var11][0], this.field_d, this.field_g[var11][2], var3, param0 - 96);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_g[var11][1], var13, var4, this.field_g[var11][0], this.field_d, this.field_g[var11][2], var3, param0 - 96);
           }
-          MenuProjectionAndPointerState.a(this.field_a[0][1], Vertigo2.field_C, var6, this.field_a[0][0], this.field_d, this.field_a[0][2], var5, param0 ^ -116);
-          MenuProjectionAndPointerState.a(this.field_a[1][1], TextureOperator.field_p, var8, this.field_a[1][0], this.field_d, this.field_a[1][2], var7, -118);
+          MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_a[0][1], Vertigo2.field_C, var6, this.field_a[0][0], this.field_d, this.field_a[0][2], var5, param0 ^ -116);
+          MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_a[1][1], TextureOperator.field_p, var8, this.field_a[1][0], this.field_d, this.field_a[1][2], var7, -118);
         }
     }
 
@@ -732,7 +732,7 @@ final class AnimatedMenuBackdrop {
             var5 = (String) null;
             AnimatedMenuBackdrop.createDecoratedLevelLabelSprite(-122, (String) null);
           }
-          stackIn_6_0 = ArchiveSourceManager.a((byte) -116);
+          stackIn_6_0 = ArchiveSourceManager.createIndexedSpritesFromDecodedSheet((byte) -116);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -172,7 +172,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         var4Lifetime1 = 72 % ((-10 - param0) / 41);
     }
 
-    final static void a(boolean param0, int param1, boolean param2, int param3, boolean param4) {
+    final static void updateRoomSetupPanel(boolean param0, int param1, boolean param2, int param3, boolean param4) {
         UiPanel stackIn_21_0 = null;
         boolean stackIn_22_1 = false;
         int stackIn_37_0 = 0;
@@ -240,7 +240,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         var18 = null;
         var19 = Vertigo2.field_L ? 1 : 0;
         try {
-          SpriteSheetLoader.b(NineSliceFrame.field_b, -127);
+          SpriteSheetLoader.layoutSlidingLobbyPanels(NineSliceFrame.field_b, -127);
           if (null != BezierTexturePrimitive.field_j) {
             boolean decompiledFrameRemainder3 = true;
             DisplayNameSelectionPanel.field_G.field_lb = true;

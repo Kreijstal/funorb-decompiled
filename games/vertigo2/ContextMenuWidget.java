@@ -86,8 +86,8 @@ final class ContextMenuWidget extends UiPanel {
         }
     }
 
-    final static void b(int param0, boolean param1) {
-        AccountRequestState.a(8, param1);
+    final static void drawGameHudAndChatOverlays(int param0, boolean param1) {
+        AccountRequestState.drawLobbyFrameAndChatPanels(8, param1);
         if (param0 > -45) {
           field_Lb = (QuickChatParameterType) null;
         }

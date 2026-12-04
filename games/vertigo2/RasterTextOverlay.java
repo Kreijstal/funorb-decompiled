@@ -487,7 +487,7 @@ final class RasterTextOverlay {
               StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
               LobbyRoom.field_Wb.patchShortLength((byte) -120, -var10 + LobbyRoom.field_Wb.position);
             }
-            HorizontalGradientTextureFilter.d(106, -1);
+            HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(106, -1);
             ProxyAuthenticationRequiredException.field_d = SecondaryNodeHashTable.field_b;
           }
           if (SecondaryNodeHashTable.field_b == ProxyAuthenticationRequiredException.field_d &&

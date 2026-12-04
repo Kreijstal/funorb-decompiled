@@ -8,7 +8,7 @@ final class LobbyInitializationAndMath {
     static String field_a;
     static Sprite[] field_c;
 
-    final static void a(int param0, IndexedSprite[] param1, Archive param2, String[][] param3, byte[] param4, int param5, Sprite[][] param6, String[] param7, Sprite[][] param8, Archive param9, int[] param10, byte[] param11, String[][] param12, String[] param13, boolean param14, String[] param15, int[] param16, int param17, int param18, Archive param19) {
+    final static void initializeLobbyWidgetsAndAssets(int param0, IndexedSprite[] param1, Archive param2, String[][] param3, byte[] param4, int param5, Sprite[][] param6, String[] param7, Sprite[][] param8, Archive param9, int[] param10, byte[] param11, String[][] param12, String[] param13, boolean param14, String[] param15, int[] param16, int param17, int param18, Archive param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -46,7 +46,7 @@ final class LobbyInitializationAndMath {
         try {
           if (param17 != -23161) {
             var21 = (int[]) null;
-            LobbyInitializationAndMath.a(-31, 4, 18, -94, (int[]) null, (byte) 4, 49);
+            LobbyInitializationAndMath.buildEulerRotationTransform(-31, 4, 18, -94, (int[]) null, (byte) 4, 49);
           }
           DiskCacheWorker.a(param1, param16, param19, param9, false);
           LobbyPlayerRow.initializeSocialListPanels(param9, -52);
@@ -54,7 +54,7 @@ final class LobbyInitializationAndMath {
           MeshProjectionAndLobbyResources.a(param14, param9, 4, param2);
           LobbyRosterAndAchievementLabels.a((byte) 13);
           DisplayNameSelectionPanel.initializeGameViewPanels(false);
-          MusicPatchEnvelope.a(26780);
+          MusicPatchEnvelope.initializeChatPanelLayout(26780);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -253,7 +253,7 @@ final class LobbyInitializationAndMath {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, byte param5, int param6) {
+    final static void buildEulerRotationTransform(int param0, int param1, int param2, int param3, int[] param4, byte param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;

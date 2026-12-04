@@ -90,9 +90,9 @@ final class QuickChatAndRotationSupport {
         int var9 = 0;
         int var10 = 0;
         int var3 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, param1);
-        int var4 = CrossfadingMidiPcmStream.a((byte) -118, param1);
+        int var4 = CrossfadingMidiPcmStream.lookupFixedPointCosine((byte) -118, param1);
         int var5 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, param0);
-        int var6 = CrossfadingMidiPcmStream.a((byte) -118, param0);
+        int var6 = CrossfadingMidiPcmStream.lookupFixedPointCosine((byte) -118, param0);
         if (!param2) {
           var7 = (int)((long)var5 * (long)var3 >> 16);
           var8 = (int)((long)var3 * (long)var6 >> 16);

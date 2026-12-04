@@ -26,7 +26,7 @@ final class ConstantMonochromeTextureFilter extends TextureOperator {
         this(4096);
     }
 
-    final static int h(int param0) {
+    final static int decodeGameDebugShortcut(int param0) {
         int var1_int = 0;
         int stackIn_4_0 = 0;
         boolean stackIn_9_0 = false;

@@ -16,7 +16,7 @@ final class ArchiveSourceManager {
         field_c = null;
         if (param0 != 5) {
           String var2 = (String) null;
-          ArchiveSourceManager.a((String) null, (byte) 54);
+          ArchiveSourceManager.beginLoginWithServerToken((String) null, (byte) 54);
         }
         field_g = null;
     }
@@ -75,7 +75,7 @@ final class ArchiveSourceManager {
             this.field_d.readBytes(0, var13, 64, 67);
             var9 = new CachedArchiveSource(param3, param4, param1, this.field_f, this.field_a, var6_int, var13, var7, param2);
             if (param0 != 18162) {
-              ArchiveSourceManager.a((byte) -3);
+              ArchiveSourceManager.createIndexedSpritesFromDecodedSheet((byte) -3);
             }
             this.field_b[param3] = var9;
             stackIn_14_0 = var9;
@@ -102,7 +102,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void beginLoginWithServerToken(String param0, byte param1) {
         AnimatedMenuBackdrop.setOptionalLoginPacketText(1, param0);
         if (param1 > -3) {
           return;
@@ -114,7 +114,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static IndexedSprite[] a(byte param0) {
+    final static IndexedSprite[] createIndexedSpritesFromDecodedSheet(byte param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[RetryAndFullscreenState.field_m];
@@ -123,7 +123,7 @@ final class ArchiveSourceManager {
         }
         FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 17);
         if (param0 >= -19) {
-          ArchiveSourceManager.a((byte) 26);
+          ArchiveSourceManager.createIndexedSpritesFromDecodedSheet((byte) 26);
         }
         return var1;
     }

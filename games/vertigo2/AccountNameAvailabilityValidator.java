@@ -146,7 +146,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final static int a(boolean param0) {
+    final static int getNoticeMenuHeight(boolean param0) {
         if (!param0) {
           field_m = 2;
           return SoftwareMesh.field_o;
@@ -158,7 +158,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_o = null;
         field_r = null;
         if (param0 >= -61) {
-          AccountNameAvailabilityValidator.a(true);
+          AccountNameAvailabilityValidator.getNoticeMenuHeight(true);
           field_q = null;
           return;
         }
@@ -168,7 +168,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void attachMouseListeners(int param0, java.awt.Component param1) {
         try {
           if (param0 != 3) {
-            AccountNameAvailabilityValidator.g(98);
+            AccountNameAvailabilityValidator.readLocalDisplayNameUpdate(98);
           }
           param1.addMouseListener(PlayerContextMenuResources.field_b);
           param1.addMouseMotionListener(PlayerContextMenuResources.field_b);
@@ -178,7 +178,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void g(int param0) {
+    final static void readLocalDisplayNameUpdate(int param0) {
         CharSequence var3 = null;
         if (param0 == 3) {
           ValidationStatusWidget.field_V = SoundCache.field_f.readString(param0 ^ 131);

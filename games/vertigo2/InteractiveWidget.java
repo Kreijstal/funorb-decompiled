@@ -325,7 +325,7 @@ class InteractiveWidget extends UiWidget {
             var3 = var1.readString(128);
             ClientException.field_d = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-11);
-            PacketDelayAndLobbyResources.a(var4, (byte) -65);
+            PacketDelayAndLobbyResources.applyPackedChatChannelFilters(var4, (byte) -65);
             return;
           }
           if (SlopeMagnitudeTextureFilter.field_A == null) {

@@ -1064,11 +1064,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
             DiskArchiveRequest.a(-57, (int[]) null, 62, (int[]) null, (int[]) null, (byte[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, -30, (int[]) null, 85, 74, -104, -52, (int[]) null, (int[]) null, -25, (Model) null, -20, 0, (int[]) null);
           }
           var13 = new UiPanel(0L, (UiPanel) null);
-          var13.field_Bb = CrossfadingMidiPcmStream.c(-127, param5, param9);
-          var13.field_Q = CrossfadingMidiPcmStream.c(-127, param12, param2);
-          var13.field_cb = CrossfadingMidiPcmStream.c(-127, param3, param6);
-          var13.field_T = CrossfadingMidiPcmStream.c(-128, param0, param4);
-          var13.field_gb = CrossfadingMidiPcmStream.c(-127, param11, param8);
+          var13.field_Bb = CrossfadingMidiPcmStream.createThinSolidFrame(-127, param5, param9);
+          var13.field_Q = CrossfadingMidiPcmStream.createThinSolidFrame(-127, param12, param2);
+          var13.field_cb = CrossfadingMidiPcmStream.createThinSolidFrame(-127, param3, param6);
+          var13.field_T = CrossfadingMidiPcmStream.createThinSolidFrame(-128, param0, param4);
+          var13.field_gb = CrossfadingMidiPcmStream.createThinSolidFrame(-127, param11, param8);
           var13.field_A = param1;
           var13.field_z = param7;
           stackIn_4_0 = var13;

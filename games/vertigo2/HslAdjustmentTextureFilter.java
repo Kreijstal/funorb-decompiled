@@ -17,7 +17,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
     private int field_F;
     private int field_E;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setClientRasterClip(int param0, int param1, int param2, int param3, int param4) {
         DelegatingCanvas.a((byte) -50);
         if (param3 == -30486) {
           SoftwareRasterizer.intersectClip(param2, param0, param1, param4);
@@ -37,7 +37,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
         field_y = 20;
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3) {
+    private final void convertHslToRgb(int param0, boolean param1, int param2, int param3) {
         int stackIn_3_0 = 0;
         int var5;
         int var6;
@@ -162,7 +162,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
         this.field_I = 0;
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void convertRgbToHsl(int param0, int param1, int param2, int param3) {
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_11_0 = 0;
@@ -364,7 +364,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
           var9 = var20[1];
           var10 = var20[2];
           for (var11 = 0; StripedProgressWidget.field_M > var11; var11++) {
-            this.a(var34[var11], var35[var11], var36[var11], 12288);
+            this.convertRgbToHsl(var34[var11], var35[var11], var36[var11], 12288);
             this.field_E = this.field_E + this.field_I;
             this.field_K = this.field_K + this.field_D;
             this.field_C = this.field_C + this.field_J;
@@ -386,7 +386,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
             if (this.field_E > 4096) {
               this.field_E = 4096;
             }
-            this.a(this.field_K, true, this.field_C, this.field_E);
+            this.convertHslToRgb(this.field_K, true, this.field_C, this.field_E);
             var8[var11] = this.field_F;
             var9[var11] = this.field_z;
             var10[var11] = this.field_B;
@@ -412,7 +412,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
         var9Lifetime1 = var20Lifetime1[1];
         var10Lifetime1 = var20Lifetime1[2];
         for (var11Lifetime1 = 0; StripedProgressWidget.field_M > var11Lifetime1; var11Lifetime1++) {
-          this.a(var25[var11Lifetime1], var26[var11Lifetime1], var27[var11Lifetime1], 12288);
+          this.convertRgbToHsl(var25[var11Lifetime1], var26[var11Lifetime1], var27[var11Lifetime1], 12288);
           this.field_E = this.field_E + this.field_I;
           this.field_K = this.field_K + this.field_D;
           this.field_C = this.field_C + this.field_J;
@@ -434,7 +434,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
           if (this.field_E > 4096) {
             this.field_E = 4096;
           }
-          this.a(this.field_K, true, this.field_C, this.field_E);
+          this.convertHslToRgb(this.field_K, true, this.field_C, this.field_E);
           var8Lifetime1[var11Lifetime1] = this.field_F;
           var9Lifetime1[var11Lifetime1] = this.field_z;
           var10Lifetime1[var11Lifetime1] = this.field_B;

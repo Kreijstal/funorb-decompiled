@@ -385,7 +385,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           if (this.field_v == var3_int &&
             var3_int == 0 &&
             this.field_g == 615) {
-            AccountNameAndModeSupport.a(16, (byte) -55);
+            AccountNameAndModeSupport.playIndexedGameSound(16, (byte) -55);
           }
           if (var3_int != this.field_v) {
             boolean decompiledFrameRemainder0 = true;
@@ -396,13 +396,13 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   this.field_l != 20) {
                   var6 = 512;
                   this.field_s = var6 * (this.field_s / var6);
-                  LobbyInitializationAndMath.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -63, this.field_x);
+                  LobbyInitializationAndMath.buildEulerRotationTransform(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -63, this.field_x);
                   var7 = (param0.field_O + param0.field_c) / 10 & 1;
                   var5 = 1;
                   if (!param0.field_G &&
                     !this.field_y && (var7 == 1 ||
                     BrickPatternTextureFilter.field_B == 1)) {
-                    AccountNameAndModeSupport.a(2, (byte) -55);
+                    AccountNameAndModeSupport.playIndexedGameSound(2, (byte) -55);
                     this.requestAvatarAnimation(20, (byte) -36);
                     var8_int = param0.getSignedPaintRemaining(-1);
                     if (!param0.hasJetpackCharge(true)) {
@@ -434,9 +434,9 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   }
                   else {
                     if (param0.field_G) {
-                      AccountNameAndModeSupport.a(6, (byte) -55);
+                      AccountNameAndModeSupport.playIndexedGameSound(6, (byte) -55);
                     } else {
-                      AccountNameAndModeSupport.a(24, (byte) -55);
+                      AccountNameAndModeSupport.playIndexedGameSound(24, (byte) -55);
                     }
                     this.requestAvatarAnimation(2, (byte) -36);
                     this.field_f = param0.field_G;
@@ -514,11 +514,11 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             } else {
               if (-6 == param0.field_X) {
                 if (!this.field_y) {
-                  AccountNameAndModeSupport.a(12, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(12, (byte) -55);
                 }
                 this.requestAvatarAnimation(11, (byte) -36);
               } else {
-                AccountNameAndModeSupport.a(11, (byte) -55);
+                AccountNameAndModeSupport.playIndexedGameSound(11, (byte) -55);
                 this.requestAvatarAnimation(21, (byte) -36);
               }
               var5 = 1;
@@ -613,7 +613,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     if (this.field_l < 0 ||
                       this.field_l == 0 ||
                       !(AgeValidator.field_o[this.field_l] > this.field_g)) {
-                      AccountNameAndModeSupport.a(9, (byte) -55);
+                      AccountNameAndModeSupport.playIndexedGameSound(9, (byte) -55);
                     }
                     this.requestAvatarAnimation(1, (byte) -36);
                   } else {
@@ -681,7 +681,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           this.field_n.applyCurrentAnimationFrame(this.field_B, -875079928);
           this.field_B.field_d = var2;
           this.field_B.field_q = var3;
-          LobbyInitializationAndMath.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -81, this.field_x);
+          LobbyInitializationAndMath.buildEulerRotationTransform(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -81, this.field_x);
           ArrayBlockSupport.copyIntRange(CampaignProgressUpdate.field_q, 3, LoginDialogState.field_f, 3, 9);
           if (this.field_l == 5 ||
             this.field_l == 13) {

@@ -11,7 +11,7 @@ final class LobbyTabAndPlayerListState {
     static UiPanel field_e;
     static ScrollableWidgetPane field_f;
 
-    final static boolean a(int param0) {
+    final static boolean isChatComposerOpenForChannel(int param0) {
         if (!MouseWheelInput.field_a) {
           return false;
         }
@@ -38,7 +38,7 @@ final class LobbyTabAndPlayerListState {
           var2_int = param0.length();
           var3 = new char[var2_int];
           if (param1 != -44) {
-            LobbyTabAndPlayerListState.a(75);
+            LobbyTabAndPlayerListState.isChatComposerOpenForChannel(75);
           }
           for (var4 = 0; var4 < var2_int; var4++) {
             var5 = param0.charAt(var4);

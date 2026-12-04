@@ -18,11 +18,11 @@ final class LobbyPreviewResources {
     final static void selectLevelHintText(int param0, byte param1) {
         ArchiveRequest.field_A = PendingConnectionRequest.field_u[param0];
         if (param1 != -84) {
-          LobbyPreviewResources.a((byte) 115);
+          LobbyPreviewResources.resetLoginDialogSelection((byte) 115);
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetLoginDialogSelection(byte param0) {
         ArchiveNetworkClient.field_e = false;
         PacketBuffer.field_t = false;
         DialogMessagePane.setPendingAccountAction(-14, -1);

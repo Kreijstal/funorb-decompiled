@@ -110,7 +110,7 @@ final class IconLabelWidget extends UiPanel {
         try {
           var19_int = -13 % ((param3 + 24) / 45);
           var20 = (String[]) null;
-          LobbyInitializationAndMath.a(1, param17, param2, param1, param5, param0, param6, param10, param11, param12, param14, param9, param7, (String[]) null, param16, param8, param18, -23161, param4, param13);
+          LobbyInitializationAndMath.initializeLobbyWidgetsAndAssets(1, param17, param2, param1, param5, param0, param6, param10, param11, param12, param14, param9, param7, (String[]) null, param16, param8, param18, -23161, param4, param13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

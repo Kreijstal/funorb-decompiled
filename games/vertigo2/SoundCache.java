@@ -11,7 +11,7 @@ final class SoundCache {
     static long field_a;
     private IntrusiveNodeHashTable field_c;
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getUnsavedResultsDiscardPromptSuffix(boolean param0, int param1, boolean param2, boolean param3) {
         int var4;
         var4 = 0;
         if (param0) {
@@ -30,7 +30,7 @@ final class SoundCache {
         return EmailLocalPartValidation.field_t[var4];
     }
 
-    final static void a(int param0) {
+    final static void openLoginForGuestSession(int param0) {
         if (LobbyRosterAndAchievementLabels.field_c) {
           LabeledWidgetContainer.field_O = true;
           BufferedSocket.showLoginPanelForSession((byte) 52, true);

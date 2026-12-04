@@ -62,7 +62,7 @@ final class LoginPacketAndMeshSupport {
           var8 = -1 % ((param2 - 22) / 34);
           StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
           LobbyRoom.field_Wb.patchShortLength((byte) -116, LobbyRoom.field_Wb.position - var5_int);
-          HorizontalGradientTextureFilter.d(50, -1);
+          HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(50, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

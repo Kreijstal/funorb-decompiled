@@ -57,14 +57,14 @@ final class ChatRankAndRasterSupport {
         field_b = (SoundCache) null;
     }
 
-    final static void a(int param0, byte param1, LevelScoreSubmission param2) {
+    final static void storeAndSubmitLevelScore(int param0, byte param1, LevelScoreSubmission param2) {
         try {
           LoginPanel.field_Q.addFirst(param2, false);
           if (param1 != 44) {
             LevelScoreSubmission var4 = (LevelScoreSubmission) null;
-            ChatRankAndRasterSupport.a(-25, (byte) -73, (LevelScoreSubmission) null);
+            ChatRankAndRasterSupport.storeAndSubmitLevelScore(-25, (byte) -73, (LevelScoreSubmission) null);
           }
-          ProceduralTextureGraph.a(param0, param2, param1 ^ -27055);
+          ProceduralTextureGraph.writeQueuedResultSubmission(param0, param2, param1 ^ -27055);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "jk.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

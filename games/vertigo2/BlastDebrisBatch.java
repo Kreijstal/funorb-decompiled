@@ -94,7 +94,7 @@ final class BlastDebrisBatch {
           } else {
             stackIn_4_0 = NineSliceFrame.field_b;
           }
-          SpriteSheetLoader.b(stackIn_4_0, -127);
+          SpriteSheetLoader.layoutSlidingLobbyPanels(stackIn_4_0, -127);
           IterableNodeHashTable.field_e.layoutLobbyTabsAndLists(0, 14017, AccountNameAvailabilityValidator.field_o.field_Fb, 0, -2 + (-40 + AccountNameAvailabilityValidator.field_o.field_db));
           CrossPatternTextureFilter.field_D.setBoundsAndResetScroll(param0 ^ 108, DebouncedFieldValidator.field_g.field_Fb, Archive.field_f, 0, 0);
           stackIn_6_0 = StartupLogoLightingResources.field_a;

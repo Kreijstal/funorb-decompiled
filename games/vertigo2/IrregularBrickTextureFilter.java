@@ -121,7 +121,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(byte param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;

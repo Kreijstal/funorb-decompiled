@@ -173,7 +173,7 @@ abstract class ScrollableListLayout {
             return;
           }
           var1 = LobbyRoom.field_Wb;
-          while (GameShell.l(7)) {
+          while (GameShell.hasCompletedReflectionCheck(7)) {
             var1.writeCipheredByte(8, 118);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;

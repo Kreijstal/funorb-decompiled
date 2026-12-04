@@ -181,7 +181,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void resetAccountPanelState(byte param0) {
         if (param0 == -90) {
           TextureFilterFactory.field_b = 0;
           MusicPatchEnvelope.field_o = false;
@@ -190,7 +190,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
           PendingConnectionRequest.field_n = -1;
           return;
         }
-        MandelbrotTextureFilter.b((byte) 1);
+        MandelbrotTextureFilter.resetAccountPanelState((byte) 1);
         TextureFilterFactory.field_b = 0;
         MusicPatchEnvelope.field_o = false;
         ContentTransitionDialog.field_db = -1;

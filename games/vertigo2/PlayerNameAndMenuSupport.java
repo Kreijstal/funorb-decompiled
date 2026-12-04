@@ -27,7 +27,7 @@ final class PlayerNameAndMenuSupport {
         int var10Lifetime2;
         int var11Lifetime1;
         int var11Lifetime2;
-        TextureDrawingPrimitive.a(70, 20, 100, 600, 320);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(70, 20, 100, 600, 320);
         BitmapFont var13 = ArchiveNetworkClient.field_c;
         int var2 = 2 + var13.field_z;
         int var3 = var13.field_z;

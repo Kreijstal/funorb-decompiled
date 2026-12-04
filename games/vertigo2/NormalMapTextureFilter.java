@@ -172,7 +172,7 @@ final class NormalMapTextureFilter extends TextureOperator {
           var6Lifetime1 = BumpLightingTextureFilter.field_F << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, var6Lifetime1) >> 8;
-          var9Lifetime1 = CrossfadingMidiPcmStream.a((byte) -118, var6Lifetime1) >> 8;
+          var9Lifetime1 = CrossfadingMidiPcmStream.lookupFixedPointCosine((byte) -118, var6Lifetime1) >> 8;
           if (PacketBuffer.field_n != -1 &&
             -1 != MenuProjectionAndPointerState.field_d) {
             var9Lifetime1 = -128;

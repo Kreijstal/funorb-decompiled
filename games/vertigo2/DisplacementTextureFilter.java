@@ -30,7 +30,7 @@ final class DisplacementTextureFilter extends TextureOperator {
           } else {
             if (!NanoFrameTimer.isStartupLogoAnimationFinished((byte) 107)) {
               SoftwareRasterizer.clearRaster();
-              IrregularBrickTextureFilter.a((byte) 115, 240, 320);
+              IrregularBrickTextureFilter.drawStartupLogoAnimation((byte) 115, 240, 320);
               ByteStorage.drawRasterToCanvas(0, (byte) -97, param2, 0);
             } else {
               if (PendingConnectionRequest.field_w != 0) {

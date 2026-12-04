@@ -24,7 +24,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final byte[] getData(byte param0) {
         if (param0 != -106) {
           LobbyPlayerRow var3 = (LobbyPlayerRow) null;
-          NetworkArchiveRequest.a((byte) -71, (LobbyPlayerRow) null);
+          NetworkArchiveRequest.insertSortedLobbyPlayer((byte) -71, (LobbyPlayerRow) null);
         }
         if (this.field_z ||
           this.field_J.payload.length - this.field_B > this.field_J.position) {
@@ -109,7 +109,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(byte param0, LobbyPlayerRow param1) {
+    final static void insertSortedLobbyPlayer(byte param0, LobbyPlayerRow param1) {
         LobbyPlayerRow var2 = null;
         int var3 = 0;
         RuntimeException stackIn_13_0 = null;

@@ -350,7 +350,7 @@ final class LevelSelectionList extends ScrollableListLayout {
             var4Lifetime3++;
           }
           if (TextFieldValidator.field_j != 2) {
-            QuickChatParameterType.field_d.initializeSelection(param0, CrossfadingMidiPcmStream.b(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
+            QuickChatParameterType.field_d.initializeSelection(param0, CrossfadingMidiPcmStream.hitTestNoticeMenuRow(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
           } else {
             QuickChatParameterType.field_d.initializeSelection(param0, -1, -1, (byte) 80);
           }

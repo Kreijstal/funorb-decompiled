@@ -8,7 +8,7 @@ final class UnderlinedLinkStyle implements WidgetListener {
     private int field_d;
     static int[] field_b;
 
-    final static void b(int param0) {
+    final static void updateDrawOfferActionLabel(int param0) {
         int var2 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 10) {
           field_c = (String) null;
@@ -124,7 +124,7 @@ final class UnderlinedLinkStyle implements WidgetListener {
         }
     }
 
-    final static void a(int param0, int param1, CampaignProgressUpdate param2) {
+    final static void writeCampaignProgressPacket(int param0, int param1, CampaignProgressUpdate param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

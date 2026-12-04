@@ -284,7 +284,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param1 == 18) {
-          ValidationStatusIcon.a(-57, this.field_k, this.field_o);
+          ValidationStatusIcon.openPrivateChatConversation(-57, this.field_k, this.field_o);
           return true;
         }
         if (param1 == 11) {
@@ -304,7 +304,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param1 == 20) {
-          FaceNormal.a((byte) -10);
+          FaceNormal.resetChatToPublicChannel((byte) -10);
           return true;
         }
         if (param1 != 19) {

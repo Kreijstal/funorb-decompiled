@@ -39,7 +39,7 @@ final class LobbyTabLayout {
         }
     }
 
-    final static void a(int param0) {
+    final static void dismissGameNoticeOverlay(int param0) {
         MandelbrotTextureFilter.field_z = false;
         if (param0 != 11141) {
           field_g = -0.2747850976542781;

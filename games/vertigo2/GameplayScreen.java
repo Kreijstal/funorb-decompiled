@@ -1024,7 +1024,7 @@ final class GameplayScreen {
                 if (this.field_g &&
                   var3_int == 9 &&
                   param0.field_z != this.field_D.field_r.computeSimulationChecksum(param1 ^ 116)) {
-                  HorizontalGradientTextureFilter.d(param1 + 77, 0);
+                  HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(param1 + 77, 0);
                   TileTextureFilter.b((byte) -79);
                 }
                 if (this.field_B >= 0 &&
@@ -1514,7 +1514,7 @@ final class GameplayScreen {
                     boolean decompiledFrameRemainder2 = true;
                     boolean decompiledFrameRemainder1 = true;
                     boolean decompiledFrameRemainder0 = true;
-                    var2_int = ConstantMonochromeTextureFilter.h(param0 - 114);
+                    var2_int = ConstantMonochromeTextureFilter.decodeGameDebugShortcut(param0 - 114);
                     var3 = var2_int;
                     if (0 == var3 &&
                       var8 == 0) {
@@ -1589,7 +1589,7 @@ final class GameplayScreen {
                       return;
                     }
                   }
-                  GrayscaleAverageTextureFilter.d(param0 + 5, 20, 300);
+                  GrayscaleAverageTextureFilter.configurePacketDelaySimulation(param0 + 5, 20, 300);
                   if (var8 == 0) {
                     return;
                   }
@@ -1713,11 +1713,11 @@ final class GameplayScreen {
         int var8Lifetime2Lifetime1;
         var14 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!SpriteLookupAndChatRateLimit.a((byte) 126, 512)) {
+          if (!SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 512)) {
             this.field_m.copySimulationStateFrom(false, this.field_D.field_r);
           }
           boolean decompiledFrameCompleted1 = true;
-          if (!SpriteLookupAndChatRateLimit.a((byte) 126, 64)) {
+          if (!SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 64)) {
             var3_int = 0;
             do {
               if (var3_int >= this.field_q.length) {
@@ -1728,7 +1728,7 @@ final class GameplayScreen {
               var3_int++;
             } while (var14 == 0);
             while (this.field_u > var3_int) {
-              stackIn_37_0 = SpriteLookupAndChatRateLimit.a((byte) 126, 512);
+              stackIn_37_0 = SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 512);
               if (var14 != 0) {
                 decompiledFrameCompleted1 = false;
                 break;
@@ -1820,7 +1820,7 @@ final class GameplayScreen {
             if (param1 != -28) {
               this.field_J = -79;
             }
-            if (SpriteLookupAndChatRateLimit.a((byte) 126, 128)) {
+            if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 128)) {
               if (this.field_b == null) {
                 this.field_b = new Sprite(640, 480);
               }
@@ -1935,7 +1935,7 @@ final class GameplayScreen {
               var8Lifetime2 = 20;
               var9Lifetime1 = 16;
               var10Lifetime1 = 440;
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 1)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 1)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("Position:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(var7.field_E), var10Lifetime1, var8Lifetime2, 16777215, -1);
@@ -1945,7 +1945,7 @@ final class GameplayScreen {
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(var7.field_k), var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 2)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 2)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("Current Cell:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(var7.field_E / 128), var10Lifetime1, var8Lifetime2, 16777215, -1);
@@ -1955,13 +1955,13 @@ final class GameplayScreen {
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(var7.field_k / 240), var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 4)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 4)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("FPS:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(IntrusiveNode.field_d), var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 8)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 8)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("Memory:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 var11 = Runtime.getRuntime();
@@ -1970,7 +1970,7 @@ final class GameplayScreen {
                 ArchiveNetworkClient.field_c.drawRightAligned("Used: " + var11.freeMemory() / 1000L, var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 16)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 16)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("Predictions:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned("Predicitons per frame: " + (this.field_u - this.field_M), var10Lifetime1, var8Lifetime2, 65280, -1);
@@ -1992,7 +1992,7 @@ final class GameplayScreen {
                 }
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 256)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 256)) {
                 ArchiveNetworkClient.field_c.drawRightAligned("Player Details:", var10Lifetime1, var8Lifetime2, 16777215, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned("Fall: " + var7.getVerticalVelocity((byte) -128), var10Lifetime1, var8Lifetime2, 65280, -1);
@@ -2007,7 +2007,7 @@ final class GameplayScreen {
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
               }
               var8Lifetime2Lifetime1 = 480;
-              if (SpriteLookupAndChatRateLimit.a((byte) 126, 32)) {
+              if (SpriteLookupAndChatRateLimit.isDebugControlEnabled((byte) 126, 32)) {
                 this.field_a.drawInputQueueDiagnostics(this.field_M, 20, (byte) 51, var8Lifetime2Lifetime1, 30);
               }
             }

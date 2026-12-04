@@ -22,7 +22,7 @@ final class FaceNormal {
         return var3;
     }
 
-    final static void a(int param0) {
+    final static void storeLoginRandomData(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -37,13 +37,13 @@ final class FaceNormal {
                 SoundCache.field_f.position = SoundCache.field_f.position + 24;
                 return;
               }
-              FaceNormal.b(11);
+              FaceNormal.switchActiveGameScreen(11);
               SoundCache.field_f.position = SoundCache.field_f.position + 24;
               return;
             }
           }
           if (param0 != 0) {
-            FaceNormal.b(11);
+            FaceNormal.switchActiveGameScreen(11);
           }
           SoundCache.field_f.position = SoundCache.field_f.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -53,7 +53,7 @@ final class FaceNormal {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void consumeQueuedResponseAcknowledgement(boolean param0) {
         EmailLocalPartValidation var1 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
         if (var1 == null) {
           TileTextureFilter.b((byte) 85);
@@ -72,7 +72,7 @@ final class FaceNormal {
         var1.unlink(2);
     }
 
-    final static void a(byte param0) {
+    final static void resetChatToPublicChannel(byte param0) {
         if (param0 != -10) {
           return;
         }
@@ -80,7 +80,7 @@ final class FaceNormal {
         CrossPatternTextureFilter.h(param0 - 14819);
     }
 
-    final static void b(int param0) {
+    final static void switchActiveGameScreen(int param0) {
         int stackIn_10_0 = 0;
         int stackIn_14_0 = 0;
         int stackIn_33_0 = 0;
@@ -171,7 +171,7 @@ final class FaceNormal {
             AccountCreationResultPanel.field_pb = null;
           }
           if (param0 != 7) {
-            FaceNormal.a((byte) 107);
+            FaceNormal.resetChatToPublicChannel((byte) 107);
           }
           if (SectorCacheStore.field_f) {
             IncomingGamePacketReader.field_n = null;
@@ -217,7 +217,7 @@ final class FaceNormal {
                 AccountCreationResultPanel.field_pb = null;
               }
               if (param0 != 7) {
-                FaceNormal.a((byte) 107);
+                FaceNormal.resetChatToPublicChannel((byte) 107);
               }
               if (SectorCacheStore.field_f) {
                 IncomingGamePacketReader.field_n = null;
@@ -231,7 +231,7 @@ final class FaceNormal {
                 SectorCacheStore.field_f = false;
               }
               if (AccountCreationSupport.field_g) {
-                RasterSpanAndClientResources.a((byte) -107);
+                RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
                 AccountCreationSupport.field_g = false;
@@ -245,7 +245,7 @@ final class FaceNormal {
               AccountCreationResultPanel.field_pb = null;
             }
             if (param0 != 7) {
-              FaceNormal.a((byte) 107);
+              FaceNormal.resetChatToPublicChannel((byte) 107);
               if (SectorCacheStore.field_f) {
                 IncomingGamePacketReader.field_n = null;
                 AnimationSkeleton.field_y = null;
@@ -262,7 +262,7 @@ final class FaceNormal {
                 if (!AccountCreationSupport.field_g) {
                   return;
                 }
-                RasterSpanAndClientResources.a((byte) -107);
+                RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
                 AccountCreationSupport.field_g = false;
@@ -279,7 +279,7 @@ final class FaceNormal {
               SectorCacheStore.field_f = false;
             }
             if (AccountCreationSupport.field_g) {
-              RasterSpanAndClientResources.a((byte) -107);
+              RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
               AccountCreationSupport.field_g = false;
@@ -306,7 +306,7 @@ final class FaceNormal {
                 AccountCreationResultPanel.field_pb = null;
               }
               if (param0 != 7) {
-                FaceNormal.a((byte) 107);
+                FaceNormal.resetChatToPublicChannel((byte) 107);
               }
               if (SectorCacheStore.field_f) {
                 IncomingGamePacketReader.field_n = null;
@@ -320,7 +320,7 @@ final class FaceNormal {
                 SectorCacheStore.field_f = false;
               }
               if (AccountCreationSupport.field_g) {
-                RasterSpanAndClientResources.a((byte) -107);
+                RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
                 AccountCreationSupport.field_g = false;
@@ -336,7 +336,7 @@ final class FaceNormal {
               AccountCreationResultPanel.field_pb = null;
             }
             if (param0 != 7) {
-              FaceNormal.a((byte) 107);
+              FaceNormal.resetChatToPublicChannel((byte) 107);
             }
             if (SectorCacheStore.field_f) {
               IncomingGamePacketReader.field_n = null;
@@ -370,18 +370,18 @@ final class FaceNormal {
               if (!AccountCreationSupport.field_g) {
                 return;
               }
-              RasterSpanAndClientResources.a((byte) -107);
+              RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
               AccountCreationSupport.field_g = false;
               return;
             }
-            FaceNormal.a((byte) 107);
+            FaceNormal.resetChatToPublicChannel((byte) 107);
             if (!SectorCacheStore.field_f) {
               if (!AccountCreationSupport.field_g) {
                 return;
               }
-              RasterSpanAndClientResources.a((byte) -107);
+              RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
               AccountCreationSupport.field_g = false;
@@ -399,7 +399,7 @@ final class FaceNormal {
           }
         }
         if (AccountCreationSupport.field_g) {
-          RasterSpanAndClientResources.a((byte) -107);
+          RasterSpanAndClientResources.dismissTransientChatMenus((byte) -107);
           GzipDecompressor.clearMultiplayerSessionUi(false);
           LobbyConnectionState.clearLobbySessionState((byte) -22);
           AccountCreationSupport.field_g = false;

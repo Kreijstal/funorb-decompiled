@@ -107,7 +107,7 @@ final class ExternalTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawScrollTrackBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;

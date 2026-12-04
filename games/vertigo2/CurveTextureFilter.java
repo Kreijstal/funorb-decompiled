@@ -11,7 +11,7 @@ final class CurveTextureFilter extends TextureOperator {
     static int field_D;
     private int[] field_A;
 
-    private final void b(byte param0) {
+    private final void extrapolateCurveEndpoints(byte param0) {
         int[] var10 = this.field_B[0];
         int[] var8 = var10;
         int[] var7 = var8;
@@ -24,7 +24,7 @@ final class CurveTextureFilter extends TextureOperator {
         this.field_A = new int[]{var10[0] + (var10[0] - var13[0]), var10[1] - var13[1] + var10[1]};
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void resendQueuedHighscoresAndRankQueries(int param0, boolean param1) {
         int var3 = 0;
         CampaignScoreSubmission var4 = null;
         LeaderboardRequest var5 = null;
@@ -53,7 +53,7 @@ final class CurveTextureFilter extends TextureOperator {
         }
     }
 
-    final static String h(int param0) {
+    final static String getLoginFormAccountName(int param0) {
         if (LoginFlowResources.field_b == ContactNamePrompt.field_Hb) {
           return RasterTextOverlay.field_d;
         }
@@ -102,7 +102,7 @@ final class CurveTextureFilter extends TextureOperator {
         return var8;
     }
 
-    private final int[] a(int param0, byte param1) {
+    private final int[] getCurveControlPointOrExtrapolation(int param0, byte param1) {
         if (0 > param0) {
           return this.field_A;
         }
@@ -170,7 +170,7 @@ final class CurveTextureFilter extends TextureOperator {
         this.field_E = 0;
     }
 
-    private final void g(int param0) {
+    private final void buildCurveLookupTable(int param0) {
         int var2;
         int var3;
         int var4;
@@ -211,10 +211,10 @@ final class CurveTextureFilter extends TextureOperator {
             }
             var22 = this.field_B[var3 - 1];
             var34 = this.field_B[var3];
-            var7 = this.a(-2 + var3, (byte) 104)[1];
+            var7 = this.getCurveControlPointOrExtrapolation(-2 + var3, (byte) 104)[1];
             var8 = var22[1];
             var9 = var34[1];
-            var10 = this.a(var3 + 1, (byte) 117)[1];
+            var10 = this.getCurveControlPointOrExtrapolation(var3 + 1, (byte) 117)[1];
             var11 = (-var22[0] + var4 << 12) / (-var22[0] + var34[0]);
             var12 = var11 * var11 >> 12;
             var13 = var8 - var9 + var10 - var7;
@@ -289,12 +289,12 @@ final class CurveTextureFilter extends TextureOperator {
           throw new RuntimeException("Curve operation requires at least two markers");
         }
         if (this.field_E == 2) {
-          this.b((byte) 125);
+          this.extrapolateCurveEndpoints((byte) 125);
         }
         CachedArchiveSource.initializeRasterTrigTables((byte) 66);
-        this.g(1);
+        this.buildCurveLookupTable(1);
         if (param0 > -98) {
-          CurveTextureFilter.h(104);
+          CurveTextureFilter.getLoginFormAccountName(104);
         }
     }
 

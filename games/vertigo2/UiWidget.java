@@ -274,7 +274,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void pollLoginPanelInput(byte param0, int param1) {
         if (param0 >= -60) {
           return;
         }
@@ -557,7 +557,7 @@ class UiWidget extends IntrusiveNode {
         return 0;
     }
 
-    final static int a(int param0, LeaderboardRequest param1, int param2, CampaignScoreSubmission param3) {
+    final static int findMatchingLocalHighscoreRow(int param0, LeaderboardRequest param1, int param2, CampaignScoreSubmission param3) {
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_29_0 = 0;

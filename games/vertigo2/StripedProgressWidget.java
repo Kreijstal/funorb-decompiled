@@ -33,7 +33,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Vertigo2.field_L ? 1 : 0;
         try {
           var5_int = this.width + param0;
-          HslAdjustmentTextureFilter.a(param3, var5_int - this.field_I.field_y, param0 + this.field_I.field_y, -30486, param3 + this.height);
+          HslAdjustmentTextureFilter.setClientRasterClip(param3, var5_int - this.field_I.field_y, param0 + this.field_I.field_y, -30486, param3 + this.height);
           var6 = -this.field_P + param0;
           if (param2) {
             return;
@@ -83,11 +83,11 @@ final class StripedProgressWidget extends UiWidget {
           Vertigo2.detachCanvasInputListeners(DisplayNameSelectionPanel.field_F, (byte) -35);
         }
         AchievementLabelsAndKeyboardState.clearKeyboardHandler(76);
-        GameOverlayResources.b((byte) 111);
+        GameOverlayResources.clearSharedMouseHandler((byte) 111);
         DirectByteStorage.closeClientServices(65);
         if (ResignationAndConnectionState.isGameServiceConnectionReady(-27440)) {
           LobbyRoom.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
-          HorizontalGradientTextureFilter.d(61, 0);
+          HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(61, 0);
         }
         TileTextureFilter.b((byte) 86);
         if (param0 != -1733144127) {
@@ -291,7 +291,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.y + param3;
         this.drawStripeTexture(var5, this.field_D[0], param0, var6);
         if (this.field_G < 65536) {
-          HslAdjustmentTextureFilter.a(var6, var5 + this.width, var5 + (this.field_G * this.width >> 16), -30486, var6 + this.height);
+          HslAdjustmentTextureFilter.setClientRasterClip(var6, var5 + this.width, var5 + (this.field_G * this.width >> 16), -30486, var6 + this.height);
           this.drawStripeTexture(var5, this.field_D[1], false, var6);
           LobbyAndRasterUtilities.restoreRasterState(-28558);
         }

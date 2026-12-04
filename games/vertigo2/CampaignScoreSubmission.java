@@ -30,7 +30,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
         if (param0 != -45) {
           return;
         }
-        MandelbrotTextureFilter.b((byte) -90);
+        MandelbrotTextureFilter.resetAccountPanelState((byte) -90);
     }
 
     final static void initializeArchiveNetwork(int param0, int param1, int param2, String param3, int param4, int param5, PlatformTaskDispatcher param6, int param7, byte param8) {

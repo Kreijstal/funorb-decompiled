@@ -336,7 +336,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          HslAdjustmentTextureFilter.a(param3.y + param4, param3.x + param1 + param3.width, param3.x + param1, -30486, param3.height + (param3.y + param4));
+          HslAdjustmentTextureFilter.setClientRasterClip(param3.y + param4, param3.x + param1 + param3.width, param3.x + param1, -30486, param3.height + (param3.y + param4));
           if (var10 != null) {
             param0 = param0 & var10.field_F;
           }

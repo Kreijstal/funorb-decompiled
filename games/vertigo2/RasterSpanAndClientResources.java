@@ -6,7 +6,7 @@ final class RasterSpanAndClientResources {
     static IntrusiveDeque field_a;
     static int field_c;
 
-    final static void a(byte param0) {
+    final static void dismissTransientChatMenus(byte param0) {
         if (param0 < -36) {
           BirthDateChatEnableForm.i(34);
           MusicPatch.dismissContactListPrompt((byte) -41);

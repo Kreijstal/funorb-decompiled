@@ -276,7 +276,7 @@ final class BufferedRandomAccessFile {
 
     final long length(int param0) {
         if (param0 != -1) {
-          BufferedRandomAccessFile.a(90);
+          BufferedRandomAccessFile.isUnrestrictedChatAvailable(90);
         }
         return this.field_a;
     }
@@ -307,7 +307,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isUnrestrictedChatAvailable(int param0) {
         if (param0 != -1) {
           BufferedRandomAccessFile.clearStaticReferences(-33);
         }

@@ -64,7 +64,7 @@ final class RandomLineTextureFilter extends TextureOperator {
     final void finishTextureConfiguration(int param0) {
         if (param0 >= -98) {
           int[] var3 = (int[]) null;
-          RandomLineTextureFilter.a(-83, -41, (int[]) null, 88, -98);
+          RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-83, -41, (int[]) null, 88, -98);
         }
         CachedArchiveSource.initializeRasterTrigTables((byte) 71);
     }
@@ -120,7 +120,7 @@ final class RandomLineTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4) {
+    final static void blendSolidScanlineHalfOpacity(int param0, int param1, int[] param2, int param3, int param4) {
         int[] var9 = null;
         int var6 = 0;
         int var7 = 0;

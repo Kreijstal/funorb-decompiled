@@ -72,13 +72,13 @@ final class AccountNameAndModeSupport {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void playIndexedGameSound(int param0, byte param1) {
         PcmSample[] var3 = null;
         PcmSample[] var2 = null;
         PcmSample[] var3Lifetime1;
         PcmSample[] var2Lifetime1;
         if (param1 != -55) {
-          AccountNameAndModeSupport.a(58, (byte) -65);
+          AccountNameAndModeSupport.playIndexedGameSound(58, (byte) -65);
           var3 = LobbyThemeAndLeaderboardSupport.field_b[param0];
           var2 = var3;
           if (1 == var3.length) {

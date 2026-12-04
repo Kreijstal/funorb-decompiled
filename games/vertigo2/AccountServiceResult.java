@@ -55,7 +55,7 @@ final class AccountServiceResult {
               DebouncedFieldValidator.field_f != 10 &&
               DebouncedFieldValidator.field_f != 11) {
               if (DebouncedFieldValidator.field_f == 80 &&
-                BufferedRandomAccessFile.a(-1)) {
+                BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
                 MouseWheelInput.field_a = true;
                 return true;
               }
@@ -63,7 +63,7 @@ final class AccountServiceResult {
             }
             return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
           }
-          if (!BufferedRandomAccessFile.a(-1)) {
+          if (!BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
             return false;
           }
           stackIn_54_0 = (!NodeHashTableIterator.a(param0, param3, 78)) ? 0 : 1;
@@ -84,7 +84,7 @@ final class AccountServiceResult {
             if (DebouncedFieldValidator.field_f != 10 &&
               DebouncedFieldValidator.field_f != 11) {
               if (DebouncedFieldValidator.field_f == 80 &&
-                BufferedRandomAccessFile.a(-1)) {
+                BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
                 MouseWheelInput.field_a = true;
                 return true;
               }
@@ -92,7 +92,7 @@ final class AccountServiceResult {
             }
             return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
           }
-          if (!BufferedRandomAccessFile.a(-1)) {
+          if (!BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
             return false;
           }
           stackIn_23_0 = (!NodeHashTableIterator.a(param0, param3, 78)) ? 0 : 1;

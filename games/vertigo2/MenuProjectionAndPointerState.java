@@ -9,7 +9,7 @@ final class MenuProjectionAndPointerState {
     static UiPanel field_c;
     static int field_d;
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createBeveledWidgetFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param3 != 28290) {
           field_d = -33;
         }
@@ -62,16 +62,16 @@ final class MenuProjectionAndPointerState {
         field_c = null;
         field_b = null;
         if (param0 != 19199) {
-          MenuProjectionAndPointerState.a(-81, 34, -41, -66, -87);
+          MenuProjectionAndPointerState.createBeveledWidgetFrame(-81, 34, -41, -66, -87);
         }
     }
 
-    final static void a(int param0, SpriteState param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
+    final static void drawProjectedSceneSprite(int param0, SpriteState param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
         try {
           if (param7 >= -82) {
             field_a = (String) null;
           }
-          QuickChatPhraseArchive.a(param4, param5, param1, param0, 256, param2, param3, 10, param6);
+          QuickChatPhraseArchive.projectAndDrawSceneSprite(param4, param5, param1, param0, 256, param2, param3, 10, param6);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }

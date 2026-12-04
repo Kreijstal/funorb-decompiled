@@ -83,7 +83,7 @@ final class CachedTextureMaterial extends DualLinkNode {
         int var9Lifetime3Lifetime1;
         int var9Lifetime3Lifetime2;
         if (this.field_x == null) {
-          if (!this.field_v.a(param1, param0, 0)) {
+          if (!this.field_v.areTextureDependenciesLoaded(param1, param0, 0)) {
             return null;
           }
           if (!param3) {
@@ -92,7 +92,7 @@ final class CachedTextureMaterial extends DualLinkNode {
             stackIn_6_1 = 64;
           }
           this.field_u = stackIn_6_1;
-          this.field_x = this.field_v.a(param1, (double)param2, true, this.field_y, this.field_u, 27127, this.field_u, param0);
+          this.field_x = this.field_v.renderProceduralTexturePixels(param1, (double)param2, true, this.field_y, this.field_u, 27127, this.field_u, param0);
           this.field_t = param2;
           if (!this.field_w) {
             return this.field_x;
@@ -182,7 +182,7 @@ final class CachedTextureMaterial extends DualLinkNode {
         if (this.field_t == param2) {
           return this.field_x;
         }
-        if (!this.field_v.a(param1, param0, 0)) {
+        if (!this.field_v.areTextureDependenciesLoaded(param1, param0, 0)) {
           return null;
         }
         if (!param3) {
@@ -191,7 +191,7 @@ final class CachedTextureMaterial extends DualLinkNode {
           stackIn_56_1 = 64;
         }
         this.field_u = stackIn_56_1;
-        this.field_x = this.field_v.a(param1, (double)param2, true, this.field_y, this.field_u, 27127, this.field_u, param0);
+        this.field_x = this.field_v.renderProceduralTexturePixels(param1, (double)param2, true, this.field_y, this.field_u, 27127, this.field_u, param0);
         this.field_t = param2;
         if (!this.field_w) {
           return this.field_x;

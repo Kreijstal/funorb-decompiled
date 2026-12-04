@@ -227,7 +227,7 @@ final class AccountRequestState {
         return var2Lifetime1;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyFrameAndChatPanels(int param0, boolean param1) {
         if (param0 != 8) {
           Archive var3 = (Archive) null;
           AccountRequestState.loadLevelMaps(77, (Archive) null);

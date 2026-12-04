@@ -578,12 +578,12 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void i(int param0) {
+    final static void drawQuickChatMenuOverlay(int param0) {
         if (BufferedSocket.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_d, SoftwareRasterizer.field_f, -SoftwareRasterizer.field_d + SoftwareRasterizer.field_i, SoftwareRasterizer.field_c - SoftwareRasterizer.field_f);
           BirthDateChatEnableForm.field_L.drawWidgetAtYOffset(false, param0 ^ 0);
           if (param0 != 0) {
-            EditableTextField.i(-128);
+            EditableTextField.drawQuickChatMenuOverlay(-128);
             return;
           }
           return;
@@ -591,7 +591,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 == 0) {
           return;
         }
-        EditableTextField.i(-128);
+        EditableTextField.drawQuickChatMenuOverlay(-128);
     }
 
     private final void pasteClipboardText(byte param0) {

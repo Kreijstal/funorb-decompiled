@@ -7,7 +7,7 @@ final class ChatMenuActions {
     static UiPanel[] field_d;
     static String field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void fillClippedCircle(int param0, int param1, int param2, int param3, int param4) {
         if (param3 != 11) {
           return;
         }
@@ -27,10 +27,10 @@ final class ChatMenuActions {
           LoginMethodPreference.a(param0, param4, param1, param2, false);
           return;
         }
-        GrayscaleAverageTextureFilter.a(param1, param4, (byte) -78, param2, param0);
+        GrayscaleAverageTextureFilter.fillInBoundsCircle(param1, param4, (byte) -78, param2, param0);
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean handleChatOverlayInput(int param0, int param1, int param2, int param3) {
         if (ContactNamePrompt.field_Lb != null) {
           if (ContactNamePrompt.field_Lb.shouldDismissContextMenu(2)) {
             BirthDateChatEnableForm.i(-109);
@@ -86,7 +86,7 @@ final class ChatMenuActions {
         return true;
     }
 
-    final static void a(UiPanel param0, byte param1, int param2) {
+    final static void populateChatVisibilityMenu(UiPanel param0, byte param1, int param2) {
         PlayerContextMenu var9 = null;
         Sprite var11 = null;
         String var10 = null;
@@ -189,7 +189,7 @@ final class ChatMenuActions {
         }
     }
 
-    final static void a(MusicTrack param0, byte param1, boolean param2, int param3) {
+    final static void setClientMusicTrackAndVolume(MusicTrack param0, byte param1, boolean param2, int param3) {
         Object var4 = null;
         int var4_int = 0;
         RuntimeException stackIn_18_0 = null;

@@ -75,7 +75,7 @@ final class PacketDelayAndLobbyResources {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void applyPackedChatChannelFilters(int param0, byte param1) {
         Archive var3 = null;
         Archive var3Lifetime1;
         TileTextureFilter.field_B = (param0 & 63) >> 4;
@@ -116,7 +116,7 @@ final class PacketDelayAndLobbyResources {
         SpriteLookupAndChatRateLimit.field_b = 2;
     }
 
-    final static void a(int param0, String param1) {
+    final static void printClientErrorWithLineBreaks(int param0, String param1) {
         if (param0 == -8957) {
           System.out.println("Error: " + MouseSnapshotSupport.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
           return;

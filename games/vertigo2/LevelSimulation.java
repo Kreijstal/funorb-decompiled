@@ -897,7 +897,7 @@ final class LevelSimulation {
                     if (!this.field_C &&
                       param4 &&
                       this.field_n == 50) {
-                      AccountNameAndModeSupport.a(27, (byte) -55);
+                      AccountNameAndModeSupport.playIndexedGameSound(27, (byte) -55);
                     }
                   }
                   for (var7 = 0; var7 < param3.length; var7++) {
@@ -1194,7 +1194,7 @@ final class LevelSimulation {
                 }
                 if (!this.field_C &&
                   param4) {
-                  AccountNameAndModeSupport.a(21, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(21, (byte) -55);
                 }
                 this.field_b[var9Lifetime3].changeTileType(28, (byte) -126);
               }
@@ -1216,7 +1216,7 @@ final class LevelSimulation {
                 }
                 if (!this.field_C &&
                   param4) {
-                  AccountNameAndModeSupport.a(21, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(21, (byte) -55);
                 }
                 this.field_i[var9Lifetime4].changeTileType(28, (byte) -127);
               }
@@ -1562,7 +1562,7 @@ final class LevelSimulation {
         }
         if (!this.field_C &&
           param5) {
-          AccountNameAndModeSupport.a(1, (byte) -55);
+          AccountNameAndModeSupport.playIndexedGameSound(1, (byte) -55);
         }
     }
 
@@ -2161,7 +2161,7 @@ final class LevelSimulation {
                 if (var8 == 0 &&
                   !this.field_C &&
                   param2) {
-                  AccountNameAndModeSupport.a(13, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(13, (byte) -55);
                 }
               } else {
                 param1.field_k = param1.field_k + 1;

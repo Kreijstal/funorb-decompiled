@@ -58,7 +58,7 @@ abstract class SpriteState extends DualLinkNode {
           param1 = false;
         }
         InteractiveWidget.a(69, param1);
-        EditableTextField.i(param0);
+        EditableTextField.drawQuickChatMenuOverlay(param0);
     }
 
     SpriteState() {

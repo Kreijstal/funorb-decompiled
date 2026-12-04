@@ -30,10 +30,10 @@ final class TickMarkSlider extends InteractiveWidget {
         return -1;
     }
 
-    final static void c(int param0, int param1) {
+    final static void positionAnimatedChatPanel(int param0, int param1) {
         RegistrationAgreementPane.b((byte) 77, param0);
         if (param1 < 84) {
-          TickMarkSlider.c(-61, 78);
+          TickMarkSlider.positionAnimatedChatPanel(-61, 78);
         }
     }
 

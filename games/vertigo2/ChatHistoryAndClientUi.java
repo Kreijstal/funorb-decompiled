@@ -33,7 +33,7 @@ final class ChatHistoryAndClientUi {
         return SecondaryNodeHashTable.field_e;
     }
 
-    final static void a(boolean param0, boolean param1, int param2, boolean param3, boolean param4, int param5, int param6, int param7, byte param8, boolean param9) {
+    final static void updateLobbyPanelsAndLists(boolean param0, boolean param1, int param2, boolean param3, boolean param4, int param5, int param6, int param7, byte param8, boolean param9) {
         int var11;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (!param9 && (DraggableWidgetContainer.field_G != SoftwareRasterizer.field_e ||
@@ -67,7 +67,7 @@ final class ChatHistoryAndClientUi {
           AnimatedMenuBackdrop.updateRatedMatchmakingPanel(param9, -86, param3, param5);
         }
         if (NineSliceFrame.field_b > 0) {
-          MaskBlendTextureFilter.a(param0, param5, param9, param8 ^ -66, param3);
+          MaskBlendTextureFilter.updateRoomSetupPanel(param0, param5, param9, param8 ^ -66, param3);
         }
         if (BufferedRandomAccessFile.field_g &&
           BezierTexturePrimitive.field_j.field_Qb >= BezierTexturePrimitive.field_j.field_uc) {
@@ -95,7 +95,7 @@ final class ChatHistoryAndClientUi {
         try {
           var5 = (LevelScoreSubmission) (LoginPanel.field_Q.beginBackward((byte) 100));
           while (var5 != null) {
-            ProceduralTextureGraph.a(param1, var5, -27011);
+            ProceduralTextureGraph.writeQueuedResultSubmission(param1, var5, -27011);
             var5 = (LevelScoreSubmission) (LoginPanel.field_Q.nextBackward(113));
           }
           var3 = 52 % ((-5 - param0) / 37);
@@ -206,7 +206,7 @@ final class ChatHistoryAndClientUi {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedValuePairRequests(int param0, int param1) {
         int var3 = 0;
         EmailLocalPartValidation var4 = null;
         RuntimeException decompiledCaughtException = null;

@@ -92,8 +92,8 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(int param0) {
-        FractalNoiseTextureFilter.c((byte) 76);
+    final static void initializeChatPanelLayout(int param0) {
+        FractalNoiseTextureFilter.positionChatPanelForTransition((byte) 76);
         if (param0 == 26780) {
           RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, CheckboxSpriteStyle.field_d[0].field_x, NanoFrameTimer.field_k);
           return;

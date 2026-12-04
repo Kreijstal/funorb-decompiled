@@ -16,7 +16,7 @@ final class BezierTexturePrimitive extends TextureDrawingPrimitive {
     static LobbyRoom field_j;
     static boolean field_r;
 
-    final static void a(int param0, boolean param1) {
+    final static void drawContactListPrompt(int param0, boolean param1) {
         if (null != PlayerNameAndMenuSupport.field_d) {
           PlayerNameAndMenuSupport.field_d.drawWidgetAtYOffset(param1, 0);
           if (param0 != 3206) {

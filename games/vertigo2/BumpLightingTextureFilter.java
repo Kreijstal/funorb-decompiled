@@ -85,7 +85,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8) {
+    final static void drawClippedGouraudTriangle(int[] param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8) {
         RuntimeException stackIn_97_0 = null;
         StringBuilder stackIn_97_1 = null;
         String stackIn_98_2 = null;
@@ -123,7 +123,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
               return;
             }
             if (param5 > -21) {
-              BumpLightingTextureFilter.a((int[]) null, 56, -5, 126, 17, (byte) -38, -43, 90, -128);
+              BumpLightingTextureFilter.drawClippedGouraudTriangle((int[]) null, 56, -5, 126, 17, (byte) -38, -43, 90, -128);
             }
             var14 = -param1 + param3;
             if (param1 == param6) {
@@ -178,14 +178,14 @@ final class BumpLightingTextureFilter extends TextureOperator {
                         var18 = -1 + TriangleRasterizer.field_q - var17;
                       }
                       if (var17 >= 0) {
-                        RandomLineTextureFilter.a(-95, var17 + var16Lifetime2, param0, var18, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-95, var17 + var16Lifetime2, param0, var18, param7);
                       } else {
-                        RandomLineTextureFilter.a(-108, var16Lifetime2, param0, var18 + var17, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-108, var16Lifetime2, param0, var18 + var17, param7);
                       }
                     } else {
                       if (0 <= var17 &&
                         var17 < TriangleRasterizer.field_q) {
-                        RandomLineTextureFilter.a(32, var17 + var16Lifetime2, param0, var18, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(32, var17 + var16Lifetime2, param0, var18, param7);
                       }
                     }
                   }
@@ -212,14 +212,14 @@ final class BumpLightingTextureFilter extends TextureOperator {
                         var18 = -1 + TriangleRasterizer.field_q - var17;
                       }
                       if (var17 >= 0) {
-                        RandomLineTextureFilter.a(-95, var17 + var16Lifetime2, param0, var18, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-95, var17 + var16Lifetime2, param0, var18, param7);
                       } else {
-                        RandomLineTextureFilter.a(-108, var16Lifetime2, param0, var18 + var17, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-108, var16Lifetime2, param0, var18 + var17, param7);
                       }
                     } else {
                       if (0 <= var17 &&
                         var17 < TriangleRasterizer.field_q) {
-                        RandomLineTextureFilter.a(32, var17 + var16Lifetime2, param0, var18, param7);
+                        RandomLineTextureFilter.blendSolidScanlineHalfOpacity(32, var17 + var16Lifetime2, param0, var18, param7);
                       }
                     }
                   }
@@ -268,14 +268,14 @@ final class BumpLightingTextureFilter extends TextureOperator {
                     var17Lifetime1 = -var16Lifetime1 + (TriangleRasterizer.field_q - 1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    RandomLineTextureFilter.a(58, var15Lifetime1 + var16Lifetime1, param0, var17Lifetime1, param7);
+                    RandomLineTextureFilter.blendSolidScanlineHalfOpacity(58, var15Lifetime1 + var16Lifetime1, param0, var17Lifetime1, param7);
                   } else {
-                    RandomLineTextureFilter.a(97, var15Lifetime1, param0, var16Lifetime1 + var17Lifetime1, param7);
+                    RandomLineTextureFilter.blendSolidScanlineHalfOpacity(97, var15Lifetime1, param0, var16Lifetime1 + var17Lifetime1, param7);
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < TriangleRasterizer.field_q) {
-                    RandomLineTextureFilter.a(-115, var15Lifetime1 + var16Lifetime1, param0, var17Lifetime1, param7);
+                    RandomLineTextureFilter.blendSolidScanlineHalfOpacity(-115, var15Lifetime1 + var16Lifetime1, param0, var17Lifetime1, param7);
                   }
                 }
               }
@@ -313,7 +313,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
     }
 
     final void finishTextureConfiguration(int param0) {
-        this.h(4096);
+        this.updateTextureLightDirection(4096);
         if (param0 >= -98) {
           BumpLightingTextureFilter.g(40);
         }
@@ -363,7 +363,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         String var3 = null;
         if (param0 < 9) {
           int[] var2 = (int[]) null;
-          BumpLightingTextureFilter.a(-60, -51, 24, 49, (byte) 92, -38, 53, (int[]) null, -113, -61);
+          BumpLightingTextureFilter.blendGouraudScanlineHalfOpacity(-60, -51, 24, 49, (byte) 92, -38, 53, (int[]) null, -113, -61);
         }
         if (null != CachedMaterialTextureSource.field_q) {
           var3 = CachedMaterialTextureSource.field_q;
@@ -373,7 +373,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int[] param7, int param8, int param9) {
+    final static void blendGouraudScanlineHalfOpacity(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int[] param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -513,7 +513,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         return var18;
     }
 
-    private final void h(int param0) {
+    private final void updateTextureLightDirection(int param0) {
         double var2 = Math.cos((double)((float)this.field_E / 4096.0f));
         this.field_y[0] = (int)(var2 * Math.sin((double)((float)this.field_G / 4096.0f)) * 4096.0);
         this.field_y[1] = (int)(Math.cos((double)((float)this.field_G / 4096.0f)) * var2 * (double)param0);

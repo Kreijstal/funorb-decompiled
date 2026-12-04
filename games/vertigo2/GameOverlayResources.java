@@ -21,7 +21,7 @@ final class GameOverlayResources {
           field_a = null;
           return;
         }
-        GameOverlayResources.b((byte) 1);
+        GameOverlayResources.clearSharedMouseHandler((byte) 1);
         field_c = null;
         field_a = null;
     }
@@ -37,12 +37,12 @@ final class GameOverlayResources {
         field_a = (String) null;
     }
 
-    final static void b(byte param0) {
+    final static void clearSharedMouseHandler(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
         if (param0 <= 102) {
-          GameOverlayResources.b((byte) 112);
+          GameOverlayResources.clearSharedMouseHandler((byte) 112);
         }
         if (PlayerContextMenuResources.field_b == null) {
           return;

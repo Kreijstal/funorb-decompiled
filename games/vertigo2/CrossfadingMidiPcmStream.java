@@ -20,7 +20,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_r;
     private int field_s;
 
-    final static void f(int param0) {
+    final static void resetServiceProbeResult(int param0) {
         CheckboxSpriteStyle.field_e.field_m = 0;
         CheckboxSpriteStyle.field_e.field_j = 0;
         if (param0 != -1) {
@@ -45,7 +45,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         try {
           var3_int = 0;
           if (param2 != 1) {
-            CrossfadingMidiPcmStream.c(-114, 68, -107);
+            CrossfadingMidiPcmStream.createThinSolidFrame(-114, 68, -107);
           }
           while (param0 > 0) {
             var3_int = 1 & param1 | var3_int << 1;
@@ -75,7 +75,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         field_A = null;
         field_G = null;
         if (param0 != -257) {
-          CrossfadingMidiPcmStream.b(-46, -110, -105);
+          CrossfadingMidiPcmStream.hitTestNoticeMenuRow(-46, -110, -105);
         }
     }
 
@@ -88,7 +88,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int lookupFixedPointCosine(byte param0, int param1) {
         param1 = param1 & 8191;
         if (param0 != -118) {
           return 88;
@@ -386,7 +386,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return 2;
     }
 
-    final static Sprite[] c(int param0, int param1, int param2) {
+    final static Sprite[] createThinSolidFrame(int param0, int param1, int param2) {
         if (param0 > -126) {
           return (Sprite[]) null;
         }
@@ -453,7 +453,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int hitTestNoticeMenuRow(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

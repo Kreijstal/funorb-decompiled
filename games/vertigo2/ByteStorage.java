@@ -139,7 +139,7 @@ abstract class ByteStorage {
               LobbyRoom.field_Wb.position = 0;
               LobbyRoom.field_Wb.writeByte(14, -47);
               LobbyRoom.field_Wb.writeByte(EmailLocalPartValidation.field_y.getLoginRequestType((byte) -83).field_b, param0 ^ 24323);
-              HorizontalGradientTextureFilter.d(72, -1);
+              HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(72, -1);
               ProxyAuthenticationRequiredException.field_d = CampaignScoreSubmission.field_D;
             }
             if (ProxyAuthenticationRequiredException.field_d == CampaignScoreSubmission.field_D &&
@@ -197,7 +197,7 @@ abstract class ByteStorage {
               var6 = SoundCache.field_f.readNullableString(param0 - 24553);
               var7 = SoundCache.field_f.readUnsignedByte(-11);
               if (0 != (var7 & 1)) {
-                FaceNormal.a(param0 ^ 24429);
+                FaceNormal.storeLoginRandomData(param0 ^ 24429);
               }
               stackIn_41_0 = ((var7 & 16) != 0);
               WeightedObjectCache.field_i = stackIn_41_0;

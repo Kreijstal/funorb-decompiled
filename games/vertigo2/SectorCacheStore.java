@@ -200,7 +200,7 @@ final class SectorCacheStore {
             TextFieldValidator.field_i = TextFieldValidator.field_i - 1;
           }
           if (TextFieldValidator.field_i > 0) {
-            FractalNoiseTextureFilter.c((byte) 82);
+            FractalNoiseTextureFilter.positionChatPanelForTransition((byte) 82);
           }
           return;
         }
@@ -212,7 +212,7 @@ final class SectorCacheStore {
         if (CheckboxSpriteStyle.field_e.pollNetwork(-3599)) {
           return 0;
         }
-        return RangeMaskTextureFilter.g(0);
+        return RangeMaskTextureFilter.pollServiceProbeConnection(0);
     }
 
     final static String getPendingAppletUrl(int param0) {

@@ -13,7 +13,7 @@ final class PendingConnectionRequest extends IntrusiveNode {
     static int field_n;
     static boolean field_t;
 
-    final static void a(boolean param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    final static void buildLookAtCameraTransform(boolean param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         double var17 = 0.0;
         double[] var21 = null;
         double[] var20 = null;

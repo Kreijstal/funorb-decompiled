@@ -22,7 +22,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         int[] var4 = this.field_x.getMonochromeRow(param0, (byte) -74);
         int[] var3 = var4;
         if (this.field_x.field_i) {
-          this.a(var4, param0, -107);
+          this.generatePerlinNoiseScanline(var4, param0, -107);
         }
         return var4;
     }
@@ -33,7 +33,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
         this.field_B = ColorImageRowCache.getSeededNoisePermutation(this.field_C, (byte) 38);
-        this.g(5865);
+        this.buildNoiseOctaveTables(5865);
         if (param0 > -98) {
           return;
         }
@@ -48,7 +48,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         }
     }
 
-    final static void c(byte param0) {
+    final static void positionChatPanelForTransition(byte param0) {
         int var1 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var2 = -(TextFieldValidator.field_i * TextFieldValidator.field_i) + var1;
         int var3 = var2 * (-ChatPanelAndBackButtonResources.field_b + DisplayNameAndLobbySupport.field_b) / var1 + ChatPanelAndBackButtonResources.field_b;
@@ -57,7 +57,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, DisplayNameAndLobbySupport.field_b - 24, -4803, NetworkArchiveRequest.field_G, 5);
     }
 
-    private final void a(int[] param0, int param1, int param2) {
+    private final void generatePerlinNoiseScanline(int[] param0, int param1, int param2) {
         int var7 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -131,14 +131,14 @@ final class FractalNoiseTextureFilter extends TextureOperator {
             if (!this.field_D) {
               for (var10 = 0; var10 < StripedProgressWidget.field_M; var10++) {
                 var4_int = DialogMessagePane.field_O[var10] * this.field_F;
-                var6 = this.a(var4_int * var8 >> 12, 255, var18, var12, var14, var11, var17);
+                var6 = this.interpolatePerlinNoiseCell(var4_int * var8 >> 12, 255, var18, var12, var14, var11, var17);
                 param0[var10] = var9 * var6 >> 12;
               }
               return;
             }
             for (var10Lifetime3 = 0; StripedProgressWidget.field_M > var10Lifetime3; var10Lifetime3++) {
               var4_intLifetime3 = this.field_F * DialogMessagePane.field_O[var10Lifetime3];
-              var6Lifetime3 = this.a(var8 * var4_intLifetime3 >> 12, 255, var18, var12, var14, var11, var17);
+              var6Lifetime3 = this.interpolatePerlinNoiseCell(var8 * var4_intLifetime3 >> 12, 255, var18, var12, var14, var11, var17);
               var6Lifetime3 = var6Lifetime3 * var9 >> 12;
               param0[var10Lifetime3] = (var6Lifetime3 >> 1) + 2048;
             }
@@ -162,7 +162,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
             var17Lifetime1 = this.field_B[255 & var15Lifetime1] & 255;
             for (var10Lifetime1 = 0; StripedProgressWidget.field_M > var10Lifetime1; var10Lifetime1++) {
               var4_intLifetime1 = this.field_F * DialogMessagePane.field_O[var10Lifetime1];
-              var6Lifetime1 = this.a(var8Lifetime1 * var4_intLifetime1 >> 12, 255, var18Lifetime1, var12Lifetime1, var14Lifetime1, var11Lifetime1, var17Lifetime1);
+              var6Lifetime1 = this.interpolatePerlinNoiseCell(var8Lifetime1 * var4_intLifetime1 >> 12, 255, var18Lifetime1, var12Lifetime1, var14Lifetime1, var11Lifetime1, var17Lifetime1);
               param0[var10Lifetime1] = var6Lifetime1 * var9Lifetime1 >> 12;
             }
           }
@@ -187,14 +187,14 @@ final class FractalNoiseTextureFilter extends TextureOperator {
                 var7 == -1 + this.field_E) {
                 for (var10Lifetime2 = 0; StripedProgressWidget.field_M > var10Lifetime2; var10Lifetime2++) {
                   var4_intLifetime2 = DialogMessagePane.field_O[var10Lifetime2] * this.field_F;
-                  var6Lifetime2 = this.a(var8Lifetime2 * var4_intLifetime2 >> 12, 255, var18Lifetime2, var12Lifetime2, var14Lifetime2, var11Lifetime2, var17Lifetime2);
+                  var6Lifetime2 = this.interpolatePerlinNoiseCell(var8Lifetime2 * var4_intLifetime2 >> 12, 255, var18Lifetime2, var12Lifetime2, var14Lifetime2, var11Lifetime2, var17Lifetime2);
                   var6Lifetime2 = param0[var10Lifetime2] + (var6Lifetime2 * var9Lifetime2 >> 12);
                   param0[var10Lifetime2] = (var6Lifetime2 >> 1) + 2048;
                 }
               } else {
                 for (var10Lifetime2 = 0; StripedProgressWidget.field_M > var10Lifetime2; var10Lifetime2++) {
                   var4_intLifetime2 = this.field_F * DialogMessagePane.field_O[var10Lifetime2];
-                  var6Lifetime2 = this.a(var8Lifetime2 * var4_intLifetime2 >> 12, 255, var18Lifetime2, var12Lifetime2, var14Lifetime2, var11Lifetime2, var17Lifetime2);
+                  var6Lifetime2 = this.interpolatePerlinNoiseCell(var8Lifetime2 * var4_intLifetime2 >> 12, 255, var18Lifetime2, var12Lifetime2, var14Lifetime2, var11Lifetime2, var17Lifetime2);
                   param0[var10Lifetime2] = param0[var10Lifetime2] + (var9Lifetime2 * var6Lifetime2 >> 12);
                 }
               }
@@ -223,7 +223,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         field_I = null;
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int interpolatePerlinNoiseCell(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_6_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_15_0 = 0;
@@ -342,7 +342,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param0 != 110) {
-            this.g(-114);
+            this.buildNoiseOctaveTables(-114);
           }
           var4_int = param1;
           if (var4_int != 0) {
@@ -398,7 +398,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         }
     }
 
-    private final void g(int param0) {
+    private final void buildNoiseOctaveTables(int param0) {
         int var2;
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;

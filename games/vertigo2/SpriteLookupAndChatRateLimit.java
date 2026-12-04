@@ -115,7 +115,7 @@ final class SpriteLookupAndChatRateLimit {
         return true;
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isDebugControlEnabled(byte param0, int param1) {
         if (param0 != 126) {
           return false;
         }

@@ -24,7 +24,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
     public final void paintWidget(boolean param0, int param1, boolean param2, UiWidget param3, int param4) {
         try {
           if (param0) {
-            ExternalTextureFilter.a(param1 + param3.x, 1, param3.y + param4, param3.width, param3.height);
+            ExternalTextureFilter.drawScrollTrackBorder(param1 + param3.x, 1, param3.y + param4, param3.width, param3.height);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

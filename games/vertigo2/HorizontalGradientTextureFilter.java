@@ -30,7 +30,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
         super(0, true);
     }
 
-    final static void d(int param0, int param1) {
+    final static void flushGamePacketsAndSendKeepalive(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;

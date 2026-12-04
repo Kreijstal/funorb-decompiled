@@ -79,7 +79,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, String param1, long param2) {
+    final static void openPrivateChatConversation(int param0, String param1, long param2) {
         CharSequence var5 = null;
         if (param0 > -18) {
           return;
@@ -245,7 +245,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var6 = new StringBuilder(var5);
           var7 = param1;
           if (param3 != 1039685793) {
-            ValidationStatusIcon.a(-3, (String) null, 50L);
+            ValidationStatusIcon.openPrivateChatConversation(-3, (String) null, 50L);
           }
           while (var4_int > var7) {
             var8 = param2[var7];
@@ -272,7 +272,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawCubicBezierCurve(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var24 = 0;
         int var10_int = 0;
         RuntimeException var10 = null;
@@ -351,7 +351,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static int e(byte param0) {
+    final static int pollGameNoticeMenuAction(byte param0) {
         int stackIn_23_0 = 0;
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -376,7 +376,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             var2 = 1;
           }
-          QuickChatParameterType.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
+          QuickChatParameterType.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.hitTestNoticeMenuRow(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.hitTestNoticeMenuRow(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
           if (QuickChatParameterType.field_d.isActivationRequested(84)) {
             var1_int = 1;
           }

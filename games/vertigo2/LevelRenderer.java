@@ -111,7 +111,7 @@ final class LevelRenderer {
               param0.field_w == 3) &&
               (var6Lifetime1 > 200 &&
               200 >= this.field_q)) {
-              AccountNameAndModeSupport.a(25, (byte) -55);
+              AccountNameAndModeSupport.playIndexedGameSound(25, (byte) -55);
             }
             if (this.field_k != var5_int) {
               for (var7Lifetime1 = 0; var7Lifetime1 < this.field_c.length; var7Lifetime1++) {
@@ -275,7 +275,7 @@ final class LevelRenderer {
           }
           var5 = stackIn_7_0;
           if (var5 == 0) {
-            PendingConnectionRequest.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
+            PendingConnectionRequest.buildLookAtCameraTransform(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
           } else {
             if (!param2.isLevelOverviewActive(-2)) {
               if (this.field_s.field_o) {
@@ -348,12 +348,12 @@ final class LevelRenderer {
               var18 = var18 / 2;
               var17_int = var17_int / 2;
             }
-            MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_r[0][1], TickMarkSlider.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
             for (var20 = 0; 1000 > var20; var20++) {
-              MenuProjectionAndPointerState.a(this.field_u[var20][1], var11_ref_fe, var13_int, this.field_u[var20][0], this.field_s.field_e, this.field_u[var20][2], var12_int, -118);
+              MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_u[var20][1], var11_ref_fe, var13_int, this.field_u[var20][0], this.field_s.field_e, this.field_u[var20][2], var12_int, -118);
             }
-            MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var15, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var14, -124);
-            MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var17_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var16, -114);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[0][1], Vertigo2.field_C, var15, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var14, -124);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[1][1], TextureOperator.field_p, var17_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var16, -114);
           }
           var11 = 0;
           var12 = param2.getLevelTiles(126);
@@ -741,9 +741,9 @@ final class LevelRenderer {
           } else {
             if (param4.field_w != 0 &&
               3 != param4.field_w) {
-              PendingConnectionRequest.a(!param3, 180, -120, this.field_s.field_e, -270, -80, -140, 180, 0, 0, -1);
+              PendingConnectionRequest.buildLookAtCameraTransform(!param3, 180, -120, this.field_s.field_e, -270, -80, -140, 180, 0, 0, -1);
             } else {
-              PendingConnectionRequest.a(false, param4.field_f[0].field_E, -420, this.field_s.field_e, -270, -64, -140, param4.field_f[0].field_y, 0, 0, -1);
+              PendingConnectionRequest.buildLookAtCameraTransform(false, param4.field_f[0].field_E, -420, this.field_s.field_e, -270, -64, -140, param4.field_f[0].field_y, 0, 0, -1);
             }
           }
           for (var13 = 0; this.field_c.length > var13; var13++) {
@@ -764,7 +764,7 @@ final class LevelRenderer {
               var14 = 255;
             }
             if (0 < var14) {
-              QuickChatPhraseArchive.a(this.field_s.field_e, 3000, VerticalScrollbar.field_Hb, 1300, var14, (VerticalScrollbar.field_Hb.field_B << 3) + 2000, 4000, 10, 2000 + (VerticalScrollbar.field_Hb.field_x << 3));
+              QuickChatPhraseArchive.projectAndDrawSceneSprite(this.field_s.field_e, 3000, VerticalScrollbar.field_Hb, 1300, var14, (VerticalScrollbar.field_Hb.field_B << 3) + 2000, 4000, 10, 2000 + (VerticalScrollbar.field_Hb.field_x << 3));
             }
           }
           var14Lifetime1 = this.field_s.field_e[0];
@@ -795,23 +795,23 @@ final class LevelRenderer {
             var25 = TickMarkSlider.field_M.field_y << 3;
             var26 = TickMarkSlider.field_M.field_t << 3;
             if (var13Lifetime1 != 4) {
-              MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
+              MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_r[0][1], TickMarkSlider.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
             }
             if (var13Lifetime1 != 4) {
               for (var27_int = 0; var27_int < 1000; var27_int++) {
-                MenuProjectionAndPointerState.a(this.field_u[var27_int][1], var18_ref_fe, var20_int, this.field_u[var27_int][0], this.field_s.field_e, this.field_u[var27_int][2], var19, -95);
+                MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_u[var27_int][1], var18_ref_fe, var20_int, this.field_u[var27_int][0], this.field_s.field_e, this.field_u[var27_int][2], var19, -95);
               }
             } else {
               if (200 > param4.field_n) {
                 var27_int = -(param4.field_n * 255 / 200) + 255;
                 for (var28 = 0; var28 < 1000; var28++) {
-                  QuickChatPhraseArchive.a(this.field_s.field_e, this.field_u[var28][2], var18_ref_fe, this.field_u[var28][1], var27_int, var20_int, this.field_u[var28][0], 10, var19);
+                  QuickChatPhraseArchive.projectAndDrawSceneSprite(this.field_s.field_e, this.field_u[var28][2], var18_ref_fe, this.field_u[var28][1], var27_int, var20_int, this.field_u[var28][0], 10, var19);
                 }
               }
             }
             if (var13Lifetime1 != 4) {
-              MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var22, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var21_int, -128);
-              MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var24, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var23, -128);
+              MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[0][1], Vertigo2.field_C, var22, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var21_int, -128);
+              MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[1][1], TextureOperator.field_p, var24, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var23, -128);
             }
           }
           if (ClientRuntimeState.field_r) {
@@ -1439,7 +1439,7 @@ final class LevelRenderer {
           }
           var6 = stackIn_7_0;
           if (var6 == 0) {
-            PendingConnectionRequest.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
+            PendingConnectionRequest.buildLookAtCameraTransform(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
           } else {
             if (!param2.isLevelOverviewActive(-2)) {
               if (this.field_s.field_o) {
@@ -1516,12 +1516,12 @@ final class LevelRenderer {
               var14_int = var14_int / 2;
               var20 = var20 / 2;
             }
-            MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_r[0][1], TickMarkSlider.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
             for (var22 = 0; var22 < 1000; var22++) {
-              MenuProjectionAndPointerState.a(this.field_u[var22][1], var13_ref_fe, var15_int, this.field_u[var22][0], this.field_s.field_e, this.field_u[var22][2], var14_int, -105);
+              MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_u[var22][1], var13_ref_fe, var15_int, this.field_u[var22][0], this.field_s.field_e, this.field_u[var22][2], var14_int, -105);
             }
-            MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var17, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var16, -96);
-            MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var19_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var18, -89);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[0][1], Vertigo2.field_C, var17, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var16, -96);
+            MenuProjectionAndPointerState.drawProjectedSceneSprite(this.field_v[1][1], TextureOperator.field_p, var19_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var18, -89);
           }
           var13 = 0;
           var14 = param2.getLevelTiles(121);

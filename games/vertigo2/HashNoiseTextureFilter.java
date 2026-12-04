@@ -61,13 +61,13 @@ final class HashNoiseTextureFilter extends TextureOperator {
         super(0, true);
     }
 
-    private final int d(int param0, int param1, int param2) {
+    private final int sampleHashNoise(int param0, int param1, int param2) {
         int var4 = 57 * param2 + param0;
         if (param1 == 2147483647) {
           var4 = var4 << 1 ^ var4;
           return -(((15731 * (var4 * var4) + 789221) * var4 + 1376312589 & 2147483647) / 262144) + 4096;
         }
-        HashNoiseTextureFilter.a(42, 102, 48, -125, -26, (byte) 110, 39, -15);
+        HashNoiseTextureFilter.fillInBoundsBorderedRectangle(42, 102, 48, -125, -26, (byte) 110, 39, -15);
         var4 = var4 << 1 ^ var4;
         return -(((15731 * (var4 * var4) + 789221) * var4 + 1376312589 & 2147483647) / 262144) + 4096;
     }
@@ -89,12 +89,12 @@ final class HashNoiseTextureFilter extends TextureOperator {
         }
         var4 = HorizontalGradientTextureFilter.field_y[param0];
         for (var5 = 0; StripedProgressWidget.field_M > var5; var5++) {
-          var7[var5] = this.d(DialogMessagePane.field_O[var5], 2147483647, var4) % 4096;
+          var7[var5] = this.sampleHashNoise(DialogMessagePane.field_O[var5], 2147483647, var4) % 4096;
         }
         return var3;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
+    final static void fillInBoundsBorderedRectangle(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
         RuntimeException var8 = null;

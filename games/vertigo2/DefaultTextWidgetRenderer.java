@@ -410,7 +410,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
         var13 = Vertigo2.field_L ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          HslAdjustmentTextureFilter.a(param0 + param5.y, param5.width + (param5.x + param3), param5.x + param3, -30486, param5.height + param5.y + param0);
+          HslAdjustmentTextureFilter.setClientRasterClip(param0 + param5.y, param5.width + (param5.x + param3), param5.x + param3, -30486, param5.height + param5.y + param0);
           var9_int = this.getTextAreaWidth(-1, param5);
           var10 = this.getTextAreaHeight(param5, 0);
           if (!this.field_q) {
@@ -487,7 +487,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(param2, (byte) -94, param3, var9);
             var11 = this.getTextOriginY(param3, 1, param4) + Math.max(0, var8.field_f);
             var12 = this.getTextOriginY(param3, 1, param4) + Math.min(this.getTextAreaHeight(param3, 0), Math.min(var8.field_d, var14.field_c.length > 1 + var7 ? var13.field_c[1 + var7].field_f : var8.field_d));
-            HslAdjustmentTextureFilter.a(param3.y + param4, param3.x + param2 + param3.width, param2 + param3.x, -30486, param4 + (param3.y + param3.height));
+            HslAdjustmentTextureFilter.setClientRasterClip(param3.y + param4, param3.x + param2 + param3.width, param2 + param3.x, -30486, param4 + (param3.y + param3.height));
             LoginDialogState.field_c.drawSolidLine(var10, var12, this.field_p, var10, var11, 105);
             LobbyAndRasterUtilities.restoreRasterState(-28558);
           }
@@ -704,7 +704,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, 22413);
             var11 = var18.getLineIndexForTextOffset(var9, 22413);
-            HslAdjustmentTextureFilter.a(param0.y + param4, param0.width + param0.x + param5, param0.x + param5, -30486, param0.height + (param4 + param0.y));
+            HslAdjustmentTextureFilter.setClientRasterClip(param0.y + param4, param0.width + param0.x + param5, param0.x + param5, -30486, param0.height + (param4 + param0.y));
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_c[var12];
               if (var12 != var10) {

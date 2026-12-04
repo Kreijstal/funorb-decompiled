@@ -129,7 +129,7 @@ final class QuickChatParameterType {
             param4 = false;
             BirthDateChatEnableForm.i(113);
           }
-          SpriteWidthsAndLobbySetup.a(param4, (byte) -73, param6);
+          SpriteWidthsAndLobbySetup.applyContactListPromptAction(param4, (byte) -73, param6);
           IncomingPlayerInputBatch.processAbuseReportDialogResult(param3 ^ -21953, param4, param0);
           param4 = false;
         }

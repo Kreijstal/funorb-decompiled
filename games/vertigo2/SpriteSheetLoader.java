@@ -48,7 +48,7 @@ final class SpriteSheetLoader extends IntrusiveNode {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void layoutSlidingLobbyPanels(int param0, int param1) {
         int var4 = 0;
         int var2 = (DraggableWidgetContainer.field_G - 640) / 2;
         int var3 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;

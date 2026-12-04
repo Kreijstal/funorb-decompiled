@@ -10,7 +10,7 @@ final class AudioAndDisplayState {
     static boolean field_b;
     static int field_d;
 
-    final static void a(int param0, byte param1) {
+    final static void setMusicPlaybackVolume(int param0, byte param1) {
         AlternateAccountNameLoginRequest.field_k = param0;
         if (null != WeightedCacheEntry.field_v) {
           WeightedCacheEntry.field_v.setMasterVolume(-82, param0);

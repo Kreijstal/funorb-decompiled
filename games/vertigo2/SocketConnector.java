@@ -9,12 +9,12 @@ abstract class SocketConnector {
     static String field_d;
     String host;
 
-    final static void a(int param0, boolean param1) {
+    final static void requestGameFullscreen(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 9790) {
-          SocketConnector.a(false, 96, 75, 14, 14, -20, -1);
+          SocketConnector.updateChatComposerForChannel(false, 96, 75, 14, 14, -20, -1);
           if (QuickChatPhraseDefinition.field_y <= 0) {
             if (!QuickChatMenuBuilder.isGuestMode(49)) {
               var2 = 1;
@@ -106,19 +106,19 @@ abstract class SocketConnector {
         LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void updateChatComposerForChannel(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         String var7 = null;
         if (param2 != TextureMaterialProperties.field_g) {
           var7 = WeaveTextureFilter.field_D;
         } else {
           var7 = DisplayNameSuggestionSupport.field_e;
         }
-        RangeMaskTextureFilter.a(param4, param5, 115, param3, param6, var7, param1, param0);
+        RangeMaskTextureFilter.updateChatComposerPanel(param4, param5, 115, param3, param6, var7, param1, param0);
     }
 
     public static void clearConnectorSupportResources(int param0) {
         if (param0 != -1) {
-          SocketConnector.a(60, false);
+          SocketConnector.requestGameFullscreen(60, false);
           field_c = null;
           field_d = null;
           return;

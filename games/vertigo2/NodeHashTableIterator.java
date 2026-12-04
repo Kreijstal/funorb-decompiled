@@ -28,7 +28,7 @@ final class NodeHashTableIterator implements Iterator {
         boolean stackIn_8_0 = false;
         Throwable decompiledCaughtException = null;
         if (param0) {
-          NodeHashTableIterator.b(16, 44, -77);
+          NodeHashTableIterator.getDaysInMonth(16, 44, -77);
         }
         var1 = CheckboxSpriteStyle.field_a;
         synchronized (var1) {
@@ -75,7 +75,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_c = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasFullscreenDialogInput(byte param0) {
         if (param0 > -41) {
           NodeHashTableIterator.pollKeyEvent(false);
           if (JaggrabClient.field_d == null) {
@@ -95,7 +95,7 @@ final class NodeHashTableIterator implements Iterator {
         return false;
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int getDaysInMonth(int param0, int param1, int param2) {
         if (param2 != -28631) {
           return -21;
         }
@@ -169,7 +169,7 @@ final class NodeHashTableIterator implements Iterator {
         var39 = null;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (param2 <= 28) {
-          NodeHashTableIterator.a((byte) -67);
+          NodeHashTableIterator.hasFullscreenDialogInput((byte) -67);
         }
         var3 = 1;
         if (!CrossPatternTextureFilter.field_z &&

@@ -41,7 +41,7 @@ final class RotationQuaternion {
     }
 
     final static void showConnectionRecoveryNotice(int param0) {
-        LobbyPreviewResources.a((byte) -32);
+        LobbyPreviewResources.resetLoginDialogSelection((byte) -32);
         ArchiveNetworkClient.field_e = true;
         if (param0 == 4) {
           ContactNamePrompt.field_Ib = true;
@@ -172,7 +172,7 @@ final class RotationQuaternion {
             String var5 = (String) null;
             RotationQuaternion.openLoginDialog((String) null, false, -70, false);
           }
-          LobbyPreviewResources.a((byte) -32);
+          LobbyPreviewResources.resetLoginDialogSelection((byte) -32);
           AccountServiceResult.field_e.closeAllDialogs(param2 - 65536);
           LoginDialogState.field_d = new LoginPanel(ArchiveIndex.field_u, (String) null, ArchiveNetworkClient.field_e, param3, param1);
           SpectatorOverlayResources.field_b = new StandardContentDialog(AccountServiceResult.field_e, LoginDialogState.field_d);

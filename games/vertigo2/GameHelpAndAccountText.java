@@ -27,14 +27,14 @@ final class GameHelpAndAccountText {
         field_f = null;
     }
 
-    final static void a(int param0) {
+    final static void resetClientLoginWidgets(int param0) {
         CampaignScoreSubmission.b((byte) -45);
         if (param0 != 468713154) {
-          GameHelpAndAccountText.a(-53);
+          GameHelpAndAccountText.resetClientLoginWidgets(-53);
         }
     }
 
-    final static void b(int param0) {
+    final static void readProgressAndScoreAcknowledgement(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

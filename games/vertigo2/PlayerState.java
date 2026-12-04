@@ -429,7 +429,7 @@ final class PlayerState {
                     this.field_Y = 5;
                     if (!this.field_i &&
                       param3) {
-                      AccountNameAndModeSupport.a(8, (byte) -55);
+                      AccountNameAndModeSupport.playIndexedGameSound(8, (byte) -55);
                     }
                   }
                   stackIn_63_0 = (param2 == 2) ? 5 : 4;
@@ -460,7 +460,7 @@ final class PlayerState {
                               this.field_g = this.field_g + 1;
                               if (!this.field_i &&
                                 param3) {
-                                AccountNameAndModeSupport.a(20, (byte) -55);
+                                AccountNameAndModeSupport.playIndexedGameSound(20, (byte) -55);
                               }
                               return 27;
                             }
@@ -470,7 +470,7 @@ final class PlayerState {
                                 (decompiledFrameRemainder0 = !(this.field_U >= 7))) {
                                 if (!this.field_i &&
                                   param3) {
-                                  AccountNameAndModeSupport.a(20, (byte) -55);
+                                  AccountNameAndModeSupport.playIndexedGameSound(20, (byte) -55);
                                 }
                                 this.field_U = this.field_U + 1;
                                 return 27;
@@ -481,7 +481,7 @@ final class PlayerState {
                                   (decompiledFrameRemainder0 = !(15 <= this.field_ab))) {
                                   if (!this.field_i &&
                                     param3) {
-                                    AccountNameAndModeSupport.a(7, (byte) -55);
+                                    AccountNameAndModeSupport.playIndexedGameSound(7, (byte) -55);
                                   }
                                   this.field_ab = this.field_ab + 1;
                                   return 27;
@@ -493,7 +493,7 @@ final class PlayerState {
                                     if (decompiledFrameRemainder0) {
                                       if (!this.field_i &&
                                         param3) {
-                                        AccountNameAndModeSupport.a(18, (byte) -55);
+                                        AccountNameAndModeSupport.playIndexedGameSound(18, (byte) -55);
                                       }
                                       return 27;
                                     }
@@ -537,7 +537,7 @@ final class PlayerState {
                                       }
                                       if (!this.field_i &&
                                         param3) {
-                                        AccountNameAndModeSupport.a(17, (byte) -55);
+                                        AccountNameAndModeSupport.playIndexedGameSound(17, (byte) -55);
                                       }
                                       return 27;
                                     }
@@ -673,14 +673,14 @@ final class PlayerState {
                   this.field_Y = -5;
                   if (!this.field_i &&
                     param3) {
-                    AccountNameAndModeSupport.a(8, (byte) -55);
+                    AccountNameAndModeSupport.playIndexedGameSound(8, (byte) -55);
                   }
                 }
               } else {
                 this.field_Y = -5;
                 if (!this.field_i &&
                   param3) {
-                  AccountNameAndModeSupport.a(8, (byte) -55);
+                  AccountNameAndModeSupport.playIndexedGameSound(8, (byte) -55);
                 }
               }
               stackIn_43_0 = (param2 == 2) ? 10 : 3;

@@ -38,19 +38,19 @@ final class BlastEffectRenderer {
           }
           if (this.field_b < 20) {
             for (var3_int = 0; var3_int < 100; var3_int++) {
-              QuickChatPhraseArchive.a(param0, this.field_j[var3_int][2] >> 4, LevelRenderer.field_o, this.field_j[var3_int][1] >> 4, 128, MedalTimeAndNameStatus.field_b.field_t << 2, this.field_j[var3_int][0] >> 4, 10, MedalTimeAndNameStatus.field_b.field_y << 2);
+              QuickChatPhraseArchive.projectAndDrawSceneSprite(param0, this.field_j[var3_int][2] >> 4, LevelRenderer.field_o, this.field_j[var3_int][1] >> 4, 128, MedalTimeAndNameStatus.field_b.field_t << 2, this.field_j[var3_int][0] >> 4, 10, MedalTimeAndNameStatus.field_b.field_y << 2);
             }
           } else {
             if (this.field_b <= 50) {
               var5 = 0;
               var3_int = var5;
               while (var5 < 100) {
-                QuickChatPhraseArchive.a(param0, this.field_j[var5][2] >> 4, LevelRenderer.field_o, this.field_j[var5][1] >> 4, 80 - (this.field_b * 4 - 128), MedalTimeAndNameStatus.field_b.field_t << 2, this.field_j[var5][0] >> 4, 10, MedalTimeAndNameStatus.field_b.field_y << 2);
+                QuickChatPhraseArchive.projectAndDrawSceneSprite(param0, this.field_j[var5][2] >> 4, LevelRenderer.field_o, this.field_j[var5][1] >> 4, 80 - (this.field_b * 4 - 128), MedalTimeAndNameStatus.field_b.field_t << 2, this.field_j[var5][0] >> 4, 10, MedalTimeAndNameStatus.field_b.field_y << 2);
                 var5++;
               }
             }
           }
-          LobbyInitializationAndMath.a(this.field_g, this.field_h, 0, 0, this.field_e, (byte) -74, this.field_d);
+          LobbyInitializationAndMath.buildEulerRotationTransform(this.field_g, this.field_h, 0, 0, this.field_e, (byte) -74, this.field_d);
           if (param1 != -926966430) {
             this.startBlastEffect(-104, -100, -78, -48, (int[][]) null, (byte) 69);
           }

@@ -57,7 +57,7 @@ final class MouseClickAndLobbyFrameState {
         UiPanel stackIn_135_0 = null;
         boolean stackIn_136_1 = false;
         java.applet.Applet var3;
-        HslAdjustmentTextureFilter.a(0, SoftwareRasterizer.field_e + 640 >> 1, -640 + SoftwareRasterizer.field_e >> 1, -30486, SoftwareRasterizer.field_j);
+        HslAdjustmentTextureFilter.setClientRasterClip(0, SoftwareRasterizer.field_e + 640 >> 1, -640 + SoftwareRasterizer.field_e >> 1, -30486, SoftwareRasterizer.field_j);
         if (param0 == -7393) {
           if (ArchiveRequest.field_y <= 0) {
             if (!(0 >= NumericDateInputWidget.field_P) ||

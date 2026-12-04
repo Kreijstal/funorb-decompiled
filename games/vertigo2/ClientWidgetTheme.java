@@ -206,7 +206,7 @@ final class ClientWidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createWidgetStateAppearance(4, 6216).a(true, -107).setFrameSprites(param1 ^ 127, var5);
-          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, MenuProjectionAndPointerState.a(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
+          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, MenuProjectionAndPointerState.createBeveledWidgetFrame(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
           this.field_p = (WidgetListener) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_m = 0;

@@ -42,7 +42,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
         if (null != ContactNamePrompt.field_Lb) {
           ContactNamePrompt.field_Lb.drawContextMenu(param1, -64);
-          BezierTexturePrimitive.a(3206, param1);
+          BezierTexturePrimitive.drawContactListPrompt(3206, param1);
           if (WeaveTextureFilter.field_z == null) {
             CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);
             if (param0 == 53) {
@@ -59,7 +59,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           return;
         }
-        BezierTexturePrimitive.a(3206, param1);
+        BezierTexturePrimitive.drawContactListPrompt(3206, param1);
         if (WeaveTextureFilter.field_z != null) {
           WeaveTextureFilter.field_z.drawWidgetAtYOffset(param1, 0);
           CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);

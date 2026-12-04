@@ -23,7 +23,7 @@ class ArchiveTextureSource implements TextureSource {
         if (param0 != -9718) {
           ArchiveTextureSource.clearStaticReferences(26);
         }
-        return this.getTextureDefinition(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
+        return this.getTextureDefinition(param0 ^ -28760, param2).renderProceduralTexturePixels(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
     }
 
     ProceduralTextureGraph getTextureDefinition(int param0, int param1) {
@@ -50,7 +50,7 @@ class ArchiveTextureSource implements TextureSource {
         if (param0 != 0) {
           field_d = (Sprite) null;
         }
-        stackIn_6_0 = (var3 != null) && (var3.a(this.field_e, (TextureSource) (this), param0 ^ 0));
+        stackIn_6_0 = (var3 != null) && (var3.areTextureDependenciesLoaded(this.field_e, (TextureSource) (this), param0 ^ 0));
         return stackIn_6_0;
     }
 

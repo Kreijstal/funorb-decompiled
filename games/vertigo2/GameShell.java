@@ -143,7 +143,7 @@ abstract class GameShell extends GameApplet {
           if (GameplayScreen.field_f != -1 &&
             GameplayScreen.field_f != 0) {
             GameplayScreen.field_f = -1;
-            CrossfadingMidiPcmStream.f(-1);
+            CrossfadingMidiPcmStream.resetServiceProbeResult(-1);
           }
         }
         if (GameplayScreen.field_f == 0 &&
@@ -308,7 +308,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = AccountCreationSupport.pollAccountCreationWithTextInputs(ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), -1, this.field_v, HorizontalGradientTextureFilter.getAccountCreationDateValue(0), CurveTextureFilter.h(-121), LoginDialogState.getCurrentLoginIdentifier(-1), MusicPatchPcmStream.getAccountCreationCheckboxValue((byte) 74));
+            var5Lifetime1 = AccountCreationSupport.pollAccountCreationWithTextInputs(ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), -1, this.field_v, HorizontalGradientTextureFilter.getAccountCreationDateValue(0), CurveTextureFilter.getLoginFormAccountName(-121), LoginDialogState.getCurrentLoginIdentifier(-1), MusicPatchPcmStream.getAccountCreationCheckboxValue((byte) 74));
             if (var5Lifetime1 != -1) {
               AccountResponseAndPendingRequests.setAccountCreationResponse(-14, AgeValidator.field_m, IconLabelWidget.field_Kb, var5Lifetime1);
               AgeValidator.field_m = null;
@@ -319,12 +319,12 @@ abstract class GameShell extends GameApplet {
             if (GameplayScreen.field_f != -1 &&
               GameplayScreen.field_f != 0) {
               GameplayScreen.field_f = -1;
-              CrossfadingMidiPcmStream.f(-1);
+              CrossfadingMidiPcmStream.resetServiceProbeResult(-1);
             }
             if (param0) {
               ValidatedTextField.field_R = false;
             } else {
-              var5Lifetime2 = ByteStorage.pollAccountLoginProtocol(24429, this.field_r, ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), CurveTextureFilter.h(-91), this.field_v, false);
+              var5Lifetime2 = ByteStorage.pollAccountLoginProtocol(24429, this.field_r, ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), CurveTextureFilter.getLoginFormAccountName(-91), this.field_v, false);
               if (var5Lifetime2 != -1) {
                 if (0 != var5Lifetime2) {
                   StrongCacheEntry.a((byte) 102, IconLabelWidget.field_Kb, var5Lifetime2);
@@ -441,7 +441,7 @@ abstract class GameShell extends GameApplet {
           if (10 <= WeightedCacheEntry.field_A) {
             if (NanoFrameTimer.isStartupLogoAnimationFinished((byte) 107)) {
               if (0 != PendingConnectionRequest.field_w) {
-                UiWidget.a((byte) -80, QuickChatCategoryArchive.field_h);
+                UiWidget.pollLoginPanelInput((byte) -80, QuickChatCategoryArchive.field_h);
               } else {
                 discarded$6 = this.processAccountUiActions(false, (byte) 116, false);
               }
@@ -527,14 +527,14 @@ abstract class GameShell extends GameApplet {
             return;
           }
           if (1 == var2) {
-            FaceNormal.b(false);
+            FaceNormal.consumeQueuedResponseAcknowledgement(false);
           } else {
             if (var2 != 2) {
               if (var2 == 3) {
                 ChatInputAndLoginNotice.a((byte) -118);
               } else {
                 if (4 == var2) {
-                  GameHelpAndAccountText.b(-104);
+                  GameHelpAndAccountText.readProgressAndScoreAcknowledgement(-104);
                 } else {
                   if (var2 == 5) {
                     ServerReplyDispatcher.dispatchServerReply((byte) -99);
@@ -543,7 +543,7 @@ abstract class GameShell extends GameApplet {
                       if (7 != var2) {
                         if (var2 != 8) {
                           if (var2 == 16) {
-                            AccountNameAvailabilityValidator.g(3);
+                            AccountNameAvailabilityValidator.readLocalDisplayNameUpdate(3);
                           } else {
                             if (11 != var2 &&
                               var2 != 12) {
@@ -552,7 +552,7 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.i(-1);
+                                this.readExternalPageRequest(-1);
                                 return;
                               }
                               if (var2 == 18) {
@@ -659,7 +659,7 @@ abstract class GameShell extends GameApplet {
         }
     }
 
-    private final void i(int param0) {
+    private final void readExternalPageRequest(int param0) {
         int var2 = SoundCache.field_f.readUnsignedByte(-11);
         int var3 = (1 & var2) != 0 ? 1 : 0;
         int var4 = param0 + LobbyLayoutAndPacketState.field_b;
@@ -677,13 +677,13 @@ abstract class GameShell extends GameApplet {
         if (var2 == 0 ||
           var2 == 1) {
           if (EmailAndPasswordLoginRequest.field_h[1]) {
-            ChatHistoryAndClientUi.a(-124, 2);
+            ChatHistoryAndClientUi.resendQueuedValuePairRequests(-124, 2);
           }
           if (EmailAndPasswordLoginRequest.field_h[2]) {
-            CurveTextureFilter.a(3, true);
+            CurveTextureFilter.resendQueuedHighscoresAndRankQueries(3, true);
           }
           if (EmailAndPasswordLoginRequest.field_h[3]) {
-            PcmOutputWorker.a(4, 2);
+            PcmOutputWorker.resendQueuedCampaignProgress(4, 2);
           }
           if (EmailAndPasswordLoginRequest.field_h[4]) {
             ChatHistoryAndClientUi.resendPendingValueRequests((byte) -102, 5);
@@ -729,7 +729,7 @@ abstract class GameShell extends GameApplet {
         EmailAndPasswordLoginRequest.field_h[18] = true;
     }
 
-    final static boolean l(int param0) {
+    final static boolean hasCompletedReflectionCheck(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -820,7 +820,7 @@ abstract class GameShell extends GameApplet {
         if (ValidatedTextField.field_R) {
           return -1;
         }
-        int var2 = ByteStorage.pollAccountLoginProtocol(24429, this.field_r, ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), CurveTextureFilter.h(-95), this.field_v, true);
+        int var2 = ByteStorage.pollAccountLoginProtocol(24429, this.field_r, ChatHistoryAndClientUi.getActiveLoginPassword((byte) 86), CurveTextureFilter.getLoginFormAccountName(-95), this.field_v, true);
         if (var2 == -1) {
           return -1;
         }

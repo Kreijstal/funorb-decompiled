@@ -328,7 +328,7 @@ final class TextureMaterialProperties {
                 if (SharedPanelAndClientSettingsResources.field_d.field_tb != 0 &&
                   SharedPanelAndClientSettingsResources.field_d.field_ub < var9 &&
                   !MusicPatchNode.field_r) {
-                  FaceNormal.a((byte) -10);
+                  FaceNormal.resetChatToPublicChannel((byte) -10);
                 }
               }
             }

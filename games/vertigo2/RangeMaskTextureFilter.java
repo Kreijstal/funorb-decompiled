@@ -90,7 +90,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         field_H = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, String param5, int param6, boolean param7) {
+    final static void updateChatComposerPanel(int param0, int param1, int param2, int param3, int param4, String param5, int param6, boolean param7) {
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -103,7 +103,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           if (DisplacementTextureFilter.field_C.field_tb != 0 &&
             !MusicPatchNode.field_r) {
             if (AudioAndDisplayState.field_b) {
-              FaceNormal.a((byte) -10);
+              FaceNormal.resetChatToPublicChannel((byte) -10);
             } else {
               MouseWheelInput.field_a = true;
             }
@@ -139,13 +139,13 @@ final class RangeMaskTextureFilter extends TextureOperator {
 
     final static int getAccountNoticeHeight(boolean param0) {
         if (param0) {
-          RangeMaskTextureFilter.g(-57);
+          RangeMaskTextureFilter.pollServiceProbeConnection(-57);
           return MedalTimeAndNameStatus.field_d;
         }
         return MedalTimeAndNameStatus.field_d;
     }
 
-    final static int g(int param0) {
+    final static int pollServiceProbeConnection(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_26_0 = 0;
@@ -181,7 +181,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             if (MusicPatch.field_t == 2) {
               HashNoiseTextureFilter.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), RotationQuaternion.field_f);
               var2 = new PacketBuffer(13);
-              TickMarkSliderStyle.a(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
+              TickMarkSliderStyle.writeServiceProbeHeader(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
               var2.writeByte(15, param0 - 85);
               var2.writeInt(MatchingFieldValidator.field_q, 0);
               HashNoiseTextureFilter.field_y.enqueueWrite(0, 13, 127, var2.payload);
@@ -262,7 +262,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         RuntimeException var1 = null;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!NodeHashTableIterator.a((byte) -105)) {
+          if (!NodeHashTableIterator.hasFullscreenDialogInput((byte) -105)) {
             if (null != CellularNoiseTextureFilter.field_L &&
               CellularNoiseTextureFilter.field_L.field_e) {
               FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 127);

@@ -27,7 +27,7 @@ final class MonochromeImageRowCache {
               if (WidgetContainer.field_D < param4) {
                 IterableNodeHashTable.fillBorderedRectangleWithClipping(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
               } else {
-                HashNoiseTextureFilter.a(param0, param5, param7, param4, param1, (byte) -11, param2, param3);
+                HashNoiseTextureFilter.fillInBoundsBorderedRectangle(param0, param5, param7, param4, param1, (byte) -11, param2, param3);
               }
             }
           }

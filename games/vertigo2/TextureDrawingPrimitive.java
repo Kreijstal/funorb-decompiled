@@ -61,7 +61,7 @@ abstract class TextureDrawingPrimitive {
 
     abstract void drawScaledFillAndOutline(int param0, byte param1, int param2);
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawRoundedGameDialogFrame(int param0, int param1, int param2, int param3, int param4) {
         Sprite var6 = new Sprite(param3, param4);
         var6.bindAsRenderTarget();
         SoftwareRasterizer.fillRoundedRectangle(0, 0, param3, param4, 12, 5921370);
@@ -76,7 +76,7 @@ abstract class TextureDrawingPrimitive {
           var6.draw(param1, param2);
           return;
         }
-        TextureDrawingPrimitive.a(1, 91, 33, -110, -47);
+        TextureDrawingPrimitive.drawRoundedGameDialogFrame(1, 91, 33, -110, -47);
         SoftwareRasterizer.fillRoundedRectangle(4, 4, -8 + param3, param4 - 8, 8, 0);
         TextLayout.field_g.setAsRasterTarget(-127);
         SoftwareRasterizer.setClip(param1, param2, param1 + param3, param2 + 40);

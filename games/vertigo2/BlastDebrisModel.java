@@ -44,77 +44,77 @@ final class BlastDebrisModel extends LevelRenderable {
         int var10Lifetime15;
         int var10Lifetime16;
         if (param7 < CanvasInputAndMusicPatchSupport.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param7 > BitAndTextureDimensions.field_a) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime1 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param8 < CanvasInputAndMusicPatchSupport.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime2 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (BitAndTextureDimensions.field_a < param8) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime3 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (CanvasInputAndMusicPatchSupport.field_e > param2) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime4 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (BitAndTextureDimensions.field_a < param2) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime5 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param3 < CanvasInputAndMusicPatchSupport.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime6 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param3 > BitAndTextureDimensions.field_a) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime7 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param6 < LobbyStyleAndMessageResources.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime8 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (WidgetContainer.field_D < param6) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime9 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param5 < LobbyStyleAndMessageResources.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime10 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (WidgetContainer.field_D < param5) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime11 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param0 < LobbyStyleAndMessageResources.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime12 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param0 > WidgetContainer.field_D) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime13 = 14 / ((param1 - 11) / 40);
           return;
         }
         if (param4 < LobbyStyleAndMessageResources.field_e) {
-          ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+          ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime14 = 14 / ((param1 - 11) / 40);
           return;
         }
@@ -123,7 +123,7 @@ final class BlastDebrisModel extends LevelRenderable {
           var10Lifetime15 = 14 / ((param1 - 11) / 40);
           return;
         }
-        ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
+        ValidationStatusIcon.drawCubicBezierCurve(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
         var10Lifetime16 = 14 / ((param1 - 11) / 40);
     }
 
@@ -287,7 +287,7 @@ final class BlastDebrisModel extends LevelRenderable {
           } else {
             var6 = PlayerState.field_q[var7];
           }
-          LobbyInitializationAndMath.a(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
+          LobbyInitializationAndMath.buildEulerRotationTransform(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
           var10 = (SoftwareModelMesh) (this.field_f.createAnimatedModelCopy(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
           if (param0 != -30) {
             return;
