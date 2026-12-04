@@ -9,12 +9,12 @@ final class IterableDualLinkDeque implements Iterable {
     static int field_b;
     static String field_c;
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != 24383) {
           DualLinkNode var3 = (DualLinkNode) null;
-          this.a((DualLinkNode) null, (byte) -80);
+          this.addLast((DualLinkNode) null, (byte) -80);
           var2 = this.field_a.secondaryNext;
           if (this.field_a != var2) {
             var2.unlinkSecondary(param0 - 24383);
@@ -48,7 +48,7 @@ final class IterableDualLinkDeque implements Iterable {
         this.field_a.secondaryNext = this.field_a;
     }
 
-    final void a(DualLinkNode param0, byte param1) {
+    final void addLast(DualLinkNode param0, byte param1) {
         try {
           if (null != param0.secondaryPrevious) {
             param0.unlinkSecondary(0);
@@ -57,7 +57,7 @@ final class IterableDualLinkDeque implements Iterable {
           param0.secondaryPrevious = this.field_a.secondaryPrevious;
           param0.secondaryPrevious.secondaryNext = param0;
           if (param1 != -118) {
-            this.a(42);
+            this.removeFirst(42);
           }
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {

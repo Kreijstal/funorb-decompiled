@@ -196,16 +196,16 @@ final class PlayerContextMenu {
                     if (param0 != 16) {
                       return false;
                     }
-                    PacketBuffer.a(0, param2, (byte) 87);
+                    PacketBuffer.setExpandedLobbyRoom(0, param2, (byte) 87);
                   } else {
-                    PacketBuffer.a(this.field_k, param2, (byte) -101);
+                    PacketBuffer.setExpandedLobbyRoom(this.field_k, param2, (byte) -101);
                   }
                 }
               } else {
                 ChargeAttackAnimation.a(param2, this.field_k, param1 - 10959);
               }
             } else {
-              FridgeDirtLevelState.a(false, param2, this.field_k);
+              FridgeDirtLevelState.writeSpectateLobbyGameRequest(false, param2, this.field_k);
             }
           }
         }

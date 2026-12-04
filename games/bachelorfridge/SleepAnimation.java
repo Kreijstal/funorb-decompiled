@@ -46,7 +46,7 @@ final class SleepAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void checkSleepAnimationGuard(int param0) {
         if (param0 != 1532) {
           SleepAnimation.e(4);
         }
@@ -72,7 +72,7 @@ final class SleepAnimation extends EventAnimation {
           }
           return false;
         }
-        this.f(1532);
+        this.checkSleepAnimationGuard(1532);
         return true;
     }
 

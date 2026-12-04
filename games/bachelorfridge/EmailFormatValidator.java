@@ -160,11 +160,11 @@ final class EmailFormatValidator extends TextFieldValidator {
     public static void clearEmailValidationLabel(byte param0) {
         field_g = null;
         if (param0 != -24) {
-          EmailFormatValidator.e((byte) -102);
+          EmailFormatValidator.drawDateSelectorMenu((byte) -102);
         }
     }
 
-    final static void e(byte param0) {
+    final static void drawDateSelectorMenu(byte param0) {
         if (param0 < 20) {
           field_g = (String) null;
         }

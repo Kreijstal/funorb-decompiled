@@ -22,7 +22,7 @@ final class ResetSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static String a(byte param0, boolean param1, boolean param2, boolean param3) {
+    final static String getAlternateClickHint(byte param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         int var4Lifetime1;
         if (param0 >= -4) {

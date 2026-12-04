@@ -42,7 +42,7 @@ abstract class CreatureStatusVisual extends IntrusiveNode {
         }
     }
 
-    final static void d(byte param0) {
+    final static void updateChatPanelTransition(byte param0) {
         if (param0 == 124) {
           DamageEffect.layoutChatPanelTransition(false);
           MatchingFieldValidator.a(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, MultiplayerAccessMessages.field_l, LeaderboardRequestAndNoticeState.field_h, -103, TextureCubicCurve.field_j);

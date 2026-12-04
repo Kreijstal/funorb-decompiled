@@ -70,7 +70,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         this.recordTutorialStep(1);
         if (this.isLessonComplete((byte) 95)) {
           this.hideTutorialTip((byte) 112);
-          ShieldSpecial.b(23621);
+          ShieldSpecial.advanceFridgeTutorialLesson(23621);
           return;
         }
         if (param1 != 73) {

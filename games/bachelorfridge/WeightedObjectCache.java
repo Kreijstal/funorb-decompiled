@@ -77,12 +77,12 @@ final class WeightedObjectCache {
         Object var6 = var5.getCachedValue(-19795);
         if (var6 != null) {
           if (!var5.isSoftReference(125)) {
-            this.field_b.a(var5, (byte) -118);
+            this.field_b.addLast(var5, (byte) -118);
             var5.secondaryKey = 0L;
           } else {
             var7 = new StrongWeightedCacheEntry(var6, var5.field_n);
             this.field_d.put(0, var5.key, var7);
-            this.field_b.a(var7, (byte) -118);
+            this.field_b.addLast(var7, (byte) -118);
             ((WeightedCacheEntry) ((Object) var7)).secondaryKey = 0L;
             var5.unlink(false);
             var5.unlinkSecondary(0);
@@ -107,12 +107,12 @@ final class WeightedObjectCache {
           this.field_e = this.field_e - param1;
           int var6_int = 10 / ((-23 - param0) / 35);
           while (0 > this.field_e) {
-            var7 = (WeightedCacheEntry) (this.field_b.a(24383));
+            var7 = (WeightedCacheEntry) (this.field_b.removeFirst(24383));
             this.unlinkEntryAndRestoreCapacity(-29063, var7);
           }
           var7_ref = new StrongWeightedCacheEntry(param3, param1);
           this.field_d.put(0, param2, var7_ref);
-          this.field_b.a(var7_ref, (byte) -118);
+          this.field_b.addLast(var7_ref, (byte) -118);
           ((WeightedCacheEntry) ((Object) var7_ref)).secondaryKey = 0L;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pha.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

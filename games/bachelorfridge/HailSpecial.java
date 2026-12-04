@@ -14,7 +14,7 @@ final class HailSpecial extends SpecialOrder {
         field_t = null;
         if (param0 > -65) {
           int[] var2 = (int[]) null;
-          HailSpecial.a((int[]) null, -88, -52);
+          HailSpecial.defineMenuPageLayout((int[]) null, -88, -52);
         }
         field_r = null;
     }
@@ -89,12 +89,12 @@ final class HailSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2) {
+    final static void defineMenuPageLayout(int[] param0, int param1, int param2) {
         try {
           NumericDateInputWidget.field_P[param1] = new GameOptionValueList(param1, param0);
           if (param2 != 0) {
             int[] var4 = (int[]) null;
-            HailSpecial.a((int[]) null, 60, -103);
+            HailSpecial.defineMenuPageLayout((int[]) null, 60, -103);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ql.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

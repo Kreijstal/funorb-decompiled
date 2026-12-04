@@ -116,7 +116,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               AlternateUsernameCredentials.field_j = stackIn_13_0;
               ColorRowCache.field_a = EmailValidationError.field_c;
               var5.position = 0;
-              HazmatAnimation.a(StandardContentDialog.field_fb, MartyrDefeatAnimation.field_q, (byte) -106, GameKeyHandler.field_a, PendingFoodItemCount.field_k);
+              HazmatAnimation.writeServiceProbeHeader(StandardContentDialog.field_fb, MartyrDefeatAnimation.field_q, (byte) -106, GameKeyHandler.field_a, PendingFoodItemCount.field_k);
               ConfirmedEmailAvailabilityValidator.a(-1, 117);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -163,7 +163,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, BitmapFont param3, int param4, int param5, int param6, Sprite[] param7, int param8, byte param9, int param10, Sprite[] param11) {
+    final static void configureClientUiTheme(int param0, int param1, boolean param2, BitmapFont param3, int param4, int param5, int param6, Sprite[] param7, int param8, byte param9, int param10, Sprite[] param11) {
         try {
           ResourceArchive.configureClientUi(param8, param3, param6, param6, param10, param7, param0, param3, param4, param5, param2, param11, param1, param8, 480);
           int var12_int = 3 / ((param9 + 6) / 43);

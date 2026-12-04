@@ -72,7 +72,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
         field_j = null;
     }
 
-    final static WidgetTheme a(int param0) {
+    final static WidgetTheme getDefaultAccountWidgetStyle(int param0) {
         if (param0 != 5) {
           field_j = (LobbyTabPanel) null;
         }
@@ -117,7 +117,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
         try {
           var2_int = param1.length();
           if (param0 != -58) {
-            ChangeHealthAndStatusEffect.a(114);
+            ChangeHealthAndStatusEffect.getDefaultAccountWidgetStyle(114);
           }
           for (var3 = 0; var3 < var2_int; var3++) {
             var4 = param1.charAt(var3);

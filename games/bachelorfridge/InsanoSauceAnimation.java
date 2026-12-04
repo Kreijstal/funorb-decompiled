@@ -153,11 +153,11 @@ final class InsanoSauceAnimation extends EventAnimation {
           }
           return false;
         }
-        this.d(1);
+        this.checkInsanoSauceAnimationGuard(1);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void checkInsanoSauceAnimationGuard(int param0) {
         if (param0 != 1) {
           field_v = (int[]) null;
         }

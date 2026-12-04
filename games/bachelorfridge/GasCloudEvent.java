@@ -22,7 +22,7 @@ final class GasCloudEvent extends SpecialEvent {
         }
     }
 
-    final int[][] e(byte param0) {
+    final int[][] createGasCloudAreaPattern(byte param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;
@@ -169,7 +169,7 @@ final class GasCloudEvent extends SpecialEvent {
     final void applySpecialEvent(BattleState param0, int param1) {
         try {
           this.creature.resolveCreature(74, param0);
-          param0.hideTilesInMask(878, this.field_s, this.field_r, this.e((byte) -108), 30);
+          param0.hideTilesInMask(878, this.field_s, this.field_r, this.createGasCloudAreaPattern((byte) -108), 30);
           int var3_int = -19 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lp.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

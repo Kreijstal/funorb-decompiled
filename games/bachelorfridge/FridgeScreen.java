@@ -278,7 +278,7 @@ final class FridgeScreen {
         }
         if (null != this.field_f) {
           SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
-          this.field_f.a((byte) -115);
+          this.field_f.drawNoticeDialog((byte) -115);
         }
         if (param0 > -123) {
           this.createFridgeNavigationButtons(97);

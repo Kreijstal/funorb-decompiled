@@ -62,7 +62,7 @@ final class RageSpecial extends SpecialOrder {
         }
         try {
           LabeledWidgetContainer.field_I = param3;
-          EmailFormatValidator.e((byte) 122);
+          EmailFormatValidator.drawDateSelectorMenu((byte) 122);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bla.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

@@ -8,7 +8,7 @@ final class PizzaPartyEvent extends SpecialEvent {
     IntPoint[] field_s;
     int field_u;
 
-    final int[][] d(int param0) {
+    final int[][] createPizzaPartyAreaPattern(int param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;
@@ -95,7 +95,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         try {
           super.writeEventData((byte) -86, param1);
           if (param0 > -12) {
-            this.d(-70);
+            this.createPizzaPartyAreaPattern(-70);
           }
           param1.writeByte(this.field_q, 0);
           param1.writeByte(this.field_t, 0);

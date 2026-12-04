@@ -119,10 +119,10 @@ final class GzipDecompressor {
                     var5 = 1;
                   }
                   if (AccountRequestState.getChatFilterForChannel(var5, 26291) != 2) {
-                    PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                    PetAttackSpecial.writeChatMessageRequest(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   } else {
                     HomingMissileEvent.a(116, var5, param2, 1);
-                    PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                    PetAttackSpecial.writeChatMessageRequest(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   }
                 }
               } else {
@@ -132,10 +132,10 @@ final class GzipDecompressor {
                   var5 = 1;
                 }
                 if (AccountRequestState.getChatFilterForChannel(var5, 26291) != 2) {
-                  PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                  PetAttackSpecial.writeChatMessageRequest(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 } else {
                   HomingMissileEvent.a(116, var5, param2, 1);
-                  PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                  PetAttackSpecial.writeChatMessageRequest(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 }
               }
             }

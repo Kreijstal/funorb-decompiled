@@ -111,7 +111,7 @@ final class ModalDialogHost extends WidgetWrapper {
         }
     }
 
-    final static void a(boolean param0, PcmSampleStream param1) {
+    final static void removeSoundEffectPlayback(boolean param0, PcmSampleStream param1) {
         try {
           FridgeFoodGroup.removeSoundEffectStream(param1, -2490);
           if (!param0) {

@@ -17,7 +17,7 @@ final class ParticleRandomAndLobbyLayoutState {
         ArenaBasicsTutorialLesson.field_m.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
         int var1 = 2 + LeaderboardRequestAndNoticeState.field_h;
         CreatureMovementDefinition.field_o.setBounds(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);
-        RageEvent.e(0);
+        RageEvent.layoutLobbyRosterScrollPane(0);
         LobbyAcceptActionState.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
         BoardTile.field_f.setBounds(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
         SocialContactListRow.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
@@ -74,13 +74,13 @@ final class ParticleRandomAndLobbyLayoutState {
                   return true;
                 }
                 var5 = (String) null;
-                PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                PetAttackSpecial.writeChatMessageRequest(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               if (var3 == 0) {
                 if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                   var5 = (String) null;
-                  PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                  PetAttackSpecial.writeChatMessageRequest(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                   return true;
                 }
                 return true;
@@ -94,7 +94,7 @@ final class ParticleRandomAndLobbyLayoutState {
               }
               if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                 var5Lifetime2 = (String) null;
-                PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+                PetAttackSpecial.writeChatMessageRequest(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               return true;
@@ -128,7 +128,7 @@ final class ParticleRandomAndLobbyLayoutState {
           }
           if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
             var5Lifetime1 = (String) null;
-            PetAttackSpecial.a(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
+            PetAttackSpecial.writeChatMessageRequest(ChatInputPrompt.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
             return true;
           }
           return true;

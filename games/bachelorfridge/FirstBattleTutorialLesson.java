@@ -67,7 +67,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
             }
             return;
           }
-          ShieldSpecial.b(param1 + 23548);
+          ShieldSpecial.advanceFridgeTutorialLesson(param1 + 23548);
           ActiveBattleScreenState.field_c.field_h.endMatch(true, 0);
           ActiveBattleScreenState.field_c.showBattleResults(-60);
           if (param1 != 73) {

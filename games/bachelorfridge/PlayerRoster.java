@@ -64,12 +64,12 @@ final class PlayerRoster {
             var3 = FridgePlayerProfile.field_l[ShoppingBagTutorialLesson.field_o.field_g];
             if (var3 == 2 ||
               var3 == 5) {
-              WinningCreatureEntry.a(0);
+              WinningCreatureEntry.resetMenuAndDialogState(0);
             }
           } else {
             if (var2 != 0 &&
               BoardChangeAnimation.field_j != 2) {
-              WinningCreatureEntry.a(0);
+              WinningCreatureEntry.resetMenuAndDialogState(0);
             }
           }
           if (0 == var3 &&

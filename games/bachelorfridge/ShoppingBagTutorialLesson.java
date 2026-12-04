@@ -31,7 +31,7 @@ final class ShoppingBagTutorialLesson extends TutorialLesson {
                 }
                 return;
               }
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
               if (param1 == 73) {
                 return;
               }
@@ -49,7 +49,7 @@ final class ShoppingBagTutorialLesson extends TutorialLesson {
             this.field_e != 1) {
             this.recordTutorialStep(1);
             if (this.isLessonComplete((byte) 95)) {
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
             }
             if (param1 != 73) {
               field_m = (String) null;
@@ -72,7 +72,7 @@ final class ShoppingBagTutorialLesson extends TutorialLesson {
               }
               this.recordTutorialStep(1);
               if (this.isLessonComplete((byte) 95)) {
-                ShieldSpecial.b(23621);
+                ShieldSpecial.advanceFridgeTutorialLesson(23621);
               }
             }
           } else {
@@ -86,14 +86,14 @@ final class ShoppingBagTutorialLesson extends TutorialLesson {
                 }
                 this.recordTutorialStep(1);
                 if (this.isLessonComplete((byte) 95)) {
-                  ShieldSpecial.b(23621);
+                  ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 }
               }
             } else {
               this.recordTutorialStep(1);
               this.showTutorialTip(param1 + 24);
               if (this.isLessonComplete((byte) 95)) {
-                ShieldSpecial.b(23621);
+                ShieldSpecial.advanceFridgeTutorialLesson(23621);
               }
             }
           }
@@ -115,13 +115,13 @@ final class ShoppingBagTutorialLesson extends TutorialLesson {
         this.field_c = new int[][]{new int[]{280, 290}, new int[]{320, 400}};
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void clearSessionAndReloadApplet(java.applet.Applet param0, int param1) {
         try {
           BoxBlurOperator.writeAppletSessionCookie("", -76, param0);
           NetworkArchiveRequest.reloadAppletPage(param0, -118);
           if (param1 >= -78) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            ShoppingBagTutorialLesson.a((java.applet.Applet) null, 36);
+            ShoppingBagTutorialLesson.clearSessionAndReloadApplet((java.applet.Applet) null, 36);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dp.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

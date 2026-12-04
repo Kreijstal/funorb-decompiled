@@ -76,7 +76,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
             if (!this.isLessonComplete((byte) 95)) {
               return;
             }
-            ShieldSpecial.b(23621);
+            ShieldSpecial.advanceFridgeTutorialLesson(23621);
             return;
           }
           if (param0 == 22 &&
@@ -120,7 +120,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
             }
             this.hideTutorialTip((byte) 112);
             if (this.isLessonComplete((byte) 95)) {
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
               return;
             }
           }

@@ -130,7 +130,7 @@ final class IncomingAnimation extends EventAnimation {
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 29);
         }
         if (LoginCredentialsAndAppletState.field_e.length <= this.field_A) {
-          this.d(-73);
+          this.applyIncomingActorAnimation(-73);
           return true;
         }
         fieldTemp$1 = this.field_A;
@@ -149,7 +149,7 @@ final class IncomingAnimation extends EventAnimation {
         field_z = null;
     }
 
-    private final void d(int param0) {
+    private final void applyIncomingActorAnimation(int param0) {
         this.field_E.apply(this.screen.field_h, false);
         if (param0 >= -22) {
           String var3 = (String) null;

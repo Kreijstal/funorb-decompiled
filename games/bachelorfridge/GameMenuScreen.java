@@ -400,7 +400,7 @@ class GameMenuScreen {
         }
         int var2 = CreaturePartAnimationSequence.a(false, TextureLine.field_i) ? 1 : 0;
         String var3 = TextureLine.field_j;
-        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
+        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.getAlternateClickHint((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
     }
 
@@ -570,7 +570,7 @@ class GameMenuScreen {
                   }
                   CreatureBounceAnimation.field_m.resetToDefaultProfile(27185);
                 }
-                TileEffect.b((byte) -88);
+                TileEffect.startFridgeTutorialSession((byte) -88);
               }
               break regionExit1;
             } else if (var6 != 33 ||
@@ -1047,7 +1047,7 @@ class GameMenuScreen {
               if (!this.field_e.isRightKey((byte) -73)) {
                 break regionExit2;
               }
-              Bzip2State.b(16964);
+              Bzip2State.increaseSoundEffectsVolume(16964);
               if (var9 == 0) {
                 break regionExit2;
               }

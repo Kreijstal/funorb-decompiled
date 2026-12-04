@@ -5,7 +5,7 @@ final class MassPoisonEvent extends SpecialEvent {
     static int field_r;
     static int field_q;
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
+    final static void blitSpriteIntoSoftwareRaster(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
         if (param0) {
           return;
         }

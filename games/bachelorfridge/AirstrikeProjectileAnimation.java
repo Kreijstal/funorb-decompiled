@@ -59,7 +59,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         CreatureFoodSlotEntry.field_j[var4].draw(var2, -45 + (var3 - var5));
     }
 
-    private final void e(int param0) {
+    private final void stopAirstrikeProjectileSound(int param0) {
         if (this.field_l != null) {
           PizzaArenaTheme.removeSoundFromMixer(97, this.field_l);
           if (param0 >= -54) {
@@ -172,20 +172,20 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         int fieldTemp$0 = this.field_w + 1;
         this.field_w = this.field_w + 1;
         if (this.field_s <= fieldTemp$0) {
-          this.e(-119);
+          this.stopAirstrikeProjectileSound(-119);
           return true;
         }
         if (this.field_w == -15) {
           MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 1);
         }
         if (this.field_w == 0) {
-          this.d((byte) 95);
+          this.attachAirstrikeImpactEffect((byte) 95);
           return false;
         }
         return false;
     }
 
-    private final void d(byte param0) {
+    private final void attachAirstrikeImpactEffect(byte param0) {
         GameFullNoticeState var2 = null;
         this.field_o.a(this.field_v, this.field_n, this.field_o.field_B.creature.resolveCreatureView(-27449, this.field_j), 0);
         if (param0 > 87) {

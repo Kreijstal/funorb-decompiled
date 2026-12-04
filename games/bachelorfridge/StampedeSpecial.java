@@ -28,28 +28,28 @@ final class StampedeSpecial extends SpecialOrder {
           var4 = new StampedeEvent(this.moveId, new CreatureRef(var7), this.field_i);
           if (2 == this.field_i) {
             for (var5 = 0; var7.tileX > var5; var5++) {
-              TermsPanel.a(var7.tileY, 31546, var5, false, param0, var4);
-              TermsPanel.a(var7.tileY - 1, 31546, var5, false, param0, var4);
-              TermsPanel.a(var7.tileY + 1, param1 + 31543, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var7.tileY, 31546, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var7.tileY - 1, 31546, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var7.tileY + 1, param1 + 31543, var5, false, param0, var4);
             }
           } else if (this.field_i == 4) {
             for (var5 = 1 + var7.tileX; param0.width > var5; var5++) {
-              TermsPanel.a(var7.tileY, 31546, var5, false, param0, var4);
-              TermsPanel.a(-1 + var7.tileY, 31546, var5, false, param0, var4);
-              TermsPanel.a(var7.tileY + 1, 31546, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var7.tileY, 31546, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(-1 + var7.tileY, 31546, var5, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var7.tileY + 1, 31546, var5, false, param0, var4);
             }
           } else if (1 == this.field_i) {
             for (var5 = 0; var5 < var7.tileY; var5++) {
-              TermsPanel.a(var5, 31546, var7.tileX, false, param0, var4);
-              TermsPanel.a(var5, 31546, -1 + var7.tileX, false, param0, var4);
-              TermsPanel.a(var5, 31546, var7.tileX + 1, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var5, 31546, var7.tileX, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var5, 31546, -1 + var7.tileX, false, param0, var4);
+              TermsPanel.enqueueBoardTileEvent(var5, 31546, var7.tileX + 1, false, param0, var4);
             }
           } else {
             if (this.field_i == 3) {
               for (var5 = 1 + var7.tileY; var5 < param0.height; var5++) {
-                TermsPanel.a(var5, 31546, var7.tileX, false, param0, var4);
-                TermsPanel.a(var5, 31546, var7.tileX - 1, false, param0, var4);
-                TermsPanel.a(var5, 31546, 1 + var7.tileX, false, param0, var4);
+                TermsPanel.enqueueBoardTileEvent(var5, 31546, var7.tileX, false, param0, var4);
+                TermsPanel.enqueueBoardTileEvent(var5, 31546, var7.tileX - 1, false, param0, var4);
+                TermsPanel.enqueueBoardTileEvent(var5, 31546, 1 + var7.tileX, false, param0, var4);
               }
             }
           }

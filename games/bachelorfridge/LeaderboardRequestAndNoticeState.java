@@ -40,7 +40,7 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
         field_j = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void showStatusMessageDialog(String param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -65,7 +65,7 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedResultAndChatRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -82,7 +82,7 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
           var2 = LobbyChatEntry.field_l.beginForward((byte) 90);
           var3 = 17 / ((-41 - param0) / 59);
           while (var2 != null) {
-            DirectionalCreatureParticleTrail.a(4, param1);
+            DirectionalCreatureParticleTrail.writeChatEntryRequest(4, param1);
             var2 = LobbyChatEntry.field_l.nextForward(0);
           }
           return;

@@ -64,7 +64,7 @@ final class DuplicateFriendMessageState {
         }
         try {
           StrongWeightedCacheEntry.field_p.setChannelProgram(128, (byte) 39, 9);
-          CrossedSineBandsOperator.a(22050, param2, true, (byte) 107, StrongWeightedCacheEntry.field_p, (java.awt.Component) ((Object) param0));
+          CrossedSineBandsOperator.initializeGameAudioForCanvas(22050, param2, true, (byte) 107, StrongWeightedCacheEntry.field_p, (java.awt.Component) ((Object) param0));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rt.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

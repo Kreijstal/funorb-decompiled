@@ -10,7 +10,7 @@ final class InterfaceSpriteBounds {
     int field_b;
     int field_d;
 
-    final static void a(int param0, int param1, byte param2, boolean param3) {
+    final static void updatePanelOverlays(int param0, int param1, byte param2, boolean param3) {
         PasswordValidator.closeDismissedPanelOverlay(param3, -90);
         if (param2 <= -9) {
           TimedAreaAttackAnimation.a(5, param1, param0, param3);
@@ -20,9 +20,9 @@ final class InterfaceSpriteBounds {
         TimedAreaAttackAnimation.a(5, param1, param0, param3);
     }
 
-    final static UiComponent a(byte param0) {
+    final static UiComponent getIgnoreListContentWidget(byte param0) {
         if (param0 != 20) {
-          InterfaceSpriteBounds.a(-25, 95, (byte) 51, true);
+          InterfaceSpriteBounds.updatePanelOverlays(-25, 95, (byte) 51, true);
           return SnowEvent.field_q.field_vb;
         }
         return SnowEvent.field_q.field_vb;

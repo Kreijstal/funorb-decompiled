@@ -35,7 +35,7 @@ final class BagpipeEvent extends SpecialEvent {
         }
     }
 
-    final int[][] d(int param0) {
+    final int[][] createBagpipeAreaPattern(int param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;

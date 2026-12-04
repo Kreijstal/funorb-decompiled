@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PetAttackSpecial extends SpecialOrder {
-    final static void a(int param0, int param1, int param2, String param3, String param4, int param5) {
+    final static void writeChatMessageRequest(int param0, int param1, int param2, String param3, String param4, int param5) {
         BitPacketBuffer var9 = null;
         int var7 = 0;
         try {
@@ -12,7 +12,7 @@ final class PetAttackSpecial extends SpecialOrder {
           var9.position = var9.position + 1;
           if (param2 <= 39) {
             String var8 = (String) null;
-            PetAttackSpecial.a(86, -49, 36, (String) null, (String) null, 123);
+            PetAttackSpecial.writeChatMessageRequest(86, -49, 36, (String) null, (String) null, 123);
           }
           var7 = var9.position;
           var9.writeByte(param1, 0);
@@ -51,7 +51,7 @@ final class PetAttackSpecial extends SpecialOrder {
           var4.field_u = this.field_k;
           if (param1 != 3) {
             var5 = (String) null;
-            PetAttackSpecial.a(89, 77, 35, (String) null, (String) null, -3);
+            PetAttackSpecial.writeChatMessageRequest(89, 77, 35, (String) null, (String) null, -3);
           }
           var4.effects.addLast(new ArmPetAttackEffect(), true);
           stackIn_3_0 = var4;

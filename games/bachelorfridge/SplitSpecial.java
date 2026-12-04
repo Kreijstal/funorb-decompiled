@@ -222,7 +222,7 @@ final class SplitSpecial extends SpecialOrder {
             } else {
               LobbyPlayerPanelAndNoiseState.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
             }
-            MouseInputHandler.a((byte) -126, LobbyPlayerPanelAndNoiseState.field_a.field_wb);
+            MouseInputHandler.resetChildWidgetInputState((byte) -126, LobbyPlayerPanelAndNoiseState.field_a.field_wb);
           }
           stackIn_104_0 = var5;
           return (SocialContactListRow) (stackIn_104_0);

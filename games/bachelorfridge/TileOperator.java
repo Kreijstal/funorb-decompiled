@@ -66,7 +66,7 @@ final class TileOperator extends TextureOperator {
     final static long getConnectionElapsedMillis(int param0) {
         if (param0 != -9109) {
           FridgeCreature var2 = (FridgeCreature) null;
-          TileOperator.a((FridgeCreature) null, (byte) 80);
+          TileOperator.writeFridgeCreatureOptions((FridgeCreature) null, (byte) 80);
         }
         return -DebouncedFieldValidator.field_c + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
     }
@@ -118,7 +118,7 @@ final class TileOperator extends TextureOperator {
         this.field_m = 4;
     }
 
-    final static void a(FridgeCreature param0, byte param1) {
+    final static void writeFridgeCreatureOptions(FridgeCreature param0, byte param1) {
         int var2_int = 0;
         if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ 29881)) {
           return;
@@ -142,7 +142,7 @@ final class TileOperator extends TextureOperator {
         field_k = null;
     }
 
-    final static void a(int param0, String param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19) {
+    final static void registerTimedMoveDefinition(int param0, String param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19) {
         try {
           WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new BasicMoveDefinition(param17, param1, param4, param12, param14, param11, param0, param7, param10, param3, param2, param16, param18, param5, param13, param15, param6, param8, param9));
           VerticalGradientOperator.field_m = VerticalGradientOperator.field_m + 1;

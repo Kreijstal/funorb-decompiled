@@ -721,7 +721,7 @@ final class GasCloudAnimation extends EventAnimation {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  FridgeDirtLevelState.a(false, param5, var13.getLobbyGameId((byte) -79));
+                  FridgeDirtLevelState.writeSpectateLobbyGameRequest(false, param5, var13.getLobbyGameId((byte) -79));
                 }
               }
             }
@@ -743,7 +743,7 @@ final class GasCloudAnimation extends EventAnimation {
         this.field_A = -1 + this.field_z >> 1;
         try {
           this.field_w = param1;
-          this.field_D = this.field_w.e((byte) -108);
+          this.field_D = this.field_w.createGasCloudAreaPattern((byte) -108);
           this.field_G = this.field_w.field_s;
           this.field_F = this.field_w.field_r;
         } catch (RuntimeException runtimeException) {

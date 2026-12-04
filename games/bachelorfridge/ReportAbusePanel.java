@@ -8,7 +8,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
     private InteractiveWidget field_C;
     static AccountRequestState field_G;
 
-    final static void a(QuickChatMenu param0, byte param1) {
+    final static void addQuickChatMenuItem(QuickChatMenu param0, byte param1) {
         try {
           if (param1 != 59) {
             field_G = (AccountRequestState) null;
@@ -69,7 +69,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
             return;
           }
           var8 = (QuickChatMenu) null;
-          ReportAbusePanel.a((QuickChatMenu) null, (byte) -59);
+          ReportAbusePanel.addQuickChatMenuItem((QuickChatMenu) null, (byte) -59);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -135,7 +135,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         field_D = null;
         if (param0 != 26727) {
           QuickChatMenu var2 = (QuickChatMenu) null;
-          ReportAbusePanel.a((QuickChatMenu) null, (byte) -57);
+          ReportAbusePanel.addQuickChatMenuItem((QuickChatMenu) null, (byte) -57);
           field_G = null;
           return;
         }

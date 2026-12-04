@@ -65,7 +65,7 @@ final class ByteArrayPoolSupport {
         field_c = null;
     }
 
-    final static void a(double param0, int param1, MoveDefinition param2, byte param3, int param4, int param5, int param6) {
+    final static void drawMoveTooltip(double param0, int param1, MoveDefinition param2, byte param3, int param4, int param5, int param6) {
         try {
           IconButtonMenuScreen.drawMoveTooltip(param6, false, 20, param2, param1, param5, param4, false, param0);
           if (param3 != 74) {
@@ -76,7 +76,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1, CreatureOrder param2) {
+    final static void writeOptionalCreatureOrder(byte param0, PacketBuffer param1, CreatureOrder param2) {
         if (param2 == null) {
           param1.writeByte(-1, param0 - 124);
           return;

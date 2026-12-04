@@ -9,7 +9,7 @@ final class OhNoAnimation extends EventAnimation {
         SpecialMoveDefinition var4 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, this.field_v.moveId));
         var4 = var4;
         this.field_v.creature.resolveCreature(19, this.screen.field_h);
-        this.field_v.d((byte) 2);
+        this.field_v.getEmptyOhNoAreaPattern((byte) 2);
         ColoredTilePulseEffect discarded$2 = new ColoredTilePulseEffect(this.screen, this.field_v.field_q, this.field_v.field_r, ProceduralTextureMetadata.field_e[var4.field_q].field_a);
         this.field_v.apply(this.screen.field_h, false);
         if (param0 == -1) {

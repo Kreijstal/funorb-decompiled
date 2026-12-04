@@ -25,7 +25,7 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
     final void handleTutorialEvent(int param0, byte param1) {
         if (param0 == 39) {
           this.recordTutorialStep(1);
-          ShieldSpecial.b(23621);
+          ShieldSpecial.advanceFridgeTutorialLesson(23621);
           FridgeRouteNode.field_j = true;
           LinkWidgetRenderer.field_f = true;
           MeshObject.field_a = true;

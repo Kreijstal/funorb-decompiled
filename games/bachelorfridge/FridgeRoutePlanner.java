@@ -381,7 +381,7 @@ final class FridgeRoutePlanner {
           return;
         }
         WidgetStyle.detachCanvasInputListeners((byte) 70, GameOptionValueList.field_c);
-        GameOptionValueList.field_c.a(-6, DiveBomberEvent.field_r);
+        GameOptionValueList.field_c.exitFullscreenAndDisposeWindow(-6, DiveBomberEvent.field_r);
         GameOptionValueList.field_c = null;
         if (null != CloseButtonSpriteState.field_l) {
           CloseButtonSpriteState.field_l.restoreWindowedSize(true);

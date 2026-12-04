@@ -6,7 +6,7 @@ final class ConfirmEmailLabelState {
     static String field_b;
     static int field_a;
 
-    final static void a(int param0, int param1, CircleSectorRasterizer param2) {
+    final static void enqueueAndSendResultSubmission(int param0, int param1, CircleSectorRasterizer param2) {
         try {
           if (param1 < 91) {
             field_a = -26;

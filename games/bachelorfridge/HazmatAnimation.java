@@ -20,11 +20,11 @@ final class HazmatAnimation extends EventAnimation {
           return false;
         }
         int var2 = -29 / ((71 - param0) / 47);
-        this.e((byte) -64);
+        this.applyHazmatActorAnimation((byte) -64);
         return true;
     }
 
-    private final void e(byte param0) {
+    private final void applyHazmatActorAnimation(byte param0) {
         if (param0 == -64) {
           this.field_x.apply(this.screen.field_h, false);
           return;
@@ -66,7 +66,7 @@ final class HazmatAnimation extends EventAnimation {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1, byte param2, int param3, int param4) {
+    final static void writeServiceProbeHeader(PacketBuffer param0, int param1, byte param2, int param3, int param4) {
         try {
           param0.writeByte(12, 0);
           int var5_int = 51 / ((param2 + 3) / 61);

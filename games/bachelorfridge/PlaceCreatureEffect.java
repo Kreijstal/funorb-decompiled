@@ -155,7 +155,7 @@ final class PlaceCreatureEffect extends EventEffect {
     final static ClientSurfaceAndLobbyLabels queueLobbyChatEntry(byte param0, int param1) {
         ClientSurfaceAndLobbyLabels var2 = new ClientSurfaceAndLobbyLabels();
         LobbyChatEntry.field_l.addLast(var2, true);
-        DirectionalCreatureParticleTrail.a(4, param1);
+        DirectionalCreatureParticleTrail.writeChatEntryRequest(4, param1);
         int var3 = 89 % ((66 - param0) / 56);
         return var2;
     }

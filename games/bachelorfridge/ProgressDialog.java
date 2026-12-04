@@ -141,7 +141,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var3 = -1 + var2_int;
             var4 = TextInputWidget.field_E[var2_int][1];
             var5 = TextInputWidget.field_E[var2_int][2];
-            var6 = SetTileTerrainEffect.a(80, var2_int);
+            var6 = SetTileTerrainEffect.lookupCatalogLabelIndex(80, var2_int);
             var7 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 3, -16306);
             var8 = CurvePoint.lookupFoodCatalogColumn16((byte) -38, var2_int);
             var9 = FridgeCreature.readStatModifierIndex(false, var2_int);
@@ -168,7 +168,7 @@ final class ProgressDialog extends ResizableModalDialog {
                 TileFlameBorderAnimation.registerSimpleMoveDefinition((byte) -120, var9, var10, var8, var4, var5, var7, var3);
               }
             } else {
-              var11 = MusicPatch.a((byte) 125, var2_int);
+              var11 = MusicPatch.lookupCatalogEffectIndex((byte) 125, var2_int);
               stackIn_7_0 = var2_int;
               stackIn_8_1 = !(param0);
               var12 = TabbedWidgetContainer.lookupCreatureFamilyId(stackIn_7_0, stackIn_8_1);
@@ -181,7 +181,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var19 = SmallFoodCategoryIcons.a(13, 207, var2_int);
               var20 = TileFlameAndSharedArtwork.lookupCatalogNameIndex(-74, var2_int);
               var21 = PasswordValidator.a(var2_int, (byte) 83);
-              TileOperator.a(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
+              TileOperator.registerTimedMoveDefinition(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
             }
             var2_int++;
           }

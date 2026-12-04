@@ -81,7 +81,7 @@ final class LobbyRosterPanel extends UiComponent {
         }
     }
 
-    final static int c(int param0, int param1) {
+    final static int getCreatureSoundDuration(int param0, int param1) {
         PcmSample var2 = CreatureBounceAnimation.getCreatureSoundSample((byte) -126, param0);
         if (var2 == null) {
           return 0;
@@ -116,7 +116,7 @@ final class LobbyRosterPanel extends UiComponent {
     public static void releaseStatics(int param0) {
         field_Cb = null;
         if (param0 != 7576) {
-          LobbyRosterPanel.c(53, 83);
+          LobbyRosterPanel.getCreatureSoundDuration(53, 83);
           field_zb = (byte[][]) null;
           return;
         }

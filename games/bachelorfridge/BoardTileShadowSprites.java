@@ -16,7 +16,7 @@ final class BoardTileShadowSprites {
         field_b = null;
     }
 
-    final static void a(int param0, PacketBuffer param1, BattleUpdate param2) {
+    final static void writeOptionalBattleUpdate(int param0, PacketBuffer param1, BattleUpdate param2) {
         if (param2 == null) {
           param1.writeByte(-1, 0);
           return;
@@ -24,7 +24,7 @@ final class BoardTileShadowSprites {
         try {
           if (param0 < 82) {
             BattleUpdate var4 = (BattleUpdate) null;
-            BoardTileShadowSprites.a(-125, (PacketBuffer) null, (BattleUpdate) null);
+            BoardTileShadowSprites.writeOptionalBattleUpdate(-125, (PacketBuffer) null, (BattleUpdate) null);
           }
           param1.writeByte(param2.field_h, 0);
           param2.write(param1, -9);

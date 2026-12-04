@@ -289,7 +289,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (DirectionalBattleParticle.field_s.tryLoadGroupByName("", 20637)) {
                 StickyEvent.loadSharedInterfaceText(false, DirectionalBattleParticle.field_s);
                 DirectionalBattleParticle.field_s = null;
-                TimedSpriteParticle.b(32);
+                TimedSpriteParticle.resetFrameTimingAndHistory(32);
               }
             }
           }
@@ -319,12 +319,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             DefeatedCreatureEntry.field_l = CreaturePartKeyframe.getGameAudioMixer(0);
             StripedProgressWidget.field_E = SocketConnector.getEffectsBufferDurationMillis(1);
           }
-          DropTargetWidgetContainer.a(StripedProgressWidget.field_E, DefeatedCreatureEntry.field_l, FullscreenStatusDialog.field_T, false);
+          DropTargetWidgetContainer.initializeStartupLogoAnimation(StripedProgressWidget.field_E, DefeatedCreatureEntry.field_l, FullscreenStatusDialog.field_T, false);
           FullscreenStatusDialog.field_T = null;
           Bzip2State.field_B = null;
           AdvanceTimedTileStage.field_n = null;
           CreatureReadyMessageState.checkAppletUsernameParameter(19007, (java.applet.Applet) (this));
-          TimedSpriteParticle.b(32);
+          TimedSpriteParticle.resetFrameTimingAndHistory(32);
           SuperSpeedAllEvent.field_r = 10;
         }
         if (10 == SuperSpeedAllEvent.field_r) {
@@ -569,7 +569,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 4) {
             if (PasswordSubstringAndLoginState.field_c) {
-              ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -99);
+              ShoppingBagTutorialLesson.clearSessionAndReloadApplet(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -99);
             } else {
               DirectionalCreatureParticleBurst.field_j = 10;
               ChatPasswordWarningState.field_c = true;
@@ -586,7 +586,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ProceduralTextureMetadata.openServerListPage(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), false);
           }
           if (var4 == 8) {
-            ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -80);
+            ShoppingBagTutorialLesson.clearSessionAndReloadApplet(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -80);
           }
           if (var4 == 9) {
             SlidingFoodIcon.openSupportPage(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -17672);
@@ -661,13 +661,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             BoardChangeAnimation.a(3, 1);
           }
           if (SocketArchiveNetworkClient.field_p[3]) {
-            LeaderboardRequestAndNoticeState.a(35, 4);
+            LeaderboardRequestAndNoticeState.resendQueuedResultAndChatRequests(35, 4);
           }
           if (SocketArchiveNetworkClient.field_p[4]) {
             WidgetRenderStyle.sendPendingClientRecords(5, -16482);
           }
           if (SocketArchiveNetworkClient.field_p[5]) {
-            HomingMissileEvent.c(-60, 6);
+            HomingMissileEvent.resendQueuedPayloadRequests(-60, 6);
           }
           if (SocketArchiveNetworkClient.field_p[6]) {
             ResourceArchive.resendLeaderboardRequests((byte) 75, 7);
@@ -791,7 +791,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 discarded$8 = this.processAccountUiActions(false, 113, false);
               }
             } else {
-              LobbyInterfaceBootstrap.a((byte) -34);
+              LobbyInterfaceBootstrap.advanceStartupLogoFrame((byte) -34);
             }
           }
         }

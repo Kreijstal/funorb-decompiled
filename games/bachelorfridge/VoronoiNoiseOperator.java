@@ -37,7 +37,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
         this.field_l = 2;
     }
 
-    private final void b(boolean param0) {
+    private final void initializeVoronoiFeaturePoints(boolean param0) {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
         if (param0) {
@@ -93,7 +93,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
         var19 = BachelorFridge.field_y;
         var3 = this.field_j.getMonochromeRow(param0, -1);
         if (param1 != 0) {
-          this.b(false);
+          this.initializeVoronoiFeaturePoints(false);
         }
         if (this.field_j.field_m) {
           var4 = ShapeRasterState.field_f[param0] * this.field_q + 2048;
@@ -302,7 +302,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
 
     final void finishDecoding(byte param0) {
         this.field_t = LobbyPlayerPanelAndNoiseState.getNoisePermutationTable(this.field_o, -96);
-        this.b(false);
+        this.initializeVoronoiFeaturePoints(false);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;
           this.decodeParameter((byte) 95, (PacketBuffer) null, -98);

@@ -14,7 +14,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName(-111)) {
           return;
         }
-        CreatureRemovalConfirmationDialog.a(this.field_G.text, -123);
+        CreatureRemovalConfirmationDialog.applyRequestedDisplayName(this.field_G.text, -123);
     }
 
     private final boolean canSubmitDisplayName(int param0) {

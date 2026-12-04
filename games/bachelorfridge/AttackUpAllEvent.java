@@ -44,7 +44,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         }
     }
 
-    final static void e(byte param0) {
+    final static void initializeCreatureTables(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -86,7 +86,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         field_q = null;
         field_r = null;
         if (param0 != 19691) {
-          AttackUpAllEvent.e((byte) 4);
+          AttackUpAllEvent.initializeCreatureTables((byte) 4);
         }
     }
 

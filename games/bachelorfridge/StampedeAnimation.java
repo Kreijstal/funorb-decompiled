@@ -13,7 +13,7 @@ final class StampedeAnimation extends EventAnimation {
     private int field_y;
     private CreatureActor field_B;
 
-    private final void d(int param0) {
+    private final void applyStampedeCreatureMovement(int param0) {
         this.screen.moveCreatureByTiles(-124, this.field_x, this.field_B, this.field_z.field_r);
         this.field_B.restoreCreatureRestingPose(false);
         this.field_B.field_k = 0;
@@ -22,7 +22,7 @@ final class StampedeAnimation extends EventAnimation {
         this.field_B.field_r = param0;
     }
 
-    final static void f(int param0) {
+    final static void checkInterfaceArtworkSetupGuard(int param0) {
         if (param0 != -21522) {
           ResourceArchive var2 = (ResourceArchive) null;
           StampedeAnimation.loadCommonInterfaceArtwork((ResourceArchive) null, (ResourceArchive) null, -95, (ResourceArchive) null);
@@ -128,7 +128,7 @@ final class StampedeAnimation extends EventAnimation {
           if (!this.field_v.isEmpty(12917)) {
             return false;
           }
-          this.d(0);
+          this.applyStampedeCreatureMovement(0);
           return true;
         }
         this.screen.field_s.centerBoardOnCreature(this.field_B, 97);

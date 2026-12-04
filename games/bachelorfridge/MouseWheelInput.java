@@ -46,7 +46,7 @@ abstract class MouseWheelInput {
             if (ArchiveSocketHandshakeState.field_m == 2) {
               RaiseEvent.field_s = new BufferedSocket((java.net.Socket) (BagpipeSpecial.field_p.result), CreaturePoseEffect.field_l);
               var2 = new PacketBuffer(13);
-              HazmatAnimation.a(var2, ColoredTilePulseEffect.field_i, (byte) -103, PackedCreatureMesh.field_E, ClearTileFlagEffect.field_j);
+              HazmatAnimation.writeServiceProbeHeader(var2, ColoredTilePulseEffect.field_i, (byte) -103, PackedCreatureMesh.field_E, ClearTileFlagEffect.field_j);
               var2.writeByte(15, 0);
               var2.writeInt(AlternateUsernameCredentials.field_m, -1615464796);
               RaiseEvent.field_s.enqueueWrite(0, var2.payload, false, 13);

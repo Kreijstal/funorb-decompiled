@@ -84,7 +84,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void clearSocialLists(int param0) {
         DualLinkNode var1 = null;
         int var3 = BachelorFridge.field_y;
         DualLinkNode var1Lifetime1;

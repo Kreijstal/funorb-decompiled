@@ -17,11 +17,11 @@ final class CreaturePartTransform {
 
     final static void a(boolean param0, int param1, int param2, int param3, boolean param4, int param5, boolean param6, boolean param7, int param8, boolean param9, int param10, int param11) {
         if (param10 >= 107) {
-          ChatInputPrompt.a(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
+          ChatInputPrompt.updateLobbyInterfaceFrame(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
           return;
         }
         field_b = (String) null;
-        ChatInputPrompt.a(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
+        ChatInputPrompt.updateLobbyInterfaceFrame(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
     }
 
     CreaturePartTransform(int param0, int param1) {

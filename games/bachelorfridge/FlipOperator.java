@@ -80,7 +80,7 @@ final class FlipOperator extends TextureOperator {
         this.field_l = true;
     }
 
-    final static void d(int param0) {
+    final static void drawMessagePanelFrame(int param0) {
         int var1 = CreatureDetailsPanel.getMessagePanelWidth(26858);
         int var2 = Bzip2State.a((byte) -71);
         if (param0 != -1488922239) {
@@ -108,7 +108,7 @@ final class FlipOperator extends TextureOperator {
           }
         }
         if (param1 != 0) {
-          FlipOperator.d(13);
+          FlipOperator.drawMessagePanelFrame(13);
         }
         return var3;
     }

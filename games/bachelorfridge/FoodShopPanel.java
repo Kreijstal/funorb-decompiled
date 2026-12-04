@@ -431,7 +431,7 @@ final class FoodShopPanel {
                 this.field_c.field_h = true;
                 this.field_p = new SlidingFoodIcon(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((FridgeFoodIconWidget) (var2)).field_wb);
                 this.field_o[((FridgeFoodIconWidget) (var2)).field_wb] = this.field_o[((FridgeFoodIconWidget) (var2)).field_wb] - 1;
-                ((FridgeFoodIconWidget) (var2)).field_zb.c((byte) -126);
+                ((FridgeFoodIconWidget) (var2)).field_zb.decrementStatusEffectCount((byte) -126);
                 if (((FridgeFoodIconWidget) (var2)).field_zb.field_f == 0) {
                   ((FridgeFoodIconWidget) (var2)).unlink(false);
                 }
@@ -461,10 +461,10 @@ final class FoodShopPanel {
                   if (var3Lifetime2 == null) {
                     QuickChatCategoryArchive.field_b.addChildComponent(-1, new FridgeFoodIconWidget(this.field_p.field_g, ClientSurfaceAndLobbyLabels.field_i[this.field_p.field_g], new CreatureStatusEffectEntry(this.field_p.field_g, this.field_o[this.field_p.field_g])));
                     if (var8 != 0) {
-                      ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.b(true);
+                      ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.incrementStatusEffectCount(true);
                     }
                   } else {
-                    ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.b(true);
+                    ((FridgeFoodIconWidget) (var3Lifetime2)).field_zb.incrementStatusEffectCount(true);
                   }
                   this.field_p = null;
                   this.rebuildFoodStockWidgets(-1);

@@ -75,7 +75,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (param3 < 13) {
           return;
         }
-        RasterBuffer.a(false, param0, param1, param2);
+        RasterBuffer.drawLobbyComposerWithCurrentTheme(false, param0, param1, param2);
     }
 
     public static void releaseStatics(int param0) {

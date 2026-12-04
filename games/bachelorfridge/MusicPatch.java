@@ -15,7 +15,7 @@ final class MusicPatch extends IntrusiveNode {
 
     final static void c(byte param0) {
         if (param0 != -69) {
-          MusicPatch.a((byte) 30, 108);
+          MusicPatch.lookupCatalogEffectIndex((byte) 30, 108);
         }
     }
 
@@ -104,7 +104,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int lookupCatalogEffectIndex(byte param0, int param1) {
         if (param0 <= 81) {
           field_g = (IndexedSprite[][]) null;
         }
@@ -634,7 +634,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static void a(UiComponent param0, int param1, UiComponent param2) {
+    final static void initializeSocialListContainers(UiComponent param0, int param1, UiComponent param2) {
         if (param2.children == null) {
           param2.children = new IntrusiveDeque();
         }
@@ -653,7 +653,7 @@ final class MusicPatch extends IntrusiveNode {
         try {
           FridgeStainPlacement.field_j = param2.children;
           HazmatAnimation.field_v = param0.children;
-          DualLinkNode.c(-55);
+          DualLinkNode.clearSocialLists(-55);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eka.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

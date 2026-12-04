@@ -64,7 +64,7 @@ final class DirectByteStorage extends ByteStorage {
           FridgeFoodItem.field_s = new InterfaceFrameSprites(param3);
           MidiNote.field_v = param2;
           InterfaceFrameSprites.field_a = param1;
-          FlipOperator.d(-1488922239);
+          FlipOperator.drawMessagePanelFrame(-1488922239);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gla.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

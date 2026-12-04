@@ -86,7 +86,7 @@ final class HomingMissileEvent extends SpecialEvent {
         }
     }
 
-    final static void c(int param0, int param1) {
+    final static void resendQueuedPayloadRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         QuickChatAndRetryState var4 = null;

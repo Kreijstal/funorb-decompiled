@@ -13,7 +13,7 @@ final class CreatureKnockbackAnimation extends MovementAnimation {
         }
         int var3 = 119 % ((71 - param0) / 47);
         if (this.field_q < this.field_n) {
-          this.e((byte) -115);
+          this.applyCreatureKnockback((byte) -115);
           return true;
         }
         var2 = this.field_p.resolveCreatureView(-27449, this.field_s);
@@ -22,7 +22,7 @@ final class CreatureKnockbackAnimation extends MovementAnimation {
         return false;
     }
 
-    private final void e(byte param0) {
+    private final void applyCreatureKnockback(byte param0) {
         CreatureActor var2 = this.field_p.resolveCreatureView(-27449, this.field_s);
         this.field_s.moveCreatureInDirection(132, this.field_t.resolveCreatureView(-27449, this.field_s), this.field_r, this.field_k, var2);
         var2.restoreCreatureRestingPose(false);

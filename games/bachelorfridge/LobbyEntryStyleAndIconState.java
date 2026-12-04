@@ -5,7 +5,7 @@ final class LobbyEntryStyleAndIconState {
     static UiComponent field_a;
     static IndexedSprite[] field_b;
 
-    final static void a(int param0, boolean param1, BitmapFont param2, BitmapFont param3) {
+    final static void configureTooltipFontsAndLayout(int param0, boolean param1, BitmapFont param2, BitmapFont param3) {
         FullHealEvent.field_s = param0;
         CachedArchiveSource.field_f = param2;
         CreaturePoseAnimation.field_o = param3;

@@ -20,7 +20,7 @@ final class DreamsSpecial extends SpecialOrder {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          LobbyEntryStyleAndIconState.a(param19, false, param11, param1);
+          LobbyEntryStyleAndIconState.configureTooltipFontsAndLayout(param19, false, param11, param1);
           if (!param8) {
             field_p = -92;
           }

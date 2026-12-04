@@ -19,7 +19,7 @@ final class AwtDisplayController {
         return var2;
     }
 
-    private final void a(int param0, java.awt.Frame param1) {
+    private final void setFullscreenWindow(int param0, java.awt.Frame param1) {
         java.awt.Frame var4;
         this.field_a.setFullScreenWindow((java.awt.Window) ((Object) param1));
         if (param0 != 265425858) {
@@ -40,7 +40,7 @@ final class AwtDisplayController {
         }
         param0.setUndecorated(true);
         param0.enableInputMethods(false);
-        this.a(265425858, param0);
+        this.setFullscreenWindow(265425858, param0);
         if (param4 == 0) {
           var6 = this.field_b.getRefreshRate();
           var7 = this.field_a.getDisplayModes();
@@ -72,7 +72,7 @@ final class AwtDisplayController {
           }
           this.field_b = null;
         }
-        this.a(265425858, (java.awt.Frame) null);
+        this.setFullscreenWindow(265425858, (java.awt.Frame) null);
     }
 
     public AwtDisplayController() throws Exception {

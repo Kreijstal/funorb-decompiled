@@ -53,7 +53,7 @@ final class OneAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void resetOneAnimationPose(byte param0) {
         if (param0 == 49) {
           this.d(6);
           this.f((byte) 107);
@@ -98,7 +98,7 @@ final class OneAnimation extends EventAnimation {
             return true;
           }
           if (this.field_B == 0) {
-            this.e((byte) 49);
+            this.resetOneAnimationPose((byte) 49);
             return false;
           }
           return false;
@@ -123,7 +123,7 @@ final class OneAnimation extends EventAnimation {
           }
           if (-25 <= this.field_B) {
             if (this.field_B == 0) {
-              this.e((byte) 49);
+              this.resetOneAnimationPose((byte) 49);
             }
             return false;
           }
@@ -150,7 +150,7 @@ final class OneAnimation extends EventAnimation {
         }
         if (-25 <= this.field_B) {
           if (this.field_B == 0) {
-            this.e((byte) 49);
+            this.resetOneAnimationPose((byte) 49);
           }
           return false;
         }

@@ -36,7 +36,7 @@ final class TermsPanel extends WidgetContainer implements TextHotspotListener, W
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, BattleState param4, StampedeEvent param5) {
+    final static void enqueueBoardTileEvent(int param0, int param1, int param2, boolean param3, BattleState param4, StampedeEvent param5) {
         if (param2 < 0 ||
           param4.width <= param2 ||
           param0 < 0 ||

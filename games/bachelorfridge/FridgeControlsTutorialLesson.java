@@ -56,7 +56,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
                   } else {
                     if (34 == param0 &&
                       this.isLessonComplete((byte) 95)) {
-                      ShieldSpecial.b(23621);
+                      ShieldSpecial.advanceFridgeTutorialLesson(23621);
                     }
                   }
                 } else {
@@ -126,7 +126,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
             PasswordEmailWarningState.field_c != 1) {
             RageAnimation.field_w.field_u = false;
             RageAnimation.field_w.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
-            MouseInputHandler.a((byte) -126, RageAnimation.field_w.field_wb);
+            MouseInputHandler.resetChildWidgetInputState((byte) -126, RageAnimation.field_w.field_wb);
             return;
           }
           RageAnimation.field_w.field_u = true;

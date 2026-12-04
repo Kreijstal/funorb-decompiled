@@ -264,13 +264,13 @@ final class CrossedSineBandsOperator extends TextureOperator {
         }
     }
 
-    final static void a(int param0, PlatformTaskDispatcher param1, boolean param2, byte param3, MidiPcmStream param4, java.awt.Component param5) {
+    final static void initializeGameAudioForCanvas(int param0, PlatformTaskDispatcher param1, boolean param2, byte param3, MidiPcmStream param4, java.awt.Component param5) {
         try {
           if (param3 <= 25) {
             java.awt.Component var7 = (java.awt.Component) null;
-            CrossedSineBandsOperator.a(93, (PlatformTaskDispatcher) null, true, (byte) 13, (MidiPcmStream) null, (java.awt.Component) null);
+            CrossedSineBandsOperator.initializeGameAudioForCanvas(93, (PlatformTaskDispatcher) null, true, (byte) 13, (MidiPcmStream) null, (java.awt.Component) null);
           }
-          StickySpecial.a(param0, param0, 1024, param2, param1, 19299, param5, param4);
+          StickySpecial.initializeClientAudioOutputs(param0, param0, 1024, param2, param1, 19299, param5, param4);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lfa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

@@ -370,7 +370,7 @@ class PacketBuffer extends IntrusiveNode {
             var2 = "";
           }
           if (param1 != 7995) {
-            PacketBuffer.a(-44, 8, (byte) -11);
+            PacketBuffer.setExpandedLobbyRoom(-44, 8, (byte) -11);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -548,7 +548,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setExpandedLobbyRoom(int param0, int param1, byte param2) {
         LobbyGameRosterEntry var6 = null;
         LobbyGameRosterEntry var7 = null;
         BitPacketBuffer var4 = null;
@@ -1545,7 +1545,7 @@ class PacketBuffer extends IntrusiveNode {
             this.payload[fieldTemp$0] = param3[var5_int];
           }
           if (param1 > -71) {
-            PacketBuffer.a(7, 17, (byte) 45);
+            PacketBuffer.setExpandedLobbyRoom(7, 17, (byte) 45);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

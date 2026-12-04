@@ -224,7 +224,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(byte param0, UiComponent param1) {
+    final static void resetChildWidgetInputState(byte param0, UiComponent param1) {
         int var3 = BachelorFridge.field_y;
         UiComponent var4 = (UiComponent) (param1.children.beginForward((byte) 90));
         UiComponent var2 = var4;

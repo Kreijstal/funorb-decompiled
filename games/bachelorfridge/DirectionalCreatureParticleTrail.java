@@ -11,7 +11,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
     private int field_j;
     private double field_k;
 
-    private final int[] b(int param0) {
+    private final int[] getParticleTrailOffset(int param0) {
         if (param0 <= 31) {
           field_l = -48;
         }
@@ -48,7 +48,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         if (!(this.field_g <= 32)) {
           for (var2 = 0; var2 < 2; var2++) {
             var3 = -(3.141592653589793 * (double)((DiveBomberAnimation.nextIntBelowBound(50, this.field_f, -2147483648) + 50 * (-1 + this.field_j)) * 2) / 200.0 - 1.5707963267948966);
-            var13 = this.b(64);
+            var13 = this.getParticleTrailOffset(64);
             var6 = var13[0] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
             var7 = var13[1] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
             var8 = new DirectionalBattleParticle(var6 << 4, 0, var7 << 4);
@@ -195,7 +195,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeChatEntryRequest(int param0, int param1) {
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param1, (byte) 118);
         var2.writeByte(1, 0);

@@ -35,7 +35,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
         if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
           ImageProducerRasterBuffer.field_h.field_c.updateComponentTreeInput(19842, true);
           if (ImageProducerRasterBuffer.field_h.field_c.field_R == 1) {
-            ShieldSpecial.b(23621);
+            ShieldSpecial.advanceFridgeTutorialLesson(23621);
             if (CreatureType.field_n == 10) {
               ActiveBattleScreenState.field_c.field_h.endMatch(true, 0);
               ActiveBattleScreenState.field_c.showBattleResults(-114);

@@ -83,7 +83,7 @@ final class BagpipeSpecial extends SpecialOrder {
           var4 = new BagpipeEvent(this.moveId, new CreatureRef(var18));
           this.field_k = var18.tileX;
           this.field_n = var18.tileY;
-          var22 = var4.d(9);
+          var22 = var4.createBagpipeAreaPattern(9);
           var6 = 17;
           var7 = 17;
           var8 = -1 + var6 >> 1;

@@ -59,7 +59,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
           LocalizedTextResources.field_m.field_wb.field_Z = GameFullNoticeState.field_i;
           CreatureMovementDefinition.field_o.field_u = false;
-          MouseInputHandler.a((byte) -126, LocalizedTextResources.field_m.field_vb);
+          MouseInputHandler.resetChildWidgetInputState((byte) -126, LocalizedTextResources.field_m.field_vb);
         } else {
           LocalizedTextResources.field_m.field_wb.field_Z = null;
           CreatureMovementDefinition.field_o.field_u = true;

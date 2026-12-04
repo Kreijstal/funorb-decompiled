@@ -100,7 +100,7 @@ final class CreaturePoseEffect extends EventEffect {
         var18 = null;
         var19 = BachelorFridge.field_y;
         try {
-          TabbedWidgetContainer.c(FridgeFontState.field_m, false);
+          TabbedWidgetContainer.layoutLobbyTabTransition(FridgeFontState.field_m, false);
           if (SnowAnimation.field_w != null) {
             boolean decompiledFrameRemainder1 = true;
             IndexedGameOptionWidget.field_wb.field_u = true;

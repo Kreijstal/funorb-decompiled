@@ -201,7 +201,7 @@ final class FridgeInterface {
                   CreatureBounceAnimation.field_m.field_e.field_j.field_d = true;
                 } else {
                   RasterBuffer.playBattleSound(11, 7758);
-                  TileOperator.a(this.field_k, (byte) -104);
+                  TileOperator.writeFridgeCreatureOptions(this.field_k, (byte) -104);
                   this.field_n = 12;
                   this.field_k.unlink(false);
                   CreatureBounceAnimation.field_m.field_e.field_j = null;
@@ -661,7 +661,7 @@ final class FridgeInterface {
           }
           if (AccountRequestState.field_a &&
             param2) {
-            DiveBomberAnimation.b(true);
+            DiveBomberAnimation.drawCurrentTutorialHighlights(true);
           }
           if (param0 != 2) {
             this.updateFridgeControlsAndDialogs((byte) 60);

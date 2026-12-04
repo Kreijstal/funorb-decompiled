@@ -66,7 +66,7 @@ final class LobbyInterfaceBootstrap {
           RefreshingAnimation.initializeLobbyChatResources(param10, true, param6, param16);
           RageSpecial.initializeReportReasonLabels((byte) 13);
           ManifestFileEntry.initializeLobbyTabContents(2048);
-          CreatureStatusVisual.d((byte) 124);
+          CreatureStatusVisual.updateChatPanelTransition((byte) 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -174,7 +174,7 @@ final class LobbyInterfaceBootstrap {
         var2.writeByte(DamageAmountLabelState.packChatFilterSettings(false), 0);
     }
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoFrame(byte param0) {
         if (-CreatureHitFlashAnimation.field_l + 0 == WhirlpoolDigest.field_d) {
           WhirlpoolDigest.field_d = WhirlpoolDigest.field_d + 1;
           if (param0 == -34) {

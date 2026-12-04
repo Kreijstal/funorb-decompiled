@@ -94,7 +94,7 @@ final class TBomberEvent extends SpecialEvent {
             GameOptionValueList.field_c = GameKeyHandler.createFullscreenCanvas(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
             GameOptionValueList.field_c = CloseButtonSpriteState.field_l.enterFullscreen((byte) -91);
-            FloatingTileNumberEffect.a(2, (byte) -2);
+            FloatingTileNumberEffect.notifyBrowserResize(2, (byte) -2);
           }
           if (GameOptionValueList.field_c == null) {
             var2 = 3;

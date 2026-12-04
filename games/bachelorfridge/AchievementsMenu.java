@@ -378,7 +378,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             this.field_l = (Sprite) ((Object) new ArgbSprite(var5 << 1, var6 << 1));
             this.field_l.bindAsRenderTarget();
             var8Lifetime1 = DiveBomberAnimation.nextIntBelowBound(768, BattleSoundAndDisarmState.field_a, -2147483648) - 384;
-            MassPoisonEvent.a(false, var6 << 3, var5 << 4, 4096, 4096, var6 << 4, var5 << 3, var8Lifetime1, var7);
+            MassPoisonEvent.blitSpriteIntoSoftwareRaster(false, var6 << 3, var5 << 4, 4096, 4096, var6 << 4, var5 << 3, var8Lifetime1, var7);
             ((BitmapFont) ((Object) var3)).drawCentred(param1, var5, (9 * var6 >> 3) - 2, -16711423, -1);
             StartupArchiveState.restoreRasterState(104);
             this.field_l.trimTransparentBorders();

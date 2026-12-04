@@ -6,7 +6,7 @@ import java.io.*;
 final class WinningCreatureEntry extends MatchResultCreatureEntry {
     CreatureRef field_i;
 
-    final static void a(int param0) {
+    final static void resetMenuAndDialogState(int param0) {
         LobbyConnectionMessages.field_n = false;
         LoginPacketKind.field_a = null;
         SectorCacheStore.field_b = null;

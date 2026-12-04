@@ -36,7 +36,7 @@ final class FridgeDirtLevelState extends LobbySpectateAndArchiveState {
     final static void queueAccountUiAction(int param0, int param1) {
         TBomberEvent.field_r = param0;
         if (param1 != 8192) {
-          FridgeDirtLevelState.a(true, 42, 63);
+          FridgeDirtLevelState.writeSpectateLobbyGameRequest(true, 42, 63);
         }
     }
 
@@ -47,7 +47,7 @@ final class FridgeDirtLevelState extends LobbySpectateAndArchiveState {
         field_l = null;
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void writeSpectateLobbyGameRequest(boolean param0, int param1, int param2) {
         BitPacketBuffer var3 = StandardContentDialog.field_fb;
         var3.writeCipheredByte(param1, (byte) 107);
         var3.writeByte(3, 0);

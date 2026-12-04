@@ -59,7 +59,7 @@ final class DiveBomberEvent extends SpecialEvent {
         }
     }
 
-    final int[][] d(byte param0) {
+    final int[][] createDiveBomberAreaPattern(byte param0) {
         int[][] var4 = null;
         int[][] var2 = null;
         int[][] var4Lifetime1;

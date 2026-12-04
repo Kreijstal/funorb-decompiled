@@ -14,26 +14,26 @@ final class AirstrikeEvent extends SpecialEvent {
         int var1Lifetime1;
         int var1Lifetime2;
         if (null != IntHashTable.field_c) {
-          ModalDialogHost.a(true, IntHashTable.field_c);
+          ModalDialogHost.removeSoundEffectPlayback(true, IntHashTable.field_c);
           if (ModalDialogSoundState.field_a != null) {
-            ModalDialogHost.a(true, ModalDialogSoundState.field_a);
+            ModalDialogHost.removeSoundEffectPlayback(true, ModalDialogSoundState.field_a);
           }
           if (null != BattleSoundAndDisarmState.field_b) {
-            ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
+            ModalDialogHost.removeSoundEffectPlayback(true, BattleSoundAndDisarmState.field_b);
           }
           var1 = -27 % ((param0 + 33) / 39);
           return;
         }
         if (ModalDialogSoundState.field_a == null) {
           if (null != BattleSoundAndDisarmState.field_b) {
-            ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
+            ModalDialogHost.removeSoundEffectPlayback(true, BattleSoundAndDisarmState.field_b);
           }
           var1Lifetime1 = -27 % ((param0 + 33) / 39);
           return;
         }
-        ModalDialogHost.a(true, ModalDialogSoundState.field_a);
+        ModalDialogHost.removeSoundEffectPlayback(true, ModalDialogSoundState.field_a);
         if (null != BattleSoundAndDisarmState.field_b) {
-          ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
+          ModalDialogHost.removeSoundEffectPlayback(true, BattleSoundAndDisarmState.field_b);
         }
         var1Lifetime2 = -27 % ((param0 + 33) / 39);
         return;

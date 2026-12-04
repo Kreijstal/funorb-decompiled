@@ -229,7 +229,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         }
         this.drawEnabledMenuButtons(true);
         if (!PasswordEmailWarningState.a(true)) {
-          DiveBomberAnimation.b(true);
+          DiveBomberAnimation.drawCurrentTutorialHighlights(true);
         }
     }
 

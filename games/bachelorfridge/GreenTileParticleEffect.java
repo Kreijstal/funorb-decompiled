@@ -44,7 +44,7 @@ final class GreenTileParticleEffect extends TileEffect {
                 LobbyMenuButtonStyleState.drawDialogOverlay(0, param2, false);
                 IncomingEvent.drawRasterToCanvas(0, -76, param1, 0);
               } else {
-                MaskBlendOperator.a(param1, -128);
+                MaskBlendOperator.paintClientProgressScreen(param1, -128);
               }
             }
           } else {

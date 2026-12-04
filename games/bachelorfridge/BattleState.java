@@ -2724,7 +2724,7 @@ final class BattleState {
           param0.writeByte(this.field_O, 0);
           var3 = (BattleUpdate) (this.field_U.beginForward((byte) 90));
           while (var3 != null) {
-            BoardTileShadowSprites.a(101, param0, var3);
+            BoardTileShadowSprites.writeOptionalBattleUpdate(101, param0, var3);
             param0.writeInt(var3.field_j, -1615464796);
             var3 = (BattleUpdate) (this.field_U.nextForward(~param1));
           }
@@ -2829,12 +2829,12 @@ final class BattleState {
             }
             if (this.tiles[var3][var4].terrain == 27 &&
               this.tiles[var3][var4].field_j <= 3) {
-              var8.a(new AdvanceTimedTileStage(var3, var4), (byte) 113);
+              var8.enqueueBoardChange(new AdvanceTimedTileStage(var3, var4), (byte) 113);
             }
             if (BuffVendorAnimation.field_w[this.tiles[var3][var4].terrain].field_b &&
               !this.tiles[var3][var4].field_m &&
               this.tiles[var3][var4].field_j == 0) {
-              var8.a(new MarkBattleTileChange(var3, var4), (byte) 60);
+              var8.enqueueBoardChange(new MarkBattleTileChange(var3, var4), (byte) 60);
             }
           }
         }
@@ -2864,11 +2864,11 @@ final class BattleState {
           for (var4Lifetime2 = 0; var4Lifetime2 < this.height; var4Lifetime2++) {
             if (this.tiles[var3Lifetime2][var4Lifetime2].field_j == 0 && (this.tiles[var3Lifetime2][var4Lifetime2].terrain == 37 ||
               35 == this.tiles[var3Lifetime2][var4Lifetime2].terrain)) {
-              var8.a(new DetonateTimedTileChange(var3Lifetime2, var4Lifetime2), (byte) 93);
+              var8.enqueueBoardChange(new DetonateTimedTileChange(var3Lifetime2, var4Lifetime2), (byte) 93);
             }
             if (this.tiles[var3Lifetime2][var4Lifetime2].field_j == -1 &&
               this.tiles[var3Lifetime2][var4Lifetime2].terrain == 33) {
-              var8.a(new RestoreOriginalTileChange(var3Lifetime2, var4Lifetime2), (byte) 51);
+              var8.enqueueBoardChange(new RestoreOriginalTileChange(var3Lifetime2, var4Lifetime2), (byte) 51);
             }
           }
         }
@@ -2889,7 +2889,7 @@ final class BattleState {
             }
           }
           if (var3Lifetime3 != 0) {
-            var8.a(new SetBoardTileTimers(DateInputWidget.field_C, var3Lifetime3), (byte) 93);
+            var8.enqueueBoardChange(new SetBoardTileTimers(DateInputWidget.field_C, var3Lifetime3), (byte) 93);
           }
         }
         if (this.field_x &&
@@ -2897,15 +2897,15 @@ final class BattleState {
           for (var3Lifetime4 = 0; var3Lifetime4 < this.width; var3Lifetime4++) {
             for (var4Lifetime4 = 0; this.height > var4Lifetime4; var4Lifetime4++) {
               if (27 == this.tiles[var3Lifetime4][var4Lifetime4].terrain) {
-                var8.a(new RestoreOriginalTileChange(var3Lifetime4, var4Lifetime4), (byte) 117);
+                var8.enqueueBoardChange(new RestoreOriginalTileChange(var3Lifetime4, var4Lifetime4), (byte) 117);
               }
             }
           }
-          var8.a(new ResetTileSweepTimer(), (byte) 39);
+          var8.enqueueBoardChange(new ResetTileSweepTimer(), (byte) 39);
         }
         if (this.field_l &&
           this.field_F >= 3) {
-          var8.a(new RestoreBaseTileFlags(), (byte) 114);
+          var8.enqueueBoardChange(new RestoreBaseTileFlags(), (byte) 114);
         }
         var8.apply(this, false);
         this.field_U.addLast(var8, true);
@@ -2914,7 +2914,7 @@ final class BattleState {
           if (!this.rosters[var3Lifetime5].field_c &&
             this.hasPlayerResigned((byte) 53, var3Lifetime5)) {
             var4_ref_ej = new EliminatePlayerChange(var3Lifetime5);
-            var8.a(var4_ref_ej, (byte) 112);
+            var8.enqueueBoardChange(var4_ref_ej, (byte) 112);
             var4_ref_ej.applyToBattle(false, this);
           }
         }
@@ -2977,7 +2977,7 @@ final class BattleState {
             stackIn_15_1 = (var4 != 0);
             stackIn_14_0.field_c = stackIn_15_1;
             if (var4 != 0) {
-              param0.a(new EliminateBattleTeamChange(var3_int), (byte) 116);
+              param0.enqueueBoardChange(new EliminateBattleTeamChange(var3_int), (byte) 116);
             }
             var3_int++;
           }

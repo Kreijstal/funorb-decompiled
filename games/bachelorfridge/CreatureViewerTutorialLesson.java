@@ -82,7 +82,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
             if (this.field_e != 3) {
               return;
             }
-            ShieldSpecial.b(23621);
+            ShieldSpecial.advanceFridgeTutorialLesson(23621);
             this.showTutorialTip(125);
             return;
           }
@@ -116,7 +116,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
               if (this.field_e != 3) {
                 return;
               }
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
               this.showTutorialTip(125);
               return;
             }
@@ -133,7 +133,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
               if (this.field_e != 3) {
                 return;
               }
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
               this.showTutorialTip(125);
               return;
             }
@@ -165,7 +165,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
               }
               if (param0 == 37 &&
                 this.field_e == 3) {
-                ShieldSpecial.b(23621);
+                ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 this.showTutorialTip(125);
                 return;
               }
@@ -186,7 +186,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
               }
               if (param0 == 37 &&
                 this.field_e == 3) {
-                ShieldSpecial.b(23621);
+                ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 this.showTutorialTip(125);
                 return;
               }
@@ -201,7 +201,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
             if (this.field_e != 2) {
               if (param0 == 37 &&
                 this.field_e == 3) {
-                ShieldSpecial.b(23621);
+                ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 this.showTutorialTip(125);
                 return;
               }
@@ -215,7 +215,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
         } else {
           if (param0 == 37 &&
             this.field_e == 3) {
-            ShieldSpecial.b(23621);
+            ShieldSpecial.advanceFridgeTutorialLesson(23621);
             this.showTutorialTip(125);
           }
         }

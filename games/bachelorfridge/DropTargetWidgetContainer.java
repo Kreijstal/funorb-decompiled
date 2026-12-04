@@ -7,12 +7,12 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
     static int[][] field_F;
     static int field_E;
 
-    final static void a(int param0, PcmStreamMixer param1, ResourceArchive param2, boolean param3) {
+    final static void initializeStartupLogoAnimation(int param0, PcmStreamMixer param1, ResourceArchive param2, boolean param3) {
         try {
           CreatureHitFlashAnimation.field_l = param0 * RemoveDefeatedCreatureEffect.getTargetFrameRate(0) / 1000;
           PizzaArenaTheme.preloadJagexLogoAudio(param2, 64);
           FullscreenFocusCanvas.loadClientLogoModel(param2, 112);
-          MembershipBenefitsArchiveState.a(param2, param3);
+          MembershipBenefitsArchiveState.loadStartupFinalFrameSlices(param2, param3);
           MonochromeRowCache.initializeLogoRasterization(-95);
           NoisePermutationCacheEntry.e(65536);
           WhirlpoolDigest.field_d = 0 - CreatureHitFlashAnimation.field_l;

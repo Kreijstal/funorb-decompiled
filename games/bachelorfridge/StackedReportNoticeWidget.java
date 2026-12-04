@@ -27,7 +27,7 @@ final class StackedReportNoticeWidget extends UiComponent {
 
     final void layoutStackedNotice(byte param0, int param1, int param2, int param3, int param4, int param5) {
         this.setBounds(param1, 31407, param4, param2, param5);
-        this.a(param3, (byte) -108);
+        this.layoutNoticeColumns(param3, (byte) -108);
         if (param0 != -42) {
           field_vb = true;
         }
@@ -56,7 +56,7 @@ final class StackedReportNoticeWidget extends UiComponent {
         }
     }
 
-    private final void a(int param0, byte param1) {
+    private final void layoutNoticeColumns(int param0, byte param1) {
         int var3 = 0;
         int var3Lifetime1;
         this.field_wb.setBounds(this.field_p, 31407, this.field_wb.measurePreferredWidth(-1), 0, 0);

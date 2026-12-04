@@ -311,12 +311,12 @@ public final class BachelorFridge extends NetworkGameClient {
             return;
           }
           if (!ZombiesSpecial.field_r) {
-            MaskBlendOperator.a(var2, -128);
+            MaskBlendOperator.paintClientProgressScreen(var2, -128);
             return;
           }
           if (!BattleUpdate.b(true)) {
             ArenaBasicsTutorialLesson.setLoadingStatus(SetFriendlyEffect.field_i, 100.0f, 116);
-            MaskBlendOperator.a(var2, -128);
+            MaskBlendOperator.paintClientProgressScreen(var2, -128);
             return;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -417,7 +417,7 @@ public final class BachelorFridge extends NetworkGameClient {
           if (null != MenuAndFriendRemovalState.field_c) {
             LinkTextWidget.loadGameInterfaceText((byte) 54, MenuAndFriendRemovalState.field_c);
             MenuAndFriendRemovalState.field_c = null;
-            TimedSpriteParticle.b(32);
+            TimedSpriteParticle.resetFrameTimingAndHistory(32);
           }
           FloatingTileNumberEffect.field_h = StackedReportNoticeWidget.createStartupResourceArchive(param0 + 98, 3);
           TextureRectangle.field_j = DiveBomberSpecial.createClientResourceArchive(5, false, false, -78, false);
@@ -1487,7 +1487,7 @@ public final class BachelorFridge extends NetworkGameClient {
           this.setLoadingProgress(84.9000015258789f, true);
           StatisticsBoundsAndArchiveErrors.a(0, 23);
           if (FridgeControlsTutorialLesson.field_l != null) {
-            RisingStatusIconEffect.d(-64);
+            RisingStatusIconEffect.initializeChatInterfaceAssets(-64);
             FlySpecial.a(FridgeControlsTutorialLesson.field_l, (byte) 2);
             CranberryAnimation.initializeBattleDefinitions(0);
             FridgeControlsTutorialLesson.field_l = null;
@@ -1497,7 +1497,7 @@ public final class BachelorFridge extends NetworkGameClient {
           if (null != FullHealAnimation.field_B) {
             this.draw((byte) 100);
             FullHealAnimation.field_B = null;
-            TimedSpriteParticle.b(32);
+            TimedSpriteParticle.resetFrameTimingAndHistory(32);
             return false;
           }
           this.setLoadingProgress(85.9000015258789f, true);
@@ -1507,7 +1507,7 @@ public final class BachelorFridge extends NetworkGameClient {
             if (SlidingFoodIcon.loadStartupMusicTracks(18)) {
               JaggrabDownloader.field_m = null;
             }
-            TimedSpriteParticle.b(32);
+            TimedSpriteParticle.resetFrameTimingAndHistory(32);
             return false;
           }
           this.setLoadingProgress(94.0999984741211f, true);
@@ -1539,7 +1539,7 @@ public final class BachelorFridge extends NetworkGameClient {
             if (FloatingTileNumberEffect.field_h != null) {
               FridgeLevelManifest.setChatHuffmanCodec((byte) 18, new HuffmanCodec(FloatingTileNumberEffect.field_h.getFileByName((byte) 123, "huffman", "")));
               FloatingTileNumberEffect.field_h = null;
-              TimedSpriteParticle.b(32);
+              TimedSpriteParticle.resetFrameTimingAndHistory(32);
               return false;
             }
             this.setLoadingProgress(99.69999694824219f, true);
@@ -1557,7 +1557,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 ClientModeAndKeyboardState.field_m = 0;
                 InterfaceFontState.setTargetFrameRate(50, -14350);
                 EmailUpdateMessages.playClientMusicTrack(26219, HazmatSpecial.field_p);
-                TimedSpriteParticle.b(32);
+                TimedSpriteParticle.resetFrameTimingAndHistory(32);
                 StatisticsBoundsAndArchiveErrors.a(0, 34);
                 CreatureOverlayEffect.checkCreatureOverlaySetupGuard(false);
                 break;
@@ -1635,7 +1635,7 @@ public final class BachelorFridge extends NetworkGameClient {
           TextureRectangle.field_j = null;
           BoardTile.field_b = null;
           ClamsSpecial.field_p = null;
-          TimedSpriteParticle.b(32);
+          TimedSpriteParticle.resetFrameTimingAndHistory(32);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1796,7 +1796,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 if (var3_ref_cfa == null) {
                   break;
                 }
-                ConfirmEmailLabelState.a(4, 122, var3_ref_cfa);
+                ConfirmEmailLabelState.enqueueAndSendResultSubmission(4, 122, var3_ref_cfa);
                 if (var8 != 0) {
                   decompiledFrameCompleted0 = false;
                   break;
@@ -1820,7 +1820,7 @@ public final class BachelorFridge extends NetworkGameClient {
                     if (IncomingGamePacketState.field_a == 14) {
                       StatusEffectInfo.a(true);
                       BattleScreenBase.initializeLobbyCollections(150, WeightedCacheEntry.roundUpPowerOfTwo(-58, 4), WeightedCacheEntry.roundUpPowerOfTwo(-51, 2000), 0, TileCaptureFlash.field_j, InsanoSauceAnimation.field_y.length, TimedSpriteParticle.d((byte) -104), StickySpecial.getContactsListWidget(true), 1024, NetworkGameClient.getLobbyGameListContent(96));
-                      MusicPatch.a(TextLayout.getLobbyContentWidget(31185), -83, TileCaptureFlash.c(-31068));
+                      MusicPatch.initializeSocialListContainers(TextLayout.getLobbyContentWidget(31185), -83, TileCaptureFlash.getSocialPanelContentWidget(-31068));
                       UiWidget.field_g = true;
                       AccountConfirmationAndInputState.field_b = true;
                       SliderTickRenderer.field_h = false;
@@ -1835,7 +1835,7 @@ public final class BachelorFridge extends NetworkGameClient {
                         FirstBattleTutorialLesson.clearOpenClientDialogs((byte) -83);
                         BattleCameraPanAnimation.clearChatHistory(13042);
                         if (FridgeViewProgressState.field_c == -3) {
-                          TileEffect.b((byte) -88);
+                          TileEffect.startFridgeTutorialSession((byte) -88);
                           FridgeViewProgressState.field_c = 0;
                         } else {
                           PasswordSubstringAndLoginState.field_d = false;

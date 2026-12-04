@@ -98,10 +98,10 @@ final class CreatureArtworkAndCatalogState extends LobbySpectateAndArchiveState 
           IncomingAnimation.layoutSlidingLobbyControls(param0 + 11100);
         }
         if (CreatureActionPanelState.field_p > 0) {
-          TabbedWidgetContainer.c(CreatureActionPanelState.field_p, false);
+          TabbedWidgetContainer.layoutLobbyTabTransition(CreatureActionPanelState.field_p, false);
         }
         if (!(FridgeFontState.field_m <= 0)) {
-          TabbedWidgetContainer.c(FridgeFontState.field_m, false);
+          TabbedWidgetContainer.layoutLobbyTabTransition(FridgeFontState.field_m, false);
         }
         if (param0 != -10901) {
           PacketBuffer var3 = (PacketBuffer) null;

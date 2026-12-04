@@ -464,7 +464,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_A.draw(false);
         }
         if (AccountRequestState.field_a) {
-          DiveBomberAnimation.b(true);
+          DiveBomberAnimation.drawCurrentTutorialHighlights(true);
         }
     }
 
@@ -637,7 +637,7 @@ final class BattleScreen extends BattleScreenBase {
               var6 = 480;
               var7 = 4 + CreatureProfileDialog.field_p;
               var8 = PointerYAndBoardTileState.field_m + 4;
-              ByteArrayPoolSupport.a(this.field_G[var3.creature.field_f].field_s.getAttackDamageMultiplier(var4, -5313), var7, var4, (byte) 74, var8, var5, var6);
+              ByteArrayPoolSupport.drawMoveTooltip(this.field_G[var3.creature.field_f].field_s.getAttackDamageMultiplier(var4, -5313), var7, var4, (byte) 74, var8, var5, var6);
             }
           }
         }

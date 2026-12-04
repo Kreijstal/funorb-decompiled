@@ -403,12 +403,12 @@ final class CreatureProfileDialog {
           var9 = field_p + 4;
           var10 = 4 + PointerYAndBoardTileState.field_m;
           if (param0) {
-            ByteArrayPoolSupport.a(BananarangEvent.field_s.field_g.getAttackDamageMultiplier(var6, -5313), var9, var6, (byte) 74, var10, var7Lifetime1, var8);
+            ByteArrayPoolSupport.drawMoveTooltip(BananarangEvent.field_s.field_g.getAttackDamageMultiplier(var6, -5313), var9, var6, (byte) 74, var10, var7Lifetime1, var8);
           }
         }
         if (this.field_m != null) {
           SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
-          this.field_m.a((byte) 85);
+          this.field_m.drawNoticeDialog((byte) 85);
         }
     }
 

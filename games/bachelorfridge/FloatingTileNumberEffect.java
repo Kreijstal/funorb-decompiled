@@ -19,7 +19,7 @@ final class FloatingTileNumberEffect extends TileEffect {
         return this.field_g.advanceAndCheckFinished(false);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void notifyBrowserResize(int param0, byte param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -59,7 +59,7 @@ final class FloatingTileNumberEffect extends TileEffect {
 
     public static void clearBootstrapWidgetReference(boolean param0) {
         if (param0) {
-          FloatingTileNumberEffect.a(126, (byte) -89);
+          FloatingTileNumberEffect.notifyBrowserResize(126, (byte) -89);
           field_h = null;
           return;
         }

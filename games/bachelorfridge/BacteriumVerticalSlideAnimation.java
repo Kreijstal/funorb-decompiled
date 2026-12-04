@@ -52,7 +52,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
             field_p = (String) null;
             return false;
           }
-          this.field_f.field_k = this.b(-102);
+          this.field_f.field_k = this.interpolateVerticalSlidePosition(-102);
         }
         if (param0) {
           return false;
@@ -68,7 +68,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
         return 40 * Math.abs(this.field_m) / 39;
     }
 
-    private final int b(int param0) {
+    private final int interpolateVerticalSlidePosition(int param0) {
         if (param0 <= -101) {
           return (int)((double)(this.field_g - 18) * this.field_j) + this.field_o;
         }

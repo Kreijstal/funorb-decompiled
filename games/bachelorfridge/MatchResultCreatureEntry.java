@@ -93,7 +93,7 @@ abstract class MatchResultCreatureEntry extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1, byte param2) {
+    final static void populateContactContextMenu(int param0, boolean param1, byte param2) {
         PlayerContextMenu var5 = null;
         String var6_ref_String = null;
         int var6 = 0;

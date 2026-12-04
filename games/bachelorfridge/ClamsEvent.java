@@ -143,7 +143,7 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final int[][] c(boolean param0) {
+    final int[][] createClamsAreaPattern(boolean param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;

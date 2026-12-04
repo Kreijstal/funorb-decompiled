@@ -5,7 +5,7 @@ final class TimedSpriteParticle extends BattleParticle {
     int field_s;
     int field_r;
 
-    final static void b(int param0) {
+    final static void resetFrameTimingAndHistory(int param0) {
         int var1_int = 0;
         int var2 = BachelorFridge.field_y;
         int var1_intLifetime1;
@@ -36,9 +36,9 @@ final class TimedSpriteParticle extends BattleParticle {
 
     final static UiComponent d(byte param0) {
         if (param0 != -104) {
-          TimedSpriteParticle.b(-95);
+          TimedSpriteParticle.resetFrameTimingAndHistory(-95);
         }
-        return InterfaceSpriteBounds.a((byte) 20);
+        return InterfaceSpriteBounds.getIgnoreListContentWidget((byte) 20);
     }
 
     static {

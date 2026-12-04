@@ -80,7 +80,7 @@ final class ClamsSpecial extends SpecialOrder {
             ClamsSpecial.releaseStatics(-73);
           }
           var4.field_q = this.field_k;
-          var23 = var4.c(false);
+          var23 = var4.createClamsAreaPattern(false);
           var6 = 17;
           var7 = 17;
           var8 = var6 - 1 >> 1;

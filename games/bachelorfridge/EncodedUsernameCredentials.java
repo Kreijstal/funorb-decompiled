@@ -13,10 +13,10 @@ class EncodedUsernameCredentials extends LoginCredentials {
         return DisableAnimation.field_x;
     }
 
-    final static boolean a(int param0, int param1, boolean param2, int param3, int param4, int param5, byte param6) {
+    final static boolean processLobbyOverlayInput(int param0, int param1, boolean param2, int param3, int param4, int param5, byte param6) {
         if (param6 > 43) {
           if (InvincibleAnimation.hasActiveChatOverlay((byte) -96)) {
-            InterfaceSpriteBounds.a(param1, param3, (byte) -66, param2);
+            InterfaceSpriteBounds.updatePanelOverlays(param1, param3, (byte) -66, param2);
             if (NetworkGameClient.field_u != null &&
               NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
               param2 = false;
@@ -28,9 +28,9 @@ class EncodedUsernameCredentials extends LoginCredentials {
           }
           return param2;
         }
-        EncodedUsernameCredentials.a(-115, -104, true, 1, -88, -103, (byte) -27);
+        EncodedUsernameCredentials.processLobbyOverlayInput(-115, -104, true, 1, -88, -103, (byte) -27);
         if (InvincibleAnimation.hasActiveChatOverlay((byte) -96)) {
-          InterfaceSpriteBounds.a(param1, param3, (byte) -66, param2);
+          InterfaceSpriteBounds.updatePanelOverlays(param1, param3, (byte) -66, param2);
           if (NetworkGameClient.field_u != null &&
             NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
             param2 = false;

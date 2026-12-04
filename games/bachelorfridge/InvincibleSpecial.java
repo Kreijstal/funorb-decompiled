@@ -15,7 +15,7 @@ final class InvincibleSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static IndexedSprite b(int param0) {
+    final static IndexedSprite buildFirstIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(LobbyRosterPanel.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], BananarangAnimation.field_P[0], LoginIdentifierType.field_f);
         if (param0 == -32124) {
           CreaturePartAnimationReference.releaseStatics(-18073);
@@ -27,7 +27,7 @@ final class InvincibleSpecial extends SpecialOrder {
     }
 
     final static int[] c(int param0) {
-        if (ChangeAllCreaturesHealthEffect.d((byte) 80)) {
+        if (ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 80)) {
           return null;
         }
         if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {

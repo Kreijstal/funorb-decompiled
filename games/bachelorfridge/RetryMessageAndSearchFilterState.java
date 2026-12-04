@@ -41,7 +41,7 @@ class RetryMessageAndSearchFilterState {
     }
 
     final static String getCurrentTutorialInstruction(int param0) {
-        if (ChangeAllCreaturesHealthEffect.d((byte) 116)) {
+        if (ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 116)) {
           return null;
         }
         if (param0 <= 92) {

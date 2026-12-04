@@ -16,7 +16,7 @@ final class SetTileTerrainEffect extends EventEffect {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int lookupCatalogLabelIndex(int param0, int param1) {
         String var2 = TextInputWidget.field_E[param1][5];
         var2 = var2.toLowerCase();
         var2 = var2.trim();

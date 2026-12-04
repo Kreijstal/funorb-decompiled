@@ -84,7 +84,7 @@ class BacteriumAnimation extends IntrusiveNode {
             stackIn_6_0 = FridgeFontState.field_m;
           }
           stackIn_9_1 = !(param1);
-          TabbedWidgetContainer.c(stackIn_6_0, stackIn_9_1);
+          TabbedWidgetContainer.layoutLobbyTabTransition(stackIn_6_0, stackIn_9_1);
           BitPacketBuffer.field_n.layoutLobbyTabPanel(0, DisableMoveSlotEffect.field_i.field_p - 42, 0, DisableMoveSlotEffect.field_i.field_sb, (byte) 99);
           StampedeSpecial.field_t.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, ByteStorage.field_f.field_sb, 0, 0);
           stackIn_11_0 = FlirtEvent.field_t;
@@ -208,7 +208,7 @@ class BacteriumAnimation extends IntrusiveNode {
           ArchiveIndex.field_q.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
           CreatureMovementDefinition.field_o.setBounds(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
           FloatingNotice.field_h.setBounds(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);
-          RageEvent.e(0);
+          RageEvent.layoutLobbyRosterScrollPane(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

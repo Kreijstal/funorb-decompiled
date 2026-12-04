@@ -20,7 +20,7 @@ final class IntPoint {
           if (param2 != 0) {
             IntPoint.findTrackedStatusBitIndex((byte) -31, -21);
           }
-          stackIn_6_0 = InvincibleSpecial.b(param2 - 32124);
+          stackIn_6_0 = InvincibleSpecial.buildFirstIndexedSprite(param2 - 32124);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

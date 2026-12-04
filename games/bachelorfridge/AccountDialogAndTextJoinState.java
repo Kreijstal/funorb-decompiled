@@ -83,7 +83,7 @@ final class AccountDialogAndTextJoinState {
 
     final static void a(boolean param0, boolean param1) {
         LabeledWidgetContainer.field_L = param1 ? true : false;
-        LabeledWidgetContainer.a(320, 8, param0, LinkTextWidget.field_D, 2, 8, (LinkTextWidget.field_D.field_v + LinkTextWidget.field_D.field_B) * 3 / 2, (Sprite[]) null, LinkTextWidget.field_D.field_v, (byte) 91, 240, (Sprite[]) null);
+        LabeledWidgetContainer.configureClientUiTheme(320, 8, param0, LinkTextWidget.field_D, 2, 8, (LinkTextWidget.field_D.field_v + LinkTextWidget.field_D.field_B) * 3 / 2, (Sprite[]) null, LinkTextWidget.field_D.field_v, (byte) 91, 240, (Sprite[]) null);
         if (null != GameOptionValueList.field_c) {
           DiveBomberEvent.field_r.requestCursorVisibility((java.awt.Component) ((Object) GameOptionValueList.field_c), false, 127);
         }

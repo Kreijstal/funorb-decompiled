@@ -48,7 +48,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         ChatComposerAndPacketNode.updateChatComposerPanel(param1, param2, -1, param3, var7, param5, param6, param0);
     }
 
-    final void a(int param0, PlatformTaskDispatcher param1) {
+    final void exitFullscreenAndDisposeWindow(int param0, PlatformTaskDispatcher param1) {
         try {
           int var3_int = 80 / ((-61 - param0) / 41);
           DoughnutDropAnimation.exitFullscreenAndDisposeFrame(-110, param1, this.field_g);

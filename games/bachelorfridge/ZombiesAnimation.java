@@ -52,7 +52,7 @@ final class ZombiesAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void checkZombiesAnimationGuard(byte param0) {
         if (param0 < 83) {
           this.isFinished((byte) 86);
         }
@@ -69,7 +69,7 @@ final class ZombiesAnimation extends EventAnimation {
           return false;
         }
         int var2 = 125 % ((71 - param0) / 47);
-        this.e((byte) 107);
+        this.checkZombiesAnimationGuard((byte) 107);
         return true;
     }
 

@@ -160,7 +160,7 @@ class CreatureAttackAnimation extends AnimationNode {
                   }
                 }
                 var6Lifetime1 = var4_ref.field_f;
-                HoveringStatusVisual.a(1220394217, var16.field_o.field_e);
+                HoveringStatusVisual.playCreatureSoundVariant(1220394217, var16.field_o.field_e);
                 var11_int = ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(112, this.field_k.moveId))).field_s;
                 if (this.field_k.field_p == 31) {
                   var11_int = 0;
@@ -236,7 +236,7 @@ class CreatureAttackAnimation extends AnimationNode {
           var4 = this.field_k.creature.resolveCreature(72, this.field_l.field_h);
           var5 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
           this.field_l.field_s.centerBoardOnTile((byte) -57, var4.tileY, var4.tileX);
-          var6 = LobbyRosterPanel.c(var8_ref.field_n, -26684) + 12;
+          var6 = LobbyRosterPanel.getCreatureSoundDuration(var8_ref.field_n, -26684) + 12;
           if (var6 >= 100) {
             var6 = 99;
           }

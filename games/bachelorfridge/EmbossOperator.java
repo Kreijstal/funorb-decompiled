@@ -256,7 +256,7 @@ final class EmbossOperator extends TextureOperator {
         this.field_o = 3216;
     }
 
-    private final void e(byte param0) {
+    private final void computeEmbossLightDirection(byte param0) {
         double var2 = Math.cos((double)((float)this.field_o / 4096.0f));
         this.field_p[0] = (int)(var2 * Math.sin((double)((float)this.field_q / 4096.0f)) * 4096.0);
         this.field_p[1] = (int)(var2 * Math.cos((double)((float)this.field_q / 4096.0f)) * 4096.0);
@@ -278,7 +278,7 @@ final class EmbossOperator extends TextureOperator {
           Sprite var3 = (Sprite) null;
           EmbossOperator.a(90, (byte) 41, -54, -20, 63, (Sprite) null);
         }
-        this.e((byte) -97);
+        this.computeEmbossLightDirection((byte) -97);
     }
 
     static {

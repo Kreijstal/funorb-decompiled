@@ -40,7 +40,7 @@ final class DiveBomberSpecial extends SpecialOrder {
           var6 = 17;
           var7 = -1 + var5 >> 1;
           var8 = var6 - 1 >> 1;
-          var23 = var4.d((byte) 27);
+          var23 = var4.createDiveBomberAreaPattern((byte) 27);
           var10 = var19.tileX;
           var11 = var19.tileY;
           for (var12 = 0; var5 > var12; var12++) {

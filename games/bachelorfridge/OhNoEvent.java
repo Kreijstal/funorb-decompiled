@@ -10,7 +10,7 @@ final class OhNoEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final int[][] d(byte param0) {
+    final int[][] getEmptyOhNoAreaPattern(byte param0) {
         if (param0 != 2) {
           OhNoEvent.d(-82);
           return (int[][]) null;

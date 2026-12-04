@@ -99,7 +99,7 @@ final class TabbedWidgetContainer extends UiComponent {
         }
     }
 
-    final static void c(int param0, boolean param1) {
+    final static void layoutLobbyTabTransition(int param0, boolean param1) {
         int var2 = (FullscreenFocusCanvas.field_b - 640) / 2;
         int var3 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var4 = var3 - param0 * param0;

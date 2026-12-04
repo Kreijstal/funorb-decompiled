@@ -244,7 +244,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void fillRasterSpanBetweenEndpoints(int param0, int param1, int param2, int param3, int param4) {
         int var5 = 0;
         int var5Lifetime1;
         if (param0 <= param4) {
@@ -302,7 +302,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           field_r = null;
           return;
         }
-        NoEffectSpecialEvent.a(34, -45, 26, 51, -47);
+        NoEffectSpecialEvent.fillRasterSpanBetweenEndpoints(34, -45, 26, 51, -47);
         field_q = null;
         field_s = null;
         field_r = null;

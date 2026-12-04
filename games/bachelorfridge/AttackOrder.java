@@ -167,7 +167,7 @@ final class AttackOrder extends CreatureOrder {
         }
     }
 
-    private final AttackEvent a(boolean param0, boolean param1, boolean param2, int param3) {
+    private final AttackEvent createTypedAttackEvent(boolean param0, boolean param1, boolean param2, int param3) {
         if (((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(param3 ^ -366, this.moveId))).field_p == 3) {
           return (AttackEvent) ((Object) new ChargeAttackEvent(this.moveId, this.creature, this.field_j, param0, param2, param1, 0));
         }
@@ -203,7 +203,7 @@ final class AttackOrder extends CreatureOrder {
         try {
           var10 = this.creature.resolveCreature(44, param0);
           if (9 == var10.statusId) {
-            stackIn_4_0 = this.a(true, false, true, param1 ^ -278);
+            stackIn_4_0 = this.createTypedAttackEvent(true, false, true, param1 ^ -278);
             return (CreatureEvent) ((Object) stackIn_4_0);
           }
           if (param1 != 3) {
@@ -211,12 +211,12 @@ final class AttackOrder extends CreatureOrder {
             this.writeOrderPayload(-51, (PacketBuffer) null);
           }
           if (2 == var10.statusId) {
-            stackIn_10_0 = this.a(true, false, true, param1 - 282);
+            stackIn_10_0 = this.createTypedAttackEvent(true, false, true, param1 - 282);
             return (CreatureEvent) ((Object) stackIn_10_0);
           }
           if (11 == var10.statusId &&
             50 < DiveBomberAnimation.nextIntBelowBound(100, param0.field_w, -2147483648)) {
-            stackIn_15_0 = this.a(false, true, true, -279);
+            stackIn_15_0 = this.createTypedAttackEvent(false, true, true, -279);
             return (CreatureEvent) ((Object) stackIn_15_0);
           }
           var4 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-107, this.moveId));
@@ -249,7 +249,7 @@ final class AttackOrder extends CreatureOrder {
             var5 = new TargetedAttackEvent(this.moveId, this.creature, this.field_j, var6Lifetime1, false, false, false, false);
           }
           if (var5 == null) {
-            var5 = this.a(false, false, false, -279);
+            var5 = this.createTypedAttackEvent(false, false, false, -279);
           }
           this.a(param1 ^ 94, ((AttackEvent) (var5)).field_o, param0);
           stackIn_36_0 = var5;

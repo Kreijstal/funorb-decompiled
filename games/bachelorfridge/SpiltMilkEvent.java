@@ -37,10 +37,10 @@ final class SpiltMilkEvent extends SpecialEvent {
               var3 = var3 + param1;
             }
             DamageTileEffect.logClientError((byte) -86, var3);
-            var7 = BrickPatternOperator.a(param0 - 19385, var3, ":", "%3a");
-            var8 = BrickPatternOperator.a(-19384, var7, "@", "%40");
-            var9 = BrickPatternOperator.a(param0 - 19385, var8, "&", "%26");
-            var10 = BrickPatternOperator.a(-19384, var9, "#", "%23");
+            var7 = BrickPatternOperator.replaceSubstringOccurrences(param0 - 19385, var3, ":", "%3a");
+            var8 = BrickPatternOperator.replaceSubstringOccurrences(-19384, var7, "@", "%40");
+            var9 = BrickPatternOperator.replaceSubstringOccurrences(param0 - 19385, var8, "&", "%26");
+            var10 = BrickPatternOperator.replaceSubstringOccurrences(-19384, var9, "#", "%23");
             if (BoxBlurOperator.field_m == null) {
               return;
             }

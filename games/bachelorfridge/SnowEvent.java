@@ -98,13 +98,13 @@ final class SnowEvent extends SpecialEvent {
         try {
           int var3_int = 22 / ((param1 - 12) / 35);
           this.applySpecialEventUpdates(param0, (byte) -2);
-          param0.applyTerrainToTileMask(0, this.field_r, this.field_s, true, this.d(1), 27);
+          param0.applyTerrainToTileMask(0, this.field_r, this.field_s, true, this.createSnowAreaPattern(1), 27);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ak.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final int[][] d(int param0) {
+    final int[][] createSnowAreaPattern(int param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;

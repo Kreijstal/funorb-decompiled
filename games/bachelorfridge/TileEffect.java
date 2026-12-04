@@ -17,7 +17,7 @@ abstract class TileEffect {
         field_a = null;
     }
 
-    final static void b(byte param0) {
+    final static void startFridgeTutorialSession(byte param0) {
         if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           StandardContentDialog.field_fb.writeCipheredByte(78, (byte) 109);
           MatchingFieldValidator.field_j = true;
@@ -40,7 +40,7 @@ abstract class TileEffect {
     void attachTileEffect(int param0) {
         int var3 = BachelorFridge.field_y;
         if (param0 != 0) {
-          TileEffect.b((byte) 107);
+          TileEffect.startFridgeTutorialSession((byte) 107);
         }
         TileEffect var2 = this.field_e.field_D[this.field_d][this.field_c];
         if (var2 == null) {

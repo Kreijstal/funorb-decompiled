@@ -80,7 +80,7 @@ final class LobbyOptionWidget extends UiComponent {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, Sprite param6, int param7, int param8) {
         try {
           if (param1 >= -90) {
-            LobbyOptionWidget.a(11, (byte) 124, -90, -102);
+            LobbyOptionWidget.packRasterColorChannels(11, (byte) 124, -90, -102);
           }
           PacketBuffer.a(0, param6, 0, (byte) -4, 0, param0, param7, 0, param2, 0, param4, SoftwareRasterizer.field_e, param5, param6.field_v, param3, param8, 0);
         } catch (RuntimeException runtimeException) {
@@ -289,7 +289,7 @@ final class LobbyOptionWidget extends UiComponent {
         }
     }
 
-    final static int a(int param0, byte param1, int param2, int param3) {
+    final static int packRasterColorChannels(int param0, byte param1, int param2, int param3) {
         int var4 = 23 / ((18 - param1) / 44);
         return param0 << 16 & 16766326 | (1409286399 & param3) << 8 | 255 & param2;
     }

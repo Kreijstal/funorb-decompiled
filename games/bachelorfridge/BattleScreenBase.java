@@ -113,7 +113,7 @@ class BattleScreenBase {
           return;
         }
         FridgeViewProgressState.field_c = 0;
-        TileEffect.b((byte) -88);
+        TileEffect.startFridgeTutorialSession((byte) -88);
         if (param0 == 8) {
           return;
         }

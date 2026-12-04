@@ -46,7 +46,7 @@ final class Bzip2State {
         return EdgeDetectOperator.field_l;
     }
 
-    final static void b(int param0) {
+    final static void increaseSoundEffectsVolume(int param0) {
         int var1 = 0;
         if (DelayedGamePacket.field_k < 224) {
           var1 = DelayedGamePacket.field_k % 32;
@@ -84,7 +84,7 @@ final class Bzip2State {
         try {
           var2_int = param1.length();
           if (param0 != 18019) {
-            Bzip2State.b(-42);
+            Bzip2State.increaseSoundEffectsVolume(-42);
           }
           var3 = new byte[var2_int];
           for (var4 = 0; var4 < var2_int; var4++) {

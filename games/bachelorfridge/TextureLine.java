@@ -60,8 +60,8 @@ final class TextureLine extends TextureShape {
         this.field_h = param1;
     }
 
-    final static void b(byte param0) {
-        RemoveDefeatedCreatureEffect.field_i = ChangeHealthAndStatusEffect.a(5);
+    final static void initializeRootInterfaceAndLoginDialog(byte param0) {
+        RemoveDefeatedCreatureEffect.field_i = ChangeHealthAndStatusEffect.getDefaultAccountWidgetStyle(5);
         if (param0 != 113) {
           return;
         }

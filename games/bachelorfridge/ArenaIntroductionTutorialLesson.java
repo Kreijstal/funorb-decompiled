@@ -32,7 +32,7 @@ final class ArenaIntroductionTutorialLesson extends TutorialLesson {
           } else {
             if (param0 == 18 &&
               this.field_e >= 1) {
-              ShieldSpecial.b(param1 + 23548);
+              ShieldSpecial.advanceFridgeTutorialLesson(param1 + 23548);
             }
           }
         } else {
@@ -45,7 +45,7 @@ final class ArenaIntroductionTutorialLesson extends TutorialLesson {
           }
           if (PasswordEmailWarningState.a(true) &&
             this.isLessonComplete((byte) 95)) {
-            ShieldSpecial.b(23621);
+            ShieldSpecial.advanceFridgeTutorialLesson(23621);
           }
         }
         if (param1 == 73) {

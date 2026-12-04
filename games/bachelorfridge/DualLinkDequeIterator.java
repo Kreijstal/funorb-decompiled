@@ -16,7 +16,7 @@ final class DualLinkDequeIterator implements Iterator {
         this.field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void initializeSoundNameIndex(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

@@ -86,7 +86,7 @@ final class QuickChatMenu extends UiComponent {
                 HomingMissileEvent.a(113, var6, param0, 1);
               }
               var8 = (String) null;
-              PetAttackSpecial.a(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
+              PetAttackSpecial.writeChatMessageRequest(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
               TemporaryTileEffectAndLobbyState.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, ChatComposerState.field_d, var5, AlternateUsernameCredentials.field_k);
               OhNoAnimation.closeQuickChatMenu(-26);
               FloatingNotice.resetLobbyRequestThrottle(true);
@@ -96,7 +96,7 @@ final class QuickChatMenu extends UiComponent {
             this.positionAnimatedMenuRows(0, false);
             this.field_xb = param1;
             this.field_Eb = this.field_Hb[this.field_xb];
-            ReportAbusePanel.a(this.field_Eb, (byte) 59);
+            ReportAbusePanel.addQuickChatMenuItem(this.field_Eb, (byte) 59);
             this.field_Eb.positionAnimatedMenuRows(12, false);
           }
         }

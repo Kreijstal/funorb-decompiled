@@ -5,7 +5,7 @@ final class MembershipBenefitsArchiveState extends LobbySpectateAndArchiveState 
     static ResourceArchive field_l;
     static int field_m;
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, boolean param1) {
         Sprite var2 = new Sprite(param0.getFileByName((byte) 123, "", "final_frame.jpg"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
         int var3 = var2.field_q;
         int var4 = var2.field_p;

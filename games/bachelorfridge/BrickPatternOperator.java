@@ -306,12 +306,12 @@ final class BrickPatternOperator extends TextureOperator {
         this.b(true);
     }
 
-    final static String a(int param0, String param1, String param2, String param3) {
+    final static String replaceSubstringOccurrences(int param0, String param1, String param2, String param3) {
         int var5 = BachelorFridge.field_y;
         int var4 = param1.indexOf(param2);
         if (param0 != -19384) {
           String var6 = (String) null;
-          BrickPatternOperator.a(7, (String) null, (String) null, (String) null);
+          BrickPatternOperator.replaceSubstringOccurrences(7, (String) null, (String) null, (String) null);
         }
         while (-1 != var4) {
           param1 = param1.substring(0, var4) + param3 + param1.substring(var4 + param2.length());

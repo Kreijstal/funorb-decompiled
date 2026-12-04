@@ -31,7 +31,7 @@ final class MoveCreatureEffect extends EventEffect {
             for (var5 = 0; var4.length > var5; var5++) {
               var4[var5] = SocketArchiveNetworkClient.a(var5 + 2, (byte) 107, var2_int);
             }
-            HailSpecial.a(var4, var3, 0);
+            HailSpecial.defineMenuPageLayout(var4, var3, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

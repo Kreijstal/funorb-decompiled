@@ -10,7 +10,7 @@ class FramedMessageDialog {
     int field_d;
     private UiComponent field_e;
 
-    final static void c(int param0) {
+    final static void initializeLowercaseCatalogLookup(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -51,7 +51,7 @@ class FramedMessageDialog {
         try {
           DualLinkNode.field_f = new IntrusiveNodeHashTable(64);
           if (param0 >= -10) {
-            FramedMessageDialog.c(56);
+            FramedMessageDialog.initializeLowercaseCatalogLookup(56);
           }
           for (var1_int = 0; FridgeRouteNode.field_i.length > var1_int; var1_int++) {
             DualLinkNode.field_f.put((long)FridgeRouteNode.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new IntegerValueNode(var1_int));

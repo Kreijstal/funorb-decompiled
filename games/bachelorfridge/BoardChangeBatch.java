@@ -5,12 +5,12 @@ final class BoardChangeBatch extends BattleUpdate {
     static AudioOutput field_l;
     IntrusiveDeque field_k;
 
-    final void a(BoardChange param0, byte param1) {
+    final void enqueueBoardChange(BoardChange param0, byte param1) {
         try {
           this.field_k.addLast(param0, true);
           if (param1 <= 37) {
             BoardChange var4 = (BoardChange) null;
-            this.a((BoardChange) null, (byte) -11);
+            this.enqueueBoardChange((BoardChange) null, (byte) -11);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -37,7 +37,7 @@ final class BoardChangeBatch extends BattleUpdate {
             return;
           }
           var5 = (BoardChange) null;
-          this.a((BoardChange) null, (byte) 97);
+          this.enqueueBoardChange((BoardChange) null, (byte) 97);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

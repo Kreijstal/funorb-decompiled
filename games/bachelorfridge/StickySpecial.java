@@ -11,7 +11,7 @@ final class StickySpecial extends SpecialOrder {
         return LobbyRosterPanel.getContactListRowsWidget((byte) -15);
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, PlatformTaskDispatcher param4, int param5, java.awt.Component param6, MidiPcmStream param7) {
+    final static void initializeClientAudioOutputs(int param0, int param1, int param2, boolean param3, PlatformTaskDispatcher param4, int param5, java.awt.Component param6, MidiPcmStream param7) {
         try {
           AudioOutput.configure(param0, param3, 10);
           BoardChangeBatch.field_l = AudioOutput.createOutput(param4, param6, 0, param1);

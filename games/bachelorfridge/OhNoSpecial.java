@@ -39,7 +39,7 @@ final class OhNoSpecial extends SpecialOrder {
         int var6;
         var6 = 26 % ((param2 - 38) / 47);
         if (param0 == param1) {
-          TileSpriteRevealEffect.a(param3, param4, param1, false, param5);
+          TileSpriteRevealEffect.fillClippedCircle(param3, param4, param1, false, param5);
         } else {
           if (param4 - param1 < DualLinkNode.field_l) {
             GameConnectionBootstrap.fillClippedEllipseInRasterRows(param0, param5, param3, param1, (byte) -115, param4);

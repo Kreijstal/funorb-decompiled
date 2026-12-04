@@ -32,7 +32,7 @@ final class TileSpriteRevealEffect extends TileEffect {
         field_k = null;
         field_i = null;
         if (param0 != 60) {
-          TileSpriteRevealEffect.a(18, -71, 96, true, -18);
+          TileSpriteRevealEffect.fillClippedCircle(18, -71, 96, true, -18);
         }
     }
 
@@ -59,7 +59,7 @@ final class TileSpriteRevealEffect extends TileEffect {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4) {
+    final static void fillClippedCircle(int param0, int param1, int param2, boolean param3, int param4) {
         if (param3) {
           return;
         }

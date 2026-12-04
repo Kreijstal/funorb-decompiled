@@ -47,7 +47,7 @@ final class ClamsAnimation extends EventAnimation {
         var2 = var8;
         var3 = this.screen.field_h;
         this.field_w.creature.resolveCreature(90, this.screen.field_h);
-        this.field_w.c(false);
+        this.field_w.createClamsAreaPattern(false);
         for (var4 = param0; this.field_w.field_r.length > var4; var4++) {
           var5 = this.field_w.field_r[var4][0];
           var6 = this.field_w.field_r[var4][1];

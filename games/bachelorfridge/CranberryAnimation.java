@@ -55,7 +55,7 @@ final class CranberryAnimation extends EventAnimation {
     }
 
     final static void initializeBattleDefinitions(int param0) {
-        AttackUpAllEvent.e((byte) 113);
+        AttackUpAllEvent.initializeCreatureTables((byte) 113);
         if (param0 != 0) {
           field_v = (Sprite[]) null;
           DefaultWidgetRenderer.registerBoardTileDefinitions(16);

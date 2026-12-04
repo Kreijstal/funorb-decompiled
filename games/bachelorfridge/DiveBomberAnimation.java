@@ -54,7 +54,7 @@ final class DiveBomberAnimation extends EventAnimation {
         if (param0 != -60) {
           return;
         }
-        this.field_v.d((byte) 27);
+        this.field_v.createDiveBomberAreaPattern((byte) 27);
         DoughnutDropAnimation var3 = new DoughnutDropAnimation(this.screen, var2.tileX, var2.tileY);
         ((TileEffect) ((Object) var3)).attachTileEffect(0);
     }
@@ -111,8 +111,8 @@ final class DiveBomberAnimation extends EventAnimation {
         return new AccountRequestField(StatisticsBoundsAndArchiveErrors.a(true), SleepAnimation.e(1071140296));
     }
 
-    final static void b(boolean param0) {
-        if (!ChangeAllCreaturesHealthEffect.d((byte) 54) &&
+    final static void drawCurrentTutorialHighlights(boolean param0) {
+        if (!ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 54) &&
           MatchResultCreatureEntry.field_h[CreatureType.field_n] != null) {
           MatchResultCreatureEntry.field_h[CreatureType.field_n].drawTutorialHighlights((byte) 106);
         }
@@ -123,7 +123,7 @@ final class DiveBomberAnimation extends EventAnimation {
           EmailLoginLabelState.field_b) {
           GameChatAndStarterMenuState.field_l.drawBoardMessagePanel((byte) 19);
         }
-        if (!ChangeAllCreaturesHealthEffect.d((byte) 81)) {
+        if (!ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 81)) {
           if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
             ImageProducerRasterBuffer.field_h.drawBoardMessagePanel((byte) 19);
           }

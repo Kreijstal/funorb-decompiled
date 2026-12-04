@@ -16,7 +16,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
           }
           DirectionalCreatureParticleSweep.field_m.setValidationResponse(false, param1 ^ -1537021683);
           StampedeAnimation.loadCommonInterfaceArtwork(param2, param3, 111, param4);
-          TextureLine.b((byte) 113);
+          TextureLine.initializeRootInterfaceAndLoginDialog((byte) 113);
           FridgeScreen.field_p = GameClock.field_a;
           ReportAbusePanel.field_G = GameClock.field_a;
         } catch (RuntimeException runtimeException) {

@@ -100,14 +100,14 @@ final class CreatureStatusEffectEntry extends IntrusiveNode {
         }
     }
 
-    final void b(boolean param0) {
+    final void incrementStatusEffectCount(boolean param0) {
         this.field_f = this.field_f + 1;
         if (!param0) {
           field_g = (String[]) null;
         }
     }
 
-    final void c(byte param0) {
+    final void decrementStatusEffectCount(byte param0) {
         this.field_f = this.field_f - 1;
         int var2 = 66 / ((param0 + 69) / 55);
     }

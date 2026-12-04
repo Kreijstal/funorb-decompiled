@@ -70,7 +70,7 @@ final class TileCaptureFlash extends TileEffect {
         }
     }
 
-    final static UiComponent c(int param0) {
+    final static UiComponent getSocialPanelContentWidget(int param0) {
         if (param0 != -31068) {
           return (UiComponent) null;
         }

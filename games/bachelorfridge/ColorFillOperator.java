@@ -163,7 +163,7 @@ final class ColorFillOperator extends TextureOperator {
         if (CreatureType.field_n <= 5) {
           FontColorPalette.field_a = false;
         }
-        if (ChangeAllCreaturesHealthEffect.d((byte) 54)) {
+        if (ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 54)) {
           AccountRequestState.field_a = false;
         } else {
           MatchResultCreatureEntry.field_h[CreatureType.field_n].resetLessonProgress(108);

@@ -25,7 +25,7 @@ final class ChangeAllCreaturesHealthEffect extends EventEffect {
         this.field_f = param0;
     }
 
-    final static boolean d(byte param0) {
+    final static boolean isFridgeTutorialComplete(byte param0) {
         if (param0 < 44) {
           field_i = (String) null;
         }
@@ -47,7 +47,7 @@ final class ChangeAllCreaturesHealthEffect extends EventEffect {
         var7 = BachelorFridge.field_y;
         try {
           if (param2 != 12) {
-            ChangeAllCreaturesHealthEffect.d((byte) 28);
+            ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 28);
           }
           for (var4_int = 0; var4_int < param1.width; var4_int++) {
             for (var5 = 0; var5 < param1.height; var5++) {

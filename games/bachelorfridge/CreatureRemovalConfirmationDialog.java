@@ -56,7 +56,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           var17 = SoftwareRasterizer.field_e;
           if (param2 > -53) {
             var10 = (String) null;
-            CreatureRemovalConfirmationDialog.a((String) null, -16);
+            CreatureRemovalConfirmationDialog.applyRequestedDisplayName((String) null, -16);
           }
           GameOptionValueList.field_a = new Sprite(10, 14);
           GameOptionValueList.field_a.bindAsRenderTarget();
@@ -176,13 +176,13 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         }
     }
 
-    final static void a(String param0, int param1) {
+    final static void applyRequestedDisplayName(String param0, int param1) {
         try {
           DirectionalCreatureSpriteReveal.setPendingDisplayName(param0, (byte) 92);
           HorizontalGradientOperator.a(false, LoginBrowserState.field_m, false);
           if (param1 > -81) {
             String var3 = (String) null;
-            CreatureRemovalConfirmationDialog.a((String) null, -56);
+            CreatureRemovalConfirmationDialog.applyRequestedDisplayName((String) null, -56);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gaa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -201,7 +201,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         field_i = null;
         if (param0 != 350) {
           String var2 = (String) null;
-          CreatureRemovalConfirmationDialog.a((String) null, -96);
+          CreatureRemovalConfirmationDialog.applyRequestedDisplayName((String) null, -96);
         }
     }
 

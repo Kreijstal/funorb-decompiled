@@ -216,7 +216,7 @@ final class SnowAnimation extends EventAnimation {
         CreaturePartAnimationReference.findMoveDefinitionById(-32, this.field_v.moveId);
         var17 = this.screen.field_h;
         this.field_v.creature.resolveCreature(123, this.screen.field_h);
-        var20 = this.field_v.d(1);
+        var20 = this.field_v.createSnowAreaPattern(1);
         var4 = this.field_v.field_r;
         var5 = this.field_v.field_s;
         this.addChild(param0 ^ -27844, new ActorAnimation(this.screen, var4, var5));

@@ -67,7 +67,7 @@ final class MusicVolumeAndLocalizedStartupState {
           }
           stackIn_5_0 = CreatureActionPanelState.field_p;
           stackIn_6_1 = !(param0);
-          TabbedWidgetContainer.c(stackIn_5_0, stackIn_6_1);
+          TabbedWidgetContainer.layoutLobbyTabTransition(stackIn_5_0, stackIn_6_1);
           if (null != EffectBatch.field_n) {
             PlayerContextMenu.field_i.field_p = 0;
             var15 = PlayerContextMenu.field_i;

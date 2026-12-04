@@ -12,13 +12,13 @@ final class ShieldSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static void b(int param0) {
+    final static void advanceFridgeTutorialLesson(int param0) {
         CreatureType.field_n = CreatureType.field_n + 1;
         DefaultWidgetRenderer.setFridgeTutorialProgress(8, CreatureType.field_n);
         if (param0 != 23621) {
           return;
         }
-        if (ChangeAllCreaturesHealthEffect.d((byte) 119)) {
+        if (ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 119)) {
           EmailLoginLabelState.field_b = false;
           AccountRequestState.field_a = false;
           return;
@@ -51,7 +51,7 @@ final class ShieldSpecial extends SpecialOrder {
         try {
           var9 = this.creature.resolveCreature(32, param0);
           if (param1 != 3) {
-            ShieldSpecial.b(51);
+            ShieldSpecial.advanceFridgeTutorialLesson(51);
           }
           var4 = new ShieldEvent(this.moveId, new CreatureRef(var9));
           for (var5 = 0; var5 < param0.width; var5++) {

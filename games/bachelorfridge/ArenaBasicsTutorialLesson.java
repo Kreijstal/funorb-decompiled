@@ -55,7 +55,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                 }
                 if (PasswordEmailWarningState.a(true) &&
                   this.isLessonComplete((byte) 95)) {
-                  ShieldSpecial.b(23621);
+                  ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 }
               }
             } else {
@@ -82,7 +82,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                 }
                 if (PasswordEmailWarningState.a(true) &&
                   this.isLessonComplete((byte) 95)) {
-                  ShieldSpecial.b(23621);
+                  ShieldSpecial.advanceFridgeTutorialLesson(23621);
                   if (param1 != 73) {
                     field_o = (java.awt.Color) null;
                   }
@@ -92,7 +92,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
             }
           } else {
             if (this.field_e == 1) {
-              ShieldSpecial.b(param1 ^ 23564);
+              ShieldSpecial.advanceFridgeTutorialLesson(param1 ^ 23564);
             } else {
               if (param0 != 40) {
                 if (param0 == 34) {
@@ -109,7 +109,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                   }
                   if (PasswordEmailWarningState.a(true) &&
                     this.isLessonComplete((byte) 95)) {
-                    ShieldSpecial.b(23621);
+                    ShieldSpecial.advanceFridgeTutorialLesson(23621);
                   }
                 }
               } else {
@@ -131,7 +131,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                     }
                     if (PasswordEmailWarningState.a(true) &&
                       this.isLessonComplete((byte) 95)) {
-                      ShieldSpecial.b(23621);
+                      ShieldSpecial.advanceFridgeTutorialLesson(23621);
                     }
                   }
                 }

@@ -77,7 +77,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
             this.hideTutorialTip((byte) 112);
             if (PasswordEmailWarningState.a(true) &&
               this.isLessonComplete((byte) 95)) {
-              ShieldSpecial.b(param1 + 23548);
+              ShieldSpecial.advanceFridgeTutorialLesson(param1 + 23548);
             }
           }
         }
@@ -142,7 +142,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
           }
           var3 = (InterfaceFrameSprites.toUnsignedByte(16777088, (byte) -36) - InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -45)) / 50;
           for (var4 = 0; var4 < 50; var4++) {
-            ByteArrayPoolSupport.field_b[var4] = LobbyOptionWidget.a(SetFriendlyEffect.getRedComponent(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -21), UiNode.getGreenComponent(-127, 16711680) + var4 * var2);
+            ByteArrayPoolSupport.field_b[var4] = LobbyOptionWidget.packRasterColorChannels(SetFriendlyEffect.getRedComponent(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -21), UiNode.getGreenComponent(-127, 16711680) + var4 * var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

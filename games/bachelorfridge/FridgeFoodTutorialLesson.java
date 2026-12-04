@@ -114,7 +114,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
             0 != this.field_e) {
             this.recordTutorialStep(1);
             if (this.isLessonComplete((byte) 95)) {
-              ShieldSpecial.b(23621);
+              ShieldSpecial.advanceFridgeTutorialLesson(23621);
             }
           }
         }

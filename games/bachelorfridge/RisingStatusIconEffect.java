@@ -76,9 +76,9 @@ final class RisingStatusIconEffect extends TileEffect {
         }
     }
 
-    final static void d(int param0) {
+    final static void initializeChatInterfaceAssets(int param0) {
         IntrusiveDeque.initializeChatChannelColors(31883);
-        StampedeAnimation.f(-21522);
+        StampedeAnimation.checkInterfaceArtworkSetupGuard(-21522);
         BacteriumTimedPoseAnimation.clearStaticReferences(-103);
         if (param0 != -64) {
           field_g = (Sprite[]) null;

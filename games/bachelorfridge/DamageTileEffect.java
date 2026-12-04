@@ -23,7 +23,7 @@ final class DamageTileEffect extends EventEffect {
         if (param0 >= -67) {
           return;
         }
-        System.out.println("Error: " + BrickPatternOperator.a(-19384, param1, "%0a", "\n"));
+        System.out.println("Error: " + BrickPatternOperator.replaceSubstringOccurrences(-19384, param1, "%0a", "\n"));
     }
 
     final static boolean a(boolean param0, byte param1, CharSequence param2) {

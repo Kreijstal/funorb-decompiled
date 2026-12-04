@@ -78,7 +78,7 @@ final class StatusEffectInfo {
           if (LabeledWidgetContainer.field_D) {
             FirstBattleTutorialLesson.clearOpenClientDialogs((byte) -109);
             FlirtEvent.e(46);
-            DualLinkNode.c(106);
+            DualLinkNode.clearSocialLists(106);
             LabeledWidgetContainer.field_D = false;
           }
           if (OhNoEvent.field_s == 12) {

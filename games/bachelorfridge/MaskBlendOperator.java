@@ -35,7 +35,7 @@ final class MaskBlendOperator extends TextureOperator {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void paintClientProgressScreen(java.awt.Canvas param0, int param1) {
         try {
           if (DirectionalCreatureParticleBurst.field_j == 11) {
             FridgeFontState.checkFridgeInterfaceSetupGuard(false);

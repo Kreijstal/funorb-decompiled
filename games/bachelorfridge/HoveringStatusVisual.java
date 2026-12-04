@@ -80,7 +80,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         field_i = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void playCreatureSoundVariant(int param0, int param1) {
         int var2 = 3;
         if (param0 == 1220394217) {
           if (param1 == 6) {
@@ -89,7 +89,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
           EmailDomainAndSampleSupport.playSoundEffect(BattleVictoryWarningAndAssets.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, BattleSoundAndDisarmState.field_a, -2147483648)], true);
           return;
         }
-        HoveringStatusVisual.a(88, 16);
+        HoveringStatusVisual.playCreatureSoundVariant(88, 16);
         if (param1 == 6) {
           var2 = 2;
         }
@@ -111,7 +111,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         var5 = BachelorFridge.field_y;
         this.field_j = this.field_j * 0.9800000190734863f;
         if (param0) {
-          HoveringStatusVisual.a(-87, -87);
+          HoveringStatusVisual.playCreatureSoundVariant(-87, -87);
         }
         if (param1) {
           this.field_j = this.field_j + 0.019999980926513672f;
