@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jo implements WidgetListener {
+final class TickMarkSliderStyle implements WidgetListener {
     private int field_a;
     static int field_b;
     private int field_c;
@@ -29,7 +29,7 @@ final class jo implements WidgetListener {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 2) {
-          jo.clearStaticReferences(40);
+          TickMarkSliderStyle.clearStaticReferences(40);
           field_g = null;
           field_h = null;
           return;
@@ -50,15 +50,15 @@ final class jo implements WidgetListener {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        jf var12 = null;
+        TickMarkSlider var12 = null;
         var11 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!(param3 instanceof jf)) {
+          if (!(param3 instanceof TickMarkSlider)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param3);
           }
-          var12 = (jf) (stackIn_4_0);
+          var12 = (TickMarkSlider) (stackIn_4_0);
           if (!param2) {
             this.field_c = -7;
           }
@@ -69,8 +69,8 @@ final class jo implements WidgetListener {
           var8 = var12.field_K + param3.x + param1;
           var9 = param4 + (param3.y + var12.field_L);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_a);
-          for (var10 = var12.a((byte) -104) - 1; var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.a(var10, (byte) 122) * var7 / var12.c(param2), var9, this.field_j, this.field_k);
+          for (var10 = var12.getSliderTickCount((byte) -104) - 1; var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getSliderTickValue(var10, (byte) 122) * var7 / var12.getSliderMaximum(param2), var9, this.field_j, this.field_k);
           }
           if (null == this.field_i) {
             return;
@@ -91,7 +91,7 @@ final class jo implements WidgetListener {
         }
     }
 
-    jo(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    TickMarkSliderStyle(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_k = param6;
           this.field_c = param2;

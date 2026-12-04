@@ -246,9 +246,9 @@ final class LobbyRoom extends UiPanel {
         }
     }
 
-    final int a(byte param0) {
+    final int getLobbyRoomId(byte param0) {
         if (param0 != -38) {
-          this.a((byte) -33);
+          this.getLobbyRoomId((byte) -33);
         }
         return (int)this.getSecondaryKey(113);
     }

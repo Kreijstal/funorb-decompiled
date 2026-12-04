@@ -45,7 +45,7 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
         int[] var40Lifetime1Lifetime1;
         int[] var41Lifetime1Lifetime1;
         var16 = Vertigo2.field_L ? 1 : 0;
-        var27 = this.field_v.a(param1, param0 ^ 3778);
+        var27 = this.field_v.getColorRow(param1, param0 ^ 3778);
         var19 = var27;
         var17 = var19;
         var3 = var17;
@@ -210,7 +210,7 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
         }
         if (null != param1.field_f) {
           QuickChatCategoryArchive.field_d = param1.field_a;
-          jo.field_b = param1.field_s;
+          TickMarkSliderStyle.field_b = param1.field_s;
           DelegatingCanvas.field_a = param1.field_b;
           ProgressMessageDialog.field_lb = param1.field_f;
         }

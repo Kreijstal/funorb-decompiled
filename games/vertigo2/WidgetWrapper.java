@@ -83,7 +83,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
             return stackIn_9_0;
           }
           if (param0) {
-            stackIn_14_0 = kk.copyBytes(param2, (byte) 103);
+            stackIn_14_0 = ColorImageRowCache.copyBytes(param2, (byte) 103);
             return stackIn_14_0;
           }
           stackIn_12_0 = (byte[]) (param2);
@@ -143,8 +143,8 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
           var4 = AccountRequestState.field_b.field_z.lineCount(param0, 500);
           var5 = AccountRequestState.field_b.field_z.maxLineWidth(param0, 500) + 6;
           var6 = Archive.field_f * var4 + 2;
-          var7 = jf.a(var5, 12, var2_int, 1);
-          var8 = dm.a(20, 0, var6, var3);
+          var7 = TickMarkSlider.fitPopupHorizontalPosition(var5, 12, var2_int, 1);
+          var8 = SocialListPane.fitPopupVerticalPosition(20, 0, var6, var3);
           SoftwareRasterizer.drawRectangleOutline(var7, var8, var5, var6, 0);
           SoftwareRasterizer.fillRectangle(1 + var7, var8 + 1, var5 - 2, var6 - 2, 16777088);
           AccountRequestState.field_b.field_z.drawParagraph(param0, var7 + 3, -AccountRequestState.field_b.field_z.field_z + (1 + (var8 + AppletNavigationSupport.field_b)), 500, 1000, 0, -1, 0, 0, Archive.field_f);

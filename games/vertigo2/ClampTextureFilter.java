@@ -37,7 +37,7 @@ final class ClampTextureFilter extends TextureOperator {
         if (param1 < 91) {
           return (int[]) null;
         }
-        var3 = this.field_x.a(param0, (byte) 82);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) 82);
         if (this.field_x.field_i) {
           var4 = this.getInputMonochromeRow(0, -1, param0);
           for (var5 = 0; var5 < StripedProgressWidget.field_M; var5++) {
@@ -90,7 +90,7 @@ final class ClampTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           this.field_y = 22;
         }
-        var26 = this.field_v.a(param1, param0 + 3778);
+        var26 = this.field_v.getColorRow(param1, param0 + 3778);
         var18 = var26;
         var16 = var18;
         var3 = var16;

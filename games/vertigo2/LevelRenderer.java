@@ -111,7 +111,7 @@ final class LevelRenderer {
               param0.field_w == 3) &&
               (var6Lifetime1 > 200 &&
               200 >= this.field_q)) {
-              gm.a(25, (byte) -55);
+              AccountNameAndModeSupport.a(25, (byte) -55);
             }
             if (this.field_k != var5_int) {
               for (var7Lifetime1 = 0; var7Lifetime1 < this.field_c.length; var7Lifetime1++) {
@@ -335,8 +335,8 @@ final class LevelRenderer {
             var15 = Vertigo2.field_C.field_t << 4;
             var16 = TextureOperator.field_p.field_y << 4;
             var17_int = TextureOperator.field_p.field_t << 4;
-            var18 = jf.field_M.field_y << 4;
-            var19_int = jf.field_M.field_t << 4;
+            var18 = TickMarkSlider.field_M.field_y << 4;
+            var19_int = TickMarkSlider.field_M.field_t << 4;
             if (this.field_s.field_o ||
               var10Lifetime1 != 0) {
               var16 = var16 / 2;
@@ -348,7 +348,7 @@ final class LevelRenderer {
               var18 = var18 / 2;
               var17_int = var17_int / 2;
             }
-            gb.a(this.field_r[0][1], jf.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
+            gb.a(this.field_r[0][1], TickMarkSlider.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
             for (var20 = 0; 1000 > var20; var20++) {
               gb.a(this.field_u[var20][1], var11_ref_fe, var13_int, this.field_u[var20][0], this.field_s.field_e, this.field_u[var20][2], var12_int, -118);
             }
@@ -792,10 +792,10 @@ final class LevelRenderer {
             var22 = Vertigo2.field_C.field_t << 3;
             var23 = TextureOperator.field_p.field_y << 3;
             var24 = TextureOperator.field_p.field_t << 3;
-            var25 = jf.field_M.field_y << 3;
-            var26 = jf.field_M.field_t << 3;
+            var25 = TickMarkSlider.field_M.field_y << 3;
+            var26 = TickMarkSlider.field_M.field_t << 3;
             if (var13Lifetime1 != 4) {
-              gb.a(this.field_r[0][1], jf.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
+              gb.a(this.field_r[0][1], TickMarkSlider.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
             }
             if (var13Lifetime1 != 4) {
               for (var27_int = 0; var27_int < 1000; var27_int++) {
@@ -1056,7 +1056,7 @@ final class LevelRenderer {
           var27_int = var13Lifetime1;
           if (var27_int == 0) {
             if (param4.field_w == 0) {
-              DefaultTextWidgetRenderer.field_s.renderRightAlignedText(620, -45, 16777215, 30, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param7 + 1)}, bl.field_o, -121));
+              DefaultTextWidgetRenderer.field_s.renderRightAlignedText(620, -45, 16777215, 30, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param7 + 1)}, LevelSelectionList.field_o, -121));
               return;
             }
             if (param4.field_w == 1) {
@@ -1210,7 +1210,7 @@ final class LevelRenderer {
               stackIn_316_2 = (param4.field_w == 0) || (param4.field_w == 3);
               var26Lifetime2 = ((LevelSimulation) (Object) stackIn_314_0).getPaintedTilePercent(stackIn_314_1, stackIn_316_2);
               this.field_f.field_d = var26Lifetime2;
-              this.field_f.a(200, true, 220, 28, 14);
+              this.field_f.drawLoadingProgressBar(200, true, 220, 28, 14);
               if (param4.field_w != 2) {
                 if (1 == param4.field_w) {
                   FullscreenFocusCanvas.a(!param3, 20, DefaultTextWidgetRenderer.field_s.measureTextWidth(1, ConstantMonochromeTextureFilter.field_A), 55);
@@ -1503,8 +1503,8 @@ final class LevelRenderer {
             var17 = Vertigo2.field_C.field_t << 4;
             var18 = TextureOperator.field_p.field_y << 4;
             var19_int = TextureOperator.field_p.field_t << 4;
-            var20 = jf.field_M.field_y << 4;
-            var21_int = jf.field_M.field_t << 4;
+            var20 = TickMarkSlider.field_M.field_y << 4;
+            var21_int = TickMarkSlider.field_M.field_t << 4;
             if (this.field_s.field_o ||
               var12 != 0) {
               var21_int = var21_int / 2;
@@ -1516,7 +1516,7 @@ final class LevelRenderer {
               var14_int = var14_int / 2;
               var20 = var20 / 2;
             }
-            gb.a(this.field_r[0][1], jf.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
+            gb.a(this.field_r[0][1], TickMarkSlider.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
             for (var22 = 0; var22 < 1000; var22++) {
               gb.a(this.field_u[var22][1], var13_ref_fe, var15_int, this.field_u[var22][0], this.field_s.field_e, this.field_u[var22][2], var14_int, -105);
             }
@@ -1679,14 +1679,14 @@ final class LevelRenderer {
           }
           this.field_u = new int[1000][3];
           for (var4_intLifetime1 = 0; var4_intLifetime1 < 900; var4_intLifetime1++) {
-            var5 = 3920 + be.a(1920, (byte) 83);
+            var5 = 3920 + be.nextClientRandomInt(1920, (byte) 83);
             var6 = 2.0 * (Math.random() * 3.141592653589793);
             this.field_u[var4_intLifetime1][0] = (int)(320.0 + (double)var5 * Math.cos(var6));
             this.field_u[var4_intLifetime1][2] = (int)(Math.sin(var6) * (double)var5 + 320.0);
-            this.field_u[var4_intLifetime1][1] = be.a(14400, (byte) 83) - 1800;
+            this.field_u[var4_intLifetime1][1] = be.nextClientRandomInt(14400, (byte) 83) - 1800;
           }
           for (var4_intLifetime2 = 900; 1000 > var4_intLifetime2; var4_intLifetime2++) {
-            var5Lifetime1 = be.a(5840, (byte) 83);
+            var5Lifetime1 = be.nextClientRandomInt(5840, (byte) 83);
             var6Lifetime1 = Math.random() * 3.141592653589793 * 2.0;
             this.field_u[var4_intLifetime2][0] = (int)(320.0 + Math.cos(var6Lifetime1) * (double)var5Lifetime1);
             this.field_u[var4_intLifetime2][2] = (int)(320.0 + (double)var5Lifetime1 * Math.sin(var6Lifetime1));
@@ -1694,19 +1694,19 @@ final class LevelRenderer {
           }
           this.field_v = new int[2][3];
           for (var4_intLifetime3 = 0; var4_intLifetime3 < 2; var4_intLifetime3++) {
-            var5Lifetime2 = 2560 + be.a(2000, (byte) 83);
+            var5Lifetime2 = 2560 + be.nextClientRandomInt(2000, (byte) 83);
             var6Lifetime2 = Math.random() * 3.141592653589793 * 2.0;
             this.field_v[var4_intLifetime3][0] = (int)(Math.cos(var6Lifetime2) * (double)var5Lifetime2 + 320.0);
             this.field_v[var4_intLifetime3][2] = (int)(320.0 + Math.sin(var6Lifetime2) * (double)var5Lifetime2);
-            this.field_v[var4_intLifetime3][1] = be.a(7200, (byte) 83) + 1800;
+            this.field_v[var4_intLifetime3][1] = be.nextClientRandomInt(7200, (byte) 83) + 1800;
           }
           this.field_r = new int[1][3];
           for (var4_intLifetime4 = 0; var4_intLifetime4 < 1; var4_intLifetime4++) {
-            var5Lifetime3 = be.a(1920, (byte) 83) + 3920;
+            var5Lifetime3 = be.nextClientRandomInt(1920, (byte) 83) + 3920;
             var6Lifetime3 = 3.141592653589793 * Math.random() * 2.0;
             this.field_r[var4_intLifetime4][0] = (int)(320.0 + Math.cos(var6Lifetime3) * (double)var5Lifetime3);
             this.field_r[var4_intLifetime4][2] = (int)(320.0 + (double)var5Lifetime3 * Math.sin(var6Lifetime3));
-            this.field_r[var4_intLifetime4][1] = 1800 + be.a(7200, (byte) 83);
+            this.field_r[var4_intLifetime4][1] = 1800 + be.nextClientRandomInt(7200, (byte) 83);
           }
           this.field_g = new BlastEffectRenderer[param1 + 1];
           for (var4_intLifetime5 = 0; var4_intLifetime5 < this.field_g.length; var4_intLifetime5++) {

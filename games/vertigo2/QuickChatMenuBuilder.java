@@ -100,9 +100,9 @@ final class QuickChatMenuBuilder {
         field_c = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGuestMode(int param0) {
         if (param0 != 49) {
-          QuickChatMenuBuilder.b(-63);
+          QuickChatMenuBuilder.isGuestMode(-63);
         }
         return LobbyRosterAndAchievementLabels.field_c;
     }

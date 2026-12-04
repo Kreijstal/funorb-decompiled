@@ -11,7 +11,7 @@ final class ConstantMonochromeTextureFilter extends TextureOperator {
     static String field_A;
 
     final int[] getMonochromeRow(int param0, int param1) {
-        int[] var4 = this.field_x.a(param0, (byte) 59);
+        int[] var4 = this.field_x.getMonochromeRow(param0, (byte) 59);
         int[] var3 = var4;
         if (this.field_x.field_i) {
           ArrayBlockSupport.fillInts(var4, 0, StripedProgressWidget.field_M, this.field_y);

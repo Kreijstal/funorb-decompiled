@@ -473,7 +473,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         int[] var25;
         int[] var26;
         var17 = Vertigo2.field_L ? 1 : 0;
-        var18 = this.field_x.a(param0, (byte) -115);
+        var18 = this.field_x.getMonochromeRow(param0, (byte) -115);
         var3 = var18;
         if (this.field_x.field_i) {
           var7 = this.field_D * ExternalTextureFilter.field_y >> 12;

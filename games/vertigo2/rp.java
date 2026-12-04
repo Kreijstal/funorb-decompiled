@@ -41,7 +41,7 @@ final class rp implements TextureProvider {
           Throwable var3_ref = null;
           RuntimeException var3_ref2 = null;
           try {
-            sm.field_Ib = param2;
+            ToggleOptionWidget.field_Ib = param2;
             try {
               if (param1 != -2112) {
                 return;
@@ -57,7 +57,7 @@ final class rp implements TextureProvider {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            op.updateBrowserNavigationLinks(0, param0);
+            ControlGuideIconResources.updateBrowserNavigationLinks(0, param0);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

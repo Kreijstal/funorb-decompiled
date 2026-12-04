@@ -38,8 +38,8 @@ final class ti {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          ChatPanelSetup.initializeChatWidgets(RasterBuffer.field_a, ChatPanelSetup.field_e, ca.field_f, BrickPatternTextureFilter.field_H, 12895, kb.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, ip.field_a, RichTextWidget.field_N);
-          kb.field_d = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "lobby", "chatfilter", true);
+          ChatPanelSetup.initializeChatWidgets(RasterBuffer.field_a, ChatPanelSetup.field_e, ca.field_f, BrickPatternTextureFilter.field_H, 12895, CheckboxSpriteStyle.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, StartupProgressAndChatButton.field_a, RichTextWidget.field_N);
+          CheckboxSpriteStyle.field_d = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "lobby", "chatfilter", true);
           BirthDateValidationStatus.field_f[1] = QuickChatCategoryArchive.field_j;
           BirthDateValidationStatus.field_f[2] = BitmapFontAndDateSupport.field_a;
           if (param2 != 4) {
@@ -94,7 +94,7 @@ final class ti {
 
     final static void c(int param0) {
         try {
-          kk.b((byte) 112);
+          ColorImageRowCache.closeChatComposerAndRestoreHeader((byte) 112);
           if (param0 > -83) {
             field_b = (QuickChatParameterType) null;
           }
@@ -295,7 +295,7 @@ final class ti {
                 var26 = param6.field_M[var23];
                 DisplayNameSelectionPanel.field_O[var23] = var9 + (var18 * var26 + var12 * var24 + var15 * var25 >> 16);
                 LabeledWidgetContainer.field_J[var23] = var10 + (var13 * var24 + (var16 * var25 + var19 * var26) >> 16);
-                nf.field_u[var23] = (var26 * var20 + var14 * var24 + var25 * var17 >> 16) + var11;
+                CampaignProgressUpdate.field_u[var23] = (var26 * var20 + var14 * var24 + var25 * var17 >> 16) + var11;
                 var23++;
                 if (var30 != 0) {
                   decompiledFrameCompleted0 = false;

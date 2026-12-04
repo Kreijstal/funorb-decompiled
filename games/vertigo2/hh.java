@@ -89,9 +89,9 @@ final class hh {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = nf.sampleFixedPointSine((byte) -28, param1);
+        int var3 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, param1);
         int var4 = CrossfadingMidiPcmStream.a((byte) -118, param1);
-        int var5 = nf.sampleFixedPointSine((byte) -28, param0);
+        int var5 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, param0);
         int var6 = CrossfadingMidiPcmStream.a((byte) -118, param0);
         if (!param2) {
           var7 = (int)((long)var5 * (long)var3 >> 16);

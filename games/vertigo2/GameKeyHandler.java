@@ -14,7 +14,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (kb.field_a != null) {
+          if (CheckboxSpriteStyle.field_a != null) {
             StatusMessageDialogSupport.field_w = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -30,7 +30,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != kb.field_a) {
+          if (null != CheckboxSpriteStyle.field_a) {
             HighscoreAndChatSupport.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -79,7 +79,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != kb.field_a) {
+          if (null != CheckboxSpriteStyle.field_a) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 && 65535 != var2_int &&
               FullscreenStatusDialog.isSupportedCp1252KeyCharacter(0, (char) var2_int)) {
@@ -107,7 +107,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (kb.field_a == null) {
+          if (CheckboxSpriteStyle.field_a == null) {
             return;
           }
           HighscoreAndChatSupport.field_a = 0;

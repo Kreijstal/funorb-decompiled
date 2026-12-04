@@ -139,7 +139,7 @@ abstract class TextLayout {
         RichTextLayout.field_q[22] = EllipsePrimitiveDecoder.field_a;
         RichTextLayout.field_q[16] = NormalMapTextureFilter.field_G[2];
         RichTextLayout.field_q[20] = RichTextWidget.field_H;
-        RichTextLayout.field_q[33] = gm.field_a;
+        RichTextLayout.field_q[33] = AccountNameAndModeSupport.field_a;
         RichTextLayout.field_q[32] = GrayscaleTintTextureFilter.field_C;
         RichTextLayout.field_q[17] = BirthDateValidator.field_n[0];
         if (param0 != -52) {
@@ -160,7 +160,7 @@ abstract class TextLayout {
         RichTextLayout.field_q[27] = CampaignScoreSubmission.field_x;
         RichTextLayout.field_q[15] = NormalMapTextureFilter.field_G[1];
         RichTextLayout.field_q[18] = BirthDateValidator.field_n[1];
-        RichTextLayout.field_q[28] = gm.field_a;
+        RichTextLayout.field_q[28] = AccountNameAndModeSupport.field_a;
         RichTextLayout.field_q[36] = ja.normalizeInitialCapitalization(GrayscaleTintTextureFilter.field_C, (byte) -44);
         AnimationSkeleton.field_q = new String[23];
         AnimationSkeleton.field_q[7] = AccountCreationResultPanel.field_vb.toLowerCase();
@@ -194,7 +194,7 @@ abstract class TextLayout {
         td.field_l[3] = ua.field_d;
         td.field_l[7] = MusicPatchNode.field_t;
         ValidationStatusWidget.field_U[0] = SamplePlaybackEntry.field_s;
-        ValidationStatusWidget.field_U[5] = kf.field_a;
+        ValidationStatusWidget.field_U[5] = MouseClickAndLobbyFrameState.field_a;
         ValidationStatusWidget.field_U[7] = PlayerContextMenu.field_b;
         ValidationStatusWidget.field_U[8] = pb.field_d;
         ValidationStatusWidget.field_U[2] = HslAdjustmentTextureFilter.field_L;

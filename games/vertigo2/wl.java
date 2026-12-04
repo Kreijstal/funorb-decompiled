@@ -47,7 +47,7 @@ final class wl {
           if (param1) {
             var6 = var6 | 8;
           }
-          if (go.field_g != null) {
+          if (CharacterAnimationSequence.field_g != null) {
             var6 = var6 | 16;
           }
           LobbyRoom.field_Wb.writeByte(var6, -127);
@@ -56,8 +56,8 @@ final class wl {
             var7 = "";
           }
           LobbyRoom.field_Wb.writeString((byte) 0, var7);
-          if (go.field_g != null) {
-            LobbyRoom.field_Wb.writeCircumfixedString(684868900, go.field_g);
+          if (CharacterAnimationSequence.field_g != null) {
+            LobbyRoom.field_Wb.writeCircumfixedString(684868900, CharacterAnimationSequence.field_g);
           }
           var8 = -1 % ((param2 - 22) / 34);
           StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
@@ -124,7 +124,7 @@ final class wl {
           Bzip2State.a(256);
           if (param0.field_G > 0 &&
             null != param0.field_x) {
-            go.clearMeshPriorityBucketCounts(59);
+            CharacterAnimationSequence.clearMeshPriorityBucketCounts(59);
           }
           ja.field_a = 0;
           var8 = 0;

@@ -3,7 +3,7 @@
  */
 final class pb {
     static boolean field_f;
-    static dm field_b;
+    static SocialListPane field_b;
     static String field_c;
     static String field_e;
     static String field_d;
@@ -34,7 +34,7 @@ final class pb {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        uq stackIn_40_0 = null;
+        MeshMaterial stackIn_40_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -51,7 +51,7 @@ final class pb {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        uq var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -91,7 +91,7 @@ final class pb {
           if (var44.field_x != null &&
             var44.field_G > 1) {
             var60 = var44.field_x;
-            op.groupMeshFacesByPriority(0, StrongCacheEntry.field_F, 0, var60, false);
+            ControlGuideIconResources.groupMeshFacesByPriority(0, StrongCacheEntry.field_F, 0, var60, false);
           } else {
             LobbyAndRasterUtilities.compactFaceDepthBuckets(0);
           }
@@ -122,7 +122,7 @@ final class pb {
             }
             var14Lifetime2 = stackIn_17_0;
             var15 = param2 * var62[var13] + (var61[var13] * param0 + var63[var13] * param5) >> 8;
-            stackIn_19_0 = bl.field_r;
+            stackIn_19_0 = LevelSelectionList.field_r;
             if (var15 >= 0) {
               stackIn_20_1 = var15;
             } else {

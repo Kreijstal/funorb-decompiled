@@ -75,8 +75,8 @@ final class ContextMenuWidget extends UiPanel {
         }
         var6 = var6 + this.field_Xb * 2;
         var7Lifetime1 = this.field_Yb + (this.field_Hb * this.field_Tb + this.field_Yb);
-        var8Lifetime1 = jf.a(var6, param4, param3, 1);
-        var9 = dm.a(param0, param2 + 1220, var7Lifetime1, param1);
+        var8Lifetime1 = TickMarkSlider.fitPopupHorizontalPosition(var6, param4, param3, 1);
+        var9 = SocialListPane.fitPopupVerticalPosition(param0, param2 + 1220, var7Lifetime1, param1);
         this.setBoundsAndResetScroll(param2 + 1335, var6, var7Lifetime1, var9, var8Lifetime1);
         if (param2 != -1220) {
           field_Kb = (ArgbSprite) null;
@@ -91,7 +91,7 @@ final class ContextMenuWidget extends UiPanel {
         if (param0 > -45) {
           field_Lb = (QuickChatParameterType) null;
         }
-        SpriteState.a(0, param1);
+        SpriteState.drawLobbyAndQuickChatOverlays(0, param1);
     }
 
     final static long encodeBase37AccountName(byte param0, CharSequence param1) {
@@ -171,7 +171,7 @@ final class ContextMenuWidget extends UiPanel {
         if (param0) {
           this.updateAndPollMenuAction(true, false);
         }
-        if (kf.field_c != 0) {
+        if (MouseClickAndLobbyFrameState.field_c != 0) {
           return -1;
         }
         return this.field_Ib;

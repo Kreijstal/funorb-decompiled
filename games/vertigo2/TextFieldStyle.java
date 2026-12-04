@@ -126,11 +126,11 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          oc var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          oc var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var21 = null;
@@ -146,7 +146,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
           var22 = null;
           var12 = Vertigo2.field_L ? 1 : 0;
           try {
-            var13 = (oc) (LabeledWidgetContainer.field_N.beginBackward((byte) 100));
+            var13 = (ReflectionCheckRequest) (LabeledWidgetContainer.field_N.beginBackward((byte) 100));
             var17 = var13;
             if (var17 == null) {
               return;

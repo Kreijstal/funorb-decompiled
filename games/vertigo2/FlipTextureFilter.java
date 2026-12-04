@@ -41,7 +41,7 @@ final class FlipTextureFilter extends TextureOperator {
         int var14;
         int var11Lifetime1;
         var12 = Vertigo2.field_L ? 1 : 0;
-        var21 = this.field_v.a(param1, -2);
+        var21 = this.field_v.getColorRow(param1, -2);
         var16 = var21;
         var13 = var16;
         var3 = var13;
@@ -169,7 +169,7 @@ final class FlipTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           return (int[]) null;
         }
-        var7 = this.field_x.a(param0, (byte) 97);
+        var7 = this.field_x.getMonochromeRow(param0, (byte) 97);
         var3 = var7;
         if (!this.field_x.field_i) {
           return var3;

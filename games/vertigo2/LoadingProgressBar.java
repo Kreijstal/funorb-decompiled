@@ -78,12 +78,12 @@ final class LoadingProgressBar {
           DisplayNameSelectionPanel.field_I = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "ratedgame", true);
           mj.field_c = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "opentome", true);
           sf.field_a = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "allowspectators", true);
-          gm.field_c = new String[5];
-          gm.field_c[1] = DiskCacheWorker.field_k;
-          gm.field_c[0] = StatusMessageDialogSupport.field_x;
-          gm.field_c[2] = QueuedPlayerSlot.field_q;
-          gm.field_c[4] = IntHashTable.field_g;
-          gm.field_c[3] = QuickChatParameterType.field_b;
+          AccountNameAndModeSupport.field_c = new String[5];
+          AccountNameAndModeSupport.field_c[1] = DiskCacheWorker.field_k;
+          AccountNameAndModeSupport.field_c[0] = StatusMessageDialogSupport.field_x;
+          AccountNameAndModeSupport.field_c[2] = QueuedPlayerSlot.field_q;
+          AccountNameAndModeSupport.field_c[4] = IntHashTable.field_g;
+          AccountNameAndModeSupport.field_c[3] = QuickChatParameterType.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
           CurveTextureFilter.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
@@ -104,10 +104,10 @@ final class LoadingProgressBar {
           EmailLocalPartValidation.field_s = new UiPanel(0L, IncomingGamePacketReader.field_q, MouseWheelInput.field_j.toUpperCase());
           ja.field_b = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
-          mn.field_n = new UiPanel(0L, kl.field_Ib, ProceduralTextureGraph.field_B);
-          QuickChatParameterType.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
-          GamePanelPresentation.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
-          SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, ClampTextureFilter.field_C);
+          ColorImageRowEntry.field_n = new UiPanel(0L, TabbedWidgetPane.field_Ib, ProceduralTextureGraph.field_B);
+          QuickChatParameterType.field_f = new UiPanel(0L, TabbedWidgetPane.field_Ib, MenuSelectionCursor.field_h);
+          GamePanelPresentation.field_b = new UiPanel(0L, TabbedWidgetPane.field_Ib, SecondaryNodeHashTable.field_j);
+          SocialListPlayerRow.field_Nb = new UiPanel(0L, TabbedWidgetPane.field_Ib, ClampTextureFilter.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, ChatPanelSetup.field_a);
           CachedArchiveSource.field_v = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
           PlayerContextMenu.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
@@ -130,7 +130,7 @@ final class LoadingProgressBar {
           QuickChatCategoryDefinition.field_A.addChildWidget(EmailLocalPartValidation.field_s, 123);
           QuickChatCategoryDefinition.field_A.addChildWidget(ja.field_b, 125);
           ja.field_b.addChildWidget(PauseMenuResources.field_a, param9 + 124);
-          ja.field_b.addChildWidget(mn.field_n, 120);
+          ja.field_b.addChildWidget(ColorImageRowEntry.field_n, 120);
           ja.field_b.addChildWidget(QuickChatParameterType.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
             ja.field_b.addChildWidget(GamePanelPresentation.field_b, 125);
@@ -146,9 +146,9 @@ final class LoadingProgressBar {
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
           gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, LinearRemapTextureFilter.field_y.toUpperCase());
-          oc.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
-          oc.field_v.addChildWidget(DialogMessagePane.field_I, 118);
-          oc.field_v.addChildWidget(gb.field_c, 119);
+          ReflectionCheckRequest.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
+          ReflectionCheckRequest.field_v.addChildWidget(DialogMessagePane.field_I, 118);
+          ReflectionCheckRequest.field_v.addChildWidget(gb.field_c, 119);
           ViewportAndTextDrawing.field_a = new UiPanel(0L, ua.field_c);
           ViewportAndTextDrawing.field_a.inheritDefinedStyleProperties(AccountRequestState.field_b, -83);
           var16 = ViewportAndTextDrawing.field_a;
@@ -175,7 +175,7 @@ final class LoadingProgressBar {
           IterableNodeHashTable.field_h[0] = new UiPanel(0L, ChatPanelSetup.field_e, PlayerState.field_b);
           LabeledWidgetContainer.field_S[0] = new nk[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            LabeledWidgetContainer.field_S[0][1 + var17_int] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, SocketArchiveNetworkClient.field_r[var17_int], gm.field_c[var17_int]);
+            LabeledWidgetContainer.field_S[0][1 + var17_int] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, SocketArchiveNetworkClient.field_r[var17_int], AccountNameAndModeSupport.field_c[var17_int]);
           }
           if (rc.field_a.length >= 2) {
             IterableNodeHashTable.field_h[1] = new UiPanel(0L, ChatPanelSetup.field_e, MusicPatchPcmStream.field_v);
@@ -187,7 +187,7 @@ final class LoadingProgressBar {
             }
           }
           IterableNodeHashTable.field_h[2] = new UiPanel(0L, ChatPanelSetup.field_e, ChatHistoryAndClientUi.field_f);
-          LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], nf.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
+          LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], CampaignProgressUpdate.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
           if (ResizableModalDialog.field_O > 1) {
             IterableNodeHashTable.field_h[3] = new UiPanel(0L, ChatPanelSetup.field_e, ArrayWidgetContainer.field_H);
             array$1 = new nk[1 + ResizableModalDialog.field_O];
@@ -239,14 +239,14 @@ final class LoadingProgressBar {
           }
           GameMenuScreen.field_f = new UiPanel(0L, SpriteState.field_u);
           OutgoingPlayerInputQueue.field_g = new UiPanel(0L, SpriteState.field_u);
-          kk.field_f = new UiPanel(0L, RichTextWidget.field_N);
-          kk.field_f.inheritDefinedStyleProperties(AccountRequestState.field_b, -86);
-          var17 = kk.field_f;
-          kk.field_f.field_ab = 1;
+          ColorImageRowCache.field_f = new UiPanel(0L, RichTextWidget.field_N);
+          ColorImageRowCache.field_f.inheritDefinedStyleProperties(AccountRequestState.field_b, -86);
+          var17 = ColorImageRowCache.field_f;
+          ColorImageRowCache.field_f.field_ab = 1;
           var17.field_O = 1;
-          lb.field_c = new UiPanel(0L, (UiPanel) null);
-          lb.field_c.addChildWidget(QuickChatCategoryDefinition.field_x, 120);
-          lb.field_c.addChildWidget(PixelCacheSlot.field_s, 118);
+          LobbyTabLayout.field_c = new UiPanel(0L, (UiPanel) null);
+          LobbyTabLayout.field_c.addChildWidget(QuickChatCategoryDefinition.field_x, 120);
+          LobbyTabLayout.field_c.addChildWidget(PixelCacheSlot.field_s, 118);
           PixelCacheSlot.field_s.addChildWidget(pc.field_b, 121);
           for (var18Lifetime2 = 0; 4 + param7 > var18Lifetime2; var18Lifetime2++) {
             if ((1 != var18Lifetime2 ||
@@ -260,9 +260,9 @@ final class LoadingProgressBar {
               }
             }
           }
-          lb.field_c.addChildWidget(GameMenuScreen.field_f, 119);
-          lb.field_c.addChildWidget(OutgoingPlayerInputQueue.field_g, 123);
-          lb.field_c.addChildWidget(kk.field_f, 118);
+          LobbyTabLayout.field_c.addChildWidget(GameMenuScreen.field_f, 119);
+          LobbyTabLayout.field_c.addChildWidget(OutgoingPlayerInputQueue.field_g, 123);
+          LobbyTabLayout.field_c.addChildWidget(ColorImageRowCache.field_f, 118);
           ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
           Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
           return;
@@ -340,7 +340,7 @@ final class LoadingProgressBar {
         }
     }
 
-    final static void a(byte param0) {
+    final static void advanceLobbyPanelClosingTransitions(byte param0) {
         int var2;
         var2 = Vertigo2.field_L ? 1 : 0;
         if (ArchiveRequest.field_y > 0) {
@@ -349,8 +349,8 @@ final class LoadingProgressBar {
           if (0 < NumericDateInputWidget.field_P) {
             NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;
           } else {
-            if (0 < mp.field_b) {
-              mp.field_b = mp.field_b - 1;
+            if (0 < NineSliceFrame.field_b) {
+              NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
             }
           }
         }
@@ -363,8 +363,8 @@ final class LoadingProgressBar {
         if (param0 <= 72) {
           field_a = (UiPanel) null;
         }
-        if (mp.field_b > 0) {
-          SpriteSheetLoader.b(mp.field_b, -128);
+        if (NineSliceFrame.field_b > 0) {
+          SpriteSheetLoader.b(NineSliceFrame.field_b, -128);
         }
     }
 
@@ -380,7 +380,7 @@ final class LoadingProgressBar {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final void drawLoadingProgressBar(int param0, boolean param1, int param2, int param3, int param4) {
         int stackIn_19_0 = 0;
         int stackIn_19_1 = 0;
         int stackIn_20_2 = 0;

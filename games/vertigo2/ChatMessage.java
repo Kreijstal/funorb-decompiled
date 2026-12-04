@@ -71,7 +71,7 @@ final class ChatMessage {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setMenuTextAnchor(int param0, int param1, int param2) {
         if (param2 != 55) {
           field_p = -63L;
         }

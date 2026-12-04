@@ -76,7 +76,7 @@ final class WeaveTextureFilter extends TextureOperator {
         if (param1 < 91) {
           this.field_A = 97;
         }
-        var13 = this.field_x.a(param0, (byte) 62);
+        var13 = this.field_x.getMonochromeRow(param0, (byte) 62);
         var12 = var13;
         var3 = var12;
         if (this.field_x.field_i) {

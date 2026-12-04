@@ -54,7 +54,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         int[] var3Lifetime1;
         if (param1 < 91) {
           field_z = 115;
-          var4 = this.field_x.a(param0, (byte) -54);
+          var4 = this.field_x.getMonochromeRow(param0, (byte) -54);
           var3 = var4;
           if (!this.field_x.field_i) {
             return var4;
@@ -62,7 +62,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
           ArrayBlockSupport.fillInts(var4, 0, StripedProgressWidget.field_M, HorizontalGradientTextureFilter.field_y[param0]);
           return var4;
         }
-        var4Lifetime1 = this.field_x.a(param0, (byte) -54);
+        var4Lifetime1 = this.field_x.getMonochromeRow(param0, (byte) -54);
         var3Lifetime1 = var4Lifetime1;
         if (this.field_x.field_i) {
           ArrayBlockSupport.fillInts(var4Lifetime1, 0, StripedProgressWidget.field_M, HorizontalGradientTextureFilter.field_y[param0]);
@@ -138,7 +138,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 127 % ((param2 + 57) / 50);
-          stackIn_1_0 = om.computeCrc32(param0, 0, param1, 255);
+          stackIn_1_0 = PasswordFieldStyle.computeCrc32(param0, 0, param1, 255);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -176,47 +176,47 @@ final class VerticalGradientTextureFilter extends TextureOperator {
           while (!var8.loadAnimationFrames((byte) 70)) {
           }
           RichTextWidget.a((byte) 71, var8);
-          CanvasInputAndMusicPatchSupport.field_b[2] = new go(param0, "character", "vertigo_death");
-          CanvasInputAndMusicPatchSupport.field_b[3] = new go(param0, "character", "fall_fan_jump");
-          CanvasInputAndMusicPatchSupport.field_b[0] = new go(param0, "character", "vertigo_idle");
-          CanvasInputAndMusicPatchSupport.field_b[4] = new go(param0, "character", "vertigo_jetpack_idle");
-          CanvasInputAndMusicPatchSupport.field_b[5] = new go(param0, "character", "vertigo_portal_in");
-          CanvasInputAndMusicPatchSupport.field_b[1] = new go(param0, "character", "vertigo_walk");
-          CanvasInputAndMusicPatchSupport.field_b[6] = new go(param0, "character", "vertigo_new_fall");
-          CanvasInputAndMusicPatchSupport.field_b[7] = new go(param0, "character", "vertigo_new_land");
-          CanvasInputAndMusicPatchSupport.field_b[8] = new go(param0, "character", "vertigo_new_mid_jump");
-          CanvasInputAndMusicPatchSupport.field_b[9] = new go(param0, "character", "vertigo_new_peak");
-          CanvasInputAndMusicPatchSupport.field_b[10] = new go(param0, "character", "vertigo_dynamite");
-          CanvasInputAndMusicPatchSupport.field_b[26] = new go(param0, "character", "new_dynamite");
-          CanvasInputAndMusicPatchSupport.field_b[11] = new go(param0, "character", "vertigo_failed_jump");
-          CanvasInputAndMusicPatchSupport.field_b[12] = new go(param0, "character", "vertigo_fan_idle");
-          CanvasInputAndMusicPatchSupport.field_b[13] = new go(param0, "character", "vertigo_portal_out");
-          CanvasInputAndMusicPatchSupport.field_b[14] = new go(param0, "character", "land_fan_jump");
-          CanvasInputAndMusicPatchSupport.field_b[15] = new go(param0, "character", "mid_fan_jump");
-          CanvasInputAndMusicPatchSupport.field_b[16] = new go(param0, "character", "peak_fan_jump");
-          CanvasInputAndMusicPatchSupport.field_b[17] = new go(param0, "character", "new_jetpack_mid_jump");
-          CanvasInputAndMusicPatchSupport.field_b[18] = new go(param0, "character", "new_jetpack_peak_jump");
-          CanvasInputAndMusicPatchSupport.field_b[20] = new go(param0, "character", "electric_death");
-          CanvasInputAndMusicPatchSupport.field_b[21] = new go(param0, "character", "anticipation");
-          CanvasInputAndMusicPatchSupport.field_b[22] = new go(param0, "character", "score_anim");
-          CanvasInputAndMusicPatchSupport.field_b[23] = new go(param0, "character", "game_over");
-          CanvasInputAndMusicPatchSupport.field_b[24] = new go(param0, "character", "placeholder_jump");
-          CanvasInputAndMusicPatchSupport.field_b[25] = new go(param0, "character", "toony_fall");
-          CanvasInputAndMusicPatchSupport.field_b[19] = new go(param0, "character", "idle_sad");
-          CanvasInputAndMusicPatchSupport.field_b[27] = new go(param0, "character", "flames");
-          EmailAndPasswordLoginRequest.field_d[2] = new go(param0, "character", "new_fan_spin");
-          EmailAndPasswordLoginRequest.field_d[0] = new go(param0, "character", "new_fan_start");
-          EmailAndPasswordLoginRequest.field_d[1] = new go(param0, "character", "new_fan_stop");
-          EmailAndPasswordLoginRequest.field_d[3] = new go(param0, "character", "portal_in_vortex");
-          EmailAndPasswordLoginRequest.field_d[4] = new go(param0, "character", "portal_out_vortex");
-          EmailAndPasswordLoginRequest.field_d[5] = new go(param0, "character", "ice_block_break");
+          CanvasInputAndMusicPatchSupport.field_b[2] = new CharacterAnimationSequence(param0, "character", "vertigo_death");
+          CanvasInputAndMusicPatchSupport.field_b[3] = new CharacterAnimationSequence(param0, "character", "fall_fan_jump");
+          CanvasInputAndMusicPatchSupport.field_b[0] = new CharacterAnimationSequence(param0, "character", "vertigo_idle");
+          CanvasInputAndMusicPatchSupport.field_b[4] = new CharacterAnimationSequence(param0, "character", "vertigo_jetpack_idle");
+          CanvasInputAndMusicPatchSupport.field_b[5] = new CharacterAnimationSequence(param0, "character", "vertigo_portal_in");
+          CanvasInputAndMusicPatchSupport.field_b[1] = new CharacterAnimationSequence(param0, "character", "vertigo_walk");
+          CanvasInputAndMusicPatchSupport.field_b[6] = new CharacterAnimationSequence(param0, "character", "vertigo_new_fall");
+          CanvasInputAndMusicPatchSupport.field_b[7] = new CharacterAnimationSequence(param0, "character", "vertigo_new_land");
+          CanvasInputAndMusicPatchSupport.field_b[8] = new CharacterAnimationSequence(param0, "character", "vertigo_new_mid_jump");
+          CanvasInputAndMusicPatchSupport.field_b[9] = new CharacterAnimationSequence(param0, "character", "vertigo_new_peak");
+          CanvasInputAndMusicPatchSupport.field_b[10] = new CharacterAnimationSequence(param0, "character", "vertigo_dynamite");
+          CanvasInputAndMusicPatchSupport.field_b[26] = new CharacterAnimationSequence(param0, "character", "new_dynamite");
+          CanvasInputAndMusicPatchSupport.field_b[11] = new CharacterAnimationSequence(param0, "character", "vertigo_failed_jump");
+          CanvasInputAndMusicPatchSupport.field_b[12] = new CharacterAnimationSequence(param0, "character", "vertigo_fan_idle");
+          CanvasInputAndMusicPatchSupport.field_b[13] = new CharacterAnimationSequence(param0, "character", "vertigo_portal_out");
+          CanvasInputAndMusicPatchSupport.field_b[14] = new CharacterAnimationSequence(param0, "character", "land_fan_jump");
+          CanvasInputAndMusicPatchSupport.field_b[15] = new CharacterAnimationSequence(param0, "character", "mid_fan_jump");
+          CanvasInputAndMusicPatchSupport.field_b[16] = new CharacterAnimationSequence(param0, "character", "peak_fan_jump");
+          CanvasInputAndMusicPatchSupport.field_b[17] = new CharacterAnimationSequence(param0, "character", "new_jetpack_mid_jump");
+          CanvasInputAndMusicPatchSupport.field_b[18] = new CharacterAnimationSequence(param0, "character", "new_jetpack_peak_jump");
+          CanvasInputAndMusicPatchSupport.field_b[20] = new CharacterAnimationSequence(param0, "character", "electric_death");
+          CanvasInputAndMusicPatchSupport.field_b[21] = new CharacterAnimationSequence(param0, "character", "anticipation");
+          CanvasInputAndMusicPatchSupport.field_b[22] = new CharacterAnimationSequence(param0, "character", "score_anim");
+          CanvasInputAndMusicPatchSupport.field_b[23] = new CharacterAnimationSequence(param0, "character", "game_over");
+          CanvasInputAndMusicPatchSupport.field_b[24] = new CharacterAnimationSequence(param0, "character", "placeholder_jump");
+          CanvasInputAndMusicPatchSupport.field_b[25] = new CharacterAnimationSequence(param0, "character", "toony_fall");
+          CanvasInputAndMusicPatchSupport.field_b[19] = new CharacterAnimationSequence(param0, "character", "idle_sad");
+          CanvasInputAndMusicPatchSupport.field_b[27] = new CharacterAnimationSequence(param0, "character", "flames");
+          EmailAndPasswordLoginRequest.field_d[2] = new CharacterAnimationSequence(param0, "character", "new_fan_spin");
+          EmailAndPasswordLoginRequest.field_d[0] = new CharacterAnimationSequence(param0, "character", "new_fan_start");
+          EmailAndPasswordLoginRequest.field_d[1] = new CharacterAnimationSequence(param0, "character", "new_fan_stop");
+          EmailAndPasswordLoginRequest.field_d[3] = new CharacterAnimationSequence(param0, "character", "portal_in_vortex");
+          EmailAndPasswordLoginRequest.field_d[4] = new CharacterAnimationSequence(param0, "character", "portal_out_vortex");
+          EmailAndPasswordLoginRequest.field_d[5] = new CharacterAnimationSequence(param0, "character", "ice_block_break");
           var5 = 0;
           if (param3 <= 25) {
             var7 = (byte[]) null;
             VerticalGradientTextureFilter.computeCrc32Prefix(-39, (byte[]) null, -98);
           }
           while (var5 < 28) {
-            AgeValidator.field_o[var5] = CanvasInputAndMusicPatchSupport.field_b[var5].a((byte) -123, true);
+            AgeValidator.field_o[var5] = CanvasInputAndMusicPatchSupport.field_b[var5].getPlaybackDuration((byte) -123, true);
             var5++;
           }
           return;
@@ -273,7 +273,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
           if (DelayedIncomingPacket.containsTextOrReverseIgnoringUnderscores((byte) -99, param1, param0)) {
             return false;
           }
-          if (!gm.containsNameOrReverseIgnoringUnderscores(122, param1, param0)) {
+          if (!AccountNameAndModeSupport.containsNameOrReverseIgnoringUnderscores(122, param1, param0)) {
             return true;
           }
           return false;

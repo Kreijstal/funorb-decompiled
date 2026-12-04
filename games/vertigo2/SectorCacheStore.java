@@ -209,13 +209,13 @@ final class SectorCacheStore {
     final static int pollClientStartupServices(int param0) {
         int var1 = 15 / ((-32 - param0) / 63);
         pd.field_c.pollArchiveSources(115);
-        if (kb.field_e.pollNetwork(-3599)) {
+        if (CheckboxSpriteStyle.field_e.pollNetwork(-3599)) {
           return 0;
         }
         return RangeMaskTextureFilter.g(0);
     }
 
-    final static String d(int param0) {
+    final static String getPendingAppletUrl(int param0) {
         if (param0 != 0) {
           field_c = (String) null;
         }

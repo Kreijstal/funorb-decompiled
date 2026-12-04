@@ -8,7 +8,7 @@ final class ChatPacketAndOverlaySupport extends wm {
     static int[] field_p;
     static String field_m;
 
-    final static UiPanel b(byte param0) {
+    final static UiPanel getLobbyRoomListContent(byte param0) {
         if (param0 <= 90) {
           field_l = (LevelRenderer) null;
           return CachedArchiveSource.field_v.field_Nb;
@@ -30,7 +30,7 @@ final class ChatPacketAndOverlaySupport extends wm {
         if (param0 <= 22) {
           return true;
         }
-        if (un.field_Lb != null) {
+        if (ContactNamePrompt.field_Lb != null) {
           return true;
         }
         if (AnimationSkeleton.isPlayerListEditDialogOpen((byte) -120)) {

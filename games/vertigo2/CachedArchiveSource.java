@@ -535,7 +535,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param2 < 115) {
             field_u = (String) null;
           }
-          oc.field_r = param0;
+          ReflectionCheckRequest.field_r = param0;
           OutgoingPlayerInputQueue.field_b = param1;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "uk.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

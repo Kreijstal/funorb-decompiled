@@ -188,8 +188,8 @@ final class LobbyPlayerRow extends UiPanel {
         UiPanel var4 = null;
         try {
           RectangleTexturePrimitive.field_q = ChatMessage.loadFirstRgbSpriteByName("display_name_changed", param0, -99, "basic");
-          ExternalTextureFilter.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
-          RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
+          ExternalTextureFilter.field_D = new SocialListPane(0L, pb.field_b, StripedProgressWidget.field_J, CampaignProgressUpdate.field_o);
+          RadialSelectorWidget.field_O = new SocialListPane(0L, pb.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
           EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);
           IterableNodeHashTable.field_a = new UiPanel(0L, AccountRequestState.field_b);
           IterableNodeHashTable.field_a.field_O = 1;

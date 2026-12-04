@@ -349,7 +349,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
         int[][] var20Lifetime1;
         var12 = Vertigo2.field_L ? 1 : 0;
         if (param0 == -3780) {
-          var20 = this.field_v.a(param1, -2);
+          var20 = this.field_v.getColorRow(param1, -2);
           var15 = var20;
           var13 = var15;
           var3 = var13;
@@ -394,7 +394,7 @@ final class HslAdjustmentTextureFilter extends TextureOperator {
           return var3;
         }
         this.field_K = -88;
-        var20Lifetime1 = this.field_v.a(param1, -2);
+        var20Lifetime1 = this.field_v.getColorRow(param1, -2);
         var15Lifetime1 = var20Lifetime1;
         var13Lifetime1 = var15Lifetime1;
         var3Lifetime1 = var13Lifetime1;

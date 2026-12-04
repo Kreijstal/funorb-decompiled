@@ -159,7 +159,7 @@ final class StripedProgressWidget extends UiWidget {
         try {
           StripedProgressWidget.a(param4, param3, param0, (byte) -57);
           tq.b((byte) 44);
-          un.field_Hb = l.field_a;
+          ContactNamePrompt.field_Hb = l.field_a;
           ArrayWidgetContainer.field_F = l.field_a;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "we.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
@@ -332,7 +332,7 @@ final class StripedProgressWidget extends UiWidget {
           if (param3 != -57) {
             field_L = (String) null;
           }
-          bl.field_N = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, 12, param0, "commonui", "arezzo12"));
+          LevelSelectionList.field_N = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, 12, param0, "commonui", "arezzo12"));
           WeightedCacheEntry.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
           sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));

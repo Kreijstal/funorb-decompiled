@@ -171,7 +171,7 @@ final class NumericDateInputWidget extends DateInputWidget {
                 gh.a(var5, (byte) 42, var4_int);
               }
               var6 = ArchiveProvider.getChatChannelVisibility(0, var4_int);
-              VerticalGradientTextureFilter.field_C[var4_int].field_Db = kb.field_d[var6];
+              VerticalGradientTextureFilter.field_C[var4_int].field_Db = CheckboxSpriteStyle.field_d[var6];
               LabeledWidgetContainer.field_M[var4_int].field_S = BirthDateValidationStatus.field_f[var6];
             }
           }
@@ -264,7 +264,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           if (param1 != -626) {
             this.setBounds(true, -28, 21, -75, 109);
           }
-          bl.field_N.drawCentred(param4, (param3.width >> 1) + param2 + param3.x, -5 + (param3.y + param0), 16777215, -1);
+          LevelSelectionList.field_N.drawCentred(param4, (param3.width >> 1) + param2 + param3.x, -5 + (param3.y + param0), 16777215, -1);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ko.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

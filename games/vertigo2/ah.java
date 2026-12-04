@@ -205,7 +205,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -110, "INSTRUCTIONS_CONTROLS_KEYS");
                 if (null != var2) {
-                  op.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ControlGuideIconResources.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -63, "INSTRUCTIONS_INGAMECONTROLS_KEYS");
                 if (var2 != null) {
@@ -513,7 +513,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -102, "INTRO_SINGLEPLAYER_LEVEL");
                 if (var2 != null) {
-                  bl.field_o = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LevelSelectionList.field_o = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -112, "INTRO_MULTIPLAYER_LEVEL");
                 if (null != var2) {
@@ -565,7 +565,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -104, "T_5");
                 if (null != var2) {
-                  kf.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MouseClickAndLobbyFrameState.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -57, "T_6");
                 if (var2 != null) {
@@ -1184,7 +1184,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -54, "BLOCKS_1");
                 if (var2 != null) {
-                  uq.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MeshMaterial.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -8, "BLOCKS_2");
                 if (null != var2) {
@@ -1276,7 +1276,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -73, "YOUFAILEDCOOP");
                 if (var2 != null) {
-                  go.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  CharacterAnimationSequence.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -18, "STATS_STARTLEVEL");
                 if (var2 != null) {
@@ -1368,7 +1368,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -60, "INGAME_DEATHMATCHSCORE");
                 if (var2 != null) {
-                  kb.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  CheckboxSpriteStyle.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -33, "INGAME_TIME");
                 if (null != var2) {
@@ -1496,7 +1496,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -27, "keycode_jump_classic");
                 if (var2 != null) {
-                  om.field_B = var2[0] & 255;
+                  PasswordFieldStyle.field_B = var2[0] & 255;
                 }
                 var2 = en.readNamedGameTextResource((byte) -65, "keycode_turnleft_classic");
                 if (var2 != null) {

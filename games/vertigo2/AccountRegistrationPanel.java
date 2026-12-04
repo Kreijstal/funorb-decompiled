@@ -333,14 +333,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_T.setFieldValidator(true, new AgeValidator(this.field_T));
         this.field_I.field_F = false;
         this.field_I.listener = (WidgetListener) ((Object) new vo());
-        this.field_O.listener = (WidgetListener) ((Object) new jc());
+        this.field_O.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
         this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         TextFieldStyle dupTemp$0 = new TextFieldStyle(10000536);
         this.field_L.listener = (WidgetListener) ((Object) dupTemp$0);
         this.field_F.listener = (WidgetListener) ((Object) dupTemp$0);
         this.field_T.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
-        this.field_R.listener = (WidgetListener) ((Object) new kb());
-        om dupTemp$1 = new om(10000536);
+        this.field_R.listener = (WidgetListener) ((Object) new CheckboxSpriteStyle());
+        PasswordFieldStyle dupTemp$1 = new PasswordFieldStyle(10000536);
         this.field_Q.listener = (WidgetListener) ((Object) dupTemp$1);
         this.field_U.listener = (WidgetListener) ((Object) dupTemp$1);
         String var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(23559), this.getLinkCloseMarkup(10000536)}, GzipDecompressor.field_b, -125);
@@ -351,7 +351,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(QuickChatMenuBuilder.field_c, this.field_Q, var3, LobbyAndRasterUtilities.field_a, 0, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LevelTile.field_m, this.field_H, var3, GameShell.field_q, 0, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(PauseMenuResources.field_b, 170, this.field_T, var3, 268);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_R, true, -120 + this.width, 5, bl.field_N, 11579568, FullscreenNoticeType.field_d);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_R, true, -120 + this.width, 5, LevelSelectionList.field_N, 11579568, FullscreenNoticeType.field_d);
         this.addChild((byte) 88, var4);
         var3 = var3 + var4.height;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 0, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);

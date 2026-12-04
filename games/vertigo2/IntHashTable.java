@@ -434,7 +434,7 @@ final class IntHashTable {
         if (param0 <= 92) {
           IntHashTable.scheduleLoginRetry(-21);
         }
-        hj.field_b = SoundCache.field_f.readUnsignedByte(-11) == 0 ? true : false;
+        AudioAndDisplayState.field_b = SoundCache.field_f.readUnsignedByte(-11) == 0 ? true : false;
     }
 
     static {

@@ -239,7 +239,7 @@ final class TextureMaterialProperties {
           }
           if (2 == field_g &&
             !ByteStorage.a((byte) 127)) {
-            if (!AccountNameLoginRequest.hasFriendWithName(sm.field_Kb, (byte) -125)) {
+            if (!AccountNameLoginRequest.hasFriendWithName(ToggleOptionWidget.field_Kb, (byte) -125)) {
               var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
                 var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, ShapeDrawingTextureFilter.field_E, 91);
@@ -303,7 +303,7 @@ final class TextureMaterialProperties {
               var8 = stackIn_59_0;
               var4 = var4 + var3 + var8;
               if (!MusicPatchNode.field_r) {
-                if (hj.field_b) {
+                if (AudioAndDisplayState.field_b) {
                   var4 = "<col=999999>" + var4 + pb.field_c + "</col>";
                   var5 = "";
                   if (var10 != 0) {

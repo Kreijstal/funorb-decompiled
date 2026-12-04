@@ -556,7 +556,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
         BirthDateChatEnableForm.field_L.layoutWidgetInRaster(0, param0);
         var4 = TextureOperator.field_n.hasPressedMenuOption(0) ? 1 : 0;
-        if (param1 != ~kf.field_c &&
+        if (param1 != ~MouseClickAndLobbyFrameState.field_c &&
           var4 == 0) {
           param0 = false;
           on.a(9110);

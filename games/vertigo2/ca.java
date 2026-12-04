@@ -32,7 +32,7 @@ final class ca {
           SharedPanelAndClientSettingsResources.field_d.setBoundsAndResetScroll(97, -TextureMaterialProperties.field_b.field_Fb + SamplePlaybackEntry.field_o.field_Fb, param3, 0, 0);
           var10 = var10 + (param8 + param3);
           TextureMaterialProperties.field_b.setBoundsAndResetScroll(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, SharedPanelAndClientSettingsResources.field_d.field_Fb);
-          kk.field_a.setBoundsAndResetScroll(94, kk.field_a.measurePreferredWidth(-21391), param1, var10, 5);
+          ColorImageRowCache.field_a.setBoundsAndResetScroll(94, ColorImageRowCache.field_a.measurePreferredWidth(-21391), param1, var10, 5);
           var11 = ConfirmedEmailAvailabilityValidator.field_s.measurePreferredWidth(-21391);
           ConfirmedEmailAvailabilityValidator.field_s.setBoundsAndResetScroll(120, var11, param1, var10, -5 + var9_int - var11);
           PlayerAvatarRenderer.field_j.setBoundsAndResetScroll(121, var9_int, param4, 0, 0);
@@ -102,7 +102,7 @@ final class ca {
             }
             var2 = stackIn_77_0;
             stackIn_82_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2 == 0);
-            ArchiveIndex.a(stackIn_82_0, 11182);
+            ArchiveIndex.drawLobbyInterface(stackIn_82_0, 11182);
             if (var2 == 0) {
               return;
             }
@@ -123,7 +123,7 @@ final class ca {
         if (!LevelRenderer.field_b) {
           var2Lifetime1 = 0;
           if (!param0) {
-            ArchiveIndex.a(false, 11182);
+            ArchiveIndex.drawLobbyInterface(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_17_0 = 100;
               stackIn_18_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
@@ -132,7 +132,7 @@ final class ca {
             return;
           }
           if (!GrayscaleAverageTextureFilter.h(param1 + 16109)) {
-            ArchiveIndex.a(false, 11182);
+            ArchiveIndex.drawLobbyInterface(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_27_0 = 100;
               stackIn_28_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
@@ -140,7 +140,7 @@ final class ca {
             }
             return;
           }
-          ArchiveIndex.a((var2Lifetime1 == 0), 11182);
+          ArchiveIndex.drawLobbyInterface((var2Lifetime1 == 0), 11182);
           if (var2Lifetime1 != 0) {
             stackIn_39_0 = 100;
             stackIn_40_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
@@ -151,7 +151,7 @@ final class ca {
         if (!MouseWheelInput.field_a) {
           var2Lifetime2 = 0;
           stackIn_48_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime2 == 0);
-          ArchiveIndex.a(stackIn_48_0, 11182);
+          ArchiveIndex.drawLobbyInterface(stackIn_48_0, 11182);
           if (var2Lifetime2 != 0) {
             stackIn_53_0 = 100;
             stackIn_54_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
@@ -161,7 +161,7 @@ final class ca {
         }
         var2Lifetime3 = 1;
         stackIn_61_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime3 == 0);
-        ArchiveIndex.a(stackIn_61_0, 11182);
+        ArchiveIndex.drawLobbyInterface(stackIn_61_0, 11182);
         if (var2Lifetime3 == 0) {
           return;
         }

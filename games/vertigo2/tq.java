@@ -198,7 +198,7 @@ final class tq {
               }
               if (var23.field_Ob) {
                 var23.field_Ob = false;
-                kk.field_j = kk.field_j - 1;
+                ColorImageRowCache.field_j = ColorImageRowCache.field_j - 1;
               }
               if (var5 != 0) {
                 var23.field_Hb = var5;
@@ -216,7 +216,7 @@ final class tq {
                 var33.unlinkSecondary(param0 - 59);
                 var33 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.nextBackward(88));
               }
-              kk.field_j = 0;
+              ColorImageRowCache.field_j = 0;
               return;
             }
             if (var2 == 8) {
@@ -357,7 +357,7 @@ final class tq {
                   } else {
                     if (var25.field_Ob) {
                       var25.field_Ob = false;
-                      kk.field_j = kk.field_j - 1;
+                      ColorImageRowCache.field_j = ColorImageRowCache.field_j - 1;
                     }
                   }
                   NetworkArchiveRequest.a((byte) 77, var25);
@@ -370,7 +370,7 @@ final class tq {
                 if (var2 != 14) {
                   if (!var29.field_Ob) {
                     var29.field_Ob = true;
-                    kk.field_j = kk.field_j + 1;
+                    ColorImageRowCache.field_j = ColorImageRowCache.field_j + 1;
                   }
                 } else {
                   var29.field_Yb = true;
@@ -403,7 +403,7 @@ final class tq {
             if (var3_ref_bsLifetime1.field_Yb ||
               var3_ref_bsLifetime1.field_Ob) {
               if (var3_ref_bsLifetime1.field_Ob) {
-                kk.field_j = kk.field_j - 1;
+                ColorImageRowCache.field_j = ColorImageRowCache.field_j - 1;
                 var3_ref_bsLifetime1.field_Ob = false;
               }
               var3_ref_bsLifetime1.field_Yb = false;
@@ -494,7 +494,7 @@ final class tq {
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, op.field_c, gh.field_a);
+              var9.fillRect(0, 0, ControlGuideIconResources.field_c, gh.field_a);
             }
             if (param0 == null) {
               param0 = new java.awt.Color(140, 17, 17);
@@ -513,11 +513,11 @@ final class tq {
               var10.setFont(StatusMessageDialogSupport.field_t);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - param2.length() * 6) / 2, 22);
-              var9.drawImage(FrameTimer.field_c, -152 + op.field_c / 2, -18 + gh.field_a / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(FrameTimer.field_c, -152 + ControlGuideIconResources.field_c / 2, -18 + gh.field_a / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + op.field_c / 2;
+              var7 = -152 + ControlGuideIconResources.field_c / 2;
               var8 = -18 + gh.field_a / 2;
               var9.setColor(param0);
               var9.drawRect(var7, var8, 303, 33);
@@ -532,10 +532,10 @@ final class tq {
             if (param3 > -125) {
               field_c = (String) null;
             }
-            if (op.field_a != null) {
+            if (ControlGuideIconResources.field_a != null) {
               var9.setFont(StatusMessageDialogSupport.field_t);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(op.field_a, op.field_c / 2 - 6 * op.field_a.length() / 2, -26 + gh.field_a / 2);
+              var9.drawString(ControlGuideIconResources.field_a, ControlGuideIconResources.field_c / 2 - 6 * ControlGuideIconResources.field_a.length() / 2, -26 + gh.field_a / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

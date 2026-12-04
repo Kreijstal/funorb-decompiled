@@ -25,7 +25,7 @@ final class pc {
           if (param2 instanceof byte[]) {
             var3 = (byte[]) (param2);
             if (param1) {
-              stackIn_9_0 = kk.copyBytes(var3, (byte) 103);
+              stackIn_9_0 = ColorImageRowCache.copyBytes(var3, (byte) 103);
               return stackIn_9_0;
             }
             stackIn_7_0 = var3;

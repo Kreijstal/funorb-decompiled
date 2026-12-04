@@ -20,7 +20,7 @@ final class mh {
           field_c = (int[]) null;
           return;
         }
-        var3 = rc.field_d.c(param0, 104);
+        var3 = rc.field_d.pollContactNamePrompt(param0, 104);
         if (var3 != 0) {
           if (var3 == 2 &&
             rc.field_d.field_S != null &&

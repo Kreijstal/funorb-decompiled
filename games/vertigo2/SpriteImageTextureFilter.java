@@ -93,7 +93,7 @@ class SpriteImageTextureFilter extends TextureOperator {
         int[][] var13;
         int[][] var14;
         var11 = Vertigo2.field_L ? 1 : 0;
-        var14 = this.field_v.a(param1, -2);
+        var14 = this.field_v.getColorRow(param1, -2);
         var13 = var14;
         var12 = var13;
         var3 = var12;

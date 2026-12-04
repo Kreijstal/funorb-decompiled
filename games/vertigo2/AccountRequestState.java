@@ -7,7 +7,7 @@ final class AccountRequestState {
     static UiPanel field_b;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void playClientSoundEffect(int param0, int param1, int param2) {
         if (param1 > -25) {
           return;
         }
@@ -32,31 +32,31 @@ final class AccountRequestState {
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 9; var2_int++) {
-            kn.field_h[0][var2_int] = new PacketBuffer(param1.getFileByName("", "level0" + (var2_int + 1) + ".map", 0));
+            CheckboxLabelStyle.field_h[0][var2_int] = new PacketBuffer(param1.getFileByName("", "level0" + (var2_int + 1) + ".map", 0));
           }
           for (var2_intLifetime1 = 9; 50 > var2_intLifetime1; var2_intLifetime1++) {
-            kn.field_h[0][var2_intLifetime1] = new PacketBuffer(param1.getFileByName("", "level" + (var2_intLifetime1 + 1) + ".map", 0));
+            CheckboxLabelStyle.field_h[0][var2_intLifetime1] = new PacketBuffer(param1.getFileByName("", "level" + (var2_intLifetime1 + 1) + ".map", 0));
           }
           for (var2_intLifetime2 = 0; var2_intLifetime2 < 9; var2_intLifetime2++) {
-            kn.field_h[1][var2_intLifetime2] = new PacketBuffer(param1.getFileByName("", "level0" + (1 + var2_intLifetime2) + ".2pl", param0 - 11579));
+            CheckboxLabelStyle.field_h[1][var2_intLifetime2] = new PacketBuffer(param1.getFileByName("", "level0" + (1 + var2_intLifetime2) + ".2pl", param0 - 11579));
           }
           for (var2_intLifetime3 = 9; var2_intLifetime3 < 30; var2_intLifetime3++) {
-            kn.field_h[1][var2_intLifetime3] = new PacketBuffer(param1.getFileByName("", "level" + (1 + var2_intLifetime3) + ".2pl", ArchiveNetworkClient.bitwiseXor(param0, 11579)));
+            CheckboxLabelStyle.field_h[1][var2_intLifetime3] = new PacketBuffer(param1.getFileByName("", "level" + (1 + var2_intLifetime3) + ".2pl", ArchiveNetworkClient.bitwiseXor(param0, 11579)));
           }
           for (var2_intLifetime4 = 0; var2_intLifetime4 < 9; var2_intLifetime4++) {
-            kn.field_h[2][var2_intLifetime4] = new PacketBuffer(param1.getFileByName("", "level0" + (var2_intLifetime4 + 1) + ".cmp", 0));
+            CheckboxLabelStyle.field_h[2][var2_intLifetime4] = new PacketBuffer(param1.getFileByName("", "level0" + (var2_intLifetime4 + 1) + ".cmp", 0));
           }
           if (param0 != 11579) {
             return;
           }
           for (var2_intLifetime5 = 9; 40 > var2_intLifetime5; var2_intLifetime5++) {
-            kn.field_h[2][var2_intLifetime5] = new PacketBuffer(param1.getFileByName("", "level" + (1 + var2_intLifetime5) + ".cmp", ArchiveNetworkClient.bitwiseXor(param0, 11579)));
+            CheckboxLabelStyle.field_h[2][var2_intLifetime5] = new PacketBuffer(param1.getFileByName("", "level" + (1 + var2_intLifetime5) + ".cmp", ArchiveNetworkClient.bitwiseXor(param0, 11579)));
           }
           for (var2_intLifetime6 = 0; var2_intLifetime6 < 9; var2_intLifetime6++) {
-            kn.field_h[3][var2_intLifetime6] = kn.field_h[0][var2_intLifetime6];
+            CheckboxLabelStyle.field_h[3][var2_intLifetime6] = CheckboxLabelStyle.field_h[0][var2_intLifetime6];
           }
           for (var2_intLifetime7 = 9; var2_intLifetime7 < 50; var2_intLifetime7++) {
-            kn.field_h[3][var2_intLifetime7] = kn.field_h[0][var2_intLifetime7];
+            CheckboxLabelStyle.field_h[3][var2_intLifetime7] = CheckboxLabelStyle.field_h[0][var2_intLifetime7];
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -108,7 +108,7 @@ final class AccountRequestState {
         }
     }
 
-    final static short[] a(BitPacketBuffer param0, int param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(BitPacketBuffer param0, int param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -235,7 +235,7 @@ final class AccountRequestState {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 112)) {
           param1 = false;
         }
-        kf.a(-7393, param1);
+        MouseClickAndLobbyFrameState.a(-7393, param1);
         if (LevelRenderable.field_c) {
           SoftwareRasterizer.darkenRectangleHalf(IterableNodeHashTable.field_e.field_b.field_wb, IterableNodeHashTable.field_e.field_b.field_N, IterableNodeHashTable.field_e.field_b.field_Fb, IterableNodeHashTable.field_e.field_b.field_db);
           IterableNodeHashTable.field_e.field_b.drawWidgetAtYOffset(param1, param0 ^ 8);

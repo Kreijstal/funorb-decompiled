@@ -8,9 +8,9 @@ abstract class TextureOperator extends IntrusiveNode {
     static UiPanel field_s;
     static QuickChatMenu field_n;
     static ArgbSprite field_p;
-    kk field_v;
+    ColorImageRowCache field_v;
     static char field_r;
-    aq field_x;
+    MonochromeImageRowCache field_x;
     TextureOperator[] inputs;
     static String field_w;
 
@@ -46,7 +46,7 @@ abstract class TextureOperator extends IntrusiveNode {
 
     void releaseTextureRowCaches(int param0) {
         if (this.field_o) {
-          this.field_x.a(false);
+          this.field_x.clearImageCache(false);
           this.field_x = null;
           if (param0 != 2) {
             this.getColorRow(109, -49);
@@ -54,7 +54,7 @@ abstract class TextureOperator extends IntrusiveNode {
           }
           return;
         }
-        this.field_v.b(32764);
+        this.field_v.clearImageCache(32764);
         this.field_v = null;
         if (param0 != 2) {
           this.getColorRow(109, -49);
@@ -112,10 +112,10 @@ abstract class TextureOperator extends IntrusiveNode {
     void initializeTextureRowCaches(int param0, int param1, int param2) {
         int var4 = param2 != this.field_t ? this.field_t : param0;
         if (!this.field_o) {
-          this.field_v = new kk(var4, param0, param1);
+          this.field_v = new ColorImageRowCache(var4, param0, param1);
           return;
         }
-        this.field_x = new aq(var4, param0, param1);
+        this.field_x = new MonochromeImageRowCache(var4, param0, param1);
     }
 
     TextureOperator(int param0, boolean param1) {

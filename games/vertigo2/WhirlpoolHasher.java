@@ -30,7 +30,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Vertigo2.field_L ? 1 : 0;
         try {
-          this.field_a[this.field_m] = (byte)om.bitwiseOr((int) this.field_a[this.field_m], 128 >>> PlayerContextMenu.bitwiseAnd(this.field_i, 7));
+          this.field_a[this.field_m] = (byte)PasswordFieldStyle.bitwiseOr((int) this.field_a[this.field_m], 128 >>> PlayerContextMenu.bitwiseAnd(this.field_i, 7));
           this.field_m = this.field_m + 1;
           if (this.field_m > 32) {
             while (this.field_m < 64) {
@@ -144,7 +144,7 @@ final class WhirlpoolHasher {
             var8 = 255 & param0[var5_int] << var6 | (param0[1 + var5_int] & 255) >>> -var6 + 8;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_a[this.field_m] = (byte)om.bitwiseOr((int) this.field_a[this.field_m], var8 >>> var7);
+              this.field_a[this.field_m] = (byte)PasswordFieldStyle.bitwiseOr((int) this.field_a[this.field_m], var8 >>> var7);
               this.field_i = this.field_i + (8 - var7);
               this.field_m = this.field_m + 1;
               if (this.field_i == 512) {
@@ -164,7 +164,7 @@ final class WhirlpoolHasher {
             var8Lifetime1 = 0;
           } else {
             var8Lifetime1 = param0[var5_int] << var6 & 255;
-            this.field_a[this.field_m] = (byte)om.bitwiseOr((int) this.field_a[this.field_m], var8Lifetime1 >>> var7);
+            this.field_a[this.field_m] = (byte)PasswordFieldStyle.bitwiseOr((int) this.field_a[this.field_m], var8Lifetime1 >>> var7);
           }
           if (param2 <= 93) {
             field_f = 119;

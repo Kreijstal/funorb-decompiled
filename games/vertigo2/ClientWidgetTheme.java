@@ -162,7 +162,7 @@ final class ClientWidgetTheme {
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
         td discarded$0 = null;
-        jo discarded$1 = null;
+        TickMarkSliderStyle discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -214,9 +214,9 @@ final class ClientWidgetTheme {
           var7.field_m = 0;
           var7.setFrameSpritesForAllStates(AnimatedMenuBackdrop.createSolidCenterNineSlice(-105, 8947848), (byte) 62);
           var7.createWidgetStateAppearance(1, 6216).setFrameSprites(-124, AnimatedMenuBackdrop.createSolidCenterNineSlice(-115, 11184810)).setTextColor((byte) -105, 2236962);
-          this.field_g = (WidgetListener) ((Object) new kn(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_g = (WidgetListener) ((Object) new CheckboxLabelStyle(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new td(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new jo(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new TickMarkSliderStyle(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(16777215, var8);
           var8.createWidgetStateAppearance(0, param1 + 6218).setFrameSprites(param1 - 119, DomainValidationStatus.getCachedSpriteFrames(7829367, (byte) 118, 10066329, 15658734)).setTextColor((byte) -57, 1118481).setTextShadowColor(-1, -101);

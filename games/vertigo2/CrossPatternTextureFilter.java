@@ -19,7 +19,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           if (param3 >= -56) {
             field_A = (String) null;
           }
-          ChatMessage.a(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
+          ChatMessage.setMenuTextAnchor(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
           ViewportSizingController.setSceneViewportBounds(param1.field_M + param1.field_t, (byte) 92, param2.field_M + param2.field_t, param1.field_t, param2.field_t);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -47,7 +47,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           var9 = (ChatMessage) null;
           CrossPatternTextureFilter.a((ChatMessage) null, 86);
         }
-        var12 = this.field_x.a(param0, (byte) -72);
+        var12 = this.field_x.getMonochromeRow(param0, (byte) -72);
         var11 = var12;
         var10 = var11;
         var3 = var10;
@@ -345,7 +345,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           }
           var2 = ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100);
           while (var2 != null) {
-            mp.a(param0, 98);
+            NineSliceFrame.a(param0, 98);
             var2 = ArithmeticCombineTextureFilter.field_C.nextBackward(36);
           }
           if (param1 != -2) {

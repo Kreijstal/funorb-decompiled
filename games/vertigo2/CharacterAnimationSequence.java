@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class go {
+final class CharacterAnimationSequence {
     boolean field_a;
     private int[][] field_i;
     private int[] field_f;
@@ -13,7 +13,7 @@ final class go {
     int field_j;
     int field_b;
 
-    final int a(byte param0, boolean param1) {
+    final int getPlaybackDuration(byte param0, boolean param1) {
         int var6 = 0;
         int var7 = 0;
         int var3;
@@ -31,7 +31,7 @@ final class go {
         }
         var5 = stackIn_3_0;
         if (param0 > -114) {
-          go.clearMeshPriorityBucketCounts(-19);
+          CharacterAnimationSequence.clearMeshPriorityBucketCounts(-19);
         }
         for (var6 = 0; var6 < var5; var6++) {
           for (var7 = var4; var7 < this.field_e.length; var7++) {
@@ -79,7 +79,7 @@ final class go {
         }
     }
 
-    private final void a(int param0, PacketBuffer param1) {
+    private final void decodeAnimationSequence(int param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -93,14 +93,14 @@ final class go {
           while (true) {
             var3_int = param1.readUnsignedByte(-11);
             if (0 != var3_int) {
-              this.a(var3_int, param1, (byte) -121);
+              this.decodeAnimationOpcode(var3_int, param1, (byte) -121);
               continue;
             }
             break;
           }
           if (param0 < 108) {
             var5 = (PacketBuffer) null;
-            this.a(-60, (PacketBuffer) null);
+            this.decodeAnimationSequence(-60, (PacketBuffer) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -117,15 +117,15 @@ final class go {
         }
     }
 
-    private go(Archive param0, int param1, String param2) {
+    private CharacterAnimationSequence(Archive param0, int param1, String param2) {
         this(param0, param1, param0.getFileIdByName(param1, param2, 111));
     }
 
-    go(Archive param0, String param1, String param2) {
+    CharacterAnimationSequence(Archive param0, String param1, String param2) {
         this(param0, param0.getGroupIdByName((byte) 122, param1), param2);
     }
 
-    private final void a(int param0, PacketBuffer param1, byte param2) {
+    private final void decodeAnimationOpcode(int param0, PacketBuffer param1, byte param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_56_0 = null;
@@ -249,7 +249,7 @@ final class go {
         field_g = null;
     }
 
-    private go(Archive param0, int param1, int param2) {
+    private CharacterAnimationSequence(Archive param0, int param1, int param2) {
         int var7 = 0;
         byte[] var4 = null;
         int var5 = 0;
@@ -272,7 +272,7 @@ final class go {
           var9 = var10;
           var4 = var9;
           if (var9 != null) {
-            this.a(121, new PacketBuffer(var11));
+            this.decodeAnimationSequence(121, new PacketBuffer(var11));
           }
           var5 = 0;
           for (var6 = 0; var6 < this.field_c.length; var6++) {

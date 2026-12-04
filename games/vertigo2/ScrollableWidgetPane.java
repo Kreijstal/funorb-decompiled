@@ -9,7 +9,7 @@ final class ScrollableWidgetPane extends UiPanel {
     static String field_Ib;
     static int field_Kb;
     static String field_Ob;
-    static mp field_Jb;
+    static NineSliceFrame field_Jb;
 
     public static void clearStaticReferences(int param0) {
         if (param0 == -23936) {
@@ -26,7 +26,7 @@ final class ScrollableWidgetPane extends UiPanel {
 
     final boolean layoutContentAndPollScroll(int param0, int param1, boolean param2, boolean param3, int param4, int param5) {
         if (param4 >= 0) {
-          field_Jb = (mp) null;
+          field_Jb = (NineSliceFrame) null;
           return this.layoutScrollableContent(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
         }
         return this.layoutScrollableContent(param3, this.field_Lb.field_db, param5, param1, param2, 22, param0);
@@ -49,10 +49,10 @@ final class ScrollableWidgetPane extends UiPanel {
           if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", 0)) {
             return 60;
           }
-          if (!kb.field_b.ensureIndexLoaded(0)) {
+          if (!CheckboxSpriteStyle.field_b.ensureIndexLoaded(0)) {
             return 70;
           }
-          if (!kb.field_b.tryLoadAllGroups((byte) -112)) {
+          if (!CheckboxSpriteStyle.field_b.tryLoadAllGroups((byte) -112)) {
             return 80;
           }
         } else {
@@ -79,10 +79,10 @@ final class ScrollableWidgetPane extends UiPanel {
           if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", 0)) {
             return 80;
           }
-          if (!kb.field_b.ensureIndexLoaded(0)) {
+          if (!CheckboxSpriteStyle.field_b.ensureIndexLoaded(0)) {
             return 82;
           }
-          if (!kb.field_b.tryLoadAllGroups((byte) -112)) {
+          if (!CheckboxSpriteStyle.field_b.tryLoadAllGroups((byte) -112)) {
             return 86;
           }
         }

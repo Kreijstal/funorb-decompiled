@@ -46,9 +46,9 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           RotationQuaternion.field_f = param6;
           MatchingFieldValidator.field_l = param2;
           ScrollableWidgetPane.field_Kb = param4;
-          kb.field_e = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          CheckboxSpriteStyle.field_e = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           CanvasInputAndMusicPatchSupport.field_a = new DiskCacheWorker(param6);
-          pd.field_c = new ArchiveSourceManager(kb.field_e, CanvasInputAndMusicPatchSupport.field_a);
+          pd.field_c = new ArchiveSourceManager(CheckboxSpriteStyle.field_e, CanvasInputAndMusicPatchSupport.field_a);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vi.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

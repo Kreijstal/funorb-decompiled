@@ -73,7 +73,7 @@ abstract class LevelRenderable {
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (l.field_a != un.field_Hb) {
+          if (l.field_a != ContactNamePrompt.field_Hb) {
             return false;
           }
           var8 = -4 % ((3 - param5) / 42);
@@ -84,12 +84,12 @@ abstract class LevelRenderable {
             var9.showAccountCreationConnectionFailure(16614);
             return true;
           }
-          un.field_Hb = LoginFlowResources.field_b;
+          ContactNamePrompt.field_Hb = LoginFlowResources.field_b;
           DateInputWidget.field_H = param4;
           GameOverlayResources.field_e = param1;
           RasterTextOverlay.field_d = param0;
           ArchiveProvider.field_b = param3;
-          mp.field_f = null;
+          NineSliceFrame.field_f = null;
           AccountRegistrationPanel.field_S = param2;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

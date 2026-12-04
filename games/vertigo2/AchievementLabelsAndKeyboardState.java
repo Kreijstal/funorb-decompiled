@@ -13,12 +13,12 @@ final class AchievementLabelsAndKeyboardState {
         if (param0 <= 52) {
           AchievementLabelsAndKeyboardState.clearKeyboardHandler(94);
         }
-        if (kb.field_a == null) {
+        if (CheckboxSpriteStyle.field_a == null) {
           return;
         }
-        var1 = kb.field_a;
+        var1 = CheckboxSpriteStyle.field_a;
         synchronized (var1) {
-          kb.field_a = null;
+          CheckboxSpriteStyle.field_a = null;
         }
     }
 

@@ -43,8 +43,8 @@ final class DirectByteStorage extends ByteStorage {
             if (param0 <= 34) {
               field_h = 5;
             }
-            if (kb.field_e != null) {
-              kb.field_e.close((byte) 9);
+            if (CheckboxSpriteStyle.field_e != null) {
+              CheckboxSpriteStyle.field_e.close((byte) 9);
             }
             if (null != CanvasInputAndMusicPatchSupport.field_a) {
               CanvasInputAndMusicPatchSupport.field_a.shutdown(-82);

@@ -32,12 +32,12 @@ final class RangeMaskTextureFilter extends TextureOperator {
             EllipseTexturePrimitive.field_i = param8;
             IrregularBrickTextureFilter.field_G = param10;
             if (param13 != 6) {
-              RangeMaskTextureFilter.b(true);
+              RangeMaskTextureFilter.getAccountNoticeHeight(true);
             }
             CrossPatternTextureFilter.field_y = param11;
             IntrusiveDeque.field_e = param4;
             ng.field_c = param1;
-            bl.field_C = param9;
+            LevelSelectionList.field_C = param9;
             DisplayNameSelectionPanel.field_P = param5;
             FlipTextureFilter.field_B = param7;
             ArchiveIndex.field_d = param0;
@@ -102,7 +102,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           }
           if (DisplacementTextureFilter.field_C.field_tb != 0 &&
             !MusicPatchNode.field_r) {
-            if (hj.field_b) {
+            if (AudioAndDisplayState.field_b) {
               g.a((byte) -10);
             } else {
               MouseWheelInput.field_a = true;
@@ -112,7 +112,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             ca.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
             SpriteArchiveAndClientClock.field_c.layoutWidgetInRaster(0, param7);
             if (param7) {
-              if (0 != kk.field_a.field_tb) {
+              if (0 != ColorImageRowCache.field_a.field_tb) {
                 MouseWheelInput.field_a = false;
               }
               if (ConfirmedEmailAvailabilityValidator.field_s.field_tb != 0) {
@@ -137,7 +137,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         }
     }
 
-    final static int b(boolean param0) {
+    final static int getAccountNoticeHeight(boolean param0) {
         if (param0) {
           RangeMaskTextureFilter.g(-57);
           return sf.field_d;
@@ -155,11 +155,11 @@ final class RangeMaskTextureFilter extends TextureOperator {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (4 <= kb.field_e.field_m) {
-            if (kb.field_e.field_j == -1) {
+          if (4 <= CheckboxSpriteStyle.field_e.field_m) {
+            if (CheckboxSpriteStyle.field_e.field_j == -1) {
               return 3;
             }
-            if (kb.field_e.field_j == -2) {
+            if (CheckboxSpriteStyle.field_e.field_j == -2) {
               return 4;
             }
             return 1;
@@ -181,7 +181,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             if (MusicPatch.field_t == 2) {
               HashNoiseTextureFilter.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), RotationQuaternion.field_f);
               var2 = new PacketBuffer(13);
-              jo.a(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
+              TickMarkSliderStyle.a(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
               var2.writeByte(15, param0 - 85);
               var2.writeInt(MatchingFieldValidator.field_q, 0);
               HashNoiseTextureFilter.field_y.enqueueWrite(0, 13, 127, var2.payload);
@@ -206,7 +206,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             if (MusicPatch.field_t != 4) {
               return -1;
             }
-            kb.field_e.attachSocket(HashNoiseTextureFilter.field_y, QuickChatAndAccountResources.field_f, -128);
+            CheckboxSpriteStyle.field_e.attachSocket(HashNoiseTextureFilter.field_y, QuickChatAndAccountResources.field_f, -128);
             IntHashTable.field_f = null;
             HashNoiseTextureFilter.field_y = null;
             MusicPatch.field_t = 0;
@@ -344,7 +344,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         int[] var9Lifetime1;
         var7 = Vertigo2.field_L ? 1 : 0;
         if (param1 > 91) {
-          var8 = this.field_x.a(param0, (byte) -46);
+          var8 = this.field_x.getMonochromeRow(param0, (byte) -46);
           var3 = var8;
           if (!this.field_x.field_i) {
             return var8;
@@ -365,7 +365,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           return var8;
         }
         field_B = -52;
-        var8Lifetime1 = this.field_x.a(param0, (byte) -46);
+        var8Lifetime1 = this.field_x.getMonochromeRow(param0, (byte) -46);
         var3Lifetime1 = var8Lifetime1;
         if (!this.field_x.field_i) {
           return var8Lifetime1;

@@ -3,7 +3,7 @@
  */
 final class ExternalTextureFilter extends TextureOperator {
     private int field_C;
-    static dm field_D;
+    static SocialListPane field_D;
     static String field_A;
     private int field_E;
     static int field_y;
@@ -27,7 +27,7 @@ final class ExternalTextureFilter extends TextureOperator {
         int[][] var13;
         int[][] var14;
         var11 = Vertigo2.field_L ? 1 : 0;
-        var14 = this.field_v.a(param1, -2);
+        var14 = this.field_v.getColorRow(param1, -2);
         var13 = var14;
         var12 = var13;
         var3 = var12;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm {
+final class AccountNameAndModeSupport {
     static String field_b;
     static String[] field_c;
     static String field_a;
@@ -17,7 +17,7 @@ final class gm {
         try {
           if (param0 <= 79) {
             var3 = (String) null;
-            gm.containsNameOrReverseIgnoringUnderscores(112, (String) null, (String) null);
+            AccountNameAndModeSupport.containsNameOrReverseIgnoringUnderscores(112, (String) null, (String) null);
           }
           stackIn_3_0 = ce.getDisplayNameCharacterError((byte) -119, false, param1);
           return stackIn_3_0;
@@ -78,14 +78,14 @@ final class gm {
         PcmSample[] var3Lifetime1;
         PcmSample[] var2Lifetime1;
         if (param1 != -55) {
-          gm.a(58, (byte) -65);
+          AccountNameAndModeSupport.a(58, (byte) -65);
           var3 = on.field_b[param0];
           var2 = var3;
           if (1 == var3.length) {
             WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
             return;
           }
-          WidgetAppearance.playSoundEffect(var3[be.a(var3.length, (byte) 83)], false);
+          WidgetAppearance.playSoundEffect(var3[be.nextClientRandomInt(var3.length, (byte) 83)], false);
           return;
         }
         var3Lifetime1 = on.field_b[param0];
@@ -94,10 +94,10 @@ final class gm {
           WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
           return;
         }
-        WidgetAppearance.playSoundEffect(var3Lifetime1[be.a(var3Lifetime1.length, (byte) 83)], false);
+        WidgetAppearance.playSoundEffect(var3Lifetime1[be.nextClientRandomInt(var3Lifetime1.length, (byte) 83)], false);
     }
 
-    final static SavedLoginMethod[] a(int param0) {
+    final static SavedLoginMethod[] getSupportedLoginMethods(int param0) {
         if (param0 == 7554) {
           return new SavedLoginMethod[]{IntrusiveNode.field_j, FixedCapacityNodeCache.field_i, DisplayNameSelectionPanel.field_N};
         }
@@ -128,7 +128,7 @@ final class gm {
               return;
             }
             var3 = (java.applet.Applet) null;
-            gm.openSupportPage((java.applet.Applet) null, (byte) 34);
+            AccountNameAndModeSupport.openSupportPage((java.applet.Applet) null, (byte) 34);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

@@ -24,7 +24,7 @@ final class TileTextureFilter extends TextureOperator {
         if (param1 < 91) {
           return (int[]) null;
         }
-        var3 = this.field_x.a(param0, (byte) 60);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) 60);
         if (this.field_x.field_i) {
           var5 = StripedProgressWidget.field_M / this.field_C;
           var6 = QuickChatMenu.field_Vb / this.field_D;
@@ -83,12 +83,12 @@ final class TileTextureFilter extends TextureOperator {
     }
 
     final static void detachKeyboardListeners(byte param0, java.awt.Component param1) {
-        param1.removeKeyListener(kb.field_a);
+        param1.removeKeyListener(CheckboxSpriteStyle.field_a);
         if (param0 >= -73) {
           return;
         }
         try {
-          param1.removeFocusListener(kb.field_a);
+          param1.removeFocusListener(CheckboxSpriteStyle.field_a);
           StatusMessageDialogSupport.field_w = -1;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "rm.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -161,7 +161,7 @@ final class TileTextureFilter extends TextureOperator {
         int[][] var18;
         int[][] var19;
         var16 = Vertigo2.field_L ? 1 : 0;
-        var19 = this.field_v.a(param1, -2);
+        var19 = this.field_v.getColorRow(param1, -2);
         var18 = var19;
         var17 = var18;
         var3 = var17;

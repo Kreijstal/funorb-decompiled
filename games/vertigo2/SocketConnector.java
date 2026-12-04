@@ -16,13 +16,13 @@ abstract class SocketConnector {
         if (param0 != 9790) {
           SocketConnector.a(false, 96, 75, 14, 14, -20, -1);
           if (QuickChatPhraseDefinition.field_y <= 0) {
-            if (!QuickChatMenuBuilder.b(49)) {
+            if (!QuickChatMenuBuilder.isGuestMode(49)) {
               var2 = 1;
               if (DiskCacheWorker.field_m == null) {
                 if (!KaleidoscopeTextureFilter.field_C) {
                   return;
                 }
-                bl.a(param1, var2, param0 ^ -24272);
+                LevelSelectionList.a(param1, var2, param0 ^ -24272);
               }
               return;
             }
@@ -31,7 +31,7 @@ abstract class SocketConnector {
               if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
-              bl.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.a(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -47,7 +47,7 @@ abstract class SocketConnector {
               return;
             }
             if (KaleidoscopeTextureFilter.field_C) {
-              bl.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.a(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -59,7 +59,7 @@ abstract class SocketConnector {
               if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
-              bl.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.a(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -67,7 +67,7 @@ abstract class SocketConnector {
           var2 = 2;
         } else {
           if (QuickChatPhraseDefinition.field_y <= 0) {
-            if (!QuickChatMenuBuilder.b(49)) {
+            if (!QuickChatMenuBuilder.isGuestMode(49)) {
               var2 = 1;
             } else {
               var2 = 0;
@@ -83,7 +83,7 @@ abstract class SocketConnector {
               }
               if (DiskCacheWorker.field_m == null &&
                 KaleidoscopeTextureFilter.field_C) {
-                bl.a(param1, var2, param0 ^ -24272);
+                LevelSelectionList.a(param1, var2, param0 ^ -24272);
               }
               return;
             }
@@ -103,7 +103,7 @@ abstract class SocketConnector {
         if (!KaleidoscopeTextureFilter.field_C) {
           return;
         }
-        bl.a(param1, var2, param0 ^ -24272);
+        LevelSelectionList.a(param1, var2, param0 ^ -24272);
     }
 
     final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {

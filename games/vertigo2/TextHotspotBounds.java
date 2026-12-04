@@ -22,7 +22,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_v = null;
     }
 
-    final static UiPanel e(int param0) {
+    final static UiPanel getCurrentRoomPlayerRows(int param0) {
         if (param0 != 2) {
           return (UiPanel) null;
         }
@@ -62,7 +62,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           if (ModalDialog.field_F != -1) {
             var1_int = ModalDialog.field_F;
-            DialogMessagePane.b(-14, -1);
+            DialogMessagePane.setPendingAccountAction(-14, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }
@@ -78,7 +78,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }
-          if (LoginFlowResources.field_b != un.field_Hb) {
+          if (LoginFlowResources.field_b != ContactNamePrompt.field_Hb) {
             stackIn_24_0 = -1;
             return stackIn_24_0;
           }

@@ -63,7 +63,7 @@ final class ConstantColorTextureFilter extends TextureOperator {
         int[] var5Lifetime1;
         int[] var6Lifetime1;
         var8 = Vertigo2.field_L ? 1 : 0;
-        var9 = this.field_v.a(param1, param0 + 3778);
+        var9 = this.field_v.getColorRow(param1, param0 + 3778);
         var3 = var9;
         if (param0 == -3780) {
           if (!this.field_v.field_c) {

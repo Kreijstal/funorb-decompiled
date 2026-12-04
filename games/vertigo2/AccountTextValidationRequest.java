@@ -22,7 +22,7 @@ final class AccountTextValidationRequest {
         int stackIn_12_0 = 0;
         String stackIn_12_1 = null;
         boolean stackIn_13_2 = false;
-        mp stackIn_18_0 = null;
+        NineSliceFrame stackIn_18_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -32,7 +32,7 @@ final class AccountTextValidationRequest {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        mp var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         var10 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -42,7 +42,7 @@ final class AccountTextValidationRequest {
           if (param0 >= -90) {
             return;
           }
-          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + kf.field_b;
+          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
           var2 = TextureMaterialProperties.field_d;
           for (var3 = 0; MusicPatch.field_y.length > var3; var3++) {
             var4 = ClientException.field_f[var3];
@@ -70,7 +70,7 @@ final class AccountTextValidationRequest {
               }
               var9 = stackIn_18_0;
               if (var9 != null) {
-                var9.a(TextFieldStyle.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
+                var9.drawFrame(TextFieldStyle.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
               }
               var2 = var2 + eb.field_h;
             }
@@ -78,7 +78,7 @@ final class AccountTextValidationRequest {
               OutgoingPlayerInputQueue.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
               var2 = var2 + (TextFieldStyle.field_v + vo.field_y + eb.field_h);
             } else {
-              oc.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
+              ReflectionCheckRequest.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
               var2 = var2 + ResignationAndConnectionState.field_a;
             }
           }

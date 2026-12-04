@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl extends l {
+final class LevelSelectionList extends l {
     static String field_q;
     int field_F;
     boolean[] field_y;
@@ -105,35 +105,35 @@ final class bl extends l {
             var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, RectangleTexturePrimitive.field_o, (byte) 101, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = 3 + var3_int;
             BezierTexturePrimitive.field_s = new int[var4];
-            mn.field_q = new String[var4];
+            ColorImageRowEntry.field_q = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
               BezierTexturePrimitive.field_s[var5] = -1;
             }
             gi.field_n = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              mn.field_q[var5] = MovingLevelTile.field_w[var5];
+              ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
             }
-            mn.field_q[-3 + var4] = "";
-            mn.field_q[var4 - 2] = CellularNoiseTextureFilter.field_M;
+            ColorImageRowEntry.field_q[-3 + var4] = "";
+            ColorImageRowEntry.field_q[var4 - 2] = CellularNoiseTextureFilter.field_M;
             BezierTexturePrimitive.field_s[var4 - 2] = 0;
             gi.field_n[0] = 4;
-            mn.field_q[var4 - 1] = ValidationStatusIcon.field_N;
+            ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
             BezierTexturePrimitive.field_s[var4 - 1] = 1;
             gi.field_n[1] = 5;
           } else if (TextFieldValidator.field_j == 1) {
             var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = var3_int + 2;
             BezierTexturePrimitive.field_s = new int[var4];
-            mn.field_q = new String[var4];
+            ColorImageRowEntry.field_q = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
               BezierTexturePrimitive.field_s[var5] = -1;
             }
             gi.field_n = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              mn.field_q[var5] = MovingLevelTile.field_w[var5];
+              ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
             }
-            mn.field_q[var4 - 2] = "";
-            mn.field_q[-1 + var4] = ValidationStatusIcon.field_N;
+            ColorImageRowEntry.field_q[var4 - 2] = "";
+            ColorImageRowEntry.field_q[-1 + var4] = ValidationStatusIcon.field_N;
             BezierTexturePrimitive.field_s[var4 - 1] = 0;
             gi.field_n[0] = 5;
           } else if (2 != TextFieldValidator.field_j) {
@@ -145,32 +145,32 @@ final class bl extends l {
               }
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
-              mn.field_q = new String[var4];
+              ColorImageRowEntry.field_q = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
               gi.field_n = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                mn.field_q[var5] = MovingLevelTile.field_w[var5];
+                ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
-              mn.field_q[var4 - 2] = "";
-              mn.field_q[var4 - 1] = ValidationStatusIcon.field_N;
+              ColorImageRowEntry.field_q[var4 - 2] = "";
+              ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
               gi.field_n[0] = 5;
             } else if (TextFieldValidator.field_j == 4) {
               var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, LobbyConnectionState.field_a, (byte) 50, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
-              mn.field_q = new String[var4];
+              ColorImageRowEntry.field_q = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
               gi.field_n = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                mn.field_q[var5] = MovingLevelTile.field_w[var5];
+                ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
-              mn.field_q[-2 + var4] = "";
-              mn.field_q[var4 - 1] = ValidationStatusIcon.field_N;
+              ColorImageRowEntry.field_q[-2 + var4] = "";
+              ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
               gi.field_n[0] = 5;
             } else {
@@ -179,20 +179,20 @@ final class bl extends l {
               }
               var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, VerticalGradientTextureFilter.field_D, (byte) 28, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               var4 = 3 + var3_int;
-              mn.field_q = new String[var4];
+              ColorImageRowEntry.field_q = new String[var4];
               BezierTexturePrimitive.field_s = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
               gi.field_n = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                mn.field_q[var5] = MovingLevelTile.field_w[var5];
+                ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
-              mn.field_q[var4 - 3] = "";
-              mn.field_q[var4 - 2] = RetryAndFullscreenState.field_n;
+              ColorImageRowEntry.field_q[var4 - 3] = "";
+              ColorImageRowEntry.field_q[var4 - 2] = RetryAndFullscreenState.field_n;
               BezierTexturePrimitive.field_s[-2 + var4] = 0;
               gi.field_n[0] = 3;
-              mn.field_q[-1 + var4] = ValidationStatusIcon.field_N;
+              ColorImageRowEntry.field_q[-1 + var4] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[var4 - 1] = 1;
               gi.field_n[1] = 5;
             }
@@ -209,8 +209,8 @@ final class bl extends l {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            jo.field_g = new String[var4];
-            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, jo.field_g, 0, var4);
+            TickMarkSliderStyle.field_g = new String[var4];
+            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, TickMarkSliderStyle.field_g, 0, var4);
             field_z = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 1 + var4, field_z, 0, -1 - var4 + var3_int);
             var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, TextLayout.field_f, -113), (byte) 102, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
@@ -229,8 +229,8 @@ final class bl extends l {
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, rp.field_e, 0, var4);
             BirthDateValidationStatus.field_b = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, var4 + 1, BirthDateValidationStatus.field_b, 0, -var4 + var3_int - 1);
-            if (jo.field_g.length >= rp.field_e.length) {
-              stackIn_29_0 = jo.field_g.length;
+            if (TickMarkSliderStyle.field_g.length >= rp.field_e.length) {
+              stackIn_29_0 = TickMarkSliderStyle.field_g.length;
             } else {
               stackIn_29_0 = rp.field_e.length;
             }
@@ -243,23 +243,23 @@ final class bl extends l {
             var6 = stackIn_32_0;
             var7 = var5 + 7 + var6;
             BezierTexturePrimitive.field_s = new int[var7];
-            mn.field_q = new String[var7];
+            ColorImageRowEntry.field_q = new String[var7];
             for (var8 = 0; var8 < var7; var8++) {
               BezierTexturePrimitive.field_s[var8] = -1;
             }
             BezierTexturePrimitive.field_s[1] = 0;
             gi.field_n = new int[2];
-            mn.field_q[1] = ca.field_d;
-            mn.field_q[0] = LevelRenderer.field_e;
+            ColorImageRowEntry.field_q[1] = ca.field_d;
+            ColorImageRowEntry.field_q[0] = LevelRenderer.field_e;
             BezierTexturePrimitive.field_s[3] = 1;
             gi.field_n[1] = 2;
             gi.field_n[0] = 5;
-            mn.field_q[3] = RasterTextOverlay.field_i;
-            mn.field_q[2] = HorizontalGradientTextureFilter.field_E;
-            mn.field_q[5] = "";
-            mn.field_q[4] = CellularNoiseTextureFilter.field_K;
+            ColorImageRowEntry.field_q[3] = RasterTextOverlay.field_i;
+            ColorImageRowEntry.field_q[2] = HorizontalGradientTextureFilter.field_E;
+            ColorImageRowEntry.field_q[5] = "";
+            ColorImageRowEntry.field_q[4] = CellularNoiseTextureFilter.field_K;
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
-              stackIn_39_0 = mn.field_q;
+              stackIn_39_0 = ColorImageRowEntry.field_q;
               stackIn_39_1 = var8Lifetime2 + 6;
               if (-var5 + (var8Lifetime2 + rp.field_e.length) >= 0) {
                 stackIn_40_2 = rp.field_e[var8Lifetime2 - (-rp.field_e.length + var5)];
@@ -268,10 +268,10 @@ final class bl extends l {
               }
               stackIn_39_0[stackIn_39_1] = stackIn_40_2;
             }
-            mn.field_q[var5 + 6] = null;
+            ColorImageRowEntry.field_q[var5 + 6] = null;
             BezierTexturePrimitive.field_s[6 + var5] = -2;
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
-              stackIn_44_0 = mn.field_q;
+              stackIn_44_0 = ColorImageRowEntry.field_q;
               stackIn_44_1 = var8Lifetime3 + (7 + var5);
               stackIn_44_2 = ~BirthDateValidationStatus.field_b.length;
               stackIn_44_3 = ~var8Lifetime3;
@@ -289,8 +289,8 @@ final class bl extends l {
           if (param2 != -30962) {
             field_r = (int[]) null;
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < mn.field_q.length; var4Lifetime1++) {
-            stackIn_90_0 = mn.field_q[var4Lifetime1];
+          for (var4Lifetime1 = 0; var4Lifetime1 < ColorImageRowEntry.field_q.length; var4Lifetime1++) {
+            stackIn_90_0 = ColorImageRowEntry.field_q[var4Lifetime1];
             stackIn_91_1 = !(BezierTexturePrimitive.field_s[var4Lifetime1] < 0);
             var5Lifetime1 = uc.measureSelectedFontTextWidth(stackIn_90_0, stackIn_91_1, false);
             if (var3_intLifetime1 < var5Lifetime1) {
@@ -298,7 +298,7 @@ final class bl extends l {
             }
           }
           if (TextFieldValidator.field_j == 2) {
-            var10 = jo.field_g;
+            var10 = TickMarkSliderStyle.field_g;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
@@ -319,7 +319,7 @@ final class bl extends l {
           SoftwareMesh.field_o = QuickChatParameterType.field_d.itemCount * (WeightedCacheEntry.field_z + MusicPatch.field_z << 1);
           sg.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
           AccountNameLoginRequest.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + CanvasInputAndViewportState.field_c;
-          for (var4Lifetime2 = 0; var4Lifetime2 < mn.field_q.length; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < ColorImageRowEntry.field_q.length; var4Lifetime2++) {
             stackIn_115_0 = SoftwareMesh.field_o;
             if (0 <= BezierTexturePrimitive.field_s[var4Lifetime2]) {
               stackIn_116_1 = GameShell.field_z;
@@ -329,15 +329,15 @@ final class bl extends l {
             SoftwareMesh.field_o = stackIn_115_0 + stackIn_116_1;
           }
           be.field_t = -(SoftwareMesh.field_o >> 1) + LeaderboardRequest.field_u;
-          CampaignScoreSubmission.field_C = new int[mn.field_q.length][];
+          CampaignScoreSubmission.field_C = new int[ColorImageRowEntry.field_q.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = be.field_t;
-          while (var4Lifetime3 < mn.field_q.length) {
+          while (var4Lifetime3 < ColorImageRowEntry.field_q.length) {
             var6Lifetime1 = BezierTexturePrimitive.field_s[var4Lifetime3];
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + BezierTexturePrimitive.field_k;
             } else {
-              var7Lifetime2 = uc.measureSelectedFontTextWidth(mn.field_q[var4Lifetime3], true, false);
+              var7Lifetime2 = uc.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var4Lifetime3], true, false);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + CanvasInputAndViewportState.field_c;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_z;
               CampaignScoreSubmission.field_C[var4Lifetime3] = new int[4];
@@ -362,7 +362,7 @@ final class bl extends l {
         }
     }
 
-    final void b(int param0) {
+    final void drawLevelSelectionRows(int param0) {
         int var12 = 0;
         int stackIn_7_0 = 0;
         int stackIn_7_1 = 0;
@@ -404,9 +404,9 @@ final class bl extends l {
             var3 = param0 + (-this.field_E + (this.field_f + this.field_g));
             var4 = this.field_l.field_k + this.field_c;
             if (this.field_n) {
-              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, -this.field_l.field_k + this.field_j, ir.field_f & this.field_J, this.field_J >>> uq.field_d);
-              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> uq.field_d);
-              SoftwareRasterizer.fillRectangleAlpha(var3, -this.field_E + (this.field_j + this.field_c), this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> uq.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, -this.field_l.field_k + this.field_j, ir.field_f & this.field_J, this.field_J >>> MeshMaterial.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> MeshMaterial.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, -this.field_E + (this.field_j + this.field_c), this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> MeshMaterial.field_d);
               var5 = (float)(this.field_L - 3) / (float)(this.field_k.length - 8);
               var6 = 0;
               if (this.field_A != null) {
@@ -469,7 +469,7 @@ final class bl extends l {
             }
             var5_int = stackIn_20_0;
             var6Lifetime1 = this.field_l.measureTextWidth(1, var4_ref_String);
-            var7_ref_er__ = mn.field_o;
+            var7_ref_er__ = ColorImageRowEntry.field_o;
             if (var3 != this.field_t) {
               if (!this.field_y[var3]) {
                 var7_ref_er__ = LobbyRosterAndAchievementLabels.field_a;
@@ -510,14 +510,14 @@ final class bl extends l {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean pollLevelActivation(int param0) {
         int var3 = -28 / ((-11 - param0) / 60);
         int var2 = this.field_w ? 1 : 0;
         this.field_w = false;
         return var2 != 0;
     }
 
-    final void b(boolean param0) {
+    final void updateLevelSelectionInput(boolean param0) {
         boolean stackIn_3_1 = false;
         boolean stackIn_10_1 = false;
         int var2;
@@ -659,7 +659,7 @@ final class bl extends l {
           }
           if ((decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
-            if (kf.field_c == 0) {
+            if (MouseClickAndLobbyFrameState.field_c == 0) {
               if ((!(var3 >= this.field_D)) &&
                 ((this.field_n))) {
                 this.field_D = var3;
@@ -728,7 +728,7 @@ final class bl extends l {
         }
     }
 
-    bl(int param0, int param1, int param2, int param3, RasterTextOverlay param4, Sprite param5, Sprite param6, Sprite param7, Sprite param8) {
+    LevelSelectionList(int param0, int param1, int param2, int param3, RasterTextOverlay param4, Sprite param5, Sprite param6, Sprite param7, Sprite param8) {
         int stackIn_4_1 = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

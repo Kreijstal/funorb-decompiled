@@ -16,7 +16,7 @@ final class TiledSpriteTextureFilter extends SpriteImageTextureFilter {
     public TiledSpriteTextureFilter() {
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void setValidationResultFromFlag(boolean param0, boolean param1) {
         if (!param1) {
           return;
         }
@@ -27,7 +27,7 @@ final class TiledSpriteTextureFilter extends SpriteImageTextureFilter {
         int var8 = 0;
         int var9 = 0;
         int var10 = Vertigo2.field_L ? 1 : 0;
-        int[][] var13 = this.field_v.a(param1, param0 ^ 3778);
+        int[][] var13 = this.field_v.getColorRow(param1, param0 ^ 3778);
         int[][] var12 = var13;
         int[][] var11 = var12;
         int[][] var3 = var11;

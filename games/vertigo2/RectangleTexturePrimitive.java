@@ -167,7 +167,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         }
         int var6 = param2 * this.field_p >> 12;
         int var7 = this.field_r * param2 >> 12;
-        aq.a(var5, this.field_f, this.field_g, this.field_a, var7, var4, 0, var6);
+        MonochromeImageRowCache.a(var5, this.field_f, this.field_g, this.field_a, var7, var4, 0, var6);
     }
 
     static {

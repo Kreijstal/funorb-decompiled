@@ -115,9 +115,9 @@ final class DualLinkNodeDeque {
           }
           var2_int = 83 / ((14 - param0) / 60);
           if (TextureMaterialProperties.field_g == 2 &&
-            sm.field_Kb != null) {
+            ToggleOptionWidget.field_Kb != null) {
             var3 = (CharSequence) ((Object) param1);
-            if (!sm.field_Kb.equals(rc.a(var3, 320))) {
+            if (!ToggleOptionWidget.field_Kb.equals(rc.a(var3, 320))) {
               return false;
             }
             return true;

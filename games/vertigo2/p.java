@@ -16,7 +16,7 @@ final class p {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        nf var11 = null;
+        CampaignProgressUpdate var11 = null;
         BitPacketBuffer var12 = null;
         int[] var13 = null;
         SpriteSheetLoader var14 = null;
@@ -53,7 +53,7 @@ final class p {
             return;
           }
           if (1 == var2) {
-            var11 = (nf) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
+            var11 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
             if (var11 == null) {
               TileTextureFilter.b((byte) 11);
               return;

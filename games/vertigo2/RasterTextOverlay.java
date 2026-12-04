@@ -39,7 +39,7 @@ final class RasterTextOverlay {
         if (param0 != -2618) {
           field_i = (String) null;
         }
-        LoadingProgressBar.a((byte) 112);
+        LoadingProgressBar.advanceLobbyPanelClosingTransitions((byte) 112);
     }
 
     final void renderTextToOverlay(int param0, byte param1, int param2, int param3, String param4, int param5) {
@@ -434,7 +434,7 @@ final class RasterTextOverlay {
             return stackIn_5_0;
           }
           if (RasterStateSnapshot.field_w == ProxyAuthenticationRequiredException.field_d) {
-            mr.field_a = null;
+            MouseSnapshotSupport.field_a = null;
             LobbyRoom.field_Wb.position = 0;
             if (param4 == null) {
               UiWidget.field_x.position = 0;
@@ -513,7 +513,7 @@ final class RasterTextOverlay {
                 ca.field_b = -1;
               } else {
                 AccountNameLoginRequest.a(ArchiveNetworkClient.c(1), (byte) -104);
-                mr.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
+                MouseSnapshotSupport.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
                 SoundCache.field_f.position = 0;
               }
             }

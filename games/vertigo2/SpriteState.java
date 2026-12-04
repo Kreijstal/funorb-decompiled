@@ -32,9 +32,9 @@ abstract class SpriteState extends DualLinkNode {
           if (vj.field_h) {
             return true;
           }
-          return QuickChatMenuBuilder.b(49) ? true : false;
+          return QuickChatMenuBuilder.isGuestMode(49) ? true : false;
         }
-        if (!QuickChatMenuBuilder.b(49)) {
+        if (!QuickChatMenuBuilder.isGuestMode(49)) {
           return false;
         }
         return true;
@@ -49,11 +49,11 @@ abstract class SpriteState extends DualLinkNode {
           field_w = (boolean[][]) null;
           return;
         }
-        SpriteState.a(-125, false);
+        SpriteState.drawLobbyAndQuickChatOverlays(-125, false);
         field_w = (boolean[][]) null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyAndQuickChatOverlays(int param0, boolean param1) {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 117)) {
           param1 = false;
         }

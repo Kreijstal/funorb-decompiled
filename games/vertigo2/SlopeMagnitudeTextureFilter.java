@@ -24,7 +24,7 @@ final class SlopeMagnitudeTextureFilter extends TextureOperator {
         if (param1 < 91) {
           return (int[]) null;
         }
-        int[] var17 = this.field_x.a(param0, (byte) -62);
+        int[] var17 = this.field_x.getMonochromeRow(param0, (byte) -62);
         int[] var3 = var17;
         if (this.field_x.field_i) {
           var25 = this.getInputMonochromeRow(0, -1, param0 - 1 & CrossfadingMidiPcmStream.field_x);
@@ -48,7 +48,7 @@ final class SlopeMagnitudeTextureFilter extends TextureOperator {
     final static void queueAppletNavigationAction(String param0, int param1) {
         try {
           ValidationStatusIcon.field_S = param0;
-          DialogMessagePane.b(param1 - 26, param1);
+          DialogMessagePane.setPendingAccountAction(param1 - 26, param1);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "se.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

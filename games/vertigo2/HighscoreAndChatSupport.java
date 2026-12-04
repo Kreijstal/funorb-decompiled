@@ -96,12 +96,12 @@ final class HighscoreAndChatSupport {
     final static boolean b(int param0) {
         if (param0 != -12942) {
           HighscoreAndChatSupport.b(-83);
-          if (!QuickChatMenuBuilder.b(49)) {
+          if (!QuickChatMenuBuilder.isGuestMode(49)) {
             return QuickChatPhraseDefinition.field_y <= 0 ? true : false;
           }
           return true;
         }
-        if (QuickChatMenuBuilder.b(49)) {
+        if (QuickChatMenuBuilder.isGuestMode(49)) {
           return true;
         }
         if (QuickChatPhraseDefinition.field_y > 0) {

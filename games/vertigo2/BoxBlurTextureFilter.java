@@ -34,35 +34,35 @@ final class BoxBlurTextureFilter extends TextureOperator {
           var4 = SoundCache.readBitFlag(param0, -31980) ? 1 : 0;
           var5 = new SoftwareMesh();
           var5.field_F = (short)param0.readBits((byte) -96, 16);
-          var5.field_I = AccountRequestState.a(param0, -126, 16, var5.field_I);
-          var5.field_r = AccountRequestState.a(param0, -92, 16, var5.field_r);
-          var5.field_m = AccountRequestState.a(param0, -120, 16, var5.field_m);
+          var5.field_I = AccountRequestState.readPackedShortArray(param0, -126, 16, var5.field_I);
+          var5.field_r = AccountRequestState.readPackedShortArray(param0, -92, 16, var5.field_r);
+          var5.field_m = AccountRequestState.readPackedShortArray(param0, -120, 16, var5.field_m);
           var5.field_w = (short)param0.readBits((byte) -114, 16);
-          var5.field_p = AccountRequestState.a(param0, -39, 16, var5.field_p);
-          var5.field_L = AccountRequestState.a(param0, -95, 16, var5.field_L);
-          var5.field_c = AccountRequestState.a(param0, -40, 16, var5.field_c);
+          var5.field_p = AccountRequestState.readPackedShortArray(param0, -39, 16, var5.field_p);
+          var5.field_L = AccountRequestState.readPackedShortArray(param0, -95, 16, var5.field_L);
+          var5.field_c = AccountRequestState.readPackedShortArray(param0, -40, 16, var5.field_c);
           if (var3 != 0) {
             var5.field_K = (short)param0.readBits((byte) -125, 16);
-            var5.field_h = AccountRequestState.a(param0, -90, 16, var5.field_h);
-            var5.field_O = AccountRequestState.a(param0, -34, 16, var5.field_O);
-            var5.field_a = AccountRequestState.a(param0, -109, 16, var5.field_a);
-            var5.field_g = AccountRequestState.a(param0, -105, 16, var5.field_g);
-            var5.field_P = AccountRequestState.a(param0, -121, 16, var5.field_P);
-            var5.field_C = AccountRequestState.a(param0, -30, 16, var5.field_C);
+            var5.field_h = AccountRequestState.readPackedShortArray(param0, -90, 16, var5.field_h);
+            var5.field_O = AccountRequestState.readPackedShortArray(param0, -34, 16, var5.field_O);
+            var5.field_a = AccountRequestState.readPackedShortArray(param0, -109, 16, var5.field_a);
+            var5.field_g = AccountRequestState.readPackedShortArray(param0, -105, 16, var5.field_g);
+            var5.field_P = AccountRequestState.readPackedShortArray(param0, -121, 16, var5.field_P);
+            var5.field_C = AccountRequestState.readPackedShortArray(param0, -30, 16, var5.field_C);
           }
           if (var4 != 0) {
             param0.readBits((byte) -94, 16);
-            var5.field_N = AccountRequestState.a(param0, -65, 16, var5.field_N);
-            var5.field_d = AccountRequestState.a(param0, -55, 16, var5.field_d);
-            var5.field_Q = AccountRequestState.a(param0, -117, 16, var5.field_Q);
-            var5.field_q = AccountRequestState.a(param0, -26, 16, var5.field_q);
-            var5.field_e = AccountRequestState.a(param0, -122, 16, var5.field_e);
+            var5.field_N = AccountRequestState.readPackedShortArray(param0, -65, 16, var5.field_N);
+            var5.field_d = AccountRequestState.readPackedShortArray(param0, -55, 16, var5.field_d);
+            var5.field_Q = AccountRequestState.readPackedShortArray(param0, -117, 16, var5.field_Q);
+            var5.field_q = AccountRequestState.readPackedShortArray(param0, -26, 16, var5.field_q);
+            var5.field_e = AccountRequestState.readPackedShortArray(param0, -122, 16, var5.field_e);
           }
           if (SoundCache.readBitFlag(param0, -31980)) {
-            var5.field_J = AccountRequestState.a(param0, -42, 16, var5.field_J);
+            var5.field_J = AccountRequestState.readPackedShortArray(param0, -42, 16, var5.field_J);
           }
           if (SoundCache.readBitFlag(param0, -31980)) {
-            var5.field_x = AccountCreationResultPanel.a(12635, var5.field_x, 16, param0);
+            var5.field_x = AccountCreationResultPanel.readPackedByteArray(12635, var5.field_x, 16, param0);
             var6 = 0;
             for (var7 = 0; var5.field_x.length > var7; var7++) {
               if (var6 < (255 & var5.field_x[var7])) {
@@ -135,7 +135,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           this.getMonochromeRow(-24, 93);
         }
-        int[][] var37 = this.field_v.a(param1, -2);
+        int[][] var37 = this.field_v.getColorRow(param1, -2);
         int[][] var29 = var37;
         int[][] var3 = var29;
         if (this.field_v.field_c) {
@@ -234,7 +234,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         GameOverlayResources.field_b = param2;
         TextureMaterialProperties.field_g = 2;
         CharSequence var5 = (CharSequence) ((Object) param2);
-        sm.field_Kb = rc.a(var5, 320);
+        ToggleOptionWidget.field_Kb = rc.a(var5, 320);
         MouseWheelInput.field_a = true;
         if (param0 <= 14) {
           return;
@@ -272,7 +272,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           field_B = (String) null;
         }
-        var3 = this.field_x.a(param0, (byte) -91);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) -91);
         if (this.field_x.field_i) {
           var4 = this.field_A + (this.field_A + 1);
           var5 = 65536 / var4;

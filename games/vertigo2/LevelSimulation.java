@@ -897,7 +897,7 @@ final class LevelSimulation {
                     if (!this.field_C &&
                       param4 &&
                       this.field_n == 50) {
-                      gm.a(27, (byte) -55);
+                      AccountNameAndModeSupport.a(27, (byte) -55);
                     }
                   }
                   for (var7 = 0; var7 < param3.length; var7++) {
@@ -1055,12 +1055,12 @@ final class LevelSimulation {
           if (!this.field_C &&
             param4) {
             if (var8 == 0) {
-              mn.b(6, 1);
+              ColorImageRowEntry.b(6, 1);
             } else {
               LoopingGameSoundController.startLoopingSampleIfInactive(1, 83);
             }
             if (var7Lifetime1 == 0) {
-              mn.b(param2 ^ 134, 0);
+              ColorImageRowEntry.b(param2 ^ 134, 0);
             } else {
               LoopingGameSoundController.startLoopingSampleIfInactive(0, 127);
             }
@@ -1194,7 +1194,7 @@ final class LevelSimulation {
                 }
                 if (!this.field_C &&
                   param4) {
-                  gm.a(21, (byte) -55);
+                  AccountNameAndModeSupport.a(21, (byte) -55);
                 }
                 this.field_b[var9Lifetime3].changeTileType(28, (byte) -126);
               }
@@ -1216,7 +1216,7 @@ final class LevelSimulation {
                 }
                 if (!this.field_C &&
                   param4) {
-                  gm.a(21, (byte) -55);
+                  AccountNameAndModeSupport.a(21, (byte) -55);
                 }
                 this.field_i[var9Lifetime4].changeTileType(28, (byte) -127);
               }
@@ -1562,7 +1562,7 @@ final class LevelSimulation {
         }
         if (!this.field_C &&
           param5) {
-          gm.a(1, (byte) -55);
+          AccountNameAndModeSupport.a(1, (byte) -55);
         }
     }
 
@@ -2161,7 +2161,7 @@ final class LevelSimulation {
                 if (var8 == 0 &&
                   !this.field_C &&
                   param2) {
-                  gm.a(13, (byte) -55);
+                  AccountNameAndModeSupport.a(13, (byte) -55);
                 }
               } else {
                 param1.field_k = param1.field_k + 1;

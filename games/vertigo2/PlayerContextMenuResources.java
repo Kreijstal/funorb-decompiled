@@ -25,8 +25,8 @@ final class PlayerContextMenuResources {
         if (param0 != -599) {
           return (Boolean) null;
         }
-        Boolean var1 = mr.field_a;
-        mr.field_a = null;
+        Boolean var1 = MouseSnapshotSupport.field_a;
+        MouseSnapshotSupport.field_a = null;
         return var1;
     }
 

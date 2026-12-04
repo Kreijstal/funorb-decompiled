@@ -171,7 +171,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         int var4 = 0;
         int[] var5 = null;
         int var6 = Vertigo2.field_L ? 1 : 0;
-        int[] var7 = this.field_x.a(param0, (byte) 103);
+        int[] var7 = this.field_x.getMonochromeRow(param0, (byte) 103);
         int[] var3 = var7;
         if (param1 <= 91) {
           this.getColorRow(58, 20);
@@ -196,7 +196,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           KaleidoscopeTextureFilter.clearStaticReferences((byte) -10);
         }
-        int[][] var13 = this.field_v.a(param1, param0 ^ 3778);
+        int[][] var13 = this.field_v.getColorRow(param1, param0 ^ 3778);
         int[][] var11 = var13;
         int[][] var10 = var11;
         int[][] var3 = var10;

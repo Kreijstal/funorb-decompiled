@@ -40,8 +40,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (NumericDateInputWidget.field_S != null) {
           WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }
-        if (null != un.field_Lb) {
-          un.field_Lb.drawContextMenu(param1, -64);
+        if (null != ContactNamePrompt.field_Lb) {
+          ContactNamePrompt.field_Lb.drawContextMenu(param1, -64);
           BezierTexturePrimitive.a(3206, param1);
           if (WeaveTextureFilter.field_z == null) {
             CellularNoiseTextureFilter.a(param1, (byte) -110);

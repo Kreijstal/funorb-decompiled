@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uq {
+final class MeshMaterial {
     static ArgbSprite field_a;
     static String field_b;
     static int field_d;
@@ -79,7 +79,7 @@ final class uq {
                     var13_int = var19[var12];
                     if (var13_int != -1) {
                       if (var13_int < param4) {
-                        mn.field_t[var13_int] = true;
+                        ColorImageRowEntry.field_t[var13_int] = true;
                       }
                     } else {
                       ng.field_a = true;
@@ -168,7 +168,7 @@ final class uq {
                   } else {
                     param6 = var11;
                   }
-                  uq.a(param0, param1, 20473, param3, param4 + 1, param5, param6, param7);
+                  MeshMaterial.a(param0, param1, 20473, param3, param4 + 1, param5, param6, param7);
                   if (BezierTexturePrimitive.field_r) {
                     return;
                   }
@@ -206,7 +206,7 @@ final class uq {
                 }
               }
               if (var12 != 0) {
-                uq.a(param0, param1, param2 ^ 0, param3, 1 + param4, param5, param6, param7);
+                MeshMaterial.a(param0, param1, param2 ^ 0, param3, 1 + param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
               if (BezierTexturePrimitive.field_r) {

@@ -28,7 +28,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         field_w = null;
     }
 
-    final static UiPanel f(int param0) {
+    final static UiPanel getFriendsListRowsWidget(int param0) {
         int var1 = 87 % ((param0 + 53) / 59);
         return ExternalTextureFilter.field_D.field_Mb;
     }
@@ -97,7 +97,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         return this.field_o[param1];
     }
 
-    final static UiPanel a(byte param0) {
+    final static UiPanel getLobbyPlayerListContent(byte param0) {
         if (param0 != 116) {
           return (UiPanel) null;
         }
@@ -106,7 +106,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
 
     final boolean hasPlayerInputAcknowledgment(boolean param0, int param1) {
         if (param0) {
-          IncomingPlayerInputBatch.a((byte) 19);
+          IncomingPlayerInputBatch.getLobbyPlayerListContent((byte) 19);
           return this.field_t[param1];
         }
         return this.field_t[param1];
@@ -119,7 +119,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         return this.field_q[param0];
     }
 
-    final static UiPanel a(int param0) {
+    final static UiPanel getIgnoreListRowsWidget(int param0) {
         if (param0 != 12) {
           java.applet.Applet var2 = (java.applet.Applet) null;
           IncomingPlayerInputBatch.isAppletStartupMarkerSet((java.applet.Applet) null, 100);
@@ -256,11 +256,11 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         int var3 = 0;
         int var4 = 0;
         if (WeaveTextureFilter.field_z != null) {
-          var3 = WeaveTextureFilter.field_z.b(13721, param1);
+          var3 = WeaveTextureFilter.field_z.updateAndPollReportAction(13721, param1);
           if (var3 != -2) {
             if (-1 != var3) {
-              var4 = WeaveTextureFilter.field_z.k(22719) ? 1 : 0;
-              DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.l(4), WeaveTextureFilter.field_z.field_Kb);
+              var4 = WeaveTextureFilter.field_z.isReportMuteSelected(22719) ? 1 : 0;
+              DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.getReportedPlayerName(4), WeaveTextureFilter.field_z.field_Kb);
             }
             WeaveTextureFilter.field_z = null;
             BirthDateChatEnableForm.i(30);
@@ -269,7 +269,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         if (param0 <= -46) {
           return;
         }
-        IncomingPlayerInputBatch.f(63);
+        IncomingPlayerInputBatch.getFriendsListRowsWidget(63);
     }
 
     IncomingPlayerInputBatch(int param0) {

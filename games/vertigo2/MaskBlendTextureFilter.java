@@ -31,7 +31,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           field_y = 109;
         }
-        var31 = this.field_v.a(param1, param0 ^ 3778);
+        var31 = this.field_v.getColorRow(param1, param0 ^ 3778);
         var21 = var31;
         var20 = var21;
         var3 = var20;
@@ -104,7 +104,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         int stackIn_14_1 = 0;
         boolean decompiledFrameCompleted0 = true;
         var9 = Vertigo2.field_L ? 1 : 0;
-        var10 = this.field_x.a(param0, (byte) -59);
+        var10 = this.field_x.getMonochromeRow(param0, (byte) -59);
         var3 = var10;
         if (this.field_x.field_i) {
           var21 = this.getInputMonochromeRow(0, -1, param0);
@@ -240,7 +240,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         var18 = null;
         var19 = Vertigo2.field_L ? 1 : 0;
         try {
-          SpriteSheetLoader.b(mp.field_b, -127);
+          SpriteSheetLoader.b(NineSliceFrame.field_b, -127);
           if (null != BezierTexturePrimitive.field_j) {
             boolean decompiledFrameRemainder3 = true;
             DisplayNameSelectionPanel.field_G.field_lb = true;
@@ -251,21 +251,21 @@ final class MaskBlendTextureFilter extends TextureOperator {
             OutgoingPlayerInputQueue.field_g.field_db = 0;
             var6 = OutgoingPlayerInputQueue.field_g;
             var6.field_Fb = 0;
-            kk.field_f.field_db = 0;
-            var7 = kk.field_f;
+            ColorImageRowCache.field_f.field_db = 0;
+            var7 = ColorImageRowCache.field_f;
             var7.field_Fb = 0;
             if (!LevelCamera.isLocalPlayerLobbyHost(false)) {
               var9_ref_String = BezierTexturePrimitive.field_j.field_Nb;
               QuickChatCategoryDefinition.field_x.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, VerticalScrollbar.field_Rb, 20).toUpperCase();
-              kk.field_f.setBoundsAndResetScroll(88, lb.field_c.field_Fb, 40, -40 + lb.field_c.field_db, 0);
-              kk.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ScrollableWidgetPane.field_Ob, 78);
-              var8 = kk.field_f;
+              ColorImageRowCache.field_f.setBoundsAndResetScroll(88, LobbyTabLayout.field_c.field_Fb, 40, -40 + LobbyTabLayout.field_c.field_db, 0);
+              ColorImageRowCache.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ScrollableWidgetPane.field_Ob, 78);
+              var8 = ColorImageRowCache.field_f;
               decompiledFrameRemainder3 = (var19 != 0);
             }
             if (decompiledFrameRemainder3) {
               QuickChatCategoryDefinition.field_x.field_S = IndexedSpriteState.field_a.toUpperCase();
-              var9 = (2 + lb.field_c.field_Fb) / 2;
-              GameMenuScreen.field_f.setBoundsAndResetScroll(93, var9 - 2, 40, lb.field_c.field_db - 40, 0);
+              var9 = (2 + LobbyTabLayout.field_c.field_Fb) / 2;
+              GameMenuScreen.field_f.setBoundsAndResetScroll(93, var9 - 2, 40, LobbyTabLayout.field_c.field_db - 40, 0);
               if (BezierTexturePrimitive.field_j.field_uc > BezierTexturePrimitive.field_j.field_Qb) {
                 GameMenuScreen.field_f.field_S = eh.field_g.toUpperCase();
                 GameMenuScreen.field_f.field_lb = true;
@@ -278,14 +278,14 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 GameMenuScreen.field_f.field_lb = false;
               }
               GameMenuScreen.field_f.field_Bb = SpriteState.field_u.field_Bb;
-              if (kk.field_j > 0) {
-                boolean decompiledSharedTail1 = (1 != kk.field_j);
+              if (ColorImageRowCache.field_j > 0) {
+                boolean decompiledSharedTail1 = (1 != ColorImageRowCache.field_j);
                 if (!decompiledSharedTail1) {
                   var10_ref_String = WidgetAppearance.field_l;
                   decompiledSharedTail1 = (var19 != 0);
                 }
                 if (decompiledSharedTail1) {
-                  var10_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(kk.field_j)}, QuickChatCategoryArchive.field_c, 111);
+                  var10_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(ColorImageRowCache.field_j)}, QuickChatCategoryArchive.field_c, 111);
                 }
                 if (0 == (WeightedObjectCache.field_d & 16) &&
                   !BufferedRandomAccessFile.field_g) {
@@ -293,8 +293,8 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 }
                 GameMenuScreen.field_f.field_S = GameMenuScreen.field_f.field_S + "<br>" + var10_ref_String;
               }
-              OutgoingPlayerInputQueue.field_g.setBoundsAndResetScroll(82, -var9 + lb.field_c.field_Fb, 40, lb.field_c.field_db - 40, var9);
-              OutgoingPlayerInputQueue.field_g.field_S = gm.field_a.toUpperCase();
+              OutgoingPlayerInputQueue.field_g.setBoundsAndResetScroll(82, -var9 + LobbyTabLayout.field_c.field_Fb, 40, LobbyTabLayout.field_c.field_db - 40, var9);
+              OutgoingPlayerInputQueue.field_g.field_S = AccountNameAndModeSupport.field_a.toUpperCase();
               stackIn_21_0 = OutgoingPlayerInputQueue.field_g;
               stackIn_22_1 = (param0) && (Archive.field_h == 0L);
               stackIn_21_0.field_lb = stackIn_22_1;
@@ -303,7 +303,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
               if (FullscreenStatusDialog.field_W != null) {
                 if (null == WidgetAppearance.field_c) {
                   WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
-                  mn.field_t = new boolean[BrickPatternTextureFilter.field_A];
+                  ColorImageRowEntry.field_t = new boolean[BrickPatternTextureFilter.field_A];
                 }
                 var11_int = 0;
                 do {
@@ -311,7 +311,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                     var10 = 0;
                     break;
                   }
-                  mn.field_t[var11_int] = false;
+                  ColorImageRowEntry.field_t[var11_int] = false;
                   var11_int++;
                 } while (var19 == 0);
                 scanLoop1: while (true) {
@@ -374,7 +374,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                             }
                             var15 += 2;
                           }
-                          mn.field_t[var14_int] = true;
+                          ColorImageRowEntry.field_t[var14_int] = true;
                           break;
                         }
                         var12++;
@@ -519,7 +519,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                     var13_intLifetime2 = 0;
                     decompiledFrameRemainder2 = !(var13_intLifetime2 >= BrickPatternTextureFilter.field_A);
                     if (decompiledFrameRemainder2) {
-                      stackOut_135_0 = mn.field_t[var13_intLifetime2];
+                      stackOut_135_0 = ColorImageRowEntry.field_t[var13_intLifetime2];
                       stackIn_160_0 = stackOut_135_0 ? 1 : 0;
                       stackIn_136_0 = stackOut_135_0;
                       decompiledFrameRemainder1 = false;
@@ -553,7 +553,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                   var12 = 0;
                   var13_intLifetime1 = 0;
                   while (!(var13_intLifetime1 >= BrickPatternTextureFilter.field_A)) {
-                    stackOut_152_0 = mn.field_t[var13_intLifetime1];
+                    stackOut_152_0 = ColorImageRowEntry.field_t[var13_intLifetime1];
                     stackIn_160_0 = stackOut_152_0 ? 1 : 0;
                     stackIn_153_0 = stackOut_152_0;
                     if (var19 != 0) {
@@ -617,7 +617,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
           stackIn_178_1 = 0;
           stackIn_179_2 = (param4) && (!param2) && (!BufferedRandomAccessFile.field_g);
           ((UiPanel) (Object) stackIn_178_0).layoutWidgetInRaster(stackIn_178_1, stackIn_179_2);
-          stackIn_183_0 = lb.field_c;
+          stackIn_183_0 = LobbyTabLayout.field_c;
           stackIn_183_1 = 0;
           stackIn_184_2 = (param4) && (!param2) && (!BufferedRandomAccessFile.field_g);
           ((UiPanel) (Object) stackIn_183_0).layoutWidgetInRaster(stackIn_183_1, stackIn_184_2);
@@ -625,10 +625,10 @@ final class MaskBlendTextureFilter extends TextureOperator {
           stackIn_188_1 = param3;
           stackIn_189_2 = (param4) && (!param2) && (BufferedRandomAccessFile.field_g);
           ((UiPanel) (Object) stackIn_188_0).layoutWidgetInRaster(stackIn_188_1, stackIn_189_2);
-          IterableNodeHashTable.field_e.field_b.k(0);
+          IterableNodeHashTable.field_e.field_b.updateTabSelection(0);
           if (BezierTexturePrimitive.field_j != null) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
-              TiledSpriteTextureFilter.d(BezierTexturePrimitive.field_j.a((byte) -38), param1, 18964);
+              TiledSpriteTextureFilter.d(BezierTexturePrimitive.field_j.getLobbyRoomId((byte) -38), param1, 18964);
             }
             if (OutgoingPlayerInputQueue.field_g.field_tb != 0) {
               AgeValidator.field_p = true;

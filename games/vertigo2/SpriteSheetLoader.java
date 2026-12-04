@@ -56,13 +56,13 @@ final class SpriteSheetLoader extends IntrusiveNode {
         if (param1 < -126) {
           var4 = var3 - param0 * param0;
           AccountNameAvailabilityValidator.field_o.setBoundsAndResetScroll(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4 * 199 / var3);
-          lb.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4 * 438 / var3 + (202 + var2));
+          LobbyTabLayout.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4 * 438 / var3 + (202 + var2));
           return;
         }
         SpriteSheetLoader.resetStaticState(false);
         var4Lifetime1 = var3 - param0 * param0;
         AccountNameAvailabilityValidator.field_o.setBoundsAndResetScroll(94, 199, -124 + (SoftwareRasterizer.field_j - 90), 90, var2 - var4Lifetime1 * 199 / var3);
-        lb.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4Lifetime1 * 438 / var3 + (202 + var2));
+        LobbyTabLayout.field_c.setBoundsAndResetScroll(118, 438, SoftwareRasterizer.field_j - 124, 0, var4Lifetime1 * 438 / var3 + (202 + var2));
     }
 
     SpriteSheetLoader() {

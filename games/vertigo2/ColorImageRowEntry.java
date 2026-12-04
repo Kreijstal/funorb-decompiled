@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mn extends IntrusiveNode {
-    static mn field_v;
+final class ColorImageRowEntry extends IntrusiveNode {
+    static ColorImageRowEntry field_v;
     static String field_p;
     static boolean[] field_t;
     static Sprite[] field_o;
@@ -37,8 +37,8 @@ final class mn extends IntrusiveNode {
             if (NumericDateInputWidget.field_P > 0) {
               NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;
             } else {
-              if (0 < mp.field_b) {
-                mp.field_b = mp.field_b - 1;
+              if (0 < NineSliceFrame.field_b) {
+                NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
               }
             }
           } else {
@@ -50,11 +50,11 @@ final class mn extends IntrusiveNode {
               if (NumericDateInputWidget.field_P > 0) {
                 NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;
               } else {
-                if (GameOptionUnlockResources.field_b > mp.field_b) {
-                  if (0 == mp.field_b) {
+                if (GameOptionUnlockResources.field_b > NineSliceFrame.field_b) {
+                  if (0 == NineSliceFrame.field_b) {
                     PacketBuffer.buildLobbyPanels(false, false);
                   }
-                  mp.field_b = mp.field_b + 1;
+                  NineSliceFrame.field_b = NineSliceFrame.field_b + 1;
                 }
               }
             } else {
@@ -63,8 +63,8 @@ final class mn extends IntrusiveNode {
           } else {
             if (MultiplayerRejectionOverlayState.field_d != null) {
               if (ArchiveRequest.field_y <= 0) {
-                if (0 < mp.field_b) {
-                  mp.field_b = mp.field_b - 1;
+                if (0 < NineSliceFrame.field_b) {
+                  NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
                 } else {
                   if (NumericDateInputWidget.field_P < GameOptionUnlockResources.field_b) {
                     if (NumericDateInputWidget.field_P == 0) {
@@ -79,7 +79,7 @@ final class mn extends IntrusiveNode {
             } else {
               BufferedRandomAccessFile.field_g = false;
               if (0 >= NumericDateInputWidget.field_P) {
-                if (0 >= mp.field_b) {
+                if (0 >= NineSliceFrame.field_b) {
                   if (ArchiveRequest.field_y < GameOptionUnlockResources.field_b) {
                     if (ArchiveRequest.field_y == 0) {
                       DisplayNameSelectionPanel.initializeGameViewPanels(false);
@@ -87,7 +87,7 @@ final class mn extends IntrusiveNode {
                     ArchiveRequest.field_y = ArchiveRequest.field_y + 1;
                   }
                 } else {
-                  mp.field_b = mp.field_b - 1;
+                  NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
                 }
               } else {
                 NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;
@@ -96,7 +96,7 @@ final class mn extends IntrusiveNode {
           }
         }
         if (param1 > -113) {
-          mn.decodeCp1252Byte((byte) 97, -80);
+          ColorImageRowEntry.decodeCp1252Byte((byte) 97, -80);
         }
     }
 
@@ -324,7 +324,7 @@ final class mn extends IntrusiveNode {
             }
           }
           if (param0) {
-            mn.b(false, 65);
+            ColorImageRowEntry.b(false, 65);
           }
           TriangleRasterizer.useRasterClip();
           return;
@@ -341,7 +341,7 @@ final class mn extends IntrusiveNode {
           KaleidoscopeTextureFilter.field_z[param1] = false;
         }
         if (param0 != 6) {
-          mn.b(true, -91);
+          ColorImageRowEntry.b(true, -91);
         }
     }
 
@@ -363,13 +363,13 @@ final class mn extends IntrusiveNode {
         return (char)var3;
     }
 
-    mn(int param0, int param1) {
+    ColorImageRowEntry(int param0, int param1) {
         this.field_r = param0;
         this.field_s = param1;
     }
 
     static {
-        field_v = new mn(0, 0);
+        field_v = new ColorImageRowEntry(0, 0);
         field_p = "<%0> has left.";
         field_u = "This password contains your email address, and would be easy to guess";
     }

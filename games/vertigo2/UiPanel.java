@@ -683,19 +683,19 @@ class UiPanel extends StatusMessageDialogSupport {
         var12 = 0;
         if (!MultiplayerRejectionOverlayState.field_e &&
           param4 &&
-          kf.field_c != 0 &&
+          MouseClickAndLobbyFrameState.field_c != 0 &&
           ModalDialogHost.field_N >= SoftwareRasterizer.field_d &&
           ModalDialogHost.field_N < SoftwareRasterizer.field_i &&
           MultiplayerLobbyState.field_e >= SoftwareRasterizer.field_f &&
           MultiplayerLobbyState.field_e < SoftwareRasterizer.field_c) {
-          this.field_tb = kf.field_c;
+          this.field_tb = MouseClickAndLobbyFrameState.field_c;
           this.field_ub = -this.field_ob + ModalDialogHost.field_N;
           var12 = 1;
-          this.field_xb = kf.field_c;
+          this.field_xb = MouseClickAndLobbyFrameState.field_c;
           this.field_fb = -this.field_C + MultiplayerLobbyState.field_e;
         } else {
           this.field_tb = 0;
-          if (kf.field_c != 0) {
+          if (MouseClickAndLobbyFrameState.field_c != 0) {
             this.field_xb = 0;
           }
         }

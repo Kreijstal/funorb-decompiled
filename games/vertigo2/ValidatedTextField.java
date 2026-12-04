@@ -119,7 +119,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return stackIn_6_0;
           }
           if (2 != BirthDateValidationStatus.field_d) {
-            stackIn_10_0 = jf.field_J;
+            stackIn_10_0 = TickMarkSlider.field_J;
             return stackIn_10_0;
           }
           if (UiWidget.hasIgnoredPlayerWithName(param0, 109)) {

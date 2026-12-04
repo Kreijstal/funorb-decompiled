@@ -128,7 +128,7 @@ class UiWidget extends IntrusiveNode {
             if (var5 == 0) {
               break regionExit1;
             }
-            if (0 == kf.field_c) {
+            if (0 == MouseClickAndLobbyFrameState.field_c) {
               break regionExit1;
             }
             this.blur((byte) 2);
@@ -138,8 +138,8 @@ class UiWidget extends IntrusiveNode {
             if (QuickChatCategoryArchive.field_h != 0 &&
               var5 != 0) {
               this.handleWheel(PacketBuffer.field_n, QuickChatCategoryArchive.field_h, param3, param0, gb.field_d, (byte) -122, this);
-              if (kf.field_c != 0) {
-                if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
+              if (MouseClickAndLobbyFrameState.field_c != 0) {
+                if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, MouseClickAndLobbyFrameState.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   this.blur((byte) 2);
                   if (var7 != 0) {
                     param1 = false;
@@ -149,8 +149,8 @@ class UiWidget extends IntrusiveNode {
                 }
               }
             } else {
-              if (kf.field_c != 0) {
-                if (this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
+              if (MouseClickAndLobbyFrameState.field_c != 0) {
+                if (this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, MouseClickAndLobbyFrameState.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   param1 = false;
                 } else {
                   if (var5 != 0) {

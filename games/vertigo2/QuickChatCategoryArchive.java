@@ -18,7 +18,7 @@ final class QuickChatCategoryArchive {
           CellularNoiseTextureFilter.field_P = new ClientWidgetTheme();
           CellularNoiseTextureFilter.field_P.initializeDefaultWidgetTheme(WeightedCacheEntry.field_x, -2);
           CellularNoiseTextureFilter.field_P.field_l = 5;
-          CellularNoiseTextureFilter.field_P.field_n = bl.field_N;
+          CellularNoiseTextureFilter.field_P.field_n = LevelSelectionList.field_N;
           CellularNoiseTextureFilter.field_P.field_o = 14;
           CellularNoiseTextureFilter.field_P.field_r = 0;
           CellularNoiseTextureFilter.field_P.field_m = 6;
@@ -533,7 +533,7 @@ final class QuickChatCategoryArchive {
               if (var12.field_Ub == 1) {
                 var34 = WavePatternTextureFilter.field_z;
               } else {
-                var34 = gm.field_c[var12.field_Ub];
+                var34 = AccountNameAndModeSupport.field_c[var12.field_Ub];
               }
               NumericDateInputWidget.field_S = LobbyAndLoginResources.field_c + " - " + var34;
             }
@@ -573,11 +573,11 @@ final class QuickChatCategoryArchive {
                 if (var12.field_kc && (!var12.field_vc ||
                   !var12.field_dc &&
                   !var12.field_Sb)) {
-                  LobbyPlayerRow.a(param2, (byte) -47, var12.a((byte) -38));
+                  LobbyPlayerRow.a(param2, (byte) -47, var12.getLobbyRoomId((byte) -38));
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  AccountNameAvailabilityValidator.a(param2, (byte) 60, var12.a((byte) -38));
+                  AccountNameAvailabilityValidator.a(param2, (byte) 60, var12.getLobbyRoomId((byte) -38));
                 }
               } else {
                 QuickChatParameterType.a((byte) 117, var12, var32, param4);

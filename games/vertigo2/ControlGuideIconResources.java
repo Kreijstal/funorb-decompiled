@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class op {
+final class ControlGuideIconResources {
     static String field_a;
     static int field_c;
     static String field_b;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dm extends UiPanel {
+final class SocialListPane extends UiPanel {
     UiPanel field_Hb;
     static String field_Jb;
     static String field_Ib;
@@ -11,13 +11,13 @@ final class dm extends UiPanel {
 
     public static void clearSharedClientText(int param0) {
         if (param0 != -1) {
-          dm.a(-82, 7, -96, 101, -2, -78);
+          SocialListPane.drawClippedRectangleOutline(-82, 7, -96, 101, -2, -78);
         }
         field_Jb = null;
         field_Ib = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void setSocialListBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_wb = param5;
         this.field_db = param0;
         this.field_N = param7;
@@ -25,10 +25,10 @@ final class dm extends UiPanel {
           field_Jb = (String) null;
         }
         this.field_Fb = param2;
-        this.a(param6, true, param3, param1);
+        this.layoutSocialListControls(param6, true, param3, param1);
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void layoutSocialListControls(int param0, boolean param1, int param2, int param3) {
         int var5 = (param2 + this.field_Fb) / 2;
         int var6 = this.field_db - param3;
         this.field_Lb.setScrollPaneBounds(0, param2, param0, var6 - param2, 0, this.field_Fb, 3124);
@@ -36,7 +36,7 @@ final class dm extends UiPanel {
         this.field_Hb.field_N = var6;
         this.field_Hb.field_Fb = var5 - param2;
         if (!param1) {
-          dm.clearSharedClientText(-112);
+          SocialListPane.clearSharedClientText(-112);
         }
         this.field_Hb.field_db = param3;
         this.field_Kb.field_Fb = -var5 + this.field_Fb;
@@ -45,11 +45,11 @@ final class dm extends UiPanel {
         this.field_Kb.field_wb = var5;
     }
 
-    dm(long param0, dm param1, String param2, String param3) {
+    SocialListPane(long param0, SocialListPane param1, String param2, String param3) {
         this(param0, param1, param1.field_Lb.field_Lb, param1.field_Lb.field_Hb, param1.field_Hb, param2, param3);
     }
 
-    final static void k(int param0) {
+    final static void decodeLeaderboardResponse(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -92,7 +92,7 @@ final class dm extends UiPanel {
         var26 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param0 != 0) {
-            dm.a(-79, 39, -11, -30);
+            SocialListPane.fitPopupVerticalPosition(-79, 39, -11, -30);
           }
           var27 = SoundCache.field_f;
           var2 = var27.readUnsignedByte(-11);
@@ -223,7 +223,7 @@ final class dm extends UiPanel {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawClippedRectangleOutline(int param0, int param1, int param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -299,7 +299,7 @@ final class dm extends UiPanel {
             }
           }
           if (param0 != 0) {
-            dm.clearSharedClientText(-21);
+            SocialListPane.clearSharedClientText(-21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -309,7 +309,7 @@ final class dm extends UiPanel {
         }
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int fitPopupVerticalPosition(int param0, int param1, int param2, int param3) {
         if (!(param2 + (param3 + param0) > SoftwareRasterizer.field_j)) {
           return param0 + param3;
         }
@@ -319,7 +319,7 @@ final class dm extends UiPanel {
         return SoftwareRasterizer.field_j - param2;
     }
 
-    dm(long param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, UiPanel param4, String param5, String param6) {
+    SocialListPane(long param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, UiPanel param4, String param5, String param6) {
         super(param0, param1);
         try {
           this.field_Mb = new UiPanel(0L, (UiPanel) null);

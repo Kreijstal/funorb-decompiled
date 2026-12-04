@@ -31,18 +31,18 @@ final class gh {
     }
 
     final static boolean a(int param0, int param1, int param2, int param3) {
-        if (un.field_Lb != null) {
-          if (un.field_Lb.shouldDismissContextMenu(2)) {
+        if (ContactNamePrompt.field_Lb != null) {
+          if (ContactNamePrompt.field_Lb.shouldDismissContextMenu(2)) {
             BirthDateChatEnableForm.i(-109);
             return true;
           }
           if (WeaveTextureFilter.field_z != null &&
-            WeaveTextureFilter.field_z.c(false)) {
+            WeaveTextureFilter.field_z.handleReportDialogDismissal(false)) {
             WeaveTextureFilter.field_z = null;
             BirthDateChatEnableForm.i(101);
             return true;
           }
-          if (un.a((byte) -67)) {
+          if (ContactNamePrompt.handleContactNamePromptInput((byte) -67)) {
             return true;
           }
           if (param0 != 12) {
@@ -54,7 +54,7 @@ final class gh {
           return false;
         }
         if (WeaveTextureFilter.field_z == null) {
-          if (un.a((byte) -67)) {
+          if (ContactNamePrompt.handleContactNamePromptInput((byte) -67)) {
             return true;
           }
           if (param0 != 12) {
@@ -65,12 +65,12 @@ final class gh {
           }
           return false;
         }
-        if (WeaveTextureFilter.field_z.c(false)) {
+        if (WeaveTextureFilter.field_z.handleReportDialogDismissal(false)) {
           WeaveTextureFilter.field_z = null;
           BirthDateChatEnableForm.i(101);
           return true;
         }
-        if (un.a((byte) -67)) {
+        if (ContactNamePrompt.handleContactNamePromptInput((byte) -67)) {
           return true;
         }
         if (param0 == 12) {
@@ -128,54 +128,54 @@ final class gh {
         try {
           StrongCacheEntry.a((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
           if (param2 == 0) {
-            var9 = un.field_Lb;
-            var11 = kb.field_d[0];
+            var9 = ContactNamePrompt.field_Lb;
+            var11 = CheckboxSpriteStyle.field_d[0];
             var20 = var11;
             var20Lifetime2 = var11;
             var10 = AccountNameLoginRequest.field_i;
             var9.field_n.addMenuActionWithIcon(var10, var11, 11, -78);
-            var12 = un.field_Lb;
-            var14 = kb.field_d[1];
+            var12 = ContactNamePrompt.field_Lb;
+            var14 = CheckboxSpriteStyle.field_d[1];
             var20Lifetime3 = var14;
             var20Lifetime4 = var14;
             var13 = LobbyAndChatMessages.field_i;
             var12.field_n.addMenuActionWithIcon(var13, var14, 12, -77);
-            var15 = un.field_Lb;
-            var17 = kb.field_d[2];
+            var15 = ContactNamePrompt.field_Lb;
+            var17 = CheckboxSpriteStyle.field_d[2];
             var20Lifetime5 = var17;
             var20Lifetime6 = var17;
             var16 = on.field_d;
             var15.field_n.addMenuActionWithIcon(var16, var17, 13, -88);
           }
           if (1 == param2) {
-            var18 = un.field_Lb;
-            var20Lifetime1 = kb.field_d[0];
+            var18 = ContactNamePrompt.field_Lb;
+            var20Lifetime1 = CheckboxSpriteStyle.field_d[0];
             var19 = TiledSpriteTextureFilter.field_G;
             var18.field_n.addMenuActionWithIcon(var19, var20Lifetime1, 11, -126);
-            var21 = un.field_Lb;
-            var23 = kb.field_d[1];
+            var21 = ContactNamePrompt.field_Lb;
+            var23 = CheckboxSpriteStyle.field_d[1];
             var22 = ArrayWidgetContainer.field_D;
             var21.field_n.addMenuActionWithIcon(var22, var23, 12, param1 - 122);
-            var24 = un.field_Lb;
-            var26 = kb.field_d[2];
+            var24 = ContactNamePrompt.field_Lb;
+            var26 = CheckboxSpriteStyle.field_d[2];
             var25 = ResizableModalDialog.field_P;
             var24.field_n.addMenuActionWithIcon(var25, var26, 13, -60);
           }
           if (param2 == 2) {
-            var27 = un.field_Lb;
-            var29 = kb.field_d[0];
+            var27 = ContactNamePrompt.field_Lb;
+            var29 = CheckboxSpriteStyle.field_d[0];
             var28 = QuickChatCategoryDefinition.field_E;
             var27.field_n.addMenuActionWithIcon(var28, var29, 11, -71);
-            var30 = un.field_Lb;
-            var32 = kb.field_d[1];
+            var30 = ContactNamePrompt.field_Lb;
+            var32 = CheckboxSpriteStyle.field_d[1];
             var31 = TextureFilterFactory.field_c;
             var30.field_n.addMenuActionWithIcon(var31, var32, 12, -128);
-            var33 = un.field_Lb;
-            var35 = kb.field_d[2];
+            var33 = ContactNamePrompt.field_Lb;
+            var35 = CheckboxSpriteStyle.field_d[2];
             var34 = LobbyAndChatMessages.field_d;
             var33.field_n.addMenuActionWithIcon(var34, var35, 13, -62);
           }
-          var36 = un.field_Lb;
+          var36 = ContactNamePrompt.field_Lb;
           var4 = param0.field_ob;
           var5 = param0.field_C;
           if (param1 != 42) {

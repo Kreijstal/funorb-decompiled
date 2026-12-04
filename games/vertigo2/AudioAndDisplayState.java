@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj {
+final class AudioAndDisplayState {
     static tq field_a;
     static ConnectionPhase field_f;
     static int field_c;
@@ -141,7 +141,7 @@ final class hj {
         field_e = null;
         field_f = null;
         if (param0 > -122) {
-          hj.a(-5, false);
+          AudioAndDisplayState.a(-5, false);
         }
     }
 

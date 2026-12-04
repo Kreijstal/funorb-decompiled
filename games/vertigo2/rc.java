@@ -3,7 +3,7 @@
  */
 final class rc {
     static int field_b;
-    static un field_d;
+    static ContactNamePrompt field_d;
     static int[] field_c;
     static int[] field_a;
 
@@ -40,15 +40,15 @@ final class rc {
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 60, -1, 40, TextureOperator.field_w, var5);
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 84, -1, 410, RadialSelectorWidget.field_R, var5);
           var13.drawParagraph(ModalDialogHost.field_K, 40, var4 * 1 + (var3 + 130), 350, 225, 16777215, -1, 0, 0, var13.field_M + var13.field_z);
-          mp.field_a.draw(60, 290);
+          NineSliceFrame.field_a.draw(60, 290);
           SoftwareRasterizer.drawVerticalLineAlpha(390, var3 + 130 + 4, 324 - (-var3 + 80), 16777215, 100);
           var13.drawParagraph(IncomingPlayerInputBatch.field_w, 410, 130 + (var3 + 1 * var4), 190, 225, 16777215, -1, 0, 0, var13.field_z + var13.field_M);
-          var13.drawParagraph(op.field_b, 410, var4 * 1 + var3 + 130, 190, 225, 16777215, -1, 2, 0, var13.field_z + var13.field_M);
-          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+          var13.drawParagraph(ControlGuideIconResources.field_b, 410, var4 * 1 + var3 + 130, 190, 225, 16777215, -1, 2, 0, var13.field_z + var13.field_M);
+          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
           return;
         }
         if (1 == TextureDrawingPrimitive.field_b) {
-          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 61, -1, 40, uq.field_b, var5);
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 61, -1, 40, MeshMaterial.field_b, var5);
           var6 = 30;
           var7 = var3 + 130 + 2 * var4;
           var8 = IntrusiveNode.field_i[0].field_y;
@@ -62,7 +62,7 @@ final class rc {
           var10 += 3;
           LevelSimulation.drawTutorialEntries(var10, var8, var2, MenuSelectionCursor.field_j, var11, var13, 225, var6, QuickChatMenu.field_Sb, var7, 128, IntrusiveNode.field_i, var9);
           if (var12 == 0) {
-            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
             return;
           }
         }
@@ -82,12 +82,12 @@ final class rc {
             SoftwareRasterizer.drawVerticalLineAlpha(320, 134 + var3, 320 - (80 + (-4 - var3)), 16777215, 100);
             LevelSimulation.drawTutorialEntries(var10Lifetime1, var8Lifetime1, var2, QuickChatMenuBuilder.field_a, var11Lifetime1, var13, 225, var6Lifetime1, LevelRenderable.field_e, var7Lifetime1, param0 + 32291, vj.field_g, var9Lifetime1);
             if (var12 == 0) {
-              DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+              DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
               return;
             }
           }
           if (TextureDrawingPrimitive.field_b != 4) {
-            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
             return;
           }
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 98, -1, 40, en.field_b, var5);
@@ -97,7 +97,7 @@ final class rc {
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(15637810, (byte) 67, -1, 40, AccountNameAvailabilityValidator.field_r, var5 + 156);
           var13.drawParagraph(LineTexturePrimitive.field_i, 40, var4 / 2 + var5 + 156, 540, 225, 16777215, -1, 0, 0, var13.field_M + var13.field_z);
           if (var12 == 0) {
-            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
             return;
           }
         }
@@ -115,17 +115,17 @@ final class rc {
         var6Lifetime2 += 300;
         LevelSimulation.drawTutorialEntries(var10Lifetime2, var8Lifetime2, var2, MenuSelectionCursor.field_j, var11Lifetime2, var13, 225, var6Lifetime2, QuickChatMenu.field_Sb, var7Lifetime2, param0 + 32291, IntrusiveNode.field_i, var9Lifetime2);
         if (var12 == 0) {
-          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+          DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
           return;
         }
         DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 60, -1, 40, TextureOperator.field_w, var5);
         DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 84, -1, 410, RadialSelectorWidget.field_R, var5);
         var13.drawParagraph(ModalDialogHost.field_K, 40, var4 * 1 + (var3 + 130), 350, 225, 16777215, -1, 0, 0, var13.field_M + var13.field_z);
-        mp.field_a.draw(60, 290);
+        NineSliceFrame.field_a.draw(60, 290);
         SoftwareRasterizer.drawVerticalLineAlpha(390, var3 + 130 + 4, 324 - (-var3 + 80), 16777215, 100);
         var13.drawParagraph(IncomingPlayerInputBatch.field_w, 410, 130 + (var3 + 1 * var4), 190, 225, 16777215, -1, 0, 0, var13.field_z + var13.field_M);
-        var13.drawParagraph(op.field_b, 410, var4 * 1 + var3 + 130, 190, 225, 16777215, -1, 2, 0, var13.field_z + var13.field_M);
-        DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.a((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
+        var13.drawParagraph(ControlGuideIconResources.field_b, 410, var4 * 1 + var3 + 130, 190, 225, 16777215, -1, 2, 0, var13.field_z + var13.field_M);
+        DefaultTextWidgetRenderer.field_s.renderRightAlignedText(590, param0 + 32132, 16777215, var5, 1, SavedLoginMethod.formatProgressCount((byte) 118, 1 + TextureDrawingPrimitive.field_b, 5));
     }
 
     public static void clearStaticReferences(boolean param0) {

@@ -268,7 +268,7 @@ final class HuffmanCodec {
             var14 = var12 + (-1 + (var11 + var13) >> 3);
             var8 = var8 + var11;
             var13 += 24;
-            dupTemp$0 = om.bitwiseOr(var7_int, var10 >>> var13);
+            dupTemp$0 = PasswordFieldStyle.bitwiseOr(var7_int, var10 >>> var13);
             var7_int = dupTemp$0;
             param2[var12] = (byte)dupTemp$0;
             if (var14 > var12) {
@@ -453,7 +453,7 @@ final class HuffmanCodec {
                   if (var11 == var8) {
                     var12 = 1 << 32 - var10;
                     if ((var11 & var12) == 0) {
-                      var3[var10] = om.bitwiseOr(var11, var12);
+                      var3[var10] = PasswordFieldStyle.bitwiseOr(var11, var12);
                       continue;
                     }
                     var3[var10] = var3[var10 - 1];
@@ -545,17 +545,17 @@ final class HuffmanCodec {
               var3 = var3 + param1;
             }
             ir.a(-8957, var3);
-            var7 = mr.replaceAllOccurrences(":", (byte) -48, "%3a", var3);
-            var8 = mr.replaceAllOccurrences("@", (byte) -48, "%40", var7);
+            var7 = MouseSnapshotSupport.replaceAllOccurrences(":", (byte) -48, "%3a", var3);
+            var8 = MouseSnapshotSupport.replaceAllOccurrences("@", (byte) -48, "%40", var7);
             if (param2 != 0) {
               return;
             }
-            var9 = mr.replaceAllOccurrences("&", (byte) -48, "%26", var8);
-            var10 = mr.replaceAllOccurrences("#", (byte) -48, "%23", var9);
+            var9 = MouseSnapshotSupport.replaceAllOccurrences("&", (byte) -48, "%26", var8);
+            var10 = MouseSnapshotSupport.replaceAllOccurrences("#", (byte) -48, "%23", var9);
             if (null == LineTexturePrimitive.field_h) {
               return;
             }
-            stackIn_14_0 = mr.field_b;
+            stackIn_14_0 = MouseSnapshotSupport.field_b;
             stackIn_14_1 = param2 + 111;
             stackIn_14_2 = null;
             stackIn_14_3 = null;

@@ -17,7 +17,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         var2.writeCipheredByte(param1, 119);
         var2.writeByte(2, param0 ^ 108);
         var2.writeByte(4, 101);
-        var2.writeByte(CurveTextureFilter.i(104), -97);
+        var2.writeByte(CurveTextureFilter.packChatVisibilityPreferences(104), -97);
         if (param0 == 1) {
           return;
         }
@@ -28,7 +28,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         int var9 = 0;
         int var4 = 0;
         int var10 = Vertigo2.field_L ? 1 : 0;
-        int[][] var14 = this.field_v.a(param1, -2);
+        int[][] var14 = this.field_v.getColorRow(param1, -2);
         int[][] var12 = var14;
         int[][] var11 = var12;
         int[][] var3 = var11;
@@ -439,7 +439,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
                 var2 = 255;
               }
             }
-            this.field_z[var6] = om.bitwiseOr(var4, om.bitwiseOr(var2 << 16, var3 << 8));
+            this.field_z[var6] = PasswordFieldStyle.bitwiseOr(var4, PasswordFieldStyle.bitwiseOr(var2 << 16, var3 << 8));
           }
           return;
         }
@@ -502,7 +502,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
               var2Lifetime1 = 255;
             }
           }
-          this.field_z[var6Lifetime1] = om.bitwiseOr(var4Lifetime1, om.bitwiseOr(var2Lifetime1 << 16, var3Lifetime1 << 8));
+          this.field_z[var6Lifetime1] = PasswordFieldStyle.bitwiseOr(var4Lifetime1, PasswordFieldStyle.bitwiseOr(var2Lifetime1 << 16, var3Lifetime1 << 8));
         }
     }
 

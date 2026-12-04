@@ -118,7 +118,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         int var19;
         int var18Lifetime1;
         var19 = Vertigo2.field_L ? 1 : 0;
-        var3 = this.field_x.a(param0, (byte) -84);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) -84);
         if (param1 < 91) {
           field_J = (Model[]) null;
         }
@@ -129,7 +129,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
           for (var14 = 0; var14 < StripedProgressWidget.field_M; var14++) {
             EllipseTexturePrimitive.field_q = 2147483647;
             PlayerAvatarRenderer.field_p = 2147483647;
-            hj.field_d = 2147483647;
+            AudioAndDisplayState.field_d = 2147483647;
             IndexedSpriteState.field_g = 2147483647;
             var15 = this.field_y * DialogMessagePane.field_O[var14] + 2048;
             var16 = var15 >> 12;
@@ -221,7 +221,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
                   var11 = var9 * var9 + var10 * var10 >> 12;
                 }
                 if (var11 >= EllipseTexturePrimitive.field_q) {
-                  if (hj.field_d <= var11) {
+                  if (AudioAndDisplayState.field_d <= var11) {
                     if (PlayerAvatarRenderer.field_p > var11) {
                       IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
                       PlayerAvatarRenderer.field_p = var11;
@@ -232,13 +232,13 @@ final class CellularNoiseTextureFilter extends TextureOperator {
                     }
                   } else {
                     IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
-                    PlayerAvatarRenderer.field_p = hj.field_d;
-                    hj.field_d = var11;
+                    PlayerAvatarRenderer.field_p = AudioAndDisplayState.field_d;
+                    AudioAndDisplayState.field_d = var11;
                   }
                 } else {
                   IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
-                  PlayerAvatarRenderer.field_p = hj.field_d;
-                  hj.field_d = EllipseTexturePrimitive.field_q;
+                  PlayerAvatarRenderer.field_p = AudioAndDisplayState.field_d;
+                  AudioAndDisplayState.field_d = EllipseTexturePrimitive.field_q;
                   EllipseTexturePrimitive.field_q = var11;
                 }
               }
@@ -251,7 +251,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
                 if (var18Lifetime1 != 3) {
                   if (var18Lifetime1 != 4) {
                     if (var18Lifetime1 == 2) {
-                      var3[var14] = -EllipseTexturePrimitive.field_q + hj.field_d;
+                      var3[var14] = -EllipseTexturePrimitive.field_q + AudioAndDisplayState.field_d;
                     }
                   } else {
                     var3[var14] = IndexedSpriteState.field_g;
@@ -260,7 +260,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
                   var3[var14] = PlayerAvatarRenderer.field_p;
                 }
               } else {
-                var3[var14] = hj.field_d;
+                var3[var14] = AudioAndDisplayState.field_d;
               }
             }
           }
@@ -414,7 +414,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
     }
 
     final void finishTextureConfiguration(int param0) {
-        this.field_E = kk.a(this.field_N, (byte) 38);
+        this.field_E = ColorImageRowCache.getSeededNoisePermutation(this.field_N, (byte) 38);
         this.b((byte) -111);
         if (param0 >= -98) {
           BitmapFont var3 = (BitmapFont) null;

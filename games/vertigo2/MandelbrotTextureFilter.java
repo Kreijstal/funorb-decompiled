@@ -97,7 +97,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
         int[] var15Lifetime1;
         var14 = Vertigo2.field_L ? 1 : 0;
         if (param1 >= 91) {
-          var15 = this.field_x.a(param0, (byte) 66);
+          var15 = this.field_x.getMonochromeRow(param0, (byte) 66);
           var3 = var15;
           if (!this.field_x.field_i) {
             return var15;
@@ -135,7 +135,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
           return var15;
         }
         field_C = (Archive) null;
-        var15Lifetime1 = this.field_x.a(param0, (byte) 66);
+        var15Lifetime1 = this.field_x.getMonochromeRow(param0, (byte) 66);
         var3Lifetime1 = var15Lifetime1;
         if (!this.field_x.field_i) {
           return var15Lifetime1;

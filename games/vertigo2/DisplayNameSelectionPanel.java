@@ -44,7 +44,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
         MouseWheelInput.field_k.addChildWidget(BufferedRandomAccessFile.field_j, 118);
         if (!param0) {
-          ShapeDrawingTextureFilter.field_D = new lb(SpriteState.field_A, MouseWheelInput.field_k);
+          ShapeDrawingTextureFilter.field_D = new LobbyTabLayout(SpriteState.field_A, MouseWheelInput.field_k);
           ca.field_h = new UiPanel(0L, (UiPanel) null);
           ca.field_h.addChildWidget(ShapeDrawingTextureFilter.field_D.field_b, 123);
           ca.field_h.addChildWidget(DirectByteStorage.field_j, 123);
@@ -230,15 +230,15 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetListener) null);
         this.field_H = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(bl.field_N, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(LevelSelectionList.field_N, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(CachedNoisePermutation.field_v, var1, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(LinearRemapTextureFilter.field_y, (WidgetEventListener) null);
-        this.field_M = new InteractiveWidget(mp.field_c, (WidgetEventListener) null);
+        this.field_M = new InteractiveWidget(NineSliceFrame.field_c, (WidgetEventListener) null);
         this.field_H.field_q = BlastDebrisBatch.field_d;
         this.field_H.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_H));
         this.field_L.field_F = false;
         this.field_L.listener = (WidgetListener) ((Object) new vo());
-        this.field_M.listener = (WidgetListener) ((Object) new jc());
+        this.field_M.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
         this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         int var3 = 20;
         int var4 = 4;

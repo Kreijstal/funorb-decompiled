@@ -12,7 +12,7 @@ final class td implements WidgetListener {
     static int field_g;
     private int field_b;
     private int field_i;
-    static mp field_a;
+    static NineSliceFrame field_a;
     static String[] field_l;
 
     public final void paintWidget(boolean param0, int param1, boolean param2, UiWidget param3, int param4) {
@@ -146,7 +146,7 @@ final class td implements WidgetListener {
           var11 = var13;
           var5 = var11;
           for (var6 = 0; var1 > var6; var6++) {
-            var5[var6] = om.bitwiseOr(PlayerContextMenu.bitwiseAnd((int) var17[var6], 255) << 24, ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd(255, (int) var16[var6])]);
+            var5[var6] = PasswordFieldStyle.bitwiseOr(PlayerContextMenu.bitwiseAnd((int) var17[var6], 255) << 24, ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd(255, (int) var16[var6])]);
           }
           var3 = new ArgbSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var13);
         }
@@ -154,7 +154,7 @@ final class td implements WidgetListener {
         return (Sprite) (var3);
     }
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void drawAccountOverlayBackdrop(boolean param0, boolean param1, byte param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, 0, 192);
         } else {

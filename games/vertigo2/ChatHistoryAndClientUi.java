@@ -27,7 +27,7 @@ final class ChatHistoryAndClientUi {
         if (param0 != 86) {
           return (String) null;
         }
-        if (un.field_Hb == LoginFlowResources.field_b) {
+        if (ContactNamePrompt.field_Hb == LoginFlowResources.field_b) {
           return DateInputWidget.field_H;
         }
         return SecondaryNodeHashTable.field_e;
@@ -37,7 +37,7 @@ final class ChatHistoryAndClientUi {
         int var11;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (!param9 && (DraggableWidgetContainer.field_G != SoftwareRasterizer.field_e ||
-          SoftwareRasterizer.field_j != om.field_D) && (SoftwareRasterizer.field_j == TextLayout.field_g.field_d &&
+          SoftwareRasterizer.field_j != PasswordFieldStyle.field_D) && (SoftwareRasterizer.field_j == TextLayout.field_g.field_d &&
           TextLayout.field_g.field_i == SoftwareRasterizer.field_e)) {
           if (null != BezierTexturePrimitive.field_j) {
             BlastDebrisBatch.layoutLobbyPanels(param8 ^ -66, false);
@@ -54,19 +54,19 @@ final class ChatHistoryAndClientUi {
         } else {
           TextFieldStyle.field_w = on.field_c;
         }
-        mn.b(param9, -127);
+        ColorImageRowEntry.b(param9, -127);
         if (ArchiveRequest.field_y > 0) {
           ClientException.a(0, param5, param9, param3);
         }
         if (param8 != -66) {
           ChatHistoryAndClientUi.a((byte) -46, -104);
         }
-        kk.field_f.field_R = RichTextWidget.field_N.field_R;
-        kk.field_f.field_O = 1;
+        ColorImageRowCache.field_f.field_R = RichTextWidget.field_N.field_R;
+        ColorImageRowCache.field_f.field_O = 1;
         if (NumericDateInputWidget.field_P > 0) {
           AnimatedMenuBackdrop.a(param9, -86, param3, param5);
         }
-        if (mp.field_b > 0) {
+        if (NineSliceFrame.field_b > 0) {
           MaskBlendTextureFilter.a(param0, param5, param9, param8 ^ -66, param3);
         }
         if (BufferedRandomAccessFile.field_g &&

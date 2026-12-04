@@ -41,7 +41,7 @@ final class BitPacketBuffer extends PacketBuffer {
         return;
     }
 
-    final void d(boolean param0) {
+    final void beginBitWrite(boolean param0) {
         this.payload[this.position] = (byte) 0;
         this.field_y = 8;
         if (param0) {
@@ -114,7 +114,7 @@ final class BitPacketBuffer extends PacketBuffer {
 
     final void beginBitAccess(int param0) {
         if (param0 != 0) {
-          this.d(false);
+          this.beginBitWrite(false);
           this.field_z = this.position * 8;
           return;
         }
@@ -171,7 +171,7 @@ final class BitPacketBuffer extends PacketBuffer {
         return var5Lifetime1;
     }
 
-    final void a(byte param0, int param1, byte[] param2, int param3) {
+    final void readCipheredBytes(byte param0, int param1, byte[] param2, int param3) {
         int var5_int = 0;
         int fieldTemp$0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -216,7 +216,7 @@ final class BitPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void q(int param0) {
+    final void finishBitWrite(int param0) {
         if (~this.field_y > param0) {
           this.field_y = 8;
           this.position = this.position + 1;

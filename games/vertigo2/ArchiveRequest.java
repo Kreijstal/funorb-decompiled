@@ -82,7 +82,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (param0 > -96) {
           return;
         }
-        DialogMessagePane.b(-14, 17);
+        DialogMessagePane.setPendingAccountAction(-14, 17);
     }
 
     public static void resetStaticState(boolean param0) {

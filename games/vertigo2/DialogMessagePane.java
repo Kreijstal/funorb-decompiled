@@ -70,7 +70,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         super.drawWidget(param0, param1, param2, param3);
         this.field_M.drawParagraph(this.field_K, 14 + (param2 + this.x), 10 + (param3 + this.y), this.width - 28, this.height, 16777215, -1, 0, 0, this.field_M.field_z);
         if (param0) {
-          DialogMessagePane.b(81, -4);
+          DialogMessagePane.setPendingAccountAction(81, -4);
         }
     }
 
@@ -165,7 +165,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             }
             var8 = this.field_J[var6_int];
             if (var8 != -1) {
-              DialogMessagePane.b(-14, this.field_J[var6_int]);
+              DialogMessagePane.setPendingAccountAction(-14, this.field_J[var6_int]);
             } else {
               this.field_L.closeDialog((byte) 56);
             }
@@ -186,7 +186,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean isAccountNoticeVisible(byte param0) {
         if (param0 != 99) {
           field_I = (UiPanel) null;
         }
@@ -236,9 +236,9 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void setPendingAccountAction(int param0, int param1) {
         if (param0 != -14) {
-          DialogMessagePane.b(-7, 112);
+          DialogMessagePane.setPendingAccountAction(-7, 112);
         }
         ModalDialog.field_F = param1;
     }

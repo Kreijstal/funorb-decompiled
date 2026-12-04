@@ -260,7 +260,7 @@ final class eh {
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param1 == param7) {
-          nf.a(param5, param6, (byte) 121, param0, param3, param7, param2);
+          CampaignProgressUpdate.a(param5, param6, (byte) 121, param0, param3, param7, param2);
           return;
         }
         if (param4 != 16711680) {
@@ -281,7 +281,7 @@ final class eh {
             sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
-          ip.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
+          StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
           return;
         }
         if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
@@ -300,7 +300,7 @@ final class eh {
           sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
-        ip.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
+        StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
     }
 
     static {

@@ -97,10 +97,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_d = null;
     }
 
-    final static void a(int param0, nf param1, int param2) {
+    final static void a(int param0, CampaignProgressUpdate param1, int param2) {
         try {
           RasterSpanAndClientResources.field_a.addFirst(param1, false);
-          jc.a(-14499, param2, param1);
+          UnderlinedLinkStyle.a(-14499, param2, param1);
           if (param0 < 3) {
             field_a = (String) null;
           }

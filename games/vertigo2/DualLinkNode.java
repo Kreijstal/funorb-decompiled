@@ -85,7 +85,7 @@ class DualLinkNode extends IntrusiveNode {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          oc var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -93,7 +93,7 @@ class DualLinkNode extends IntrusiveNode {
           int var13Lifetime1;
           var14 = Vertigo2.field_L ? 1 : 0;
           try {
-            var18 = new oc();
+            var18 = new ReflectionCheckRequest();
             var18.field_n = param2.readUnsignedByte(-11);
             var18.field_p = param2.readInt(true);
             if (param1 >= -71) {

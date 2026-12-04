@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mr {
+final class MouseSnapshotSupport {
     static Boolean field_a;
     static PlatformTaskDispatcher field_b;
 
@@ -16,7 +16,7 @@ final class mr {
           gb.field_d = ca.field_c;
           PlayerState.field_s = SavedLoginMethod.field_f;
           SavedLoginMethod.field_f = param0;
-          kf.field_c = LevelCompletionAndScoreResources.field_a;
+          MouseClickAndLobbyFrameState.field_c = LevelCompletionAndScoreResources.field_a;
           ModalDialogHost.field_N = hn.field_o;
           MultiplayerLobbyState.field_e = NodeHashTableIterator.field_e;
           LevelCompletionAndScoreResources.field_a = 0;
@@ -43,7 +43,7 @@ final class mr {
         field_a = null;
         field_b = null;
         if (!param0) {
-          mr.snapshotMouseInput(false);
+          MouseSnapshotSupport.snapshotMouseInput(false);
         }
     }
 

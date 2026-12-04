@@ -91,15 +91,15 @@ final class PcmOutputWorker implements Runnable {
     final static void a(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        nf var4 = null;
+        CampaignProgressUpdate var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (nf) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
+          var4 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.beginBackward((byte) 100));
           while (var4 != null) {
-            jc.a(-14499, param0, var4);
-            var4 = (nf) (RasterSpanAndClientResources.field_a.nextBackward(71));
+            UnderlinedLinkStyle.a(-14499, param0, var4);
+            var4 = (CampaignProgressUpdate) (RasterSpanAndClientResources.field_a.nextBackward(71));
           }
           var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);
           while (var2 != null) {
@@ -127,9 +127,9 @@ final class PcmOutputWorker implements Runnable {
 
     final static void layoutLobbyAndGamePanels(int param0) {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
-        om.field_D = SoftwareRasterizer.field_j;
+        PasswordFieldStyle.field_D = SoftwareRasterizer.field_j;
         CachedNoisePermutation.layoutSlidingLobbyPanels(202);
-        ShapeDrawingTextureFilter.field_D.a(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
+        ShapeDrawingTextureFilter.field_D.layoutLobbyTabsAndLists(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
         LoginFlowResources.field_c.setBoundsAndResetScroll(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
         BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
@@ -138,7 +138,7 @@ final class PcmOutputWorker implements Runnable {
         EmailLocalPartValidation.field_s.setBoundsAndResetScroll(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
         ja.field_b.setBoundsAndResetScroll(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
         PauseMenuResources.field_a.setBoundsAndResetScroll(72, 68, 30, 5, 5);
-        mn.field_n.setBoundsAndResetScroll(82, 78, 30, 5, 75);
+        ColorImageRowEntry.field_n.setBoundsAndResetScroll(82, 78, 30, 5, 75);
         QuickChatParameterType.field_f.setBoundsAndResetScroll(73, 48, 30, 5, 155);
         int var2 = 52 / ((param0 - 27) / 42);
         GamePanelPresentation.field_b.setBoundsAndResetScroll(78, 48, 30, 5, 205);

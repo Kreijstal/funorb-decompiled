@@ -28,7 +28,7 @@ final class WavePatternTextureFilter extends TextureOperator {
         int[] var15Lifetime1;
         int[] var15Lifetime1Lifetime1;
         var11 = Vertigo2.field_L ? 1 : 0;
-        var15 = this.field_x.a(param0, (byte) 100);
+        var15 = this.field_x.getMonochromeRow(param0, (byte) 100);
         var14 = var15;
         var13 = var14;
         var3 = var13;
@@ -92,7 +92,7 @@ final class WavePatternTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void setTextureRasterBounds(int param0, int param1, int param2, int param3, byte param4) {
         int var5 = 38 % ((27 - param4) / 37);
         CanvasInputAndMusicPatchSupport.field_e = param1;
         WidgetContainer.field_D = param0;

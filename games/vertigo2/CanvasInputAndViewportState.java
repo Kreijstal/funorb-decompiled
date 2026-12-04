@@ -12,8 +12,8 @@ final class CanvasInputAndViewportState {
           if (param1 != 11631) {
             CanvasInputAndViewportState.resetStaticState(-6);
           }
-          param0.addKeyListener(kb.field_a);
-          param0.addFocusListener(kb.field_a);
+          param0.addKeyListener(CheckboxSpriteStyle.field_a);
+          param0.addFocusListener(CheckboxSpriteStyle.field_a);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -26,13 +26,13 @@ final class CanvasInputAndViewportState {
         if (BufferedSocket.field_a) {
           return SecondaryNodeDequeIterator.a(31077, param0, param3);
         }
-        if (mp.a(param3, param0, param2 ^ 1899)) {
+        if (NineSliceFrame.a(param3, param0, param2 ^ 1899)) {
           return true;
         }
         if (param2 != 19466) {
           return true;
         }
-        if (!hj.field_b) {
+        if (!AudioAndDisplayState.field_b) {
           return NodeHashTableIterator.a(param0, param1, 69);
         }
         return false;

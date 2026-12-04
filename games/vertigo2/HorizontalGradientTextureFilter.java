@@ -12,7 +12,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
     static int[] field_z;
     static boolean field_C;
 
-    final static int g(int param0) {
+    final static int getAccountCreationDateValue(int param0) {
         if (param0 != 0) {
           field_B = -62L;
         }
@@ -41,7 +41,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
               LobbyRoom.field_Wb.writeCipheredByte(param1, 121);
             }
             if (param0 <= 37) {
-              HorizontalGradientTextureFilter.g(-114);
+              HorizontalGradientTextureFilter.getAccountCreationDateValue(-114);
             }
             if (LobbyRoom.field_Wb.position > 0) {
               try {

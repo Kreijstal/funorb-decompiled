@@ -20,7 +20,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     }
 
     final static void a(boolean param0) {
-        DialogMessagePane.b(-14, 4);
+        DialogMessagePane.setPendingAccountAction(-14, 4);
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
           StrongCacheEntry.concatenateTextSegments((CharSequence[]) null, 95);
@@ -33,7 +33,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             StrongCacheEntry.a(-92, 42, (byte) 11, 8, -120);
           }
           AlphaWidgetContainer.field_M = param0;
-          un.field_Lb = new PlayerContextMenu(param6, param7, param8, param4, param3, param1, param5);
+          ContactNamePrompt.field_Lb = new PlayerContextMenu(param6, param7, param8, param4, param3, param1, param5);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "oq.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
@@ -126,7 +126,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           if (param0 != 102) {
             field_H = (String) null;
           }
-          un.field_Ib = false;
+          ContactNamePrompt.field_Ib = false;
           PacketBuffer.field_t = false;
           if (null != BirthDateValidator.field_l) {
             if (!BirthDateValidator.field_l.field_I) {
@@ -148,7 +148,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (un.field_Ib) {
+              if (ContactNamePrompt.field_Ib) {
                 param1 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, MatchResultsRequest.field_o, -128);
               }
               if (LoginFlowResources.field_a) {

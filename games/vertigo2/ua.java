@@ -37,7 +37,7 @@ final class ua {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          StatefulWidgetRenderer.a(param17, new mp(param1), param10, param9, param8, param18, param13, param14, param2, new mp(param7), (byte) 88, param4, param6, param3, param11, param20, param12, param0, param15, new mp(param16), param5);
+          StatefulWidgetRenderer.a(param17, new NineSliceFrame(param1), param10, param9, param8, param18, param13, param14, param2, new NineSliceFrame(param7), (byte) 88, param4, param6, param3, param11, param20, param12, param0, param15, new NineSliceFrame(param16), param5);
           var21_int = 93 % ((33 - param19) / 55);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

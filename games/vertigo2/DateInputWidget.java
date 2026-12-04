@@ -97,8 +97,8 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         super(param0, param1, param2, param3, param4);
     }
 
-    final static void a(int param0, int param1, byte param2) {
-        kf.field_b = param1;
+    final static void configureMenuAnchor(int param0, int param1, byte param2) {
+        MouseClickAndLobbyFrameState.field_b = param1;
         if (param2 != 122) {
           return;
         }

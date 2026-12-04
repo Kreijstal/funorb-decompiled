@@ -88,7 +88,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           TextureMaterialProperties.field_g = 2;
           GameOverlayResources.field_b = param1;
           var5 = (CharSequence) ((Object) param1);
-          sm.field_Kb = rc.a(var5, 320);
+          ToggleOptionWidget.field_Kb = rc.a(var5, 320);
           VerticalScrollbar.field_Nb = param2;
           CrossPatternTextureFilter.h(-14829);
         } catch (RuntimeException runtimeException) {
@@ -405,7 +405,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              bl.a(true, 5, -30962);
+              LevelSelectionList.a(true, 5, -30962);
             }
           }
           stackIn_29_0 = var3;

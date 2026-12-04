@@ -7,7 +7,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static String field_f;
     java.awt.Frame field_c;
     volatile boolean field_e;
-    static bl field_d;
+    static LevelSelectionList field_d;
 
     final static void a(boolean param0, int param1, int param2, int param3) {
         int var4_int = 0;

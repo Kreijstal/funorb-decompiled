@@ -79,7 +79,7 @@ final class DisplayMode {
             var12 = var12 + var14;
             if (var12 >= 0 &&
               var11 >= 1) {
-              jo.field_h[var11] = var7_int;
+              TickMarkSliderStyle.field_h[var11] = var7_int;
               var11--;
               var12 = var12 - (var11 << 1);
             }
@@ -89,7 +89,7 @@ final class DisplayMode {
               if (var8 > var9) {
                 var29 = vl.field_e[var9 + param3];
                 var30 = vl.field_e[-var9 + param3];
-                var20 = jo.field_h[var9];
+                var20 = TickMarkSliderStyle.field_h[var9];
                 var21 = var7_int + param1;
                 var22 = param1 - var7_int;
                 var23 = var20 + param1;
@@ -122,7 +122,7 @@ final class DisplayMode {
             if (var7_int <= var11) {
               stackIn_22_0 = var11;
             } else {
-              stackIn_22_0 = jo.field_h[var7_int];
+              stackIn_22_0 = TickMarkSliderStyle.field_h[var7_int];
             }
             var22Lifetime1 = stackIn_22_0;
             var23Lifetime1 = param1 + var22Lifetime1;

@@ -19,7 +19,7 @@ final class on {
         return (ServerReplyDispatcher.field_c & 1 << param1) != 0 ? true : false;
     }
 
-    final static void configureInterfaceTheme(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, mp param7, mp param8, int param9, byte param10, int param11, mp param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, int param19) {
+    final static void configureInterfaceTheme(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, NineSliceFrame param7, NineSliceFrame param8, int param9, byte param10, int param11, NineSliceFrame param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, int param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -38,11 +38,11 @@ final class on {
             on.a((byte) 31, -11);
           }
           OutgoingPlayerInputQueue.field_f = param0;
-          oc.field_s = param15;
+          ReflectionCheckRequest.field_s = param15;
           DiskCacheWorker.a(param17, param3, param4, param18, (byte) 89);
-          aq.a(param12, (byte) -122, param19, param9);
+          MonochromeImageRowCache.a(param12, (byte) -122, param19, param9);
           QuickChatAndAccountResources.configureMenuFrameLayout((byte) 107, param6, param2, param1, param7, param8);
-          DateInputWidget.a(param11, param16, (byte) 122);
+          DateInputWidget.configureMenuAnchor(param11, param16, (byte) 122);
           FrameTimer.a((byte) -113, param5, param14, param13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -92,7 +92,7 @@ final class on {
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
-        on.configureInterfaceTheme((BitmapFont) null, -20, -80, 55, -39, 122, -59, (mp) null, (mp) null, 108, (byte) -25, -117, (mp) null, 111, 97, (BitmapFont) null, 20, -31, 110, 20);
+        on.configureInterfaceTheme((BitmapFont) null, -20, -80, 55, -39, 122, -59, (NineSliceFrame) null, (NineSliceFrame) null, 108, (byte) -25, -117, (NineSliceFrame) null, 111, 97, (BitmapFont) null, 20, -31, 110, 20);
         field_a = null;
         field_d = null;
     }
@@ -121,7 +121,7 @@ final class on {
 
     final static void a(int param0) {
         if (BufferedSocket.field_a) {
-          LinearRemapTextureFilter.g(0);
+          LinearRemapTextureFilter.closeQuickChatMenu(0);
           if (param0 != 9110) {
             field_e = (int[]) null;
             return;

@@ -53,7 +53,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.height = 80;
           var4.y = 50;
           var4.x = 0;
-          var4.listener = (WidgetListener) ((Object) new DefaultTextWidgetRenderer(bl.field_N, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.listener = (WidgetListener) ((Object) new DefaultTextWidgetRenderer(LevelSelectionList.field_N, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild((byte) 119, var4);
           this.field_X = this.createCloseButton(-6, (WidgetEventListener) (this), ValidationStatusIcon.field_N);
           return;

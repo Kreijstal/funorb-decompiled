@@ -36,13 +36,13 @@ class InteractiveWidget extends UiWidget {
           if (0 < ArchiveRequest.field_y &&
             ce.field_c) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_e, td.field_c.field_C);
-            oc.field_v.drawWidgetAtYOffset(param1, 0);
+            ReflectionCheckRequest.field_v.drawWidgetAtYOffset(param1, 0);
           }
           if (param0 < 47) {
             field_C = 1.5664135217666626f;
           }
           if (NumericDateInputWidget.field_P <= 0 &&
-            mp.field_b <= 0) {
+            NineSliceFrame.field_b <= 0) {
             return;
           }
           if (BufferedRandomAccessFile.field_g) {

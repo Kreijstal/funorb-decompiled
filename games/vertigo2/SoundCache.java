@@ -33,7 +33,7 @@ final class SoundCache {
     final static void a(int param0) {
         if (LobbyRosterAndAchievementLabels.field_c) {
           LabeledWidgetContainer.field_O = true;
-          BufferedSocket.a((byte) 52, true);
+          BufferedSocket.showLoginPanelForSession((byte) 52, true);
           int var1 = 39 % ((param0 - 88) / 32);
           hn.field_w = 0;
           return;
@@ -266,7 +266,7 @@ final class SoundCache {
             stackIn_2_0 = (FullscreenFocusCanvas) null;
             return stackIn_2_0;
           }
-          var8 = oc.a(param5, param1, param0, param4, param3, 54);
+          var8 = ReflectionCheckRequest.enterFullscreenFrame(param5, param1, param0, param4, param3, 54);
           var6 = var8;
           if (var8 == null) {
             return null;

@@ -149,7 +149,7 @@ final class pf {
               var7.field_Jb.setBoundsAndResetScroll(81, var14, Archive.field_f, var9, var13);
               stackIn_41_0 = var7.field_Kb;
               if (null == var7.field_Lb) {
-                stackIn_42_1 = aq.field_f;
+                stackIn_42_1 = MonochromeImageRowCache.field_f;
               } else {
                 stackIn_42_1 = var7.field_Lb;
               }
@@ -171,14 +171,14 @@ final class pf {
                   var16 = var7.field_Mb;
                   StrongCacheEntry.a(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
                   if (var7.field_Lb != null &&
-                    !DualLinkNodeDeque.isActivePrivateChatRecipient(76, un.field_Lb.field_k) &&
+                    !DualLinkNodeDeque.isActivePrivateChatRecipient(76, ContactNamePrompt.field_Lb.field_k) &&
                     !MusicPatchNode.field_r) {
-                    if (!hj.field_b) {
-                      var17 = un.field_Lb;
+                    if (!AudioAndDisplayState.field_b) {
+                      var17 = ContactNamePrompt.field_Lb;
                       var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, YawTransformConfiguration.field_b, -23);
                       var17.field_n.addTextMenuAction(var18, 8, 0);
                     }
-                    var17Lifetime1 = un.field_Lb;
+                    var17Lifetime1 = ContactNamePrompt.field_Lb;
                     var18Lifetime1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, hh.field_d, 19);
                     var17Lifetime1.field_n.addTextMenuAction(var18Lifetime1, 18, 0);
                   }
@@ -194,11 +194,11 @@ final class pf {
             }
             if (decompiledFrameCompleted0) {
               if (ExternalTextureFilter.field_D.field_Hb.field_tb != 0) {
-                rc.field_d = new un(ExternalTextureFilter.field_D.field_Hb.field_ob, ExternalTextureFilter.field_D.field_Hb.field_C, ExternalTextureFilter.field_D.field_Hb.field_Fb, ExternalTextureFilter.field_D.field_Hb.field_db, FlipTextureFilter.field_A, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+                rc.field_d = new ContactNamePrompt(ExternalTextureFilter.field_D.field_Hb.field_ob, ExternalTextureFilter.field_D.field_Hb.field_C, ExternalTextureFilter.field_D.field_Hb.field_Fb, ExternalTextureFilter.field_D.field_Hb.field_db, FlipTextureFilter.field_A, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
                 AccountNameAvailabilityValidator.field_n = 0;
               }
               if (ExternalTextureFilter.field_D.field_Kb.field_tb != 0) {
-                rc.field_d = new un(ExternalTextureFilter.field_D.field_Kb.field_ob, ExternalTextureFilter.field_D.field_Kb.field_C, ExternalTextureFilter.field_D.field_Kb.field_Fb, ExternalTextureFilter.field_D.field_Kb.field_db, ce.field_a, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+                rc.field_d = new ContactNamePrompt(ExternalTextureFilter.field_D.field_Kb.field_ob, ExternalTextureFilter.field_D.field_Kb.field_C, ExternalTextureFilter.field_D.field_Kb.field_Fb, ExternalTextureFilter.field_D.field_Kb.field_db, ce.field_a, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
                 AccountNameAvailabilityValidator.field_n = 1;
               }
             }

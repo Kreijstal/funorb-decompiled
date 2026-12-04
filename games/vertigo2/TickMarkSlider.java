@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends InteractiveWidget {
+final class TickMarkSlider extends InteractiveWidget {
     static ArgbSprite field_M;
     int field_K;
     static int[] field_N;
@@ -19,11 +19,11 @@ final class jf extends InteractiveWidget {
         field_J = null;
     }
 
-    final int a(int param0, byte param1) {
+    final int getSliderTickValue(int param0, byte param1) {
         if (0 <= param0 &&
           this.field_I.size(125) > param0) {
           if (param1 <= 121) {
-            this.a(112, (byte) -62);
+            this.getSliderTickValue(112, (byte) -62);
           }
           return this.field_I.get(0, param0);
         }
@@ -33,18 +33,18 @@ final class jf extends InteractiveWidget {
     final static void c(int param0, int param1) {
         RegistrationAgreementPane.b((byte) 77, param0);
         if (param1 < 84) {
-          jf.c(-61, 78);
+          TickMarkSlider.c(-61, 78);
         }
     }
 
-    final int a(byte param0) {
+    final int getSliderTickCount(byte param0) {
         if (param0 > -44) {
-          this.a(-3, (byte) 2);
+          this.getSliderTickValue(-3, (byte) 2);
         }
         return this.field_I.size(117);
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int fitPopupHorizontalPosition(int param0, int param1, int param2, int param3) {
         if (param3 != 1) {
           return -100;
         }
@@ -57,14 +57,14 @@ final class jf extends InteractiveWidget {
         return SoftwareRasterizer.field_e - param0;
     }
 
-    final int c(boolean param0) {
+    final int getSliderMaximum(boolean param0) {
         if (!param0) {
           field_N = (int[]) null;
         }
         return this.field_H;
     }
 
-    private jf() throws Throwable {
+    private TickMarkSlider() throws Throwable {
         throw new Error();
     }
 

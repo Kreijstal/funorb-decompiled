@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl extends UiPanel {
+final class TabbedWidgetPane extends UiPanel {
     static String field_Nb;
     int field_Kb;
     static UiPanel field_Ib;
@@ -10,7 +10,7 @@ final class kl extends UiPanel {
     static String field_Jb;
     private UiPanel field_Hb;
 
-    private final void a(int param0, int param1, int param2) {
+    private final void layoutTabsAndContent(int param0, int param1, int param2) {
         UiPanel dupTemp$0 = null;
         int var4;
         int var5;
@@ -30,7 +30,7 @@ final class kl extends UiPanel {
         }
         if (param0 != -12320) {
           var8 = (java.applet.Applet) null;
-          kl.getCookieValue((byte) -49, (String) null, (java.applet.Applet) null);
+          TabbedWidgetPane.getCookieValue((byte) -49, (String) null, (java.applet.Applet) null);
         }
         this.field_Hb.setBoundsAndResetScroll(param0 ^ -12414, this.field_Fb, this.field_db - param1, param1, 0);
         var9 = 0;
@@ -67,7 +67,7 @@ final class kl extends UiPanel {
           try {
             if (param0 != 70) {
               var8 = (java.applet.Applet) null;
-              kl.getCookieValue((byte) 75, (String) null, (java.applet.Applet) null);
+              TabbedWidgetPane.getCookieValue((byte) 75, (String) null, (java.applet.Applet) null);
             }
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param2, false, "getcookies"));
@@ -116,11 +116,11 @@ final class kl extends UiPanel {
         field_Nb = null;
         field_Ib = null;
         if (!param0) {
-          kl.clearDeclaredStaticReferences(false);
+          TabbedWidgetPane.clearDeclaredStaticReferences(false);
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void setTabbedPaneBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.field_Fb = param3;
         this.field_db = param5;
         this.field_N = param6;
@@ -128,10 +128,10 @@ final class kl extends UiPanel {
           this.field_Hb = (UiPanel) null;
         }
         this.field_wb = param2;
-        this.a(param1 ^ -2, param4, param0);
+        this.layoutTabsAndContent(param1 ^ -2, param4, param0);
     }
 
-    kl(long param0, UiPanel param1, String[] param2, UiPanel param3, UiPanel[] param4, int param5) {
+    TabbedWidgetPane(long param0, UiPanel param1, String[] param2, UiPanel param3, UiPanel[] param4, int param5) {
         super(param0, (UiPanel) null);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -200,7 +200,7 @@ final class kl extends UiPanel {
         }
     }
 
-    final void k(int param0) {
+    final void updateTabSelection(int param0) {
         int var2 = 0;
         UiPanel dupTemp$0 = null;
         UiPanel dupTemp$1 = null;

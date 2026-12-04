@@ -15,7 +15,7 @@ final class LobbyPreviewResources {
         return param1 == 2 ? true : false;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void selectLevelHintText(int param0, byte param1) {
         ArchiveRequest.field_A = hn.field_u[param0];
         if (param1 != -84) {
           LobbyPreviewResources.a((byte) 115);
@@ -25,11 +25,11 @@ final class LobbyPreviewResources {
     final static void a(byte param0) {
         ArchiveNetworkClient.field_e = false;
         PacketBuffer.field_t = false;
-        DialogMessagePane.b(-14, -1);
+        DialogMessagePane.setPendingAccountAction(-14, -1);
         if (param0 != -32) {
           return;
         }
-        un.field_Hb = l.field_a;
+        ContactNamePrompt.field_Hb = l.field_a;
         ArrayWidgetContainer.field_F = l.field_a;
     }
 

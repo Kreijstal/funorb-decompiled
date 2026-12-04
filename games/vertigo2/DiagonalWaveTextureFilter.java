@@ -55,7 +55,7 @@ final class DiagonalWaveTextureFilter extends TextureOperator {
         int var10Lifetime1;
         int var10Lifetime2;
         var11 = Vertigo2.field_L ? 1 : 0;
-        var13 = this.field_x.a(param0, (byte) 75);
+        var13 = this.field_x.getMonochromeRow(param0, (byte) 75);
         var3 = var13;
         if (this.field_x.field_i) {
           var4 = HorizontalGradientTextureFilter.field_y[param0] - 2048;

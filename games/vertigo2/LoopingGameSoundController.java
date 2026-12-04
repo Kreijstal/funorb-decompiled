@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoopingGameSoundController {
-    static sm field_a;
+    static ToggleOptionWidget field_a;
 
     final static void startLoopingSampleIfInactive(int param0, int param1) {
         if (!KaleidoscopeTextureFilter.field_z[param0]) {

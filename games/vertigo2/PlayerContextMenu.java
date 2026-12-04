@@ -51,7 +51,7 @@ final class PlayerContextMenu {
             if (var5 != null) {
               if (!DualLinkNodeDeque.isActivePrivateChatRecipient(-89, this.field_k) &&
                 !MusicPatchNode.field_r) {
-                if (!hj.field_b) {
+                if (!AudioAndDisplayState.field_b) {
                   this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, YawTransformConfiguration.field_b, -116), 8, 0);
                 }
                 this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
@@ -189,7 +189,7 @@ final class PlayerContextMenu {
             return;
           }
           this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_G, 87), 2, param0 - 2);
-          this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, aq.field_b, -124), 3, 0);
+          this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, MonochromeImageRowCache.field_b, -124), 3, 0);
           if (param0 != 2) {
             this.field_j = 36;
             return;
@@ -241,7 +241,7 @@ final class PlayerContextMenu {
           }
           if (param1.field_s == 2) {
             if (SpriteLookupAndChatRateLimit.field_b == 0) {
-              this.field_n.addTextMenuAction(gm.field_b, 12, 0);
+              this.field_n.addTextMenuAction(AccountNameAndModeSupport.field_b, 12, 0);
             }
             this.field_n.addTextMenuAction(LobbyAndChatMessages.field_d, 13, 0);
           }

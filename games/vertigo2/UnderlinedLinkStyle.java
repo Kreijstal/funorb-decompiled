@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc implements WidgetListener {
+final class UnderlinedLinkStyle implements WidgetListener {
     private int field_a;
     static String field_c;
     private BitmapFont field_e;
@@ -17,7 +17,7 @@ final class jc implements WidgetListener {
             return;
           }
           if (0 == LobbyAndRasterUtilities.field_d.field_D.field_d) {
-            RichTextLayout.field_q[10] = dm.field_Jb;
+            RichTextLayout.field_q[10] = SocialListPane.field_Jb;
             return;
           }
           RichTextLayout.field_q[10] = ConstantColorTextureFilter.field_I;
@@ -28,7 +28,7 @@ final class jc implements WidgetListener {
           return;
         }
         if (0 == LobbyAndRasterUtilities.field_d.field_D.field_d) {
-          RichTextLayout.field_q[10] = dm.field_Jb;
+          RichTextLayout.field_q[10] = SocialListPane.field_Jb;
           return;
         }
         RichTextLayout.field_q[10] = ConstantColorTextureFilter.field_I;
@@ -81,7 +81,7 @@ final class jc implements WidgetListener {
           } else {
             var10 = var10 + (-var8 + param3.height);
           }
-          mr.drawClippedDottedRectangle(4 + var7, var10 + 2, var8, 0, var9 - 2);
+          MouseSnapshotSupport.drawClippedDottedRectangle(4 + var7, var10 + 2, var8, 0, var9 - 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -124,7 +124,7 @@ final class jc implements WidgetListener {
         }
     }
 
-    final static void a(int param0, int param1, nf param2) {
+    final static void a(int param0, int param1, CampaignProgressUpdate param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -157,13 +157,13 @@ final class jc implements WidgetListener {
         field_c = null;
     }
 
-    public jc() {
+    public UnderlinedLinkStyle() {
         this.field_d = 1;
         this.field_a = 1;
         this.field_e = WeightedCacheEntry.field_x;
     }
 
-    jc(BitmapFont param0, int param1, int param2) {
+    UnderlinedLinkStyle(BitmapFont param0, int param1, int param2) {
         try {
           this.field_a = param1;
           this.field_d = param2;

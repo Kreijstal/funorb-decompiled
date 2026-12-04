@@ -74,7 +74,7 @@ final class GameplayScreen {
           TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e | var4_int;
           LevelRenderable.field_b.addFirst(new QueuedPlayerSlot(param1), false);
           if (!this.field_c) {
-            ProgressDialog.field_eb.addFirst(new nf(param1, param2, RectangleTexturePrimitive.field_j, AccountCreationSupport.field_b, GrowableIntArray.field_j, RasterSpanAndClientResources.field_c), false);
+            ProgressDialog.field_eb.addFirst(new CampaignProgressUpdate(param1, param2, RectangleTexturePrimitive.field_j, AccountCreationSupport.field_b, GrowableIntArray.field_j, RasterSpanAndClientResources.field_c), false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -268,23 +268,23 @@ final class GameplayScreen {
                   break;
                 case 4:
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                  hj.field_c = hj.field_c + ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
                 default:
                   break;
                 case 7:
                   ca.field_g = ca.field_g - 1;
-                  hj.field_c = hj.field_c - BirthDateValidator.field_k;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                   if (var12 == 0) {
                     break;
                   }
                 case 6:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  hj.field_c = hj.field_c - ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
                   if (var12 == 0) {
                     break;
                   }
                 case 5:
-                  hj.field_c = hj.field_c + BirthDateValidator.field_k;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
                   ca.field_g = ca.field_g + 1;
                   if (var12 == 0) {
                     break;
@@ -446,7 +446,7 @@ final class GameplayScreen {
               MouseWheelInput.field_a) {
             }
             if (!ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 43) &&
-              kf.field_c == 1 &&
+              MouseClickAndLobbyFrameState.field_c == 1 &&
               this.field_B >= 0) {
               var5 = this.field_o ? 1 : 0;
               var6 = this.field_D.field_l[this.field_B].field_W;
@@ -535,22 +535,22 @@ final class GameplayScreen {
                     break;
                   case 5:
                     ca.field_g = ca.field_g + 1;
-                    hj.field_c = hj.field_c + BirthDateValidator.field_k;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
                     break;
                   case 6:
                     BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                    hj.field_c = hj.field_c - ca.field_g;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
                   default:
                     break;
                   case 7:
                     ca.field_g = ca.field_g - 1;
-                    hj.field_c = hj.field_c - BirthDateValidator.field_k;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                     if (var12 == 0) {
                       break;
                     }
                   case 4:
                     BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                    hj.field_c = hj.field_c + ca.field_g;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
                     if (var12 == 0) {
                       break;
                     }
@@ -694,7 +694,7 @@ final class GameplayScreen {
             if (var5 != var3_int &&
               var3_int < 10) {
               this.field_w = true;
-              LobbyPreviewResources.a(var3_int, (byte) -84);
+              LobbyPreviewResources.selectLevelHintText(var3_int, (byte) -84);
             }
             if (this.field_D.field_j == 0) {
               switch (var3_int) {
@@ -762,19 +762,19 @@ final class GameplayScreen {
                 if (var12 != 0) {
                   if (ModelAnimationPlayer.field_g == 1) {
                     IncomingGamePacketReader.field_p = ChatPanelTransitionState.field_c;
-                    IncomingGamePacketReader.field_p = bl.field_q;
+                    IncomingGamePacketReader.field_p = LevelSelectionList.field_q;
                   } else {
-                    IncomingGamePacketReader.field_p = bl.field_q;
+                    IncomingGamePacketReader.field_p = LevelSelectionList.field_q;
                   }
                 }
               } else {
                 if (ModelAnimationPlayer.field_g == 1) {
                   IncomingGamePacketReader.field_p = ChatPanelTransitionState.field_c;
                   if (var12 != 0) {
-                    IncomingGamePacketReader.field_p = bl.field_q;
+                    IncomingGamePacketReader.field_p = LevelSelectionList.field_q;
                   }
                 } else {
-                  IncomingGamePacketReader.field_p = bl.field_q;
+                  IncomingGamePacketReader.field_p = LevelSelectionList.field_q;
                 }
               }
             }
@@ -786,21 +786,21 @@ final class GameplayScreen {
             ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 86) ||
             MouseWheelInput.field_a &&
             0 <= this.field_B) {
-            hj.field_g = false;
+            AudioAndDisplayState.field_g = false;
             if (var12 == 0) {
               return;
             }
           }
-          hj.field_g = false;
+          AudioAndDisplayState.field_g = false;
           var5 = ValidationStatusWidget.field_W.field_t;
           if (PacketBuffer.field_n >= 0 &&
             (float)PacketBuffer.field_n < QuickChatHelpPanel.field_Nb * 2.0f &&
             gb.field_d >= (-4 - var5 + td.field_c.field_C) &&
             gb.field_d < -4 + td.field_c.field_C) {
-            hj.field_g = true;
+            AudioAndDisplayState.field_g = true;
           }
-          if (1 == kf.field_c &&
-            hj.field_g) {
+          if (1 == MouseClickAndLobbyFrameState.field_c &&
+            AudioAndDisplayState.field_g) {
             stackIn_607_0 = !(RetryAndFullscreenState.field_o);
             RetryAndFullscreenState.field_o = stackIn_607_0;
             if (RetryAndFullscreenState.field_o) {
@@ -900,7 +900,7 @@ final class GameplayScreen {
             this.field_D.field_l[this.field_B].field_W > 0 &&
             !this.field_c) {
             LobbyRoom.field_Xb = new CampaignScoreSubmission(0, 65535, gi.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, AccountNameLoginRequest.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
-            if (!QuickChatMenuBuilder.b(49)) {
+            if (!QuickChatMenuBuilder.isGuestMode(49)) {
               CachedMaterialTextureSource.a(3, -22754, LobbyRoom.field_Xb);
             }
           }
@@ -943,7 +943,7 @@ final class GameplayScreen {
             if (this.field_D.field_j == 0) {
               this.queueCurrentLevelScore(0);
             }
-            if (!QuickChatMenuBuilder.b(49)) {
+            if (!QuickChatMenuBuilder.isGuestMode(49)) {
               if (TextureDrawingPrimitive.field_e == 0) {
                 if (LobbyRoom.field_Xb != null) {
                   var3_int = param1 ? 1 : 0;
@@ -1090,7 +1090,7 @@ final class GameplayScreen {
         }
     }
 
-    final static void a(int param0, int param1, mp param2, int param3) {
+    final static void a(int param0, int param1, NineSliceFrame param2, int param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1220,24 +1220,24 @@ final class GameplayScreen {
                   break;
                 case 6:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  hj.field_c = hj.field_c - ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
                 default:
                   break;
                 case 7:
                   ca.field_g = ca.field_g - 1;
-                  hj.field_c = hj.field_c - BirthDateValidator.field_k;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                   if (var8 == 0) {
                     break;
                   }
                 case 5:
                   ca.field_g = ca.field_g + 1;
-                  hj.field_c = hj.field_c + BirthDateValidator.field_k;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
                   if (var8 == 0) {
                     break;
                   }
                 case 4:
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                  hj.field_c = hj.field_c + ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
                   if (var8 == 0) {
                     break;
                   }
@@ -1386,7 +1386,7 @@ final class GameplayScreen {
                       if (stackIn_235_0 < stackIn_235_1) {
                         TriangleRasterizer.field_c[var3] = 0;
                       } else if (var7 < 90) {
-                        TriangleRasterizer.field_c[var3] = om.bitwiseOr(var7, om.bitwiseOr(var7 << 8, var7 << 16));
+                        TriangleRasterizer.field_c[var3] = PasswordFieldStyle.bitwiseOr(var7, PasswordFieldStyle.bitwiseOr(var7 << 8, var7 << 16));
                       } else {
                         TriangleRasterizer.field_c[var3] = 16777215;
                       }
@@ -1409,10 +1409,10 @@ final class GameplayScreen {
                     break;
                   }
                   if (var8 != 0) {
-                    mn.a(false);
+                    ColorImageRowEntry.a(false);
                   }
                 } else {
-                  mn.a(false);
+                  ColorImageRowEntry.a(false);
                 }
               }
             }
@@ -1489,7 +1489,7 @@ final class GameplayScreen {
             this.field_C = this.field_C | 2;
           }
           if (DebouncedFieldValidator.field_f == TextLayout.field_i ||
-            ~om.field_B == ~DebouncedFieldValidator.field_f) {
+            ~PasswordFieldStyle.field_B == ~DebouncedFieldValidator.field_f) {
             this.field_C = this.field_C | 1;
           }
           if (~DebouncedFieldValidator.field_f == ~StandardContentDialog.field_fb) {
@@ -1579,7 +1579,7 @@ final class GameplayScreen {
                       }
                     }
                     if (decompiledFrameRemainder3) {
-                      mr.a((byte) -68);
+                      MouseSnapshotSupport.a((byte) -68);
                       if (var8 == 0) {
                         return;
                       }
@@ -1805,11 +1805,11 @@ final class GameplayScreen {
                 continue;
               }
             } else {
-              stackIn_74_0 = kn.field_h[this.field_D.field_j].length;
+              stackIn_74_0 = CheckboxLabelStyle.field_h[this.field_D.field_j].length;
               stackIn_74_1 = this.field_D.field_e + this.field_D.field_c;
             }
             if (stackIn_74_0 <= stackIn_74_1) {
-              stackIn_78_0 = kn.field_h[this.field_D.field_j].length;
+              stackIn_78_0 = CheckboxLabelStyle.field_h[this.field_D.field_j].length;
             } else {
               stackIn_78_0 = this.field_D.field_e + this.field_D.field_c;
             }
@@ -1850,7 +1850,7 @@ final class GameplayScreen {
                     if ((1 << var7_intLifetime1 & this.field_D.field_u) != 0) {
                       var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, GameShell.field_m, 121);
                     } else {
-                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, mn.field_p, -115);
+                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, ColorImageRowEntry.field_p, -115);
                     }
                   } else if (0 == (1 << var7_intLifetime1 & this.field_D.field_t)) {
                     if ((1 << var7_intLifetime1 & this.field_D.field_u) != 0) {
@@ -1896,7 +1896,7 @@ final class GameplayScreen {
               }
               decompiledFrameRemainder2 = (this.field_o);
               if ((decompiledFrameRemainder2) &&
-                (decompiledFrameRemainder0 = (!(hj.field_g) ||
+                (decompiledFrameRemainder0 = (!(AudioAndDisplayState.field_g) ||
                 !(param0))) &&
                 (decompiledFrameRemainder1 = !(ModelAnimationPlayer.field_g <= 0))) {
                 stackIn_163_0 = ~(ProxyAuthenticationRequiredException.field_f % 40);
@@ -2058,7 +2058,7 @@ final class GameplayScreen {
           this.field_B = param2;
           TextureDrawingPrimitive.field_e = 0;
           RectangleTexturePrimitive.field_j = 0;
-          hj.field_c = 2035;
+          AudioAndDisplayState.field_c = 2035;
           RangeMaskTextureFilter.field_B = 43310;
           RasterSpanAndClientResources.field_c = 126;
           GrowableIntArray.field_j = 8522;
@@ -2082,12 +2082,12 @@ final class GameplayScreen {
           switch (var11) {
             case 1:
               var13 = var12 / 3;
-              hj.field_c = hj.field_c + var13;
+              AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + var13;
               RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + (var12 - var13);
             default:
               break;
             case 3:
-              hj.field_c = hj.field_c + var12;
+              AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + var12;
               if (var14 == 0) {
                 break;
               }
@@ -2098,7 +2098,7 @@ final class GameplayScreen {
               }
             case 0:
               var13 = var12 / 2;
-              hj.field_c = hj.field_c + (var12 - var13);
+              AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + (var12 - var13);
               RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + var13;
               break;
           }
@@ -2154,7 +2154,7 @@ final class GameplayScreen {
           if (param4 == 0 &&
             param6 < 10) {
             this.field_w = true;
-            LobbyPreviewResources.a(param6, (byte) -84);
+            LobbyPreviewResources.selectLevelHintText(param6, (byte) -84);
           }
           this.field_z = new IntrusiveDeque();
           this.field_g = true;

@@ -311,7 +311,7 @@ final class BufferedRandomAccessFile {
         if (param0 != -1) {
           BufferedRandomAccessFile.clearStaticReferences(-33);
         }
-        return !hj.field_b ? true : false;
+        return !AudioAndDisplayState.field_b ? true : false;
     }
 
     public static void clearStaticReferences(int param0) {

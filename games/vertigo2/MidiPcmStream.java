@@ -482,11 +482,11 @@ final class MidiPcmStream extends PcmStream {
         if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", param0 - 2)) {
           return vd.field_c + " - " + FixedCapacityNodeCache.field_e.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!kb.field_b.ensureIndexLoaded(0)) {
+        if (!CheckboxSpriteStyle.field_b.ensureIndexLoaded(0)) {
           return vj.field_a;
         }
-        if (!kb.field_b.tryLoadAllGroups((byte) -112)) {
-          return EmailFormatValidator.field_n + " - " + kb.field_b.getArchiveLoadPercent(-1) + "%";
+        if (!CheckboxSpriteStyle.field_b.tryLoadAllGroups((byte) -112)) {
+          return EmailFormatValidator.field_n + " - " + CheckboxSpriteStyle.field_b.getArchiveLoadPercent(-1) + "%";
         }
         return PlayerContextMenu.field_f;
     }
@@ -681,12 +681,12 @@ final class MidiPcmStream extends PcmStream {
             if (var6Lifetime1 < 64) {
               this.field_N[var4Lifetime1] = PlayerContextMenu.bitwiseAnd(this.field_N[var4Lifetime1], -2);
             } else {
-              this.field_N[var4Lifetime1] = om.bitwiseOr(this.field_N[var4Lifetime1], 1);
+              this.field_N[var4Lifetime1] = PasswordFieldStyle.bitwiseOr(this.field_N[var4Lifetime1], 1);
             }
           }
           if (var5Lifetime1 == 65) {
             if (var6Lifetime1 >= 64) {
-              this.field_N[var4Lifetime1] = om.bitwiseOr(this.field_N[var4Lifetime1], 2);
+              this.field_N[var4Lifetime1] = PasswordFieldStyle.bitwiseOr(this.field_N[var4Lifetime1], 2);
             } else {
               this.releaseUnmappedVoices(var4Lifetime1, 2);
               this.field_N[var4Lifetime1] = PlayerContextMenu.bitwiseAnd(this.field_N[var4Lifetime1], -3);
@@ -736,7 +736,7 @@ final class MidiPcmStream extends PcmStream {
               this.resetChannelVoicePhases((byte) 70, var4Lifetime1);
               this.field_N[var4Lifetime1] = PlayerContextMenu.bitwiseAnd(this.field_N[var4Lifetime1], -5);
             } else {
-              this.field_N[var4Lifetime1] = om.bitwiseOr(this.field_N[var4Lifetime1], 4);
+              this.field_N[var4Lifetime1] = PasswordFieldStyle.bitwiseOr(this.field_N[var4Lifetime1], 4);
             }
           }
           if (var5Lifetime1 == 17) {

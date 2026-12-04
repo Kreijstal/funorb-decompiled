@@ -147,18 +147,18 @@ final class DiskCacheWorker implements Runnable {
           vj.field_h) {
           return;
         }
-        if (null == hj.field_e) {
-          hj.field_e = BumpLightingTextureFilter.a(4, true);
+        if (null == AudioAndDisplayState.field_e) {
+          AudioAndDisplayState.field_e = BumpLightingTextureFilter.a(4, true);
         }
         if (null == LobbyPlayerRow.field_Xb) {
           LobbyPlayerRow.field_Xb = BrickPatternTextureFilter.a(106, 5, 0, 1);
         }
-        if (hj.field_e != null &&
-          hj.field_e.field_o) {
-          TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e & ~hj.field_e.field_p;
-          TextFieldStyle.field_z = TextFieldStyle.field_z | hj.field_e.field_p;
+        if (AudioAndDisplayState.field_e != null &&
+          AudioAndDisplayState.field_e.field_o) {
+          TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e & ~AudioAndDisplayState.field_e.field_p;
+          TextFieldStyle.field_z = TextFieldStyle.field_z | AudioAndDisplayState.field_e.field_p;
           ResizableModalDialog.field_V = true;
-          hj.field_e = null;
+          AudioAndDisplayState.field_e = null;
         }
         if (LobbyPlayerRow.field_Xb != null &&
           LobbyPlayerRow.field_Xb.field_p) {
@@ -452,10 +452,10 @@ final class DiskCacheWorker implements Runnable {
           AppletNavigationSupport.field_b = 11;
           var7 = VerticalGradientTextureFilter.loadCoverageBitmapFontByName(param2, param3, "largefont", "lobby", 121);
           IntrusiveNode.field_e = VerticalGradientTextureFilter.loadCoverageBitmapFontByName(param2, param3, "generalfont", "lobby", 104);
-          kb.field_c = VerticalGradientTextureFilter.loadCoverageBitmapFontByName(param2, param3, "chatfont", "lobby", 121);
+          CheckboxSpriteStyle.field_c = VerticalGradientTextureFilter.loadCoverageBitmapFontByName(param2, param3, "chatfont", "lobby", 121);
           var7.setInlineSprites(var5, var24);
           IntrusiveNode.field_e.setInlineSprites(var5, var24);
-          kb.field_c.setInlineSprites(var5, var24);
+          CheckboxSpriteStyle.field_c.setInlineSprites(var5, var24);
           var8 = new UiPanel(0L, (UiPanel) null);
           var8.field_z = (BitmapFont) ((Object) var7);
           var8.field_qb = Archive.field_f;
@@ -491,9 +491,9 @@ final class DiskCacheWorker implements Runnable {
           MidiPcmStream.field_t = new UiPanel(0L, var10);
           MidiPcmStream.field_t.field_R = 2;
           MidiPcmStream.field_t.field_Bb = TextFieldStyle.createGradientPanelSprites((byte) -13, 3815994, true, 2039583, 30, false);
-          kl.field_Ib = new UiPanel(0L, var10);
-          kl.field_Ib.field_R = 2;
-          kl.field_Ib.field_Bb = TextFieldStyle.createGradientPanelSprites((byte) -13, 3815994, false, 2039583, 30, false);
+          TabbedWidgetPane.field_Ib = new UiPanel(0L, var10);
+          TabbedWidgetPane.field_Ib.field_R = 2;
+          TabbedWidgetPane.field_Ib.field_Bb = TextFieldStyle.createGradientPanelSprites((byte) -13, 3815994, false, 2039583, 30, false);
           MouseInputHandler.field_a = new UiPanel(0L, var10);
           MouseInputHandler.field_a.field_R = 2;
           MouseInputHandler.field_a.field_Bb = TextFieldStyle.createGradientPanelSprites((byte) -13, 3815994, false, 2039583, 30, true);
@@ -580,7 +580,7 @@ final class DiskCacheWorker implements Runnable {
           YawTransformConfiguration.field_c = new UiPanel(0L, CachedArchiveSource.field_e);
           gh.field_b = new UiPanel(0L, CachedArchiveSource.field_e);
           ByteArrayPoolSupport.field_b = new UiPanel(0L, SpriteState.field_u);
-          ip.field_a = new UiPanel(0L, CachedArchiveSource.field_e);
+          StartupProgressAndChatButton.field_a = new UiPanel(0L, CachedArchiveSource.field_e);
           ca.field_f = new UiPanel(0L, CachedArchiveSource.field_e);
           GameplayScreen.field_l = new UiPanel(0L, CachedArchiveSource.field_e);
           CachedArchiveSource.field_e.field_Bb = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "smallbutton", true), 202);
@@ -642,11 +642,11 @@ final class DiskCacheWorker implements Runnable {
           GameplayScreen.field_l.field_T = dupTemp$1;
           GameplayScreen.field_l.field_cb = dupTemp$1;
           GameplayScreen.field_l.field_gb = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "gameoptionbutton_disabled", true), 202);
-          ip.field_a.field_Bb = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "chatbutton", true), 202);
-          ip.field_a.field_Q = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "chatbutton_mouseover", true), 202);
+          StartupProgressAndChatButton.field_a.field_Bb = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "chatbutton", true), 202);
+          StartupProgressAndChatButton.field_a.field_Q = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "chatbutton_mouseover", true), 202);
           dupTemp$2 = SpriteSheetLoader.useFullSpriteBounds(SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param3, "lobby", "chatbutton_active", true), 202);
-          ip.field_a.field_T = dupTemp$2;
-          ip.field_a.field_cb = dupTemp$2;
+          StartupProgressAndChatButton.field_a.field_T = dupTemp$2;
+          StartupProgressAndChatButton.field_a.field_cb = dupTemp$2;
           stackIn_52_0 = ca.field_f;
           stackIn_52_1 = (Archive) (param3);
           stackIn_52_2 = "lobby";
@@ -667,7 +667,7 @@ final class DiskCacheWorker implements Runnable {
           stackIn_58_2 = "checkbox";
           stackIn_59_3 = !(param4);
           var17 = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(stackIn_58_0, stackIn_58_1, stackIn_58_2, stackIn_59_3);
-          LoopingGameSoundController.field_a = new sm(0L, var17[1], var17[0], 1, ja.field_e, (String) null);
+          LoopingGameSoundController.field_a = new ToggleOptionWidget(0L, var17[1], var17[0], 1, ja.field_e, (String) null);
           ArchiveTextureSource.field_a = new UiPanel(0L, (UiPanel) null);
           ArchiveTextureSource.field_a.field_Bb = DialogMessagePane.createCenterOnlyFrameSprites(ChatMessage.loadFirstRgbSpriteByName("slideregion", param3, -90, "lobby"), -27140);
           ArchiveTextureSource.field_a.field_Q = DialogMessagePane.createCenterOnlyFrameSprites(ChatMessage.loadFirstRgbSpriteByName("slideregion_mouseover", param3, -95, "lobby"), -27140);
@@ -694,7 +694,7 @@ final class DiskCacheWorker implements Runnable {
           SpriteSheetDecoder.field_e.field_Ab = ChatMessage.loadFirstRgbSpriteByName("downbutton_mouseheld", param3, -114, "lobby");
           SpriteSheetDecoder.field_e.field_I = ChatMessage.loadFirstRgbSpriteByName("downbutton_disabled", param3, -99, "lobby");
           BrickPatternTextureFilter.field_H = new VerticalScrollbar(0L, MultiplayerStatusMessages.field_e, SpriteSheetDecoder.field_e, ArchiveTextureSource.field_a, MultiplayerRejectionOverlayState.field_c);
-          pb.field_b = new dm(0L, (UiPanel) null, ua.field_c, BrickPatternTextureFilter.field_H, CachedArchiveSource.field_e, (String) null, (String) null);
+          pb.field_b = new SocialListPane(0L, (UiPanel) null, ua.field_c, BrickPatternTextureFilter.field_H, CachedArchiveSource.field_e, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -118,11 +118,11 @@ final class ir {
 
     final static void a(int param0, String param1) {
         if (param0 == -8957) {
-          System.out.println("Error: " + mr.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
+          System.out.println("Error: " + MouseSnapshotSupport.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
           return;
         }
         field_c = (ConnectionPhase) null;
-        System.out.println("Error: " + mr.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
+        System.out.println("Error: " + MouseSnapshotSupport.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
     }
 
     final static void setChatHeaderText(String param0, int param1, String param2, int param3, int param4) {

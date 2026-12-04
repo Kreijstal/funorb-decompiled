@@ -19,7 +19,7 @@ final class BlastDebrisBatch {
         }
         LabeledWidgetContainer.field_O = true;
         int var1 = 47 / ((3 - param0) / 46);
-        BufferedSocket.a((byte) 52, false);
+        BufferedSocket.showLoginPanelForSession((byte) 52, false);
         hn.field_w = 0;
     }
 
@@ -31,11 +31,11 @@ final class BlastDebrisBatch {
         SocialListPlayerRow var3 = pf.a(false, param1, param2);
         PlayerContextMenu var4Lifetime1;
         if (var3 != null) {
-          un.field_Lb.addPlayerRoomActions(0, false);
-          var4 = un.field_Lb;
-          var5_ref_String = nf.field_o;
+          ContactNamePrompt.field_Lb.addPlayerRoomActions(0, false);
+          var4 = ContactNamePrompt.field_Lb;
+          var5_ref_String = CampaignProgressUpdate.field_o;
           var4.field_n.addTextMenuAction(var5_ref_String, 5, param0 ^ 24285);
-          var4Lifetime1 = un.field_Lb;
+          var4Lifetime1 = ContactNamePrompt.field_Lb;
           var5 = ModalDialogHost.field_N;
           var6 = MultiplayerLobbyState.field_e;
           var4Lifetime1.field_n.layoutPopupAtAnchor(0, var6, -1220, var5, 0);
@@ -87,15 +87,15 @@ final class BlastDebrisBatch {
         UiPanel var14 = null;
         var13 = Vertigo2.field_L ? 1 : 0;
         try {
-          om.field_D = SoftwareRasterizer.field_j;
+          PasswordFieldStyle.field_D = SoftwareRasterizer.field_j;
           DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
           if (param1) {
             stackIn_4_0 = NumericDateInputWidget.field_P;
           } else {
-            stackIn_4_0 = mp.field_b;
+            stackIn_4_0 = NineSliceFrame.field_b;
           }
           SpriteSheetLoader.b(stackIn_4_0, -127);
-          IterableNodeHashTable.field_e.a(0, 14017, AccountNameAvailabilityValidator.field_o.field_Fb, 0, -2 + (-40 + AccountNameAvailabilityValidator.field_o.field_db));
+          IterableNodeHashTable.field_e.layoutLobbyTabsAndLists(0, 14017, AccountNameAvailabilityValidator.field_o.field_Fb, 0, -2 + (-40 + AccountNameAvailabilityValidator.field_o.field_db));
           CrossPatternTextureFilter.field_D.setBoundsAndResetScroll(param0 ^ 108, DebouncedFieldValidator.field_g.field_Fb, Archive.field_f, 0, 0);
           stackIn_6_0 = uc.field_a;
           stackIn_6_1 = param0 + 83;
@@ -108,8 +108,8 @@ final class BlastDebrisBatch {
           ClampTextureFilter.field_z.setBoundsAndResetScroll(param0 + 95, GrowableIntArray.field_k + 42, 18, 2 + Archive.field_f, -40 + (-GrowableIntArray.field_k + (DebouncedFieldValidator.field_g.field_Fb - 2)));
           vd.field_d.setScrollPaneBounds(2 + Archive.field_f + 20, 2, GrowableIntArray.field_k, -22 + (DebouncedFieldValidator.field_g.field_db - Archive.field_f), 0, DebouncedFieldValidator.field_g.field_Fb, 3124);
           DisplayNameSelectionPanel.field_G.setBoundsAndResetScroll(76, AccountNameAvailabilityValidator.field_o.field_Fb, 40, -40 + AccountNameAvailabilityValidator.field_o.field_db, param0);
-          QuickChatCategoryDefinition.field_x.setBoundsAndResetScroll(76, lb.field_c.field_Fb, 30, 0, 0);
-          PixelCacheSlot.field_s.setBoundsAndResetScroll(108, lb.field_c.field_Fb, -2 + (lb.field_c.field_db - 70), 30, 0);
+          QuickChatCategoryDefinition.field_x.setBoundsAndResetScroll(76, LobbyTabLayout.field_c.field_Fb, 30, 0, 0);
+          PixelCacheSlot.field_s.setBoundsAndResetScroll(108, LobbyTabLayout.field_c.field_Fb, -2 + (LobbyTabLayout.field_c.field_db - 70), 30, 0);
           var2_int = 3 + BrickPatternTextureFilter.field_A;
           if (rc.field_a.length < 2) {
             var2_int--;
@@ -160,8 +160,8 @@ final class BlastDebrisBatch {
               } else {
                 if (param1) {
                   if (var6 >= 4) {
-                    if (null != kf.field_d) {
-                      stackIn_48_0 = (kf.field_d[-4 + var6]) ? 1 : 0;
+                    if (null != MouseClickAndLobbyFrameState.field_d) {
+                      stackIn_48_0 = (MouseClickAndLobbyFrameState.field_d[-4 + var6]) ? 1 : 0;
                     } else {
                       stackIn_48_0 = 0;
                     }
@@ -196,7 +196,7 @@ final class BlastDebrisBatch {
                       var9.field_Fb = 0;
                     }
                   }
-                  var9_int = lb.field_c.field_Fb - 5 - (var8 - 2);
+                  var9_int = LobbyTabLayout.field_c.field_Fb - 5 - (var8 - 2);
                   var10 = -1 + LabeledWidgetContainer.field_S[var6].length;
                   for (var11 = 0; var10 > var11; var11++) {
                     var12 = var11 * var9_int / var10;

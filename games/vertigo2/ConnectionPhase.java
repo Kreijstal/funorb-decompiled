@@ -90,10 +90,10 @@ final class ConnectionPhase {
         RuntimeException decompiledCaughtException = null;
         try {
           StrongCacheEntry.a(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
-          un.field_Lb.addPlayerRoomActions(0, true);
-          un.field_Lb.addPlayerContactActions((int[]) null, 0, (byte) -79);
-          un.field_Lb.addReportPlayerAction(-24634);
-          var13 = un.field_Lb;
+          ContactNamePrompt.field_Lb.addPlayerRoomActions(0, true);
+          ContactNamePrompt.field_Lb.addPlayerContactActions((int[]) null, 0, (byte) -79);
+          ContactNamePrompt.field_Lb.addReportPlayerAction(-24634);
+          var13 = ContactNamePrompt.field_Lb;
           var8 = param0;
           var9 = param6;
           var10 = param5;

@@ -266,7 +266,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               for (var8_int = 0; WeightedCacheEntry.field_w.length > var8_int; var8_int++) {
                 WeightedCacheEntry.field_w[var8_int] = (byte) 0;
               }
-              WeightedCacheEntry.field_w[var7 / 8] = (byte)om.bitwiseOr((int) WeightedCacheEntry.field_w[var7 / 8], 1 << var7 % 8);
+              WeightedCacheEntry.field_w[var7 / 8] = (byte)PasswordFieldStyle.bitwiseOr((int) WeightedCacheEntry.field_w[var7 / 8], 1 << var7 % 8);
             }
             stackIn_52_0 = (!param2) ? 0 : -1;
             for (var7 = stackIn_52_0; rc.field_a.length > var7; var7++) {
@@ -484,14 +484,14 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 !EmailLocalPartValidation.field_q)) {
                 ng.field_a = false;
                 if (null == WidgetAppearance.field_c) {
-                  mn.field_t = new boolean[BrickPatternTextureFilter.field_A];
+                  ColorImageRowEntry.field_t = new boolean[BrickPatternTextureFilter.field_A];
                   WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
                 }
                 BezierTexturePrimitive.field_r = false;
                 for (var17_int = 0; var17_int < var7; var17_int++) {
-                  mn.field_t[var17_int] = false;
+                  ColorImageRowEntry.field_t[var17_int] = false;
                 }
-                uq.a(param3, var7, 20473, 0, -1, var9, -1, param2);
+                MeshMaterial.a(param3, var7, 20473, 0, -1, var9, -1, param2);
                 if (HashNoiseTextureFilter.field_z >= 2 &&
                   UiPanel.field_eb[12]) {
                   BezierTexturePrimitive.field_r = true;
@@ -556,7 +556,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                       if (var22_int == 1) {
                         var21 = ColorGradientTextureFilter.field_D;
                       } else {
-                        var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var22_int)}, kk.field_h, 53);
+                        var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var22_int)}, ColorImageRowCache.field_h, 53);
                       }
                     }
                     if (var12 != 0) {
@@ -602,7 +602,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   }
                   var23 = 0;
                   for (var24 = 0; var24 < var7; var24++) {
-                    if (mn.field_t[var24]) {
+                    if (ColorImageRowEntry.field_t[var24]) {
                       var25_ref = "</col>" + RandomLineTextureFilter.field_C[var24] + "<col=A00000>";
                       var22 = var25_ref;
                       var21 = var22;

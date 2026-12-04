@@ -28,7 +28,7 @@ final class DisplacementTextureFilter extends TextureOperator {
             }
             tq.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
           } else {
-            if (!NanoFrameTimer.a((byte) 107)) {
+            if (!NanoFrameTimer.isStartupLogoAnimationFinished((byte) 107)) {
               SoftwareRasterizer.clearRaster();
               IrregularBrickTextureFilter.a((byte) 115, 240, 320);
               ByteStorage.drawRasterToCanvas(0, (byte) -97, param2, 0);
@@ -36,7 +36,7 @@ final class DisplacementTextureFilter extends TextureOperator {
               if (hn.field_w != 0) {
                 AnimatedMenuBackdrop.drawLoadingOverlayToCanvas(-1243, param2);
               } else {
-                td.a(param1, false, (byte) -77);
+                td.drawAccountOverlayBackdrop(param1, false, (byte) -77);
                 ByteStorage.drawRasterToCanvas(0, (byte) -11, param2, 0);
               }
             }
@@ -79,7 +79,7 @@ final class DisplacementTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           return (int[][]) null;
         }
-        int[][] var23 = this.field_v.a(param1, -2);
+        int[][] var23 = this.field_v.getColorRow(param1, -2);
         int[][] var19 = var23;
         int[][] var18 = var19;
         int[][] var3 = var18;
@@ -177,7 +177,7 @@ final class DisplacementTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           return (int[]) null;
         }
-        var15 = this.field_x.a(param0, (byte) -84);
+        var15 = this.field_x.getMonochromeRow(param0, (byte) -84);
         var3 = var15;
         if (!this.field_x.field_i) {
           return var3;

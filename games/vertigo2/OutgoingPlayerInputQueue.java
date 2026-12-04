@@ -218,8 +218,8 @@ final class OutgoingPlayerInputQueue {
     final static void resetAccountPromptState(byte param0) {
         ModalDialog.field_J = false;
         rp.field_e = null;
-        bl.field_z = null;
-        jo.field_g = null;
+        LevelSelectionList.field_z = null;
+        TickMarkSliderStyle.field_g = null;
         BirthDateValidationStatus.field_b = null;
         if (param0 != 47) {
           field_f = (BitmapFont) null;

@@ -35,7 +35,7 @@ final class QuickChatMenu extends UiPanel {
         if (null == this.field_Ib &&
           TextureOperator.field_n == this &&
           var4 != 0) {
-          LinearRemapTextureFilter.g(0);
+          LinearRemapTextureFilter.closeQuickChatMenu(0);
           return true;
         }
         int var5 = TextureOperator.field_r;
@@ -251,7 +251,7 @@ final class QuickChatMenu extends UiPanel {
           } else {
             if (this.field_Ob[param0] == -1) {
               RotationQuaternion.openQuickChatHelp((byte) 110);
-              LinearRemapTextureFilter.g(0);
+              LinearRemapTextureFilter.closeQuickChatMenu(0);
             } else {
               var5 = this.field_Ob[param0] | 32768;
               var6 = TextureMaterialProperties.field_g;
@@ -265,8 +265,8 @@ final class QuickChatMenu extends UiPanel {
               var8 = (String) null;
               ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, 47, (String) null, param1, var5);
               FrameTimer.recordPendingQuickChatSelection(TextureMaterialProperties.field_g, param2 - 32771, var5, VerticalScrollbar.field_Nb, GameOverlayResources.field_b);
-              LinearRemapTextureFilter.g(param2 - 32768);
-              kk.a((byte) 43);
+              LinearRemapTextureFilter.closeQuickChatMenu(param2 - 32768);
+              ColorImageRowCache.resetChatSendWindow((byte) 43);
             }
           }
         } else {

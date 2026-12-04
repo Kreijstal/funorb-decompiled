@@ -258,7 +258,7 @@ final class PlayerState {
             var18 = Integer.toString(param2);
             var12_ref_String = var18;
             var13_ref_String = Integer.toString(param5);
-            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var18, var13_ref_String}, kb.field_f, 3);
+            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var18, var13_ref_String}, CheckboxSpriteStyle.field_f, 3);
             if (this.field_R) {
               EmailAndPasswordLoginRequest.field_j[30][0].drawPerspective(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
             }
@@ -429,7 +429,7 @@ final class PlayerState {
                     this.field_Y = 5;
                     if (!this.field_i &&
                       param3) {
-                      gm.a(8, (byte) -55);
+                      AccountNameAndModeSupport.a(8, (byte) -55);
                     }
                   }
                   stackIn_63_0 = (param2 == 2) ? 5 : 4;
@@ -460,7 +460,7 @@ final class PlayerState {
                               this.field_g = this.field_g + 1;
                               if (!this.field_i &&
                                 param3) {
-                                gm.a(20, (byte) -55);
+                                AccountNameAndModeSupport.a(20, (byte) -55);
                               }
                               return 27;
                             }
@@ -470,7 +470,7 @@ final class PlayerState {
                                 (decompiledFrameRemainder0 = !(this.field_U >= 7))) {
                                 if (!this.field_i &&
                                   param3) {
-                                  gm.a(20, (byte) -55);
+                                  AccountNameAndModeSupport.a(20, (byte) -55);
                                 }
                                 this.field_U = this.field_U + 1;
                                 return 27;
@@ -481,7 +481,7 @@ final class PlayerState {
                                   (decompiledFrameRemainder0 = !(15 <= this.field_ab))) {
                                   if (!this.field_i &&
                                     param3) {
-                                    gm.a(7, (byte) -55);
+                                    AccountNameAndModeSupport.a(7, (byte) -55);
                                   }
                                   this.field_ab = this.field_ab + 1;
                                   return 27;
@@ -493,7 +493,7 @@ final class PlayerState {
                                     if (decompiledFrameRemainder0) {
                                       if (!this.field_i &&
                                         param3) {
-                                        gm.a(18, (byte) -55);
+                                        AccountNameAndModeSupport.a(18, (byte) -55);
                                       }
                                       return 27;
                                     }
@@ -537,7 +537,7 @@ final class PlayerState {
                                       }
                                       if (!this.field_i &&
                                         param3) {
-                                        gm.a(17, (byte) -55);
+                                        AccountNameAndModeSupport.a(17, (byte) -55);
                                       }
                                       return 27;
                                     }
@@ -673,14 +673,14 @@ final class PlayerState {
                   this.field_Y = -5;
                   if (!this.field_i &&
                     param3) {
-                    gm.a(8, (byte) -55);
+                    AccountNameAndModeSupport.a(8, (byte) -55);
                   }
                 }
               } else {
                 this.field_Y = -5;
                 if (!this.field_i &&
                   param3) {
-                  gm.a(8, (byte) -55);
+                  AccountNameAndModeSupport.a(8, (byte) -55);
                 }
               }
               stackIn_43_0 = (param2 == 2) ? 10 : 3;
@@ -727,7 +727,7 @@ final class PlayerState {
         }
         IntrusiveNode.field_g[BlastEffectRenderer.field_i] = param4;
         LevelScoreSubmission.field_p[BlastEffectRenderer.field_i] = param1;
-        jf.field_N[BlastEffectRenderer.field_i] = param5;
+        TickMarkSlider.field_N[BlastEffectRenderer.field_i] = param5;
         int var6 = param5 + param1 + param4;
         int var7 = var6 != 0 ? 1000 * param4 / var6 : 0;
         BumpLightingTextureFilter.field_A[BlastEffectRenderer.field_i] = var7;

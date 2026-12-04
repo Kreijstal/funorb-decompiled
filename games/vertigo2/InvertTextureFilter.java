@@ -52,7 +52,7 @@ final class InvertTextureFilter extends TextureOperator {
           GameShell.field_l = new SecondaryNodeHashTable(param7);
           ValidatedTextField.field_Q = 0;
           rp.field_a = -1;
-          kk.field_j = 0;
+          ColorImageRowCache.field_j = 0;
           EmailLocalPartValidation.field_w = -1;
           if (param4.field_M == null) {
             param4.field_M = new IntrusiveDeque();
@@ -104,7 +104,7 @@ final class InvertTextureFilter extends TextureOperator {
     final int[] getMonochromeRow(int param0, int param1) {
         int var5 = 0;
         int var6 = Vertigo2.field_L ? 1 : 0;
-        int[] var7 = this.field_x.a(param0, (byte) -113);
+        int[] var7 = this.field_x.getMonochromeRow(param0, (byte) -113);
         int[] var3 = var7;
         if (!this.field_x.field_i) {
           if (param1 >= 91) {
@@ -179,7 +179,7 @@ final class InvertTextureFilter extends TextureOperator {
         int[] var30;
         int[] var31;
         var12 = Vertigo2.field_L ? 1 : 0;
-        var20 = this.field_v.a(param1, -2);
+        var20 = this.field_v.getColorRow(param1, -2);
         var15 = var20;
         var13 = var15;
         var3 = var13;

@@ -198,10 +198,10 @@ final class RandomLineTextureFilter extends TextureOperator {
           var28 = (SocialListPlayerRow) null;
           RandomLineTextureFilter.sortsAfterSocialListPlayer(55, (SocialListPlayerRow) null, (SocialListPlayerRow) null);
         }
-        var3 = this.field_x.a(param0, (byte) 110);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) 110);
         if (this.field_x.field_i) {
           var4 = this.field_z >> 1;
-          var32 = this.field_x.a(100);
+          var32 = this.field_x.getFullMonochromeImage(100);
           var6 = new Random((long)this.field_E);
           for (var7 = 0; var7 < this.field_F; var7++) {
             if (this.field_z <= 0) {

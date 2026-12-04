@@ -12,7 +12,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static int[][] field_ob;
     static String field_vb;
 
-    final static byte[] a(int param0, byte[] param1, int param2, BitPacketBuffer param3) {
+    final static byte[] readPackedByteArray(int param0, byte[] param1, int param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -135,7 +135,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param1) {
-                  mr.a(false);
+                  MouseSnapshotSupport.a(false);
                 }
                 this.field_ub = true;
                 var4 = DateInputWidget.field_J;

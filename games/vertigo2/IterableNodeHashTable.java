@@ -8,7 +8,7 @@ final class IterableNodeHashTable implements Iterable {
     int field_c;
     IntrusiveNode[] buckets;
     private IntrusiveNode field_g;
-    static lb field_e;
+    static LobbyTabLayout field_e;
     static UiPanel[] field_h;
     static UiPanel field_a;
     static UiPanel field_b;
@@ -124,7 +124,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static int a(byte param0) {
+    final static int getAccountNoticeWidth(byte param0) {
         int var1 = -92 / ((-8 - param0) / 56);
         return -TextHotspotBounds.field_o + qp.field_d;
     }

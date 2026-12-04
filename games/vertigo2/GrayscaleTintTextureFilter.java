@@ -88,7 +88,7 @@ final class GrayscaleTintTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           return (int[][]) null;
         }
-        var23 = this.field_v.a(param1, -2);
+        var23 = this.field_v.getColorRow(param1, -2);
         var18 = var23;
         var16 = var18;
         var3 = var16;

@@ -229,7 +229,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         int[] var19;
         int[] var19Lifetime1;
         var17 = Vertigo2.field_L ? 1 : 0;
-        var19 = this.field_x.a(param0, (byte) 68);
+        var19 = this.field_x.getMonochromeRow(param0, (byte) 68);
         var18 = var19;
         var3 = var18;
         if (param1 <= 91) {

@@ -14,11 +14,11 @@ final class th {
     static Sprite[] field_f;
     private int field_d;
 
-    final static UiPanel a(boolean param0) {
+    final static UiPanel getLobbyPlayerListContent(boolean param0) {
         if (!param0) {
           th.clearStaticReferences((byte) -18);
         }
-        return IncomingPlayerInputBatch.a((byte) 116);
+        return IncomingPlayerInputBatch.getLobbyPlayerListContent((byte) 116);
     }
 
     private final void a(qp param0, int param1, int param2) {
@@ -74,7 +74,7 @@ final class th {
         var21 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param2 != -27911) {
-            th.a(false);
+            th.getLobbyPlayerListContent(false);
           }
           var22 = new Model(672, 192, 96);
           for (var4 = 0; 6 > var4; var4++) {

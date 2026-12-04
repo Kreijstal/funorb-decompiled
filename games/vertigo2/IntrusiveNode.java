@@ -144,7 +144,7 @@ class IntrusiveNode {
 
     final void unlink(int param0) {
         if (param0 != 2) {
-          IntrusiveNode.a(true, -15);
+          IntrusiveNode.selectLocalizedLoadingMessages(true, -15);
         }
         if (null == this.next) {
           return;
@@ -155,7 +155,7 @@ class IntrusiveNode {
         this.previous = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void selectLocalizedLoadingMessages(boolean param0, int param1) {
         CanvasInputAndMusicPatchSupport.field_g = RichTextWidget.field_Q[param1];
         eb.field_a = RangeMaskTextureFilter.field_I[param1];
         NormalMapTextureFilter.field_A = Vertigo2.field_H[param1];

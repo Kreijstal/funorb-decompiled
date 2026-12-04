@@ -11,7 +11,7 @@ final class MusicPatchEnvelope {
     static String field_a;
     byte[] field_e;
     int field_b;
-    static mp field_i;
+    static NineSliceFrame field_i;
     static int field_l;
     static String[] field_p;
     byte[] field_g;
@@ -95,11 +95,11 @@ final class MusicPatchEnvelope {
     final static void a(int param0) {
         FractalNoiseTextureFilter.c((byte) 76);
         if (param0 == 26780) {
-          RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
+          RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, CheckboxSpriteStyle.field_d[0].field_x, NanoFrameTimer.field_k);
           return;
         }
         field_o = false;
-        RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
+        RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, CheckboxSpriteStyle.field_d[0].field_x, NanoFrameTimer.field_k);
     }
 
     final static String formatElapsedGameTime(int param0, boolean param1, boolean param2, int param3) {
@@ -187,7 +187,7 @@ final class MusicPatchEnvelope {
           field_a = null;
           return;
         }
-        field_i = (mp) null;
+        field_i = (NineSliceFrame) null;
         field_i = null;
         field_p = null;
         field_m = null;

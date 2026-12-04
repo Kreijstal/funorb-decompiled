@@ -40,7 +40,7 @@ final class ArithmeticCombineTextureFilter extends TextureOperator {
         int[] var19;
         int[] var11Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
-        var11 = this.field_x.a(param0, (byte) -99);
+        var11 = this.field_x.getMonochromeRow(param0, (byte) -99);
         var3 = var11;
         if (this.field_x.field_i) {
           var19 = this.getInputMonochromeRow(0, -1, param0);
@@ -339,7 +339,7 @@ final class ArithmeticCombineTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           return (int[][]) null;
         }
-        var33 = this.field_v.a(param1, -2);
+        var33 = this.field_v.getColorRow(param1, -2);
         var24 = var33;
         var23 = var24;
         var3 = var23;

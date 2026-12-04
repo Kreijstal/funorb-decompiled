@@ -144,7 +144,7 @@ final class g {
                 3 != SpriteSheetDecoder.field_b &&
                 SpriteSheetDecoder.field_b != 4 &&
                 SpriteSheetDecoder.field_b != 18) {
-                MidiPcmStream.a(false, 12, (byte) -128, op.field_d, true, 12);
+                MidiPcmStream.a(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
               } else {
                 var1 = 0;
                 var2 = 0;
@@ -238,7 +238,7 @@ final class g {
               }
               return;
             }
-            MidiPcmStream.a(false, 12, (byte) -128, op.field_d, true, 12);
+            MidiPcmStream.a(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
             if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
               AnimatedMenuBackdrop.field_c = false;

@@ -13,7 +13,7 @@ abstract class ByteStorage {
         if (param0 != 127) {
           field_a = (String) null;
         }
-        return TileTextureFilter.isOnlineFriendOrRoomPlayer((byte) -125, VerticalScrollbar.field_Nb, sm.field_Kb);
+        return TileTextureFilter.isOnlineFriendOrRoomPlayer((byte) -125, VerticalScrollbar.field_Nb, ToggleOptionWidget.field_Kb);
     }
 
     abstract byte[] getBytes(int param0);
@@ -149,7 +149,7 @@ abstract class ByteStorage {
               if (var6_int != 0) {
                 SpriteSheetDecoder.field_f = var6_int;
                 ca.field_b = -1;
-                ProxyAuthenticationRequiredException.field_d = hj.field_f;
+                ProxyAuthenticationRequiredException.field_d = AudioAndDisplayState.field_f;
               } else {
                 ProxyAuthenticationRequiredException.field_d = BezierTexturePrimitive.field_l;
               }
@@ -167,12 +167,12 @@ abstract class ByteStorage {
               var6_intLifetime1 = SoundCache.field_f.readUnsignedByte(-11);
               SpriteSheetDecoder.field_f = var6_intLifetime1;
               SoundCache.field_f.position = 0;
-              go.field_g = null;
+              CharacterAnimationSequence.field_g = null;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   ca.field_b = -1;
-                  ProxyAuthenticationRequiredException.field_d = hj.field_f;
+                  ProxyAuthenticationRequiredException.field_d = AudioAndDisplayState.field_f;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -207,9 +207,9 @@ abstract class ByteStorage {
                 stackIn_49_0 = ((var7 & 4) != 0);
                 BirthDateValidator.field_m = stackIn_49_0;
                 stackIn_52_0 = ((2 & var7) != 0);
-                hj.field_b = stackIn_52_0;
+                AudioAndDisplayState.field_b = stackIn_52_0;
                 if (MusicPatchNode.field_r) {
-                  hj.field_b = true;
+                  AudioAndDisplayState.field_b = true;
                 }
               }
               if (IrregularBrickTextureFilter.field_G) {
@@ -227,7 +227,7 @@ abstract class ByteStorage {
               Vertigo2.field_F = rc.a(var12, 320);
               rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
               ProxyAuthenticationRequiredException.field_d = LinearRemapTextureFilter.field_I;
-              if (EmailLocalPartValidation.field_y.getLoginRequestType((byte) -83) == lb.field_e) {
+              if (EmailLocalPartValidation.field_y.getLoginRequestType((byte) -83) == LobbyTabLayout.field_e) {
                 IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.getActiveApplet((byte) -93), (byte) -121);
               } else {
                 if (EmailLocalPartValidation.field_y.getLoginRequestType((byte) -83) == MatchingFieldValidator.field_n) {
@@ -269,7 +269,7 @@ abstract class ByteStorage {
               var10 = (java.awt.Canvas) null;
               ByteStorage.drawRasterToCanvas(-113, (byte) 112, (java.awt.Canvas) null, 37);
             }
-            if (ProxyAuthenticationRequiredException.field_d == hj.field_f &&
+            if (ProxyAuthenticationRequiredException.field_d == AudioAndDisplayState.field_f &&
               dl.b((byte) 103)) {
               TileTextureFilter.b((byte) 119);
               if (7 == SpriteSheetDecoder.field_f &&

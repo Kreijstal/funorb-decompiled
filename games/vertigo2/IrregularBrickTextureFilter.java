@@ -305,9 +305,9 @@ final class IrregularBrickTextureFilter extends TextureOperator {
         if (param1 < 91) {
           return (int[]) null;
         }
-        var3 = this.field_x.a(param0, (byte) 105);
+        var3 = this.field_x.getMonochromeRow(param0, (byte) 105);
         if (this.field_x.field_i) {
-          var46 = this.field_x.a(100);
+          var46 = this.field_x.getFullMonochromeImage(100);
           var39 = var46;
           var4 = var39;
           var5 = 0;

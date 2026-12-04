@@ -7,7 +7,7 @@ final class vd {
     static AccountRegistrationPanel field_b;
     static ScrollableWidgetPane field_d;
 
-    final static void a(int param0, mp param1, int param2, int param3, int param4, mp param5) {
+    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
           WeightedCacheEntry.field_z = param3;
           MusicPatch.field_z = param4;
@@ -29,8 +29,8 @@ final class vd {
         try {
           ValidatedTextField.field_U = param0.readUnsignedShort((byte) -11) << 5;
           if (param1 != 11591) {
-            mp var3 = (mp) null;
-            vd.a(-51, (mp) null, 54, -38, -24, (mp) null);
+            NineSliceFrame var3 = (NineSliceFrame) null;
+            vd.a(-51, (NineSliceFrame) null, 54, -38, -24, (NineSliceFrame) null);
           }
           var2_int = param0.readUnsignedByte(-11);
           DateInputWidget.field_E = (var2_int & 7) << 18;

@@ -137,9 +137,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           TextureMaterialProperties.field_g = param3;
           GameOverlayResources.field_b = param1;
           var7 = (CharSequence) ((Object) param1);
-          sm.field_Kb = rc.a(var7, 320);
+          ToggleOptionWidget.field_Kb = rc.a(var7, 320);
           VerticalScrollbar.field_Nb = param4;
-          var6 = QuickChatMenuBuilder.buildQuickChatPhraseMenu(GameMenuScreen.field_c, mp.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
+          var6 = QuickChatMenuBuilder.buildQuickChatPhraseMenu(GameMenuScreen.field_c, NineSliceFrame.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
           hh.showQuickChatMenu(-42, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -165,7 +165,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final void drawWidget(boolean param0, int param1, int param2, int param3) {
         int var5 = this.x + param2;
         int var6 = this.y + param3;
-        WeightedCacheEntry.field_x.drawParagraph(kl.field_Jb, var5 + 20, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, WeightedCacheEntry.field_x.field_z);
+        WeightedCacheEntry.field_x.drawParagraph(TabbedWidgetPane.field_Jb, var5 + 20, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, WeightedCacheEntry.field_x.field_z);
         super.drawWidget(param0, param1, param2, param3);
     }
 

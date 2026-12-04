@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ip {
+final class StartupProgressAndChatButton {
     static UiPanel field_a;
 
     final static void a(byte param0, String param1, int param2) {
         try {
           if (param0 > -64) {
             String var4 = (String) null;
-            ip.a((byte) 87, (String) null, -2);
+            StartupProgressAndChatButton.a((byte) 87, (String) null, -2);
           }
           DiskCacheWorker.field_f = MultiplayerLobbyState.field_c;
           ConstantMonochromeTextureFilter.field_C = param2;
@@ -177,7 +177,7 @@ final class ip {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -1423419167) {
-          ip.clearStaticReferences(-81);
+          StartupProgressAndChatButton.clearStaticReferences(-81);
           field_a = null;
           return;
         }

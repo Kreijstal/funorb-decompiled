@@ -15,7 +15,7 @@ final class QuickChatHelpPanel extends UiPanel {
         this.layoutWidgetInRaster(param0 ^ -51, true);
         if (param0 != -51) {
           field_Ob = 28;
-          if (kf.field_c == 0) {
+          if (MouseClickAndLobbyFrameState.field_c == 0) {
             return this.field_Hb.field_tb != 0 ? true : false;
           }
           if (this.field_tb != 0) {
@@ -23,7 +23,7 @@ final class QuickChatHelpPanel extends UiPanel {
           }
           return true;
         }
-        if (kf.field_c != 0) {
+        if (MouseClickAndLobbyFrameState.field_c != 0) {
           if (this.field_tb == 0) {
             return true;
           }

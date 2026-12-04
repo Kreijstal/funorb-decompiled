@@ -103,10 +103,10 @@ final class WidgetAppearance {
           if (MusicPatchNode.field_r) {
             var5 = ah.field_k;
           } else {
-            if (hj.field_b) {
+            if (AudioAndDisplayState.field_b) {
               var5 = EmailLocalPartValidation.field_v;
             } else {
-              var5 = kl.field_Nb;
+              var5 = TabbedWidgetPane.field_Nb;
             }
           }
           var8 = (String) null;
@@ -129,12 +129,12 @@ final class WidgetAppearance {
           SamplePlaybackEntry.field_o.addChildWidget(SharedPanelAndClientSettingsResources.field_d, 125);
           TextureMaterialProperties.field_b = new UiPanel(0L, MaskBlendTextureFilter.field_z);
           SamplePlaybackEntry.field_o.addChildWidget(TextureMaterialProperties.field_b, 125);
-          kk.field_a = new UiPanel(0L, QuickChatHelpPanel.field_Ib, AccountCreationResultPanel.field_rb);
+          ColorImageRowCache.field_a = new UiPanel(0L, QuickChatHelpPanel.field_Ib, AccountCreationResultPanel.field_rb);
           ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, QuickChatHelpPanel.field_Ib);
           SpriteArchiveAndClientClock.field_c.addChildWidget(PlayerAvatarRenderer.field_j, 127);
           SpriteArchiveAndClientClock.field_c.addChildWidget(IrregularBrickTextureFilter.field_F, 123);
           IrregularBrickTextureFilter.field_F.addChildWidget(SamplePlaybackEntry.field_o, param0 ^ 12824);
-          IrregularBrickTextureFilter.field_F.addChildWidget(kk.field_a, param0 - 12774);
+          IrregularBrickTextureFilter.field_F.addChildWidget(ColorImageRowCache.field_a, param0 - 12774);
           IrregularBrickTextureFilter.field_F.addChildWidget(ConfirmedEmailAvailabilityValidator.field_s, 127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

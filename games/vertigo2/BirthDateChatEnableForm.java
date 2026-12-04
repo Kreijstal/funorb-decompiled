@@ -9,11 +9,11 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     private InteractiveWidget field_J;
 
     final static void i(int param0) {
-        if (null != un.field_Lb &&
-          null != un.field_Lb.field_l) {
-          un.field_Lb.field_l.field_V = false;
+        if (null != ContactNamePrompt.field_Lb &&
+          null != ContactNamePrompt.field_Lb.field_l) {
+          ContactNamePrompt.field_Lb.field_l.field_V = false;
         }
-        un.field_Lb = null;
+        ContactNamePrompt.field_Lb = null;
         AlphaWidgetContainer.field_M = null;
         int var1 = -53 / ((param0 + 14) / 39);
     }
@@ -45,7 +45,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           this.updatePointer((byte) 54, -43, -84, (UiWidget) null);
         }
         super.drawWidget(param0, param1, param2, param3);
-        bl.field_N.drawString(TextureDrawingPrimitive.field_d, param2 - (-this.x - 4), bl.field_N.field_z + (this.y + param3 + 4), 16777215, -1);
+        LevelSelectionList.field_N.drawString(TextureDrawingPrimitive.field_d, param2 - (-this.x - 4), LevelSelectionList.field_N.field_z + (this.y + param3 + 4), 16777215, -1);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -168,10 +168,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             }
             if (var6.field_tb != 0) {
               StrongCacheEntry.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
-              var16 = un.field_Lb;
+              var16 = ContactNamePrompt.field_Lb;
               var13_ref_String = ClampTextureFilter.field_B;
               var16.field_n.addTextMenuAction(var13_ref_String, 7, 0);
-              var17 = un.field_Lb;
+              var17 = ContactNamePrompt.field_Lb;
               var13 = ModalDialogHost.field_N;
               var14 = MultiplayerLobbyState.field_e;
               var17.field_n.layoutPopupAtAnchor(0, var14, -1220, var13, 0);
@@ -180,13 +180,13 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             var6 = (SocialListPlayerRow) (var4.nextBackward(75));
           }
           if (RadialSelectorWidget.field_O.field_Hb.field_tb != 0) {
-            rc.field_d = new un(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+            rc.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
             AccountNameAvailabilityValidator.field_n = 2;
           }
           if (RadialSelectorWidget.field_O.field_Kb.field_tb == 0) {
             return;
           }
-          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, WeightedCacheEntry.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          rc.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, WeightedCacheEntry.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
           AccountNameAvailabilityValidator.field_n = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

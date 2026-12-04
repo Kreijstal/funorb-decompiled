@@ -199,9 +199,9 @@ class LevelTile extends LevelRenderable {
           Bzip2State.field_q[2] = this.field_g + 64;
           if (this.field_p == 23 &&
             (15 & this.field_k) == 0) {
-            Bzip2State.field_q[0] = Bzip2State.field_q[0] + (-4 + be.a(9, (byte) 83));
-            Bzip2State.field_q[1] = Bzip2State.field_q[1] + (-4 + be.a(9, (byte) 83));
-            Bzip2State.field_q[2] = Bzip2State.field_q[2] + (-4 + be.a(9, (byte) 83));
+            Bzip2State.field_q[0] = Bzip2State.field_q[0] + (-4 + be.nextClientRandomInt(9, (byte) 83));
+            Bzip2State.field_q[1] = Bzip2State.field_q[1] + (-4 + be.nextClientRandomInt(9, (byte) 83));
+            Bzip2State.field_q[2] = Bzip2State.field_q[2] + (-4 + be.nextClientRandomInt(9, (byte) 83));
           }
           var9 = null;
           if (!this.field_i) {

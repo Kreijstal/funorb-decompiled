@@ -4,9 +4,9 @@
 final class CanvasInputAndMusicPatchSupport {
     static int field_e;
     static String field_f;
-    static bl field_d;
+    static LevelSelectionList field_d;
     static int field_c;
-    static go[] field_b;
+    static CharacterAnimationSequence[] field_b;
     static String field_g;
     static DiskCacheWorker field_a;
 
@@ -91,6 +91,6 @@ final class CanvasInputAndMusicPatchSupport {
     static {
         field_e = 0;
         field_f = "Back";
-        field_b = new go[28];
+        field_b = new CharacterAnimationSequence[28];
     }
 }

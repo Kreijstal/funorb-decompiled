@@ -82,7 +82,7 @@ final class HashNoiseTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           return (int[]) null;
         }
-        var7 = this.field_x.a(param0, (byte) -108);
+        var7 = this.field_x.getMonochromeRow(param0, (byte) -108);
         var3 = var7;
         if (!this.field_x.field_i) {
           return var3;

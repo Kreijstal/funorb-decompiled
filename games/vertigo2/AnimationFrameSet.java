@@ -31,13 +31,13 @@ final class AnimationFrameSet extends DualLinkNode {
           return true;
         }
         if (null == this.field_u) {
-          if (!oc.field_r.tryLoadGroup(11321, this.field_v)) {
+          if (!ReflectionCheckRequest.field_r.tryLoadGroup(11321, this.field_v)) {
             return false;
           }
-          var28 = oc.field_r.getFileIds(0, this.field_v);
+          var28 = ReflectionCheckRequest.field_r.getFileIds(0, this.field_v);
           this.field_u = new byte[var28.length][];
           for (var3_int = 0; var28.length > var3_int; var3_int++) {
-            this.field_u[var3_int] = oc.field_r.getFile(this.field_v, var28[var3_int], (byte) -107);
+            this.field_u[var3_int] = ReflectionCheckRequest.field_r.getFile(this.field_v, var28[var3_int], (byte) -107);
           }
         }
         var2 = 1;
@@ -59,9 +59,9 @@ final class AnimationFrameSet extends DualLinkNode {
           return false;
         }
         var3 = new IntrusiveDeque();
-        var4 = oc.field_r.getFileCapacity(this.field_v, (byte) -47);
+        var4 = ReflectionCheckRequest.field_r.getFileCapacity(this.field_v, (byte) -47);
         this.field_t = new AnimationFrame[var4];
-        var30 = oc.field_r.getFileIds(0, this.field_v);
+        var30 = ReflectionCheckRequest.field_r.getFileIds(0, this.field_v);
         for (var6Lifetime1 = 0; var30.length > var6Lifetime1; var6Lifetime1++) {
           var31 = this.field_u[var6Lifetime1];
           var8 = new PacketBuffer(var31);
@@ -264,7 +264,7 @@ final class AnimationFrameSet extends DualLinkNode {
           rp.field_c = Model.load(param0, "", "character/flame");
           Model.load(param0, "", "character/death_block");
           TextureMaterialProperties.field_e = Model.load(param0, "", "character/death_block_electric");
-          kn.field_p = Model.load(param0, "", "character/mouth");
+          CheckboxLabelStyle.field_p = Model.load(param0, "", "character/mouth");
           RichTextLayout.field_u = Model.load(param0, "", "character/spikes");
           SpriteState.field_v = Model.load(param0, "", "character/char_shadow");
           var9 = new Model[2];
@@ -278,7 +278,7 @@ final class AnimationFrameSet extends DualLinkNode {
             var2[0] = vl.field_a[5][var3_int];
             vl.field_a[5][var3_int] = new Model(var9, 2);
           }
-          var2[1] = kn.field_p;
+          var2[1] = CheckboxLabelStyle.field_p;
           var2[0] = vl.field_a[6][0];
           dupTemp$22 = vl.field_a[6];
           dupTemp$23 = new Model(var9, 2);

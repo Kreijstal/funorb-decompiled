@@ -19,7 +19,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         if (param1 < 91) {
           this.field_C = -94;
         }
-        int[] var4 = this.field_x.a(param0, (byte) -74);
+        int[] var4 = this.field_x.getMonochromeRow(param0, (byte) -74);
         int[] var3 = var4;
         if (this.field_x.field_i) {
           this.a(var4, param0, -107);
@@ -32,7 +32,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         int var3;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
-        this.field_B = kk.a(this.field_C, (byte) 38);
+        this.field_B = ColorImageRowCache.getSeededNoisePermutation(this.field_C, (byte) 38);
         this.g(5865);
         if (param0 > -98) {
           return;

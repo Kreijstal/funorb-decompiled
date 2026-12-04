@@ -7,7 +7,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
     static Model field_A;
     static Sprite field_y;
     static String field_E;
-    static lb field_D;
+    static LobbyTabLayout field_D;
 
     public ShapeDrawingTextureFilter() {
         super(0, true);
@@ -38,7 +38,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         int var14 = 0;
         int var15 = 0;
         int var16 = Vertigo2.field_L ? 1 : 0;
-        int[][] var3 = this.field_v.a(param1, -2);
+        int[][] var3 = this.field_v.getColorRow(param1, -2);
         if (param0 != -3780) {
           return (int[][]) null;
         }
@@ -46,7 +46,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
           var4 = StripedProgressWidget.field_M;
           var5 = QuickChatMenu.field_Vb;
           var29 = new int[var5][var4];
-          var30 = this.field_v.a(0);
+          var30 = this.field_v.getFullColorImage(0);
           this.renderTexturePrimitives(17989, var29);
           for (var8 = 0; var8 < QuickChatMenu.field_Vb; var8++) {
             var32 = var29[var8];
@@ -96,7 +96,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
                   }
                 }
               } else {
-                this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) lb.decodeLinePrimitive(param2, (byte) 92));
+                this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) LobbyTabLayout.decodeLinePrimitive(param2, (byte) 92));
               }
             }
           } else {
@@ -127,10 +127,10 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           this.getColorRow(-13, -62);
         }
-        int[] var4 = this.field_x.a(param0, (byte) 98);
+        int[] var4 = this.field_x.getMonochromeRow(param0, (byte) 98);
         int[] var3 = var4;
         if (this.field_x.field_i) {
-          this.renderTexturePrimitives(17989, this.field_x.a(100));
+          this.renderTexturePrimitives(17989, this.field_x.getFullMonochromeImage(100));
         }
         return var4;
     }
@@ -156,7 +156,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
           var3_int = StripedProgressWidget.field_M;
           var4 = QuickChatMenu.field_Vb;
           RetryAndFullscreenState.setSoftwareRasterTarget(0, param1);
-          WavePatternTextureFilter.a(CrossfadingMidiPcmStream.field_x, 0, TileTextureFilter.field_z, 0, (byte) -16);
+          WavePatternTextureFilter.setTextureRasterBounds(CrossfadingMidiPcmStream.field_x, 0, TileTextureFilter.field_z, 0, (byte) -16);
           if (this.field_z != null) {
             for (var5 = 0; this.field_z.length > var5; var5++) {
               var6 = this.field_z[var5];

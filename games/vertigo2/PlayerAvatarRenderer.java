@@ -40,22 +40,22 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           return;
         }
         try {
-          nf.field_q[2] = this.field_z;
+          CampaignProgressUpdate.field_q[2] = this.field_z;
           if (param0) {
             this.field_h = (Model) null;
           }
-          nf.field_q[3] = 65535;
-          nf.field_q[4] = 0;
-          nf.field_q[9] = 0;
-          nf.field_q[0] = this.field_w;
-          nf.field_q[11] = 65535;
-          nf.field_q[5] = 0;
-          nf.field_q[10] = 0;
-          nf.field_q[7] = 65535;
-          nf.field_q[6] = 0;
-          nf.field_q[1] = this.field_x;
-          nf.field_q[8] = 0;
-          new SoftwareModelMesh(this.field_t, 110, 1560, 10, -10, -5).drawTransformed(param1, nf.field_q);
+          CampaignProgressUpdate.field_q[3] = 65535;
+          CampaignProgressUpdate.field_q[4] = 0;
+          CampaignProgressUpdate.field_q[9] = 0;
+          CampaignProgressUpdate.field_q[0] = this.field_w;
+          CampaignProgressUpdate.field_q[11] = 65535;
+          CampaignProgressUpdate.field_q[5] = 0;
+          CampaignProgressUpdate.field_q[10] = 0;
+          CampaignProgressUpdate.field_q[7] = 65535;
+          CampaignProgressUpdate.field_q[6] = 0;
+          CampaignProgressUpdate.field_q[1] = this.field_x;
+          CampaignProgressUpdate.field_q[8] = 0;
+          new SoftwareModelMesh(this.field_t, 110, 1560, 10, -10, -5).drawTransformed(param1, CampaignProgressUpdate.field_q);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "hb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -385,7 +385,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           if (this.field_v == var3_int &&
             var3_int == 0 &&
             this.field_g == 615) {
-            gm.a(16, (byte) -55);
+            AccountNameAndModeSupport.a(16, (byte) -55);
           }
           if (var3_int != this.field_v) {
             boolean decompiledFrameRemainder0 = true;
@@ -396,13 +396,13 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   this.field_l != 20) {
                   var6 = 512;
                   this.field_s = var6 * (this.field_s / var6);
-                  mj.a(this.field_w, this.field_z, this.field_E, this.field_s, nf.field_q, (byte) -63, this.field_x);
+                  mj.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -63, this.field_x);
                   var7 = (param0.field_O + param0.field_c) / 10 & 1;
                   var5 = 1;
                   if (!param0.field_G &&
                     !this.field_y && (var7 == 1 ||
                     BrickPatternTextureFilter.field_B == 1)) {
-                    gm.a(2, (byte) -55);
+                    AccountNameAndModeSupport.a(2, (byte) -55);
                     this.requestAvatarAnimation(20, (byte) -36);
                     var8_int = param0.getSignedPaintRemaining(-1);
                     if (!param0.hasJetpackCharge(true)) {
@@ -434,24 +434,24 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   }
                   else {
                     if (param0.field_G) {
-                      gm.a(6, (byte) -55);
+                      AccountNameAndModeSupport.a(6, (byte) -55);
                     } else {
-                      gm.a(24, (byte) -55);
+                      AccountNameAndModeSupport.a(24, (byte) -55);
                     }
                     this.requestAvatarAnimation(2, (byte) -36);
                     this.field_f = param0.field_G;
                     var8 = new Model(this.field_h, false, false, true, false);
-                    var9 = nf.field_q[0];
-                    var10 = nf.field_q[1];
-                    nf.field_q[1] = 0;
-                    var11 = nf.field_q[2];
-                    nf.field_q[0] = 0;
-                    nf.field_q[2] = 0;
-                    var8.transformVertices(nf.field_q);
+                    var9 = CampaignProgressUpdate.field_q[0];
+                    var10 = CampaignProgressUpdate.field_q[1];
+                    CampaignProgressUpdate.field_q[1] = 0;
+                    var11 = CampaignProgressUpdate.field_q[2];
+                    CampaignProgressUpdate.field_q[0] = 0;
+                    CampaignProgressUpdate.field_q[2] = 0;
+                    var8.transformVertices(CampaignProgressUpdate.field_q);
                     FullscreenNoticeType.field_e[0] = var8;
-                    nf.field_q[0] = var9;
-                    nf.field_q[1] = var10;
-                    nf.field_q[2] = var11;
+                    CampaignProgressUpdate.field_q[0] = var9;
+                    CampaignProgressUpdate.field_q[1] = var10;
+                    CampaignProgressUpdate.field_q[2] = var11;
                     FullscreenNoticeType.field_e[1] = AccountServiceResult.field_d[this.field_m];
                     FullscreenNoticeType.field_e[2] = RichTextLayout.field_u;
                     if (!this.field_f) {
@@ -464,7 +464,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
               } else {
                 switch (var8_int) {
                   case 3:
-                    AccountRequestState.a(1, -109, 3);
+                    AccountRequestState.playClientSoundEffect(1, -109, 3);
                     var5 = 1;
                     this.requestAvatarAnimation(13, (byte) -36);
                     break;
@@ -486,7 +486,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                       if (param0.field_X != -50) {
                         this.requestAvatarAnimation(8, (byte) -36);
                       } else {
-                        AccountRequestState.a(0, -70, 14);
+                        AccountRequestState.playClientSoundEffect(0, -70, 14);
                         this.requestAvatarAnimation(15, (byte) -36);
                       }
                     }
@@ -503,7 +503,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     var5 = 1;
                     break;
                   case 2:
-                    AccountRequestState.a(0, -85, 3);
+                    AccountRequestState.playClientSoundEffect(0, -85, 3);
                     var5 = 1;
                     this.requestAvatarAnimation(5, (byte) -36);
                     break;
@@ -514,11 +514,11 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             } else {
               if (-6 == param0.field_X) {
                 if (!this.field_y) {
-                  gm.a(12, (byte) -55);
+                  AccountNameAndModeSupport.a(12, (byte) -55);
                 }
                 this.requestAvatarAnimation(11, (byte) -36);
               } else {
-                gm.a(11, (byte) -55);
+                AccountNameAndModeSupport.a(11, (byte) -55);
                 this.requestAvatarAnimation(21, (byte) -36);
               }
               var5 = 1;
@@ -535,7 +535,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
               }
               if (var5 == 0) {
                 if (!this.field_y) {
-                  mn.b(6, 2);
+                  ColorImageRowEntry.b(6, 2);
                 } else {
                   LoopingGameSoundController.startLoopingSampleIfInactive(2, 76);
                 }
@@ -613,7 +613,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     if (this.field_l < 0 ||
                       this.field_l == 0 ||
                       !(AgeValidator.field_o[this.field_l] > this.field_g)) {
-                      gm.a(9, (byte) -55);
+                      AccountNameAndModeSupport.a(9, (byte) -55);
                     }
                     this.requestAvatarAnimation(1, (byte) -36);
                   } else {
@@ -635,7 +635,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             this.field_h = vl.field_a[11][this.field_m];
             return;
           }
-          mn.b(6, 2);
+          ColorImageRowEntry.b(6, 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -681,8 +681,8 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           this.field_n.applyCurrentAnimationFrame(this.field_B, -875079928);
           this.field_B.field_d = var2;
           this.field_B.field_q = var3;
-          mj.a(this.field_w, this.field_z, this.field_E, this.field_s, nf.field_q, (byte) -81, this.field_x);
-          ArrayBlockSupport.copyIntRange(nf.field_q, 3, eb.field_f, 3, 9);
+          mj.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -81, this.field_x);
+          ArrayBlockSupport.copyIntRange(CampaignProgressUpdate.field_q, 3, eb.field_f, 3, 9);
           if (this.field_l == 5 ||
             this.field_l == 13) {
             eb.field_f[7] = 65535;

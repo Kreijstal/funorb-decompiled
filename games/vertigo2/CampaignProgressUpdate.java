@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nf extends IntrusiveNode {
+final class CampaignProgressUpdate extends IntrusiveNode {
     int field_n;
     static int[] field_q;
     static volatile long field_x;
@@ -87,7 +87,7 @@ final class nf extends IntrusiveNode {
           field_q = null;
           return;
         }
-        nf.a(-9, 105, (byte) -96, 28, 93, 4, 42);
+        CampaignProgressUpdate.a(-9, 105, (byte) -96, 28, 93, 4, 42);
         field_o = null;
         field_q = null;
     }
@@ -101,39 +101,39 @@ final class nf extends IntrusiveNode {
         if (param0 == -28) {
           if (param1 >= 4096) {
             if (param1 >= 6144) {
-              stackIn_19_0 = -jc.field_b[-param1 + 8192];
+              stackIn_19_0 = -UnderlinedLinkStyle.field_b[-param1 + 8192];
             } else {
-              stackIn_19_0 = -jc.field_b[param1 - 4096];
+              stackIn_19_0 = -UnderlinedLinkStyle.field_b[param1 - 4096];
             }
             return stackIn_19_0;
           }
           if (param1 < 2048) {
-            stackIn_15_0 = jc.field_b[param1];
+            stackIn_15_0 = UnderlinedLinkStyle.field_b[param1];
           } else {
-            stackIn_15_0 = jc.field_b[-param1 + 4096];
+            stackIn_15_0 = UnderlinedLinkStyle.field_b[-param1 + 4096];
           }
           return stackIn_15_0;
         }
         field_u = (int[]) null;
         if (param1 >= 4096) {
           if (param1 >= 6144) {
-            stackIn_9_0 = -jc.field_b[-param1 + 8192];
+            stackIn_9_0 = -UnderlinedLinkStyle.field_b[-param1 + 8192];
           } else {
-            stackIn_9_0 = -jc.field_b[param1 - 4096];
+            stackIn_9_0 = -UnderlinedLinkStyle.field_b[param1 - 4096];
           }
           return stackIn_9_0;
         }
         if (param1 < 2048) {
-          stackIn_5_0 = jc.field_b[param1];
+          stackIn_5_0 = UnderlinedLinkStyle.field_b[param1];
         } else {
-          stackIn_5_0 = jc.field_b[-param1 + 4096];
+          stackIn_5_0 = UnderlinedLinkStyle.field_b[-param1 + 4096];
         }
         return stackIn_5_0;
     }
 
     final static int a(int param0, int param1, int param2) {
         if (param0 < 73) {
-          nf.clearInputAndCaptionTables((byte) -33);
+          CampaignProgressUpdate.clearInputAndCaptionTables((byte) -33);
           if (param2 >= 2) {
             return 2;
           }
@@ -151,7 +151,7 @@ final class nf extends IntrusiveNode {
         return 1;
     }
 
-    nf(int param0, int param1, int param2, int param3, int param4, int param5) {
+    CampaignProgressUpdate(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_r = param2;
         this.field_s = param3;
         this.field_p = param0;

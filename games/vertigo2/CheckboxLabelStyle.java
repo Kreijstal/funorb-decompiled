@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kn implements WidgetListener {
+final class CheckboxLabelStyle implements WidgetListener {
     private int field_e;
     private int field_c;
     static PacketBuffer[][] field_h;
@@ -55,7 +55,7 @@ final class kn implements WidgetListener {
             SoftwareRasterizer.drawLine(this.field_d + var8, var9, var8, var9 + this.field_f, 1);
           }
           if (!param2) {
-            kn.clearStaticReferences(true);
+            CheckboxLabelStyle.clearStaticReferences(true);
           }
           if (null != this.field_b) {
             var10 = this.field_d + (this.field_i + this.field_n);
@@ -86,7 +86,7 @@ final class kn implements WidgetListener {
         }
     }
 
-    kn(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxLabelStyle(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_o = 1;
         this.field_l = 1;
         try {

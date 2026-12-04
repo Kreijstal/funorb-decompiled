@@ -164,7 +164,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
         RichTextLayout.field_w = 1000000000L / (long)param0;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean canAttemptLogin(byte param0) {
         if (param0 != -81) {
           field_s = (RasterTextOverlay) null;
           if (hn.field_w < 10) {

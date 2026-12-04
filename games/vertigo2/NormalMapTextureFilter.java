@@ -67,7 +67,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           field_A = (String) null;
         }
-        int[][] var29 = this.field_v.a(param1, -2);
+        int[][] var29 = this.field_v.getColorRow(param1, -2);
         int[][] var23 = var29;
         int[][] var22 = var23;
         int[][] var3 = var22;
@@ -171,7 +171,7 @@ final class NormalMapTextureFilter extends TextureOperator {
           var5Lifetime1 = ChatPacketAndOverlaySupport.field_o[11] >> 8;
           var6Lifetime1 = BumpLightingTextureFilter.field_F << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = nf.sampleFixedPointSine((byte) -28, var6Lifetime1) >> 8;
+          var8Lifetime1 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, var6Lifetime1) >> 8;
           var9Lifetime1 = CrossfadingMidiPcmStream.a((byte) -118, var6Lifetime1) >> 8;
           if (PacketBuffer.field_n != -1 &&
             -1 != gb.field_d) {

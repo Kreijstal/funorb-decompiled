@@ -21,8 +21,8 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_s;
 
     final static void f(int param0) {
-        kb.field_e.field_m = 0;
-        kb.field_e.field_j = 0;
+        CheckboxSpriteStyle.field_e.field_m = 0;
+        CheckboxSpriteStyle.field_e.field_j = 0;
         if (param0 != -1) {
           field_A = (String) null;
         }
@@ -94,9 +94,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           return 88;
         }
         if (4096 > param1) {
-          return param1 >= 2048 ? -jc.field_b[param1 - 2048] : jc.field_b[-param1 + 2048];
+          return param1 >= 2048 ? -UnderlinedLinkStyle.field_b[param1 - 2048] : UnderlinedLinkStyle.field_b[-param1 + 2048];
         }
-        return param1 < 6144 ? -jc.field_b[-param1 + 6144] : jc.field_b[param1 - 6144];
+        return param1 < 6144 ? -UnderlinedLinkStyle.field_b[-param1 + 6144] : UnderlinedLinkStyle.field_b[param1 - 6144];
     }
 
     final PcmStream nextChildStream() {
@@ -473,12 +473,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           }
           var3_int = 0;
           var4 = be.field_t;
-          while (mn.field_q.length > var3_int) {
+          while (ColorImageRowEntry.field_q.length > var3_int) {
             var5 = BezierTexturePrimitive.field_s[var3_int];
             if (0 > var5) {
               var4 = var4 + BezierTexturePrimitive.field_k;
             } else {
-              var6 = uc.measureSelectedFontTextWidth(mn.field_q[var3_int], true, false);
+              var6 = uc.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var3_int], true, false);
               var7 = -(var6 >> 1) + CanvasInputAndViewportState.field_c;
               var4 = var4 + MusicPatch.field_z;
               if (MusicPatchNode.containsPointInRectangle(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {

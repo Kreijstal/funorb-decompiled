@@ -6,7 +6,7 @@ final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
     static SoftwareModelMesh[][] field_j;
     static int field_f;
     static UiPanel field_g;
-    static go[] field_d;
+    static CharacterAnimationSequence[] field_d;
     private String field_i;
     static boolean[] field_h;
 
@@ -22,7 +22,7 @@ final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
         if (param0 != -83) {
           return (tq) null;
         }
-        return lb.field_e;
+        return LobbyTabLayout.field_e;
     }
 
     final void writeCredentials(PacketBuffer param0, int param1) {
@@ -47,7 +47,7 @@ final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
     }
 
     static {
-        field_d = new go[6];
+        field_d = new CharacterAnimationSequence[6];
         field_f = -1;
         field_j = new SoftwareModelMesh[31][2];
         field_h = new boolean[64];

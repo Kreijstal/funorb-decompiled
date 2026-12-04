@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class MouseClickAndLobbyFrameState {
     static int field_c;
     static boolean[] field_d;
     static int field_b;
@@ -61,12 +61,12 @@ final class kf {
         if (param0 == -7393) {
           if (ArchiveRequest.field_y <= 0) {
             if (!(0 >= NumericDateInputWidget.field_P) ||
-              !(0 >= mp.field_b)) {
+              !(0 >= NineSliceFrame.field_b)) {
               if (null == IntrusiveNodeHashTable.field_g) {
                 stackIn_122_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_123_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_122_0).drawWidgetAtYOffset(stackIn_123_1, 0);
-                stackIn_126_0 = lb.field_c;
+                stackIn_126_0 = LobbyTabLayout.field_c;
                 stackIn_127_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_126_0).drawWidgetAtYOffset(stackIn_127_1, 0);
               } else {
@@ -74,7 +74,7 @@ final class kf {
                 stackIn_131_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_132_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_131_0).drawWidgetAtYOffset(stackIn_132_1, 0);
-                stackIn_135_0 = lb.field_c;
+                stackIn_135_0 = LobbyTabLayout.field_c;
                 stackIn_136_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_135_0).drawWidgetAtYOffset(stackIn_136_1, 0);
               }
@@ -90,7 +90,7 @@ final class kf {
             stackIn_90_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_89_0).drawWidgetAtYOffset(stackIn_90_1, 0);
             if (0 >= NumericDateInputWidget.field_P &&
-              0 >= mp.field_b) {
+              0 >= NineSliceFrame.field_b) {
               LobbyAndRasterUtilities.restoreRasterState(-28558);
               return;
             }
@@ -98,7 +98,7 @@ final class kf {
               stackIn_97_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_98_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_97_0).drawWidgetAtYOffset(stackIn_98_1, 0);
-              stackIn_101_0 = lb.field_c;
+              stackIn_101_0 = LobbyTabLayout.field_c;
               stackIn_102_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_101_0).drawWidgetAtYOffset(stackIn_102_1, 0);
             } else {
@@ -106,7 +106,7 @@ final class kf {
               stackIn_106_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_107_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_106_0).drawWidgetAtYOffset(stackIn_107_1, 0);
-              stackIn_110_0 = lb.field_c;
+              stackIn_110_0 = LobbyTabLayout.field_c;
               stackIn_111_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_110_0).drawWidgetAtYOffset(stackIn_111_1, 0);
             }
@@ -115,7 +115,7 @@ final class kf {
           return;
         }
         var3 = (java.applet.Applet) null;
-        kf.readRememberedLoginMethod((byte) -91, (java.applet.Applet) null);
+        MouseClickAndLobbyFrameState.readRememberedLoginMethod((byte) -91, (java.applet.Applet) null);
         if (ArchiveRequest.field_y > 0) {
           if (IntrusiveNodeHashTable.field_g == null) {
             stackIn_6_0 = ca.field_h;
@@ -125,14 +125,14 @@ final class kf {
             stackIn_11_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_10_0).drawWidgetAtYOffset(stackIn_11_1, 0);
             if (!(0 >= NumericDateInputWidget.field_P) ||
-              !(0 >= mp.field_b)) {
+              !(0 >= NineSliceFrame.field_b)) {
               if (null != IntrusiveNodeHashTable.field_g) {
                 IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               }
               stackIn_19_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_20_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_19_0).drawWidgetAtYOffset(stackIn_20_1, 0);
-              stackIn_23_0 = lb.field_c;
+              stackIn_23_0 = LobbyTabLayout.field_c;
               stackIn_24_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_23_0).drawWidgetAtYOffset(stackIn_24_1, 0);
             }
@@ -152,7 +152,7 @@ final class kf {
             stackIn_40_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_41_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_40_0).drawWidgetAtYOffset(stackIn_41_1, 0);
-            stackIn_44_0 = lb.field_c;
+            stackIn_44_0 = LobbyTabLayout.field_c;
             stackIn_45_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_44_0).drawWidgetAtYOffset(stackIn_45_1, 0);
           } else {
@@ -160,17 +160,17 @@ final class kf {
             stackIn_49_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_50_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_49_0).drawWidgetAtYOffset(stackIn_50_1, 0);
-            stackIn_53_0 = lb.field_c;
+            stackIn_53_0 = LobbyTabLayout.field_c;
             stackIn_54_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_53_0).drawWidgetAtYOffset(stackIn_54_1, 0);
           }
         } else {
-          if (0 < mp.field_b) {
+          if (0 < NineSliceFrame.field_b) {
             if (null == IntrusiveNodeHashTable.field_g) {
               stackIn_62_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_63_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_62_0).drawWidgetAtYOffset(stackIn_63_1, 0);
-              stackIn_66_0 = lb.field_c;
+              stackIn_66_0 = LobbyTabLayout.field_c;
               stackIn_67_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_66_0).drawWidgetAtYOffset(stackIn_67_1, 0);
             } else {
@@ -178,7 +178,7 @@ final class kf {
               stackIn_71_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_72_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_71_0).drawWidgetAtYOffset(stackIn_72_1, 0);
-              stackIn_75_0 = lb.field_c;
+              stackIn_75_0 = LobbyTabLayout.field_c;
               stackIn_76_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_75_0).drawWidgetAtYOffset(stackIn_76_1, 0);
             }
@@ -204,14 +204,14 @@ final class kf {
         RuntimeException decompiledCaughtException = null;
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
-          var2 = kl.getCookieValue((byte) 70, "jagex-last-login-method", param1);
+          var2 = TabbedWidgetPane.getCookieValue((byte) 70, "jagex-last-login-method", param1);
           if (var2 == null) {
             stackIn_4_0 = DisplayNameSelectionPanel.field_N;
             return stackIn_4_0;
           }
-          var3 = gm.a(7554);
+          var3 = AccountNameAndModeSupport.getSupportedLoginMethods(7554);
           if (param0 > -44) {
-            kf.clearStaticReferences(-115);
+            MouseClickAndLobbyFrameState.clearStaticReferences(-115);
           }
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];

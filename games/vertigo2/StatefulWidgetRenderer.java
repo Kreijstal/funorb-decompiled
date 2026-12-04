@@ -6,7 +6,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     static String field_t;
     static String field_u;
     private WidgetAppearance[] field_w;
-    static mp field_v;
+    static NineSliceFrame field_v;
 
     final void setIconForAllWidgetStates(byte param0, Sprite param1) {
         WidgetAppearance[] var7 = null;
@@ -395,7 +395,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, mp param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, mp param9, byte param10, int param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, mp param19, int param20) {
+    final static void a(int param0, NineSliceFrame param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, NineSliceFrame param9, byte param10, int param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, NineSliceFrame param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -415,7 +415,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           CrossPatternTextureFilter.a(param11, param3, param15, (byte) -99);
           ViewportSizingController.setSceneViewportBounds(param13, (byte) 77, param14, param5, param18);
-          ChatMessage.a(param20, param8, 55);
+          ChatMessage.setMenuTextAnchor(param20, param8, 55);
           vd.a(param4, param9, 1516482162, param17, param12, param1);
           GameplayScreen.a(param2, param0, param19, -25220);
           pb.a((byte) -26, param7, param16, param6);
@@ -460,7 +460,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
 
     final WidgetAppearance createWidgetStateAppearance(int param0, int param1) {
         if (param1 != 6216) {
-          field_v = (mp) null;
+          field_v = (NineSliceFrame) null;
         }
         WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_w[param0] = dupTemp$0;

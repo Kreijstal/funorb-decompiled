@@ -96,9 +96,9 @@ final class MenuSelectionCursor {
         this.field_a = 0;
         if (param0 == -29) {
           this.field_i = 0;
-          if (kf.field_c != 0) {
-            this.field_l = kf.field_c;
-            this.field_a = kf.field_c;
+          if (MouseClickAndLobbyFrameState.field_c != 0) {
+            this.field_l = MouseClickAndLobbyFrameState.field_c;
+            this.field_a = MouseClickAndLobbyFrameState.field_c;
             this.selectedIndex = param2;
             this.field_f = true;
             this.field_d = LobbyRoom.field_mc;
@@ -108,7 +108,7 @@ final class MenuSelectionCursor {
             if (0 >= this.field_d) {
               this.field_d = BrickPatternTextureFilter.field_I;
               this.field_d = this.field_d - 1;
-              if (kf.field_c == 0 &&
+              if (MouseClickAndLobbyFrameState.field_c == 0 &&
                 QuickChatPhraseDefinition.field_v == 0) {
                 this.field_l = 0;
               }
@@ -135,7 +135,7 @@ final class MenuSelectionCursor {
             }
             this.field_d = this.field_d - 1;
           }
-          if (kf.field_c == 0) {
+          if (MouseClickAndLobbyFrameState.field_c == 0) {
             if (QuickChatPhraseDefinition.field_v != 0) {
               if (0 == this.field_l) {
                 if (!this.field_f &&
@@ -182,13 +182,13 @@ final class MenuSelectionCursor {
         }
         this.field_d = -6;
         this.field_i = 0;
-        if (kf.field_c == 0) {
+        if (MouseClickAndLobbyFrameState.field_c == 0) {
           if (this.field_l != 0 &&
             QuickChatPhraseDefinition.field_v != 0) {
             if (0 >= this.field_d) {
               this.field_d = BrickPatternTextureFilter.field_I;
               this.field_d = this.field_d - 1;
-              if (kf.field_c == 0 &&
+              if (MouseClickAndLobbyFrameState.field_c == 0 &&
                 QuickChatPhraseDefinition.field_v == 0) {
                 this.field_l = 0;
               }
@@ -215,7 +215,7 @@ final class MenuSelectionCursor {
             }
             this.field_d = this.field_d - 1;
           }
-          if (kf.field_c == 0) {
+          if (MouseClickAndLobbyFrameState.field_c == 0) {
             if (QuickChatPhraseDefinition.field_v != 0) {
               if (0 == this.field_l) {
                 if (!this.field_f &&
@@ -260,13 +260,13 @@ final class MenuSelectionCursor {
           this.field_f = true;
           return;
         }
-        this.field_l = kf.field_c;
-        this.field_a = kf.field_c;
+        this.field_l = MouseClickAndLobbyFrameState.field_c;
+        this.field_a = MouseClickAndLobbyFrameState.field_c;
         this.selectedIndex = param2;
         this.field_f = true;
         this.field_d = LobbyRoom.field_mc;
         if (this.field_l == 0) {
-          if (kf.field_c == 0 &&
+          if (MouseClickAndLobbyFrameState.field_c == 0 &&
             QuickChatPhraseDefinition.field_v == 0) {
             this.field_l = 0;
           }
@@ -294,7 +294,7 @@ final class MenuSelectionCursor {
           if (0 >= this.field_d) {
             this.field_d = BrickPatternTextureFilter.field_I;
             this.field_d = this.field_d - 1;
-            if (kf.field_c != 0) {
+            if (MouseClickAndLobbyFrameState.field_c != 0) {
               if (0 != this.field_l) {
                 return;
               }
@@ -346,7 +346,7 @@ final class MenuSelectionCursor {
           }
           this.field_d = this.field_d - 1;
         }
-        if (kf.field_c == 0) {
+        if (MouseClickAndLobbyFrameState.field_c == 0) {
           if (QuickChatPhraseDefinition.field_v != 0) {
             if (0 != this.field_l) {
               return;

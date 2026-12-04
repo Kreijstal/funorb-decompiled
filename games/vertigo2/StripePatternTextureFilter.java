@@ -69,7 +69,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         int var9Lifetime1;
         boolean decompiledFrameRemainder0 = true;
         var10 = Vertigo2.field_L ? 1 : 0;
-        var13 = this.field_x.a(param0, (byte) -124);
+        var13 = this.field_x.getMonochromeRow(param0, (byte) -124);
         var12 = var13;
         var3 = var12;
         if (this.field_x.field_i) {
@@ -270,7 +270,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         int var5 = 0;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          var1 = kb.field_a;
+          var1 = CheckboxSpriteStyle.field_a;
           synchronized (var1) {
             HighscoreAndChatSupport.field_a = HighscoreAndChatSupport.field_a + 1;
             MusicPatchPcmStream.field_B = ah.field_l;

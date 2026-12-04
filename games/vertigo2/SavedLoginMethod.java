@@ -82,7 +82,7 @@ final class SavedLoginMethod {
         }
     }
 
-    final static String a(byte param0, int param1, int param2) {
+    final static String formatProgressCount(byte param0, int param1, int param2) {
         if (param0 <= 101) {
           field_b = (String) null;
         }

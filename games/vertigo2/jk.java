@@ -16,7 +16,7 @@ final class jk {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = nf.a(106, LobbyRoom.field_oc, HashNoiseTextureFilter.field_z);
+          var2_int = CampaignProgressUpdate.a(106, LobbyRoom.field_oc, HashNoiseTextureFilter.field_z);
           if (1 == var2_int) {
             param1 = "<img=0>" + param1;
           }
@@ -44,11 +44,11 @@ final class jk {
     }
 
     final static void ensureRasterScratchCapacity(int param0, int param1) {
-        if (jo.field_h == null) {
-          jo.field_h = new int[param1];
+        if (TickMarkSliderStyle.field_h == null) {
+          TickMarkSliderStyle.field_h = new int[param1];
         } else {
-          if (jo.field_h.length < param1) {
-            jo.field_h = new int[param1];
+          if (TickMarkSliderStyle.field_h.length < param1) {
+            TickMarkSliderStyle.field_h = new int[param1];
           }
         }
         if (param0 == 2) {

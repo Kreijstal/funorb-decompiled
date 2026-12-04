@@ -92,7 +92,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
         if (param1 <= 91) {
           return (int[]) null;
         }
-        int[] var10 = this.field_x.a(param0, (byte) -45);
+        int[] var10 = this.field_x.getMonochromeRow(param0, (byte) -45);
         int[] var3 = var10;
         if (this.field_x.field_i) {
           var4 = this.getInputColorRow(0, 3, param0);

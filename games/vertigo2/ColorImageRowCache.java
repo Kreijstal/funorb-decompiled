@@ -3,9 +3,9 @@
  */
 import java.util.*;
 
-final class kk {
+final class ColorImageRowCache {
     static QuickChatParameterType field_e;
-    private mn[] field_m;
+    private ColorImageRowEntry[] field_m;
     private IntrusiveDeque field_i;
     private int field_g;
     static int field_j;
@@ -18,11 +18,11 @@ final class kk {
     boolean field_c;
     static UiPanel field_f;
 
-    final int[][] a(int param0, int param1) {
+    final int[][] getColorRow(int param0, int param1) {
         boolean stackIn_6_1 = false;
         boolean stackIn_11_1 = false;
-        mn var3;
-        mn var4;
+        ColorImageRowEntry var3;
+        ColorImageRowEntry var4;
         int var5;
         var5 = Vertigo2.field_L ? 1 : 0;
         if (param1 != -2) {
@@ -31,7 +31,7 @@ final class kk {
         if (this.field_k == this.field_g) {
           stackIn_6_1 = (null == this.field_m[param0]);
           this.field_c = stackIn_6_1;
-          this.field_m[param0] = mn.field_v;
+          this.field_m[param0] = ColorImageRowEntry.field_v;
           return this.field_l[param0];
         }
         if (this.field_g == 1) {
@@ -44,12 +44,12 @@ final class kk {
         if (var3 == null) {
           this.field_c = true;
           if (this.field_g <= this.field_d) {
-            var4 = (mn) (this.field_i.beginForward((byte) -45));
-            var3 = new mn(param0, var4.field_s);
+            var4 = (ColorImageRowEntry) (this.field_i.beginForward((byte) -45));
+            var3 = new ColorImageRowEntry(param0, var4.field_s);
             this.field_m[var4.field_r] = null;
             var4.unlink(param1 ^ -4);
           } else {
-            var3 = new mn(param0, this.field_d);
+            var3 = new ColorImageRowEntry(param0, this.field_d);
             this.field_d = this.field_d + 1;
           }
           this.field_m[param0] = var3;
@@ -60,7 +60,7 @@ final class kk {
         return this.field_l[var3.field_s];
     }
 
-    final static byte[] a(int param0, byte param1) {
+    final static byte[] getSeededNoisePermutation(int param0, byte param1) {
         CachedNoisePermutation var2;
         byte[] var3;
         Random var4;
@@ -94,14 +94,14 @@ final class kk {
           RandomAccessCacheFile.field_c.cacheNode(-1, var2, (long)param0);
         }
         if (param1 != 38) {
-          kk.a((byte) 22);
+          ColorImageRowCache.resetChatSendWindow((byte) 22);
         }
         return var2.field_t;
     }
 
     public static void clearChatAndWidgetReferences(boolean param0) {
         if (!param0) {
-          kk.b((byte) -122);
+          ColorImageRowCache.closeChatComposerAndRestoreHeader((byte) -122);
         }
         field_f = null;
         field_e = null;
@@ -109,22 +109,22 @@ final class kk {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void resetChatSendWindow(byte param0) {
         SoundCache.field_a = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(53);
         if (param0 != 43) {
-          kk.a(-94, (byte) -26);
+          ColorImageRowCache.getSeededNoisePermutation(-94, (byte) -26);
         }
         IntrusiveDeque.field_d = 0;
     }
 
-    final int[][][] a(int param0) {
+    final int[][][] getFullColorImage(int param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
         if (this.field_k != this.field_g) {
           throw new RuntimeException("Can only retrieve a full image cache");
         }
         for (var2 = param0; this.field_g > var2; var2++) {
-          this.field_m[var2] = mn.field_v;
+          this.field_m[var2] = ColorImageRowEntry.field_v;
         }
         return this.field_l;
     }
@@ -161,10 +161,10 @@ final class kk {
         }
     }
 
-    final static void b(byte param0) {
+    final static void closeChatComposerAndRestoreHeader(byte param0) {
         MouseWheelInput.field_a = true;
         if (param0 <= 78) {
-          kk.a(117, (byte) 117);
+          ColorImageRowCache.getSeededNoisePermutation(117, (byte) 117);
         }
         field_a = null;
         SpriteArchiveAndClientClock.field_c = null;
@@ -181,7 +181,7 @@ final class kk {
         ConfirmedEmailAvailabilityValidator.field_s = null;
     }
 
-    kk(int param0, int param1, int param2) {
+    ColorImageRowCache(int param0, int param1, int param2) {
         this.field_b = -1;
         this.field_d = 0;
         this.field_i = new IntrusiveDeque();
@@ -189,10 +189,10 @@ final class kk {
         this.field_g = param0;
         this.field_k = param1;
         this.field_l = new int[this.field_g][3][param2];
-        this.field_m = new mn[this.field_k];
+        this.field_m = new ColorImageRowEntry[this.field_k];
     }
 
-    final void b(int param0) {
+    final void clearImageCache(int param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
         for (var2 = 0; this.field_g > var2; var2++) {

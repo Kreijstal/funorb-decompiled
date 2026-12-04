@@ -3,8 +3,8 @@
  */
 final class ModelAnimationPlayer {
     boolean field_d;
-    private go field_j;
-    private go[] field_a;
+    private CharacterAnimationSequence field_j;
+    private CharacterAnimationSequence[] field_a;
     private int field_h;
     private int[] field_b;
     private int field_e;
@@ -158,7 +158,7 @@ final class ModelAnimationPlayer {
         this.field_k = param0;
     }
 
-    final void startAnimation(go param0, byte param1) {
+    final void startAnimation(CharacterAnimationSequence param0, byte param1) {
         if (param1 < 51) {
           return;
         }

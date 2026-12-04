@@ -215,7 +215,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           }
           this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
-          this.field_O.listener = (WidgetListener) ((Object) new om(10000536));
+          this.field_O.listener = (WidgetListener) ((Object) new PasswordFieldStyle(10000536));
           var6 = new vo();
           this.field_J.listener = (WidgetListener) ((Object) var6);
           if (this.field_G != null) {
@@ -232,10 +232,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_G.field_q = ChatPanelSetup.field_h;
           } else {
             if (!this.field_R) {
-              this.field_G.listener = (WidgetListener) ((Object) new jc());
+              this.field_G.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
             } else {
               this.field_G.field_q = ProceduralTextureGraph.field_z;
-              this.field_G.listener = (WidgetListener) ((Object) new jc());
+              this.field_G.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
             }
           }
           this.y = 15;
@@ -244,7 +244,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.textHeight(this.field_P, this.width - 40, var7.field_z));
           }
           var8 = FullscreenNoticeType.field_a;
-          var9 = kf.readRememberedLoginMethod((byte) -100, LoginPanel.getActiveApplet((byte) -52));
+          var9 = MouseClickAndLobbyFrameState.readRememberedLoginMethod((byte) -100, LoginPanel.getActiveApplet((byte) -52));
           if (IntrusiveNode.field_j == var9) {
             var8 = FixedCapacityNodeCache.field_c;
           } else {

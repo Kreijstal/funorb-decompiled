@@ -20,7 +20,7 @@ final class eb {
         String stackIn_34_0 = null;
         String stackIn_40_0 = null;
         boolean stackIn_41_1 = false;
-        mp stackIn_45_0 = null;
+        NineSliceFrame stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -31,7 +31,7 @@ final class eb {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        mp var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         String var11 = null;
         int var7Lifetime1;
@@ -51,7 +51,7 @@ final class eb {
             var11 = (String) null;
             eb.openHttpUrlOnWindows((String) null, true);
           }
-          for (var3 = 0; mn.field_q.length > var3; var3++) {
+          for (var3 = 0; ColorImageRowEntry.field_q.length > var3; var3++) {
             var4 = BezierTexturePrimitive.field_s[var3];
             if (var4 >= 0) {
               if (var4 == QuickChatParameterType.field_d.selectedIndex) {
@@ -62,34 +62,34 @@ final class eb {
             } else {
               var5 = ViewportAndTextDrawing.field_b;
             }
-            var6 = mn.field_q[var3];
+            var6 = ColorImageRowEntry.field_q[var3];
             if (TextFieldValidator.field_j == 2 &&
               var2 == 1) {
-              if (rp.field_e.length > jo.field_g.length) {
+              if (rp.field_e.length > TickMarkSliderStyle.field_g.length) {
                 stackIn_19_0 = rp.field_e.length;
               } else {
-                stackIn_19_0 = jo.field_g.length;
+                stackIn_19_0 = TickMarkSliderStyle.field_g.length;
               }
               var7 = stackIn_19_0;
               if (var3 >= 6 &&
                 var3 < 6 + var7) {
-                if (-6 + var3 + (jo.field_g.length - var7) >= 0) {
-                  stackIn_24_0 = jo.field_g[jo.field_g.length + (-6 + var3 - var7)];
+                if (-6 + var3 + (TickMarkSliderStyle.field_g.length - var7) >= 0) {
+                  stackIn_24_0 = TickMarkSliderStyle.field_g[TickMarkSliderStyle.field_g.length + (-6 + var3 - var7)];
                 } else {
                   stackIn_24_0 = "";
                 }
                 var6 = stackIn_24_0;
               }
-              if (BirthDateValidationStatus.field_b.length > bl.field_z.length) {
+              if (BirthDateValidationStatus.field_b.length > LevelSelectionList.field_z.length) {
                 stackIn_28_0 = BirthDateValidationStatus.field_b.length;
               } else {
-                stackIn_28_0 = bl.field_z.length;
+                stackIn_28_0 = LevelSelectionList.field_z.length;
               }
               var8 = stackIn_28_0;
               if (var7 + 7 <= var3 &&
                 var8 + (7 + var7) > var3) {
-                if (var3 + (-7 - var7) < bl.field_z.length) {
-                  stackIn_34_0 = bl.field_z[-7 + var3 - var7];
+                if (var3 + (-7 - var7) < LevelSelectionList.field_z.length) {
+                  stackIn_34_0 = LevelSelectionList.field_z[-7 + var3 - var7];
                 } else {
                   stackIn_34_0 = "";
                 }
@@ -112,7 +112,7 @@ final class eb {
               var9 = stackIn_45_0;
               var1_int = var1_int + MusicPatch.field_z;
               if (var9 != null) {
-                var9.a(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var8Lifetime1 - MusicPatchEnvelope.field_l, var1_int, var7Lifetime1 + (MusicPatchEnvelope.field_l << 1), -114);
+                var9.drawFrame(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var8Lifetime1 - MusicPatchEnvelope.field_l, var1_int, var7Lifetime1 + (MusicPatchEnvelope.field_l << 1), -114);
               }
               var1_int = var1_int + WeightedCacheEntry.field_z;
             }
@@ -201,7 +201,7 @@ final class eb {
     }
 
     final static String a(int param0) {
-        if (un.field_Hb == LoginFlowResources.field_b) {
+        if (ContactNamePrompt.field_Hb == LoginFlowResources.field_b) {
           return AccountRegistrationPanel.field_S;
         }
         if (!DisplayMode.field_c.isValidationComplete((byte) -108)) {

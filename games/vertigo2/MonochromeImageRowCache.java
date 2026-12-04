@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aq {
+final class MonochromeImageRowCache {
     static String field_f;
     private int[][] field_k;
     private int field_e;
@@ -33,11 +33,11 @@ final class aq {
           }
         }
         if (param6 != 0) {
-          aq.a(-63, 66, 94, 110, -117, 90, -38, -16);
+          MonochromeImageRowCache.a(-63, 66, 94, 110, -117, 90, -38, -16);
         }
     }
 
-    final void a(boolean param0) {
+    final void clearImageCache(boolean param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
         for (var2 = 0; var2 < this.field_h; var2++) {
@@ -52,7 +52,7 @@ final class aq {
         this.field_j = null;
     }
 
-    final int[] a(int param0, byte param1) {
+    final int[] getMonochromeRow(int param0, byte param1) {
         boolean stackIn_4_1 = false;
         boolean stackIn_16_1 = false;
         int var3;
@@ -102,11 +102,11 @@ final class aq {
         field_d = null;
         field_f = null;
         if (param0 > -80) {
-          aq.clearStaticReferences(79);
+          MonochromeImageRowCache.clearStaticReferences(79);
         }
     }
 
-    final static void a(mp param0, byte param1, int param2, int param3) {
+    final static void a(NineSliceFrame param0, byte param1, int param2, int param3) {
         try {
           int var4_int = 57 / ((param1 + 27) / 53);
         } catch (RuntimeException runtimeException) {
@@ -114,7 +114,7 @@ final class aq {
         }
     }
 
-    final int[][] a(int param0) {
+    final int[][] getFullMonochromeImage(int param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 100) {
@@ -129,7 +129,7 @@ final class aq {
         return this.field_k;
     }
 
-    aq(int param0, int param1, int param2) {
+    MonochromeImageRowCache(int param0, int param1, int param2) {
         this.field_e = 0;
         this.field_a = -1;
         this.field_j = new IntrusiveDeque();

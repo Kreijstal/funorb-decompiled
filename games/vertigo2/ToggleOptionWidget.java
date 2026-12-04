@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sm extends UiPanel {
+final class ToggleOptionWidget extends UiPanel {
     static String field_Ib;
     private UiPanel field_Hb;
     private UiPanel field_Jb;
     static String field_Kb;
 
-    sm(long param0, sm param1, String param2) {
+    ToggleOptionWidget(long param0, ToggleOptionWidget param1, String param2) {
         this(param0, param1.field_Hb, param1.field_Jb, param2);
     }
 
@@ -15,7 +15,7 @@ final class sm extends UiPanel {
         if (param1 == 0) {
           return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
         }
-        sm.k(61);
+        ToggleOptionWidget.k(61);
         return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
     }
 
@@ -33,7 +33,7 @@ final class sm extends UiPanel {
         this.field_Jb.setBoundsAndResetScroll(80, this.field_Fb - var3Lifetime1, this.field_db, 0, var3Lifetime1);
     }
 
-    private sm(long param0, UiPanel param1, UiPanel param2, String param3) {
+    private ToggleOptionWidget(long param0, UiPanel param1, UiPanel param2, String param3) {
         super(param0, (UiPanel) null);
         try {
           this.field_Hb = new UiPanel(0L, param1);
@@ -55,7 +55,7 @@ final class sm extends UiPanel {
         this.a((byte) -101, param4);
     }
 
-    sm(long param0, Sprite param1, Sprite param2, int param3, UiPanel param4, String param5) {
+    ToggleOptionWidget(long param0, Sprite param1, Sprite param2, int param3, UiPanel param4, String param5) {
         this(param0, (UiPanel) null, param4, param5);
         try {
           this.field_Hb.field_Db = param2;
@@ -81,7 +81,7 @@ final class sm extends UiPanel {
           SpectatorOverlayResources.field_b.finishResize((byte) -23);
           return;
         }
-        sm.k(8);
+        ToggleOptionWidget.k(8);
         SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
         SpectatorOverlayResources.field_b.finishResize((byte) -23);
     }

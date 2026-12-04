@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mp {
+final class NineSliceFrame {
     private Sprite[] field_e;
     static String field_c;
     static ArgbSprite field_a;
@@ -20,14 +20,14 @@ final class mp {
         field_f = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         NineSliceRenderer.drawNineSliceFrame(param0, param2, (byte) 116, this.field_e, param3, param1);
         if (param4 > -55) {
-          mp.a(-42, 20);
+          NineSliceFrame.a(-42, 20);
         }
     }
 
-    mp(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
@@ -41,11 +41,11 @@ final class mp {
         String var4Lifetime2;
         String var4Lifetime1Lifetime1;
         if (param2 != 19297) {
-          mp.a(-127, -8);
+          NineSliceFrame.a(-127, -8);
         }
         int var3 = null != MultiplayerRejectionOverlayState.field_d ? 1 : 0;
         if (DebouncedFieldValidator.field_f == 9) {
-          if (!RasterBuffer.canOpenQuickChatOptions(1, DelegatingCanvas.field_a, QuickChatCategoryArchive.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
+          if (!RasterBuffer.canOpenQuickChatOptions(1, DelegatingCanvas.field_a, QuickChatCategoryArchive.field_d, TickMarkSliderStyle.field_b, ProgressMessageDialog.field_lb)) {
             if (DebouncedFieldValidator.field_f == 10) {
               if (var3 != 0) {
                 return false;
@@ -81,13 +81,13 @@ final class mp {
             ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
             return true;
           }
-          if (jo.field_b != 2) {
+          if (TickMarkSliderStyle.field_b != 2) {
             if (var3 == 0) {
-              return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
+              return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
             }
             return false;
           }
-          return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
+          return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, TickMarkSliderStyle.field_b, DelegatingCanvas.field_a);
         }
         if (DebouncedFieldValidator.field_f == 10) {
           if (var3 != 0) {
@@ -131,7 +131,7 @@ final class mp {
           var2.writeByte(0, 99);
           return;
         }
-        mp.a(-79, -52);
+        NineSliceFrame.a(-79, -52);
         var2Lifetime1 = LobbyRoom.field_Wb;
         var2Lifetime1.writeCipheredByte(param0, 118);
         var2Lifetime1.writeByte(1, 112);

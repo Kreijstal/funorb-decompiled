@@ -80,29 +80,29 @@ final class MatchSession {
           if (var9 == 0) {
             var11 = var10 / 2;
             RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + var11;
-            hj.field_c = hj.field_c + (var10 - var11);
+            AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + (var10 - var11);
           } else {
             if (var9 == 1) {
               var11 = var10 / 3;
               RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + (var10 - var11);
-              hj.field_c = hj.field_c + var11;
+              AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + var11;
             } else {
               if (2 == var9) {
                 RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + var10;
               } else {
                 if (var9 == 3) {
-                  hj.field_c = hj.field_c + var10;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + var10;
                 }
               }
             }
           }
           DiskCacheWorker.field_l = var8;
           var5 = RangeMaskTextureFilter.field_B;
-          var6 = hj.field_c;
+          var6 = AudioAndDisplayState.field_c;
           var7 = ca.field_g;
           WidgetWrapper.field_D.addFirst(new LevelScoreSubmission(this.field_j, var3, var4Lifetime1, var5, var6, var7), false);
         }
-        this.field_r.loadLevel((byte) -31, var3, kn.field_h[this.field_j][var3]);
+        this.field_r.loadLevel((byte) -31, var3, CheckboxLabelStyle.field_h[this.field_j][var3]);
         stackIn_28_0 = this.field_r;
         stackIn_29_1 = (this.field_j == 0) && (var3 == 49);
         stackIn_28_0.field_m = stackIn_29_1;
@@ -119,7 +119,7 @@ final class MatchSession {
           return true;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (this.getLevelIndex(param0 ^ 6912) < kn.field_h[this.field_j].length && (this.field_j == 0 ||
+        if (this.getLevelIndex(param0 ^ 6912) < CheckboxLabelStyle.field_h[this.field_j].length && (this.field_j == 0 ||
           this.field_c > this.field_v)) {
           stackIn_8_0 = false;
           decompiledFrameRemainder0 = false;

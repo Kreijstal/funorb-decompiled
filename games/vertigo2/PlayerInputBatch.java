@@ -198,12 +198,12 @@ final class PlayerInputBatch extends IntrusiveNode {
         int var4 = Vertigo2.field_L ? 1 : 0;
         try {
           param1.writeCipheredByte(63, param0 + 124);
-          param1.d(false);
+          param1.beginBitWrite(false);
           param1.writeBits((byte) 114, 8, this.field_q);
           for (var3_int = param0; var3_int < 10; var3_int++) {
             param1.writeBits((byte) 118, 6, this.getInputBitsForPacket((byte) 117, this.field_o[var3_int]));
           }
-          param1.q(param0 - 9);
+          param1.finishBitWrite(param0 - 9);
           this.resetRecordedInputCount(-85);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bo.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

@@ -30,7 +30,7 @@ final class NodeHashTableIterator implements Iterator {
         if (param0) {
           NodeHashTableIterator.b(16, 44, -77);
         }
-        var1 = kb.field_a;
+        var1 = CheckboxSpriteStyle.field_a;
         synchronized (var1) {
           if (ah.field_l == MusicPatchPcmStream.field_B) {
             return false;

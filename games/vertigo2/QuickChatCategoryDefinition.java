@@ -46,7 +46,7 @@ final class QuickChatCategoryDefinition extends DualLinkNode {
                 stackIn_19_0 = this.field_v;
                 stackIn_19_1 = var5;
                 if (var6 != 0) {
-                  stackIn_20_2 = mn.decodeCp1252Byte((byte) var6, 93);
+                  stackIn_20_2 = ColorImageRowEntry.decodeCp1252Byte((byte) var6, 93);
                 } else {
                   stackIn_20_2 = 0;
                 }
@@ -64,7 +64,7 @@ final class QuickChatCategoryDefinition extends DualLinkNode {
                 if (var6 == 0) {
                   stackIn_14_2 = (char)0;
                 } else {
-                  stackIn_14_2 = mn.decodeCp1252Byte((byte) var6, -48);
+                  stackIn_14_2 = ColorImageRowEntry.decodeCp1252Byte((byte) var6, -48);
                 }
                 stackIn_13_0[stackIn_13_1] = stackIn_14_2;
               }
@@ -147,14 +147,14 @@ final class QuickChatCategoryDefinition extends DualLinkNode {
         }
         if (this.field_z != null) {
           for (var2 = 0; this.field_z.length > var2; var2++) {
-            this.field_z[var2] = om.bitwiseOr(this.field_z[var2], 32768);
+            this.field_z[var2] = PasswordFieldStyle.bitwiseOr(this.field_z[var2], 32768);
           }
         }
         if (this.field_C != null) {
           var4 = 0;
           var2Lifetime1 = var4;
           while (this.field_C.length > var4) {
-            this.field_C[var4] = om.bitwiseOr(this.field_C[var4], 32768);
+            this.field_C[var4] = PasswordFieldStyle.bitwiseOr(this.field_C[var4], 32768);
             var4++;
           }
         }

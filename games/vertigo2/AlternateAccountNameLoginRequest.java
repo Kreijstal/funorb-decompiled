@@ -51,37 +51,37 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
             !ja.a(param1 ^ -32193) &&
             BezierTexturePrimitive.field_j == null &&
             MultiplayerRejectionOverlayState.field_d == null) {
-            if (!hj.field_b) {
-              var5 = un.field_Lb;
+            if (!AudioAndDisplayState.field_b) {
+              var5 = ContactNamePrompt.field_Lb;
               var6 = ToggleButton.field_K;
               var5.field_n.addTextMenuAction(var6, 14, param1 ^ 32192);
             }
-            var7 = un.field_Lb;
+            var7 = ContactNamePrompt.field_Lb;
             var8 = MatchResultsRequest.field_x;
             var7.field_n.addTextMenuAction(var8, 20, 0);
           }
           if (param0.field_s == 1 &&
             !ja.a(-1) &&
             null != BezierTexturePrimitive.field_j &&
-            param0.field_q == BezierTexturePrimitive.field_j.a((byte) -38)) {
-            if (!hj.field_b) {
-              var9 = un.field_Lb;
+            param0.field_q == BezierTexturePrimitive.field_j.getLobbyRoomId((byte) -38)) {
+            if (!AudioAndDisplayState.field_b) {
+              var9 = ContactNamePrompt.field_Lb;
               var10 = WeaveTextureFilter.field_D;
               var9.field_n.addTextMenuAction(var10, 14, 0);
             }
-            var11 = un.field_Lb;
+            var11 = ContactNamePrompt.field_Lb;
             var12 = ja.field_g;
             var11.field_n.addTextMenuAction(var12, 20, 0);
           }
           if (param1 != 32192) {
             return;
           }
-          un.field_Lb.addLobbyRoomActions(2);
-          un.field_Lb.addPlayerRoomActions(param1 - 32192, false);
-          un.field_Lb.addPlayerContactActions(param0.field_f, param0.field_s, (byte) -50);
-          un.field_Lb.addReportPlayerAction(-24634);
-          un.field_Lb.addChatVisibilityActions(true, param0);
-          var13 = un.field_Lb;
+          ContactNamePrompt.field_Lb.addLobbyRoomActions(2);
+          ContactNamePrompt.field_Lb.addPlayerRoomActions(param1 - 32192, false);
+          ContactNamePrompt.field_Lb.addPlayerContactActions(param0.field_f, param0.field_s, (byte) -50);
+          ContactNamePrompt.field_Lb.addReportPlayerAction(-24634);
+          ContactNamePrompt.field_Lb.addChatVisibilityActions(true, param0);
+          var13 = ContactNamePrompt.field_Lb;
           var3 = ModalDialogHost.field_N;
           var4 = MultiplayerLobbyState.field_e;
           var13.field_n.layoutPopupAtAnchor(0, var4, -1220, var3, 0);
@@ -107,9 +107,9 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
     final tq getLoginRequestType(byte param0) {
         if (param0 != -83) {
           field_k = 28;
-          return hj.field_a;
+          return AudioAndDisplayState.field_a;
         }
-        return hj.field_a;
+        return AudioAndDisplayState.field_a;
     }
 
     static {

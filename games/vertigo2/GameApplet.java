@@ -40,7 +40,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               StrongCacheEntry.field_I = param3;
-              op.field_c = param5;
+              ControlGuideIconResources.field_c = param5;
               SpriteSheetDecoder.field_a = param5;
               ValidationStatusWidget.field_T = this;
               ServerReplyDispatcher.field_e = 0;
@@ -53,7 +53,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               dupTemp$0 = new PlatformTaskDispatcher(param0, param6, param2, true);
               gi.field_s = dupTemp$0;
-              mr.field_b = dupTemp$0;
+              MouseSnapshotSupport.field_b = dupTemp$0;
               var8 = gi.field_s.startThread(1, (Runnable) (this), 0);
               while (true) {
                 if (0 == var8.status) {
@@ -163,7 +163,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !NodeHashTableIterator.field_g) {
             HorizontalGradientTextureFilter.field_B = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(52);
             ArrayWidgetContainer.sleepMillis(true, 5000L);
-            mr.field_b = null;
+            MouseSnapshotSupport.field_b = null;
             this.shutdownApplet((byte) -53, false);
             return;
           }
@@ -392,7 +392,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DisplayNameSelectionPanel.field_F = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
-          DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
+          DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, gh.field_a);
           DisplayNameSelectionPanel.field_F.setVisible(true);
           if (var2 == RetryAndFullscreenState.field_k) {
             var3 = RetryAndFullscreenState.field_k.getInsets();
@@ -409,7 +409,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           MenuSelectionCursor.field_g = true;
           LobbyRoom.field_sc = true;
           WidgetWrapper.field_F = false;
-          nf.field_x = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(89);
+          CampaignProgressUpdate.field_x = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -565,7 +565,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var11 >= 1) {
               var11--;
               var12 = var12 - (var11 << 1);
-              jo.field_h[var11] = var7_int;
+              TickMarkSliderStyle.field_h[var11] = var7_int;
             }
             var7_int++;
             if (var10 >= 0) {
@@ -576,7 +576,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               if (var16Lifetime1 >= ua.field_e &&
                 var15 <= WidgetContainer.field_D) {
                 if (var8 > var9) {
-                  var17Lifetime1 = jo.field_h[var9];
+                  var17Lifetime1 = TickMarkSliderStyle.field_h[var9];
                   var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var7_int, CanvasInputAndMusicPatchSupport.field_e);
                   var19Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var7_int, CanvasInputAndMusicPatchSupport.field_e);
                   var20 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var17Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
@@ -629,7 +629,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (var11 >= var7_int) {
                     stackIn_73_0 = var11;
                   } else {
-                    stackIn_73_0 = jo.field_h[var7_int];
+                    stackIn_73_0 = TickMarkSliderStyle.field_h[var7_int];
                   }
                   var19Lifetime1Lifetime1 = stackIn_73_0;
                   var20Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
@@ -822,7 +822,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !NodeHashTableIterator.field_g) {
             LobbyRoom.field_sc = true;
             if (FlipTextureFilter.field_E &&
-              SpriteArchiveAndClientClock.correctedCurrentTimeMillis(88) - nf.field_x > 1000L) {
+              SpriteArchiveAndClientClock.correctedCurrentTimeMillis(88) - CampaignProgressUpdate.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (SpriteSheetDecoder.field_a > var2.width) {
@@ -877,7 +877,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (fieldTemp$1 > 50) {
             CachedNoisePermutation.field_x = CachedNoisePermutation.field_x - 50;
             LobbyRoom.field_sc = true;
-            DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
+            DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, gh.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
             if (RetryAndFullscreenState.field_k != null &&
               null == WeightedObjectCache.field_j) {
@@ -1014,11 +1014,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                nf.recordMaximumHeapMegabytes(true);
+                CampaignProgressUpdate.recordMaximumHeapMegabytes(true);
                 this.recreateGameCanvas((byte) -57);
-                TextLayout.field_g = RasterStateSnapshot.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
+                TextLayout.field_g = RasterStateSnapshot.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, ControlGuideIconResources.field_c);
                 this.initializeClient(255);
-                IsaacCipher.field_i = bl.createGameClock(true);
+                IsaacCipher.field_i = LevelSelectionList.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (HorizontalGradientTextureFilter.field_B != 0L) {

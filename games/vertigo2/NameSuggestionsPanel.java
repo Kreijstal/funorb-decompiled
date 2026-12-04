@@ -136,7 +136,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        jc var4 = null;
+        UnderlinedLinkStyle var4 = null;
         int var6 = 0;
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -148,7 +148,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_E[var4_int] = vj.canonicalizeDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
             }
-            var4 = new jc(WeightedCacheEntry.field_x, 0, 1);
+            var4 = new UnderlinedLinkStyle(WeightedCacheEntry.field_x, 0, 1);
             if (param1 != -1546) {
               return;
             }

@@ -106,7 +106,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isStartupLogoAnimationFinished(byte param0) {
         if (param0 == 107) {
           return 250 < BumpLightingTextureFilter.field_F ? true : false;
         }

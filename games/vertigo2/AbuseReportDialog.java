@@ -11,7 +11,7 @@ final class AbuseReportDialog extends UiPanel {
     static String field_Pb;
     private UiPanel field_Hb;
     private UiPanel field_Nb;
-    private sm field_Ob;
+    private ToggleOptionWidget field_Ob;
     private UiPanel field_Rb;
     private StringBuilder field_Mb;
     long field_Kb;
@@ -60,7 +60,7 @@ final class AbuseReportDialog extends UiPanel {
         }
     }
 
-    final boolean k(int param0) {
+    final boolean isReportMuteSelected(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 22719) {
           this.field_Lb = (UiPanel) null;
@@ -69,7 +69,7 @@ final class AbuseReportDialog extends UiPanel {
         return stackIn_6_0;
     }
 
-    private final int a(int param0, int param1, UiPanel param2, int param3, UiPanel param4) {
+    private final int appendWrappedReportWidget(int param0, int param1, UiPanel param2, int param3, UiPanel param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int stackIn_2_0 = 0;
@@ -112,9 +112,9 @@ final class AbuseReportDialog extends UiPanel {
         }
     }
 
-    final int b(int param0, boolean param1) {
+    final int updateAndPollReportAction(int param0, boolean param1) {
         int var3 = 0;
-        sm stackIn_7_0 = null;
+        ToggleOptionWidget stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
         UiPanel stackIn_16_0 = null;
         boolean stackIn_17_1 = false;
@@ -147,7 +147,7 @@ final class AbuseReportDialog extends UiPanel {
           return -1;
         }
         if (param1 &&
-          kf.field_c != 0 &&
+          MouseClickAndLobbyFrameState.field_c != 0 &&
           this.field_tb == 0) {
           return -1;
         }
@@ -157,16 +157,16 @@ final class AbuseReportDialog extends UiPanel {
         return -105;
     }
 
-    final String l(int param0) {
+    final String getReportedPlayerName(int param0) {
         if (param0 != 4) {
           return (String) null;
         }
         return this.field_Mb.toString();
     }
 
-    final boolean c(boolean param0) {
+    final boolean handleReportDialogDismissal(boolean param0) {
         if (param0) {
-          this.c(false);
+          this.handleReportDialogDismissal(false);
         }
         if (this.field_Tb != -2) {
           return false;
@@ -178,18 +178,18 @@ final class AbuseReportDialog extends UiPanel {
         return true;
     }
 
-    AbuseReportDialog(int param0, int param1, int param2, int param3, int param4, UiPanel param5, UiPanel param6, UiPanel param7, UiPanel param8, sm param9, UiPanel param10, String param11, long param12) {
+    AbuseReportDialog(int param0, int param1, int param2, int param3, int param4, UiPanel param5, UiPanel param6, UiPanel param7, UiPanel param8, ToggleOptionWidget param9, UiPanel param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$0 = null;
         Object stackIn_6_0;
-        sm stackIn_6_1;
-        sm stackIn_6_2;
+        ToggleOptionWidget stackIn_6_1;
+        ToggleOptionWidget stackIn_6_2;
         long stackIn_6_3;
-        sm stackIn_6_4;
+        ToggleOptionWidget stackIn_6_4;
         Object stackIn_7_0;
         Object stackIn_8_0;
-        sm stackIn_8_1;
-        sm stackIn_8_2;
+        ToggleOptionWidget stackIn_8_1;
+        ToggleOptionWidget stackIn_8_2;
         String stackIn_8_5;
         UiPanel stackIn_14_0 = null;
         boolean stackIn_15_1 = false;
@@ -226,8 +226,8 @@ final class AbuseReportDialog extends UiPanel {
         UiPanel[] var28 = null;
         Object stackIn_6_0Lifetime1;
         Object stackIn_8_0Lifetime1;
-        sm stackIn_8_1Lifetime1;
-        sm stackIn_8_2Lifetime1;
+        ToggleOptionWidget stackIn_8_1Lifetime1;
+        ToggleOptionWidget stackIn_8_2Lifetime1;
         int var16Lifetime1;
         int var17Lifetime1;
         int var18Lifetime1;
@@ -275,7 +275,7 @@ final class AbuseReportDialog extends UiPanel {
                 stackIn_6_1 = null;
                 stackIn_6_2 = null;
                 stackIn_6_3 = 0L;
-                stackIn_6_4 = (sm) (param9);
+                stackIn_6_4 = (ToggleOptionWidget) (param9);
                 if (LobbyRoom.field_oc < 7) {
                   stackIn_7_0 = this;
                   stackIn_6_0Lifetime1 = stackIn_7_0;
@@ -292,7 +292,7 @@ final class AbuseReportDialog extends UiPanel {
                 stackIn_8_2Lifetime1 = null;
                 stackIn_8_5 = ArchiveTextureSource.field_c;
               }
-              this.field_Ob = new sm(stackIn_6_3, stackIn_6_4, stackIn_8_5);
+              this.field_Ob = new ToggleOptionWidget(stackIn_6_3, stackIn_6_4, stackIn_8_5);
               this.field_Nb.addChildWidget(this.field_Ob, 120);
             }
             var28 = new UiPanel[3];
@@ -346,30 +346,30 @@ final class AbuseReportDialog extends UiPanel {
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
             var18Lifetime3 = this.appendReportTextRow(var18Lifetime3, var28[0], AccountCreationSupport.field_c, var16Lifetime2, 0, param6);
-            var18Lifetime3 = this.a(var16Lifetime2, 116, this.field_Qb[6], var18Lifetime3, var28[0]);
-            var18Lifetime3 = this.a(var16Lifetime2, 117, this.field_Qb[9], var18Lifetime3, var28[0]);
-            var18Lifetime3 = this.a(var16Lifetime2, 119, this.field_Qb[5], var18Lifetime3, var28[0]);
-            var18Lifetime3 = this.a(var16Lifetime2, 107, this.field_Qb[7], var18Lifetime3, var28[0]);
-            var18Lifetime3 = this.a(var16Lifetime2, 107, this.field_Qb[15], var18Lifetime3, var28[0]);
-            var18Lifetime3 = this.a(var16Lifetime2, 120, this.field_Qb[4], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 116, this.field_Qb[6], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 117, this.field_Qb[9], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 119, this.field_Qb[5], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 107, this.field_Qb[7], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 107, this.field_Qb[15], var18Lifetime3, var28[0]);
+            var18Lifetime3 = this.appendWrappedReportWidget(var16Lifetime2, 120, this.field_Qb[4], var18Lifetime3, var28[0]);
             if (var18Lifetime3 > var17Lifetime5) {
               var17Lifetime5 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
             var18Lifetime4 = this.appendReportTextRow(var18Lifetime4, var28[1], LobbyConnectionState.field_e, var16Lifetime2, 0, param6);
-            var18Lifetime4 = this.a(var16Lifetime2, 107, this.field_Qb[16], var18Lifetime4, var28[1]);
-            var18Lifetime4 = this.a(var16Lifetime2, 122, this.field_Qb[17], var18Lifetime4, var28[1]);
-            var18Lifetime4 = this.a(var16Lifetime2, 110, this.field_Qb[18], var18Lifetime4, var28[1]);
-            var18Lifetime4 = this.a(var16Lifetime2, 109, this.field_Qb[19], var18Lifetime4, var28[1]);
-            var18Lifetime4 = this.a(var16Lifetime2, 120, this.field_Qb[20], var18Lifetime4, var28[1]);
+            var18Lifetime4 = this.appendWrappedReportWidget(var16Lifetime2, 107, this.field_Qb[16], var18Lifetime4, var28[1]);
+            var18Lifetime4 = this.appendWrappedReportWidget(var16Lifetime2, 122, this.field_Qb[17], var18Lifetime4, var28[1]);
+            var18Lifetime4 = this.appendWrappedReportWidget(var16Lifetime2, 110, this.field_Qb[18], var18Lifetime4, var28[1]);
+            var18Lifetime4 = this.appendWrappedReportWidget(var16Lifetime2, 109, this.field_Qb[19], var18Lifetime4, var28[1]);
+            var18Lifetime4 = this.appendWrappedReportWidget(var16Lifetime2, 120, this.field_Qb[20], var18Lifetime4, var28[1]);
             if (var17Lifetime5 < var18Lifetime4) {
               var17Lifetime5 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
             var18Lifetime5 = this.appendReportTextRow(var18Lifetime5, var28[2], DelayedIncomingPacket.field_o, var16Lifetime2, 0, param6);
-            var18Lifetime5 = this.a(var16Lifetime2, 114, this.field_Qb[13], var18Lifetime5, var28[2]);
-            var18Lifetime5 = this.a(var16Lifetime2, 112, this.field_Qb[21], var18Lifetime5, var28[2]);
-            var18Lifetime5 = this.a(var16Lifetime2, 107, this.field_Qb[11], var18Lifetime5, var28[2]);
+            var18Lifetime5 = this.appendWrappedReportWidget(var16Lifetime2, 114, this.field_Qb[13], var18Lifetime5, var28[2]);
+            var18Lifetime5 = this.appendWrappedReportWidget(var16Lifetime2, 112, this.field_Qb[21], var18Lifetime5, var28[2]);
+            var18Lifetime5 = this.appendWrappedReportWidget(var16Lifetime2, 107, this.field_Qb[11], var18Lifetime5, var28[2]);
             if (var18Lifetime5 > var17Lifetime5) {
               var17Lifetime5 = var18Lifetime5;
             }
@@ -406,8 +406,8 @@ final class AbuseReportDialog extends UiPanel {
             this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
             var23 = 13 + var19 + 13;
             var24 = var17Lifetime5 + (24 + var22) + 10;
-            var25 = jf.a(var23, param2, param0, 1);
-            var26 = dm.a(param3, 0, var24, param1);
+            var25 = TickMarkSlider.fitPopupHorizontalPosition(var23, param2, param0, 1);
+            var26 = SocialListPane.fitPopupVerticalPosition(param3, 0, var24, param1);
             this.setBoundsAndResetScroll(92, var23, var24, var26, var25);
             return;
           }
@@ -424,8 +424,8 @@ final class AbuseReportDialog extends UiPanel {
           this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
           var18Lifetime1 = 13 + (var15_int + 13);
           var19Lifetime1 = var16Lifetime1 + 34;
-          var20Lifetime1 = jf.a(var18Lifetime1, param2, param0, 1);
-          var21Lifetime1 = dm.a(param3, 0, var19Lifetime1, param1);
+          var20Lifetime1 = TickMarkSlider.fitPopupHorizontalPosition(var18Lifetime1, param2, param0, 1);
+          var21Lifetime1 = SocialListPane.fitPopupVerticalPosition(param3, 0, var19Lifetime1, param1);
           this.setBoundsAndResetScroll(83, var18Lifetime1, var19Lifetime1, var21Lifetime1, var20Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

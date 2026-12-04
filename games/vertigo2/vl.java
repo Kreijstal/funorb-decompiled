@@ -85,8 +85,8 @@ final class vl {
           }
           if (null != LevelScoreSubmission.field_p &&
             param1 <= LevelScoreSubmission.field_p.length) {
-            if (null == jf.field_N) {
-              jf.field_N = new int[param1 * 2];
+            if (null == TickMarkSlider.field_N) {
+              TickMarkSlider.field_N = new int[param1 * 2];
               if (null == BumpLightingTextureFilter.field_A ||
                 !(BumpLightingTextureFilter.field_A.length >= param1)) {
                 BumpLightingTextureFilter.field_A = new int[param1 * 2];
@@ -100,8 +100,8 @@ final class vl {
                 RichTextLayout.field_m = new boolean[2 * param1];
               }
             } else {
-              if (jf.field_N.length < param1) {
-                jf.field_N = new int[param1 * 2];
+              if (TickMarkSlider.field_N.length < param1) {
+                TickMarkSlider.field_N = new int[param1 * 2];
                 if (null == BumpLightingTextureFilter.field_A ||
                   !(BumpLightingTextureFilter.field_A.length >= param1)) {
                   BumpLightingTextureFilter.field_A = new int[param1 * 2];
@@ -160,9 +160,9 @@ final class vl {
             return;
           }
           LevelScoreSubmission.field_p = new int[2 * param1];
-          if (null == jf.field_N ||
-            !(jf.field_N.length >= param1)) {
-            jf.field_N = new int[param1 * 2];
+          if (null == TickMarkSlider.field_N ||
+            !(TickMarkSlider.field_N.length >= param1)) {
+            TickMarkSlider.field_N = new int[param1 * 2];
           }
           if (null == BumpLightingTextureFilter.field_A ||
             !(BumpLightingTextureFilter.field_A.length >= param1)) {
@@ -184,8 +184,8 @@ final class vl {
             }
             if (null != LevelScoreSubmission.field_p &&
               param1 <= LevelScoreSubmission.field_p.length) {
-              if (null == jf.field_N) {
-                jf.field_N = new int[param1 * 2];
+              if (null == TickMarkSlider.field_N) {
+                TickMarkSlider.field_N = new int[param1 * 2];
                 if (null == BumpLightingTextureFilter.field_A ||
                   !(BumpLightingTextureFilter.field_A.length >= param1)) {
                   BumpLightingTextureFilter.field_A = new int[param1 * 2];
@@ -199,8 +199,8 @@ final class vl {
                   RichTextLayout.field_m = new boolean[2 * param1];
                 }
               } else {
-                if (jf.field_N.length < param1) {
-                  jf.field_N = new int[param1 * 2];
+                if (TickMarkSlider.field_N.length < param1) {
+                  TickMarkSlider.field_N = new int[param1 * 2];
                   if (null == BumpLightingTextureFilter.field_A ||
                     !(BumpLightingTextureFilter.field_A.length >= param1)) {
                     BumpLightingTextureFilter.field_A = new int[param1 * 2];
@@ -259,9 +259,9 @@ final class vl {
               return;
             }
             LevelScoreSubmission.field_p = new int[2 * param1];
-            if (null == jf.field_N ||
-              !(jf.field_N.length >= param1)) {
-              jf.field_N = new int[param1 * 2];
+            if (null == TickMarkSlider.field_N ||
+              !(TickMarkSlider.field_N.length >= param1)) {
+              TickMarkSlider.field_N = new int[param1 * 2];
             }
             if (null == BumpLightingTextureFilter.field_A ||
               !(BumpLightingTextureFilter.field_A.length >= param1)) {
@@ -283,8 +283,8 @@ final class vl {
             }
             if (null != LevelScoreSubmission.field_p &&
               param1 <= LevelScoreSubmission.field_p.length) {
-              if (null == jf.field_N) {
-                jf.field_N = new int[param1 * 2];
+              if (null == TickMarkSlider.field_N) {
+                TickMarkSlider.field_N = new int[param1 * 2];
                 if (null == BumpLightingTextureFilter.field_A) {
                   BumpLightingTextureFilter.field_A = new int[param1 * 2];
                   if (null == DropTargetWidgetContainer.field_I ||
@@ -321,8 +321,8 @@ final class vl {
                   }
                 }
               } else {
-                if (jf.field_N.length < param1) {
-                  jf.field_N = new int[param1 * 2];
+                if (TickMarkSlider.field_N.length < param1) {
+                  TickMarkSlider.field_N = new int[param1 * 2];
                   if (null == BumpLightingTextureFilter.field_A ||
                     !(BumpLightingTextureFilter.field_A.length >= param1)) {
                     BumpLightingTextureFilter.field_A = new int[param1 * 2];
@@ -369,9 +369,9 @@ final class vl {
               return;
             }
             LevelScoreSubmission.field_p = new int[2 * param1];
-            if (null == jf.field_N ||
-              !(jf.field_N.length >= param1)) {
-              jf.field_N = new int[param1 * 2];
+            if (null == TickMarkSlider.field_N ||
+              !(TickMarkSlider.field_N.length >= param1)) {
+              TickMarkSlider.field_N = new int[param1 * 2];
             }
             if (null == BumpLightingTextureFilter.field_A ||
               !(BumpLightingTextureFilter.field_A.length >= param1)) {

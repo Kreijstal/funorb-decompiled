@@ -204,7 +204,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           if (param16 != 20412) {
             return;
           }
-          on.configureInterfaceTheme(param6, param3, param9, param18, param1, param7, param12, new mp(param4), new mp(param13), param0, (byte) 24, param19, new mp(param10), param11, param17, param14, param8, param2, param15, param5);
+          on.configureInterfaceTheme(param6, param3, param9, param18, param1, param7, param12, new NineSliceFrame(param4), new NineSliceFrame(param13), param0, (byte) 24, param19, new NineSliceFrame(param10), param11, param17, param14, param8, param2, param15, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -333,9 +333,9 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
               var7[0][var10 * 4] = on.field_e[var11];
               var7[0][4 * var10 + 1] = IntrusiveNode.field_g[var11];
               var7[0][2 + 4 * var10] = LevelScoreSubmission.field_p[var11];
-              var7[0][4 * var10 + 3] = jf.field_N[var11];
+              var7[0][4 * var10 + 3] = TickMarkSlider.field_N[var11];
               if (PasswordValidator.isCurrentPlayerName(Vertigo2.field_I[var11], true) &&
-                LevelScoreSubmission.field_p[var11] + IntrusiveNode.field_g[var11] + jf.field_N[var11] == 0) {
+                LevelScoreSubmission.field_p[var11] + IntrusiveNode.field_g[var11] + TickMarkSlider.field_N[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -351,9 +351,9 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
               var7[1][4 * var14] = on.field_e[var11Lifetime1];
               var7[1][1 + var14 * 4] = IntrusiveNode.field_g[var11Lifetime1];
               var7[1][var14 * 4 + 2] = LevelScoreSubmission.field_p[var11Lifetime1];
-              var7[1][3 + 4 * var14] = jf.field_N[var11Lifetime1];
+              var7[1][3 + 4 * var14] = TickMarkSlider.field_N[var11Lifetime1];
               if (PasswordValidator.isCurrentPlayerName(Vertigo2.field_I[var11Lifetime1], true) &&
-                0 == jf.field_N[var11Lifetime1] + LevelScoreSubmission.field_p[var11Lifetime1] + IntrusiveNode.field_g[var11Lifetime1]) {
+                0 == TickMarkSlider.field_N[var11Lifetime1] + LevelScoreSubmission.field_p[var11Lifetime1] + IntrusiveNode.field_g[var11Lifetime1]) {
                 var6[1][var14] = null;
                 var14--;
               }

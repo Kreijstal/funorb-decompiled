@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om extends TextFieldStyle {
+final class PasswordFieldStyle extends TextFieldStyle {
     static int field_B;
     static int field_D;
     static String field_C;
 
-    om(int param0) {
+    PasswordFieldStyle(int param0) {
         this(WeightedCacheEntry.field_x, param0);
     }
 
-    private om(BitmapFont param0, int param1) {
+    private PasswordFieldStyle(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
@@ -70,7 +70,7 @@ final class om extends TextFieldStyle {
             var4_int = var4_int >>> 8 ^ hn.field_r[(param2[var5] ^ var4_int) & 255];
           }
           if (param3 != 255) {
-            om.clearSharedCaption((byte) 93);
+            PasswordFieldStyle.clearSharedCaption((byte) 93);
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -92,7 +92,7 @@ final class om extends TextFieldStyle {
     public static void clearSharedCaption(byte param0) {
         if (param0 < 76) {
           String var2 = (String) null;
-          om.a((String) null, (byte) -77);
+          PasswordFieldStyle.a((String) null, (byte) -77);
         }
         field_C = null;
     }

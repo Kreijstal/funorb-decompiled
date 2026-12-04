@@ -68,19 +68,19 @@ final class uc {
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
           TriangleRasterizer.useRasterClip();
-          bl.field_r = new int[260];
+          LevelSelectionList.field_r = new int[260];
           BlastDebrisModel.field_j = 11;
           if (param0 != 73) {
             uc.updateClientPanelStackWithIntGuard(69, true);
           }
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            bl.field_r[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            LevelSelectionList.field_r[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < bl.field_r.length) {
-            bl.field_r[var5] = 255;
+          while (var5 < LevelSelectionList.field_r.length) {
+            LevelSelectionList.field_r[var5] = 255;
             var5++;
           }
           return;

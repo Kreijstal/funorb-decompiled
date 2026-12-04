@@ -24,7 +24,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!jc.isValidAccountName((byte) 82, var5)) {
+          if (!UnderlinedLinkStyle.isValidAccountName((byte) 82, var5)) {
             stackIn_2_0 = ir.field_a;
             return stackIn_2_0;
           }
@@ -96,7 +96,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             field_o = (UiPanel) null;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3 = gm.getAccountNameValidationError((byte) 92, var5);
+          var3 = AccountNameAndModeSupport.getAccountNameValidationError((byte) 92, var5);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;

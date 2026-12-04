@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb implements WidgetListener {
+final class CheckboxSpriteStyle implements WidgetListener {
     static BinaryBitmapFont field_c;
     static Sprite[] field_d;
     static GameKeyHandler field_a;
@@ -20,7 +20,7 @@ final class kb implements WidgetListener {
         Sprite var8 = null;
         try {
           if (!param2) {
-            kb.clearStaticReferences(10);
+            CheckboxSpriteStyle.clearStaticReferences(10);
           }
           var6_int = param1 + param3.x;
           var7 = param3.y + param4;
@@ -33,7 +33,7 @@ final class kb implements WidgetListener {
           if (!param3.isFocused(86)) {
             return;
           }
-          mr.drawClippedDottedRectangle(-4 + param3.width, var7 + 2, param3.height - 4, 0, var6_int + 2);
+          MouseSnapshotSupport.drawClippedDottedRectangle(-4 + param3.width, var7 + 2, param3.height - 4, 0, var6_int + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -59,7 +59,7 @@ final class kb implements WidgetListener {
           field_f = null;
           return;
         }
-        kb.clearStaticReferences(105);
+        CheckboxSpriteStyle.clearStaticReferences(105);
         field_b = null;
         field_f = null;
     }

@@ -14,24 +14,24 @@ final class ng {
         }
     }
 
-    final static void a(int param0) {
+    final static void selectStartupGraphicsPreset(int param0) {
         BitPacketBuffer.k(-32460, 2);
         if (param0 != -10236) {
           field_a = false;
         }
     }
 
-    final static uq[] decodePackedMeshMaterials(byte param0, BitPacketBuffer param1) {
+    final static MeshMaterial[] decodePackedMeshMaterials(byte param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        uq[] var4 = null;
+        MeshMaterial[] var4 = null;
         int var6_int = 0;
-        uq var6 = null;
+        MeshMaterial var6 = null;
         int var7 = 0;
-        uq[] stackIn_6_0 = null;
-        uq[] stackIn_14_0 = null;
+        MeshMaterial[] stackIn_6_0 = null;
+        MeshMaterial[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -44,13 +44,13 @@ final class ng {
           }
           var3 = param1.readBits((byte) -96, 12);
           if (param0 > -96) {
-            stackIn_6_0 = (uq[]) null;
+            stackIn_6_0 = (MeshMaterial[]) null;
             return stackIn_6_0;
           }
-          var4 = new uq[var3];
+          var4 = new MeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (SoundCache.readBitFlag(param1, -31980)) {
-              var6 = new uq();
+              var6 = new MeshMaterial();
               param1.readBits((byte) -124, 24);
               param1.readBits((byte) -121, 24);
               var6.field_e = param1.readBits((byte) -120, 24);
@@ -95,7 +95,7 @@ final class ng {
           }
         } else {
           if (param4 == 1) {
-            dm.a(0, param1, param6, param3, param0, param2);
+            SocialListPane.drawClippedRectangleOutline(0, param1, param6, param3, param0, param2);
           } else {
             LobbyPlayerRow.fillClippedBorderedRectangle(param4, param3, param0, param2, param1, param6, 0);
           }

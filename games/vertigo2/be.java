@@ -65,7 +65,7 @@ final class be extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int nextClientRandomInt(int param0, byte param1) {
         if (param1 != 83) {
           return -74;
         }
@@ -116,7 +116,7 @@ final class be extends IntrusiveNode {
               JavaScriptBridge.evaluate(param2, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) 124);
             } catch (Throwable throwable) {
             }
-            op.updateBrowserNavigationLinks(~param1, param2);
+            ControlGuideIconResources.updateBrowserNavigationLinks(~param1, param2);
           } catch (RuntimeException runtimeException) {
             throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

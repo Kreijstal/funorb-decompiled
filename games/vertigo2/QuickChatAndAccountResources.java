@@ -11,7 +11,7 @@ final class QuickChatAndAccountResources {
     static String field_h;
     static boolean field_f;
 
-    final static void configureMenuFrameLayout(byte param0, int param1, int param2, int param3, mp param4, mp param5) {
+    final static void configureMenuFrameLayout(byte param0, int param1, int param2, int param3, NineSliceFrame param4, NineSliceFrame param5) {
         eb.field_h = param1;
         if (param0 <= 105) {
           return;
@@ -29,13 +29,13 @@ final class QuickChatAndAccountResources {
     final static DefaultTextWidgetRenderer getDefaultButtonTextStyle(boolean param0) {
         if (!param0) {
           if (GrayscaleTintTextureFilter.field_F == null) {
-            GrayscaleTintTextureFilter.field_F = new DefaultTextWidgetRenderer(bl.field_N, 20, 0, 0, 0, 11579568, -1, 0, 0, bl.field_N.field_z, -1, 2147483647, true);
+            GrayscaleTintTextureFilter.field_F = new DefaultTextWidgetRenderer(LevelSelectionList.field_N, 20, 0, 0, 0, 11579568, -1, 0, 0, LevelSelectionList.field_N.field_z, -1, 2147483647, true);
           }
           return GrayscaleTintTextureFilter.field_F;
         }
         field_g = (String[]) null;
         if (GrayscaleTintTextureFilter.field_F == null) {
-          GrayscaleTintTextureFilter.field_F = new DefaultTextWidgetRenderer(bl.field_N, 20, 0, 0, 0, 11579568, -1, 0, 0, bl.field_N.field_z, -1, 2147483647, true);
+          GrayscaleTintTextureFilter.field_F = new DefaultTextWidgetRenderer(LevelSelectionList.field_N, 20, 0, 0, 0, 11579568, -1, 0, 0, LevelSelectionList.field_N.field_z, -1, 2147483647, true);
         }
         return GrayscaleTintTextureFilter.field_F;
     }

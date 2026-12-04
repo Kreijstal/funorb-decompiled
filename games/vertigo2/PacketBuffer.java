@@ -523,7 +523,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = om.computeCrc32(this.position, param0, this.payload, 255);
+        int var3 = PasswordFieldStyle.computeCrc32(this.position, param0, this.payload, 255);
         int var4 = 104 % ((-61 - param1) / 59);
         this.writeInt(var3, 0);
         return var3;
@@ -547,7 +547,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void buildLobbyPanels(boolean param0, boolean param1) {
-        IterableNodeHashTable.field_e = !param0 ? new lb(RotationQuaternion.field_k, DebouncedFieldValidator.field_g) : new lb(GameKeyHandler.field_c, ViewportAndTextDrawing.field_a);
+        IterableNodeHashTable.field_e = !param0 ? new LobbyTabLayout(RotationQuaternion.field_k, DebouncedFieldValidator.field_g) : new LobbyTabLayout(GameKeyHandler.field_c, ViewportAndTextDrawing.field_a);
         AccountNameAvailabilityValidator.field_o = new UiPanel(0L, (UiPanel) null);
         AccountNameAvailabilityValidator.field_o.addChildWidget(IterableNodeHashTable.field_e.field_b, 118);
         AccountNameAvailabilityValidator.field_o.addChildWidget(DisplayNameSelectionPanel.field_G, 118);
@@ -568,7 +568,7 @@ class PacketBuffer extends IntrusiveNode {
           this.writeByte(113, 62);
         }
         this.position = this.position - 4;
-        int var2 = om.computeCrc32(this.position, 0, this.payload, 255);
+        int var2 = PasswordFieldStyle.computeCrc32(this.position, 0, this.payload, 255);
         int var3 = this.readInt(true);
         if (var2 == var3) {
           return true;

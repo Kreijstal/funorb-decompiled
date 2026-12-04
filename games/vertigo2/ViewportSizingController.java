@@ -49,14 +49,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (this.field_r > op.field_c) {
-          AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
+        if (this.field_r > ControlGuideIconResources.field_c) {
+          AccountTextValidationRequest.field_f = (-ControlGuideIconResources.field_c + this.field_r) / 2;
         } else {
           if (0 < this.field_r) {
             AccountTextValidationRequest.field_f = 0;
           }
         }
-        if (op.field_c == this.field_j &&
+        if (ControlGuideIconResources.field_c == this.field_j &&
           gh.field_a == this.field_u) {
           return;
         }
@@ -111,9 +111,9 @@ final class ViewportSizingController {
             var4 = var3;
             var4 = var3;
           }
-          if (null != sm.field_Ib &&
-            !sm.field_Ib.equals(param0.getParameter("session"))) {
-            var4 = sm.field_Ib;
+          if (null != ToggleOptionWidget.field_Ib &&
+            !ToggleOptionWidget.field_Ib.equals(param0.getParameter("session"))) {
+            var4 = ToggleOptionWidget.field_Ib;
           }
           stackIn_11_0 = vj.rewriteAppletUrlContext(-1, (String) (var4), -116, (String) (var3), param1);
           return stackIn_11_0;
@@ -156,7 +156,7 @@ final class ViewportSizingController {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
         this.field_i = gh.field_a;
-        this.field_h = op.field_c;
+        this.field_h = ControlGuideIconResources.field_c;
         this.field_s.resizeViewport(param0 ^ 2283, this.field_g, this.field_o);
         WidgetWrapper.field_F = false;
         if (param0 != 115) {
@@ -227,7 +227,7 @@ final class ViewportSizingController {
                   if (var2 > var5) {
                     var2 = var5;
                   }
-                  if (op.field_c != var2) {
+                  if (ControlGuideIconResources.field_c != var2) {
                     this.field_s.resizeViewport(2200, var2, var3);
                   } else {
                     if (var3 != gh.field_a) {
@@ -237,7 +237,7 @@ final class ViewportSizingController {
                   if (this.field_r <= 0) {
                     return;
                   }
-                  AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
+                  AccountTextValidationRequest.field_f = (-ControlGuideIconResources.field_c + this.field_r) / 2;
                   return;
                 }
                 var3 = (int)((float)var2 / this.field_k);
@@ -265,7 +265,7 @@ final class ViewportSizingController {
             }
           }
         }
-        if (op.field_c != var2) {
+        if (ControlGuideIconResources.field_c != var2) {
           this.field_s.resizeViewport(2200, var2, var3);
         } else {
           if (var3 != gh.field_a) {
@@ -275,7 +275,7 @@ final class ViewportSizingController {
         if (this.field_r <= 0) {
           return;
         }
-        AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
+        AccountTextValidationRequest.field_f = (-ControlGuideIconResources.field_c + this.field_r) / 2;
     }
 
     final static void setSceneViewportBounds(int param0, byte param1, int param2, int param3, int param4) {
@@ -311,20 +311,20 @@ final class ViewportSizingController {
     }
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (un.field_Hb == l.field_a) {
+        if (ContactNamePrompt.field_Hb == l.field_a) {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
           ViewportSizingController.setSceneViewportBounds(117, (byte) 91, 7, 99, -65);
-          if (un.field_Hb == AccountCreationResultPanel.field_qb) {
-            un.field_Hb = l.field_a;
-            return mp.field_f;
+          if (ContactNamePrompt.field_Hb == AccountCreationResultPanel.field_qb) {
+            ContactNamePrompt.field_Hb = l.field_a;
+            return NineSliceFrame.field_f;
           }
           return null;
         }
-        if (un.field_Hb == AccountCreationResultPanel.field_qb) {
-          un.field_Hb = l.field_a;
-          return mp.field_f;
+        if (ContactNamePrompt.field_Hb == AccountCreationResultPanel.field_qb) {
+          ContactNamePrompt.field_Hb = l.field_a;
+          return NineSliceFrame.field_f;
         }
         return null;
     }

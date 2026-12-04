@@ -51,7 +51,7 @@ final class MusicPatchPcmStream extends PcmStream {
             return;
           }
           MusicPatchNode.initializeQuickChatHelpShortcut(var4, 97);
-          mp.field_g = DiskArchiveRequest.createWidgetColorTheme(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
+          NineSliceFrame.field_g = DiskArchiveRequest.createWidgetColorTheme(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
           GameMenuScreen.field_c = DiskArchiveRequest.createWidgetColorTheme(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
           DefaultTextWidgetRenderer.field_h = DiskArchiveRequest.createWidgetColorTheme(0, 16777215, 0, 0, 0, 0, 0, param0, 0, 0, 125, 0, 0);
           var5 = SoftwareRasterizer.field_e;
@@ -63,7 +63,7 @@ final class MusicPatchPcmStream extends PcmStream {
             SoftwareRasterizer.drawVerticalLine(var8, 1 + var8, -(var8 << 1) + 14, 16777215);
           }
           SoftwareRasterizer.setRasterBuffer(var15, var5, var6);
-          ValidationStatusIcon.field_H = ProgressMessageDialog.a(DefaultTextWidgetRenderer.field_h, GameMenuScreen.field_c, var4, 10, mp.field_g);
+          ValidationStatusIcon.field_H = ProgressMessageDialog.a(DefaultTextWidgetRenderer.field_h, GameMenuScreen.field_c, var4, 10, NineSliceFrame.field_g);
           BirthDateChatEnableForm.field_L.field_M = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -345,7 +345,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var6 = stackIn_4_0;
           if (CurveTextureFilter.field_D == 0) {
-            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 79, RotationQuaternion.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 79, RotationQuaternion.field_n, ReflectionCheckRequest.field_s);
             var9 = 3 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -367,7 +367,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (CurveTextureFilter.field_D != 1) {
               throw new IllegalArgumentException();
             }
-            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 99, RotationQuaternion.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 99, RotationQuaternion.field_n, ReflectionCheckRequest.field_s);
             var9 = 2 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -409,7 +409,7 @@ final class MusicPatchPcmStream extends PcmStream {
             }
             sf.field_d = stackIn_36_0 + stackIn_37_1;
           }
-          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + kf.field_b;
+          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
           FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -522,7 +522,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return (PcmStream) ((Object) var1_ref.field_J);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean getAccountCreationCheckboxValue(byte param0) {
         if (param0 <= 13) {
           field_x = (String) null;
         }

@@ -265,7 +265,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_I = false;
         if (this.field_ib) {
-          sm.k(-14284);
+          ToggleOptionWidget.k(-14284);
         } else {
           if (this.field_jb) {
             sg.a(3);
@@ -292,7 +292,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_kb) {
             SamplePlaybackEntry.openAppletNavigationPage("tochangedisplayname.ws", true, LoginPanel.getActiveApplet((byte) 77));
           } else {
-            DialogMessagePane.b(-14, 3);
+            DialogMessagePane.setPendingAccountAction(-14, 3);
             this.closeDialog((byte) 93);
           }
           return;

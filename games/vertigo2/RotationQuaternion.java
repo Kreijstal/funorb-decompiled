@@ -44,13 +44,13 @@ final class RotationQuaternion {
         LobbyPreviewResources.a((byte) -32);
         ArchiveNetworkClient.field_e = true;
         if (param0 == 4) {
-          un.field_Ib = true;
+          ContactNamePrompt.field_Ib = true;
           AccountServiceResult.field_e.closeAllDialogs(0);
           SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, DomainValidationStatus.field_c);
           return;
         }
         field_l = (String) null;
-        un.field_Ib = true;
+        ContactNamePrompt.field_Ib = true;
         AccountServiceResult.field_e.closeAllDialogs(0);
         SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, DomainValidationStatus.field_c);
     }

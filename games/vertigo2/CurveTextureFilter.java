@@ -54,7 +54,7 @@ final class CurveTextureFilter extends TextureOperator {
     }
 
     final static String h(int param0) {
-        if (LoginFlowResources.field_b == un.field_Hb) {
+        if (LoginFlowResources.field_b == ContactNamePrompt.field_Hb) {
           return RasterTextOverlay.field_d;
         }
         if (ArrayWidgetContainer.field_F == LoginFlowResources.field_b) {
@@ -69,9 +69,9 @@ final class CurveTextureFilter extends TextureOperator {
         return ArchiveIndex.field_u;
     }
 
-    final static int i(int param0) {
+    final static int packChatVisibilityPreferences(int param0) {
         if (param0 <= 25) {
-          CurveTextureFilter.i(55);
+          CurveTextureFilter.packChatVisibilityPreferences(55);
         }
         return SpriteLookupAndChatRateLimit.field_b + ((TileTextureFilter.field_B << 4) + (ConfirmedEmailAvailabilityValidator.field_p << 2));
     }
@@ -81,7 +81,7 @@ final class CurveTextureFilter extends TextureOperator {
         int var6 = 0;
         int var4 = 0;
         int var7 = Vertigo2.field_L ? 1 : 0;
-        int[] var8 = this.field_x.a(param0, (byte) 67);
+        int[] var8 = this.field_x.getMonochromeRow(param0, (byte) 67);
         int[] var3 = var8;
         if (param1 <= 91) {
           field_z = (String) null;
@@ -160,8 +160,8 @@ final class CurveTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
-        td.a(param0, param1, (byte) -77);
+    final static void drawAccountOverlay(boolean param0, boolean param1) {
+        td.drawAccountOverlayBackdrop(param0, param1, (byte) -77);
     }
 
     public CurveTextureFilter() {

@@ -101,7 +101,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
         if (param0 != -3780) {
           return (int[][]) null;
         }
-        int[][] var20 = this.field_v.a(param1, -2);
+        int[][] var20 = this.field_v.getColorRow(param1, -2);
         int[][] var15 = var20;
         int[][] var13 = var15;
         int[][] var3 = var13;
@@ -129,7 +129,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
         if (param1 < 91) {
           return (int[]) null;
         }
-        int[] var7 = this.field_x.a(param0, (byte) 73);
+        int[] var7 = this.field_x.getMonochromeRow(param0, (byte) 73);
         int[] var3 = var7;
         if (this.field_x.field_i) {
           var4 = this.getInputMonochromeRow(0, -1, param0);
@@ -140,7 +140,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static void g(int param0) {
+    final static void closeQuickChatMenu(int param0) {
         BufferedSocket.field_a = false;
         if (null != TextureOperator.field_n) {
           TextureOperator.field_n.resetMenuSelection((byte) 34);

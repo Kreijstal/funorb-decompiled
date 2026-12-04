@@ -10,11 +10,11 @@ final class SecondaryNodeDequeIterator implements Iterator {
     static String field_b;
     static volatile int field_a;
 
-    final static UiPanel a(boolean param0) {
+    final static UiPanel getFriendsListRowsWidget(boolean param0) {
         if (!param0) {
           return (UiPanel) null;
         }
-        return IncomingPlayerInputBatch.f(-126);
+        return IncomingPlayerInputBatch.getFriendsListRowsWidget(-126);
     }
 
     final static boolean a(int param0, int param1, int param2) {

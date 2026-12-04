@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class un extends UiPanel {
+final class ContactNamePrompt extends UiPanel {
     private StringBuilder field_Kb;
     static long[] field_Mb;
     private UiPanel field_Nb;
@@ -50,7 +50,7 @@ final class un extends UiPanel {
             if (var2 == 95 &&
               0 < this.field_Kb.length()) {
               discarded$15 = this.field_Kb.append((char) var2);
-              if (oc.a((char) var2, (byte) -109)) {
+              if (ReflectionCheckRequest.isAsciiLetter((char) var2, (byte) -109)) {
                 discarded$16 = this.field_Kb.append((char) var2);
               } else {
                 if (ArchiveProvider.isAsciiDigit(false, (char) var2)) {
@@ -74,7 +74,7 @@ final class un extends UiPanel {
               this.field_Ob = 1;
               return true;
             }
-            if (oc.a((char) var2, (byte) -109)) {
+            if (ReflectionCheckRequest.isAsciiLetter((char) var2, (byte) -109)) {
               discarded$19 = this.field_Kb.append((char) var2);
               if (param0 != 1) {
                 discarded$20 = this.l(-66);
@@ -176,7 +176,7 @@ final class un extends UiPanel {
           var2Lifetime1 = 95;
         }
         if (var2Lifetime1 != 95) {
-          if (oc.a((char) var2Lifetime1, (byte) -109)) {
+          if (ReflectionCheckRequest.isAsciiLetter((char) var2Lifetime1, (byte) -109)) {
             discarded$9 = this.field_Kb.append((char) var2Lifetime1);
             if (param0 != 1) {
               discarded$10 = this.l(-66);
@@ -242,7 +242,7 @@ final class un extends UiPanel {
         }
         if (0 < this.field_Kb.length()) {
           discarded$5 = this.field_Kb.append((char) var2Lifetime1);
-          if (oc.a((char) var2Lifetime1, (byte) -109)) {
+          if (ReflectionCheckRequest.isAsciiLetter((char) var2Lifetime1, (byte) -109)) {
             discarded$6 = this.field_Kb.append((char) var2Lifetime1);
           } else {
             if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
@@ -265,7 +265,7 @@ final class un extends UiPanel {
           }
           return true;
         }
-        if (oc.a((char) var2Lifetime1, (byte) -109)) {
+        if (ReflectionCheckRequest.isAsciiLetter((char) var2Lifetime1, (byte) -109)) {
           discarded$0 = this.field_Kb.append((char) var2Lifetime1);
           if (param0 != 1) {
             discarded$1 = this.l(-66);
@@ -355,7 +355,7 @@ final class un extends UiPanel {
         field_Lb = null;
     }
 
-    final int c(boolean param0, int param1) {
+    final int pollContactNamePrompt(boolean param0, int param1) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -376,7 +376,7 @@ final class un extends UiPanel {
             if (!param0) {
               return this.field_Ob;
             }
-            if (kf.field_c == 0) {
+            if (MouseClickAndLobbyFrameState.field_c == 0) {
               return this.field_Ob;
             }
             if (this.field_tb != 0) {
@@ -421,7 +421,7 @@ final class un extends UiPanel {
         return 2;
     }
 
-    un(int param0, int param1, int param2, int param3, String param4, UiPanel param5, UiPanel param6, UiPanel param7) {
+    ContactNamePrompt(int param0, int param1, int param2, int param3, String param4, UiPanel param5, UiPanel param6, UiPanel param7) {
         super(0L, param5);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -453,8 +453,8 @@ final class un extends UiPanel {
           this.field_Jb.setBoundsAndResetScroll(81, var9_int, Archive.field_f, Archive.field_f + 3, 5);
           var10 = 5 + var9_int + 5;
           var11 = 3 + (3 + 2 * Archive.field_f);
-          var12 = jf.a(var10, param2, param0, 1);
-          var13 = dm.a(param3, 0, var11, param1);
+          var12 = TickMarkSlider.fitPopupHorizontalPosition(var10, param2, param0, 1);
+          var13 = SocialListPane.fitPopupVerticalPosition(param3, 0, var11, param1);
           this.setBoundsAndResetScroll(123, var10, var11, var13, var12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -489,9 +489,9 @@ final class un extends UiPanel {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean handleContactNamePromptInput(byte param0) {
         if (param0 != -67) {
-          un.a((byte) -87);
+          ContactNamePrompt.handleContactNamePromptInput((byte) -87);
           if (rc.field_d == null) {
             return false;
           }
@@ -509,9 +509,9 @@ final class un extends UiPanel {
         return false;
     }
 
-    final static UiPanel b(byte param0) {
+    final static UiPanel getCurrentRoomPlayerRows(byte param0) {
         int var1 = -13 / ((37 - param0) / 47);
-        return TextHotspotBounds.e(2);
+        return TextHotspotBounds.getCurrentRoomPlayerRows(2);
     }
 
     static {

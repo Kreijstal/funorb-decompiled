@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int field_p;
     int[] field_u;
     int[] field_y;
@@ -15,7 +15,7 @@ final class oc extends IntrusiveNode {
     static Archive field_r;
     AsyncRequest[] field_w;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         if (param1 > -87) {
           field_v = (UiPanel) null;
           if (param0 < 65) {
@@ -59,7 +59,7 @@ final class oc extends IntrusiveNode {
         return false;
     }
 
-    final static java.awt.Frame a(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_23_0 = null;
         Object stackIn_35_0 = null;
@@ -142,7 +142,7 @@ final class oc extends IntrusiveNode {
         }
     }
 
-    oc() {
+    ReflectionCheckRequest() {
     }
 
     static {

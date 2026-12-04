@@ -46,14 +46,14 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
         if (param0 != 11) {
           field_j = (String) null;
           MatchingFieldValidator.field_l = RandomLineTextureFilter.field_D;
-          kb.field_e.field_m = kb.field_e.field_m + 1;
+          CheckboxSpriteStyle.field_e.field_m = CheckboxSpriteStyle.field_e.field_m + 1;
           RandomLineTextureFilter.field_D = var2;
           if (param1 != 51) {
             if (param1 != 50) {
-              kb.field_e.field_j = 1;
-              if (kb.field_e.field_m < 2) {
-                if (kb.field_e.field_m < 2) {
-                  if (!(kb.field_e.field_m < 4)) {
+              CheckboxSpriteStyle.field_e.field_j = 1;
+              if (CheckboxSpriteStyle.field_e.field_m < 2) {
+                if (CheckboxSpriteStyle.field_e.field_m < 2) {
+                  if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
                     return 1;
                   }
                   return -1;
@@ -61,7 +61,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
                 if (50 == param1) {
                   return 5;
                 }
-                if (!(kb.field_e.field_m < 4)) {
+                if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
                   return 1;
                 }
                 return -1;
@@ -69,22 +69,22 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
               if (param1 == 51) {
                 return 2;
               }
-              if (kb.field_e.field_m >= 2 &&
+              if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
                 50 == param1) {
                 return 5;
               }
-              if (!(kb.field_e.field_m < 4)) {
+              if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
                 return 1;
               }
               return -1;
             }
-            kb.field_e.field_j = 5;
-            if (kb.field_e.field_m < 2) {
-              if (kb.field_e.field_m >= 2 &&
+            CheckboxSpriteStyle.field_e.field_j = 5;
+            if (CheckboxSpriteStyle.field_e.field_m < 2) {
+              if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
                 50 == param1) {
                 return 5;
               }
-              if (!(kb.field_e.field_m < 4)) {
+              if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
                 return 1;
               }
               return -1;
@@ -92,22 +92,22 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
             if (param1 == 51) {
               return 2;
             }
-            if (kb.field_e.field_m >= 2 &&
+            if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
               50 == param1) {
               return 5;
             }
-            if (!(kb.field_e.field_m < 4)) {
+            if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
               return 1;
             }
             return -1;
           }
-          kb.field_e.field_j = 2;
-          if (kb.field_e.field_m < 2) {
-            if (kb.field_e.field_m >= 2 &&
+          CheckboxSpriteStyle.field_e.field_j = 2;
+          if (CheckboxSpriteStyle.field_e.field_m < 2) {
+            if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
               50 == param1) {
               return 5;
             }
-            if (!(kb.field_e.field_m < 4)) {
+            if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
               return 1;
             }
             return -1;
@@ -115,58 +115,58 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
           if (param1 == 51) {
             return 2;
           }
-          if (kb.field_e.field_m >= 2 &&
+          if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
             50 == param1) {
             return 5;
           }
-          if (!(kb.field_e.field_m < 4)) {
+          if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
             return 1;
           }
           return -1;
         }
         MatchingFieldValidator.field_l = RandomLineTextureFilter.field_D;
-        kb.field_e.field_m = kb.field_e.field_m + 1;
+        CheckboxSpriteStyle.field_e.field_m = CheckboxSpriteStyle.field_e.field_m + 1;
         RandomLineTextureFilter.field_D = var2;
         if (param1 != 51) {
           if (param1 != 50) {
-            kb.field_e.field_j = 1;
-            if (kb.field_e.field_m >= 2 &&
+            CheckboxSpriteStyle.field_e.field_j = 1;
+            if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
               param1 == 51) {
               return 2;
             }
-            if (kb.field_e.field_m >= 2 &&
+            if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
               50 == param1) {
               return 5;
             }
-            if (!(kb.field_e.field_m < 4)) {
+            if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
               return 1;
             }
             return -1;
           }
-          kb.field_e.field_j = 5;
-          if (kb.field_e.field_m >= 2 &&
+          CheckboxSpriteStyle.field_e.field_j = 5;
+          if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
             param1 == 51) {
             return 2;
           }
-          if (kb.field_e.field_m >= 2 &&
+          if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
             50 == param1) {
             return 5;
           }
-          if (!(kb.field_e.field_m < 4)) {
+          if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
             return 1;
           }
           return -1;
         }
-        kb.field_e.field_j = 2;
-        if (kb.field_e.field_m >= 2 &&
+        CheckboxSpriteStyle.field_e.field_j = 2;
+        if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
           param1 == 51) {
           return 2;
         }
-        if (kb.field_e.field_m >= 2 &&
+        if (CheckboxSpriteStyle.field_e.field_m >= 2 &&
           50 == param1) {
           return 5;
         }
-        if (!(kb.field_e.field_m < 4)) {
+        if (!(CheckboxSpriteStyle.field_e.field_m < 4)) {
           return 1;
         }
         return -1;

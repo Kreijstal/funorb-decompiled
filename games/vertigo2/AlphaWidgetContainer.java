@@ -64,10 +64,10 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         p.a(param0 - 33);
         if (param0 != 0) {
           AlphaWidgetContainer.clearStaticReferences(-95);
-          DialogMessagePane.b(-14, 4);
+          DialogMessagePane.setPendingAccountAction(-14, 4);
           return;
         }
-        DialogMessagePane.b(-14, 4);
+        DialogMessagePane.setPendingAccountAction(-14, 4);
     }
 
     static {

@@ -102,11 +102,11 @@ final class GrowableIntArray {
         this.field_i[param2] = param1;
     }
 
-    final static UiPanel c(int param0) {
+    final static UiPanel getLobbyRoomListContent(int param0) {
         if (param0 != -1087) {
           return (UiPanel) null;
         }
-        return ChatPacketAndOverlaySupport.b((byte) 98);
+        return ChatPacketAndOverlaySupport.getLobbyRoomListContent((byte) 98);
     }
 
     final void removeAt(int param0, int param1) {
