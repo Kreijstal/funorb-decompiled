@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
+  "inputTreeSha256": "48f456e65011a71828ea095589e67112a93d9e9ea331c04c257ada0ea4d06bc6",
   "positionUnits": "UTF-16 code units in original source",
   "rules": [
     {
@@ -71588,8 +71588,8 @@
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
         "file": "fl.java",
-        "start": 16018,
-        "end": 16044
+        "start": 15978,
+        "end": 16004
       }
     },
     {
@@ -71599,8 +71599,8 @@
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
         "file": "fl.java",
-        "start": 16250,
-        "end": 16276
+        "start": 16210,
+        "end": 16236
       }
     },
     {
@@ -71940,8 +71940,8 @@
       "renamedName": "stackIn_3_0",
       "declaration": {
         "file": "fl.java",
-        "start": 16714,
-        "end": 16725
+        "start": 16674,
+        "end": 16685
       }
     },
     {
@@ -71951,8 +71951,8 @@
       "renamedName": "stackIn_6_0",
       "declaration": {
         "file": "fl.java",
-        "start": 16749,
-        "end": 16760
+        "start": 16709,
+        "end": 16720
       }
     },
     {
@@ -71962,8 +71962,8 @@
       "renamedName": "var4",
       "declaration": {
         "file": "fl.java",
-        "start": 17148,
-        "end": 17152
+        "start": 17108,
+        "end": 17112
       }
     },
     {
@@ -71973,8 +71973,8 @@
       "renamedName": "var5",
       "declaration": {
         "file": "fl.java",
-        "start": 17176,
-        "end": 17180
+        "start": 17136,
+        "end": 17140
       }
     },
     {
@@ -71984,8 +71984,8 @@
       "renamedName": "var6",
       "declaration": {
         "file": "fl.java",
-        "start": 17203,
-        "end": 17207
+        "start": 17163,
+        "end": 17167
       }
     },
     {
@@ -71995,8 +71995,8 @@
       "renamedName": "var6_ref",
       "declaration": {
         "file": "fl.java",
-        "start": 17234,
-        "end": 17242
+        "start": 17194,
+        "end": 17202
       }
     },
     {
@@ -72006,8 +72006,8 @@
       "renamedName": "var7",
       "declaration": {
         "file": "fl.java",
-        "start": 17284,
-        "end": 17288
+        "start": 17244,
+        "end": 17248
       }
     },
     {
@@ -72017,8 +72017,8 @@
       "renamedName": "var8",
       "declaration": {
         "file": "fl.java",
-        "start": 17312,
-        "end": 17316
+        "start": 17272,
+        "end": 17276
       }
     },
     {
@@ -72028,8 +72028,8 @@
       "renamedName": "var9",
       "declaration": {
         "file": "fl.java",
-        "start": 17358,
-        "end": 17362
+        "start": 17318,
+        "end": 17322
       }
     },
     {
@@ -72039,8 +72039,8 @@
       "renamedName": "var10",
       "declaration": {
         "file": "fl.java",
-        "start": 17404,
-        "end": 17409
+        "start": 17364,
+        "end": 17369
       }
     },
     {
@@ -72050,8 +72050,8 @@
       "renamedName": "var11",
       "declaration": {
         "file": "fl.java",
-        "start": 17451,
-        "end": 17456
+        "start": 17411,
+        "end": 17416
       }
     },
     {
@@ -72061,8 +72061,8 @@
       "renamedName": "var12",
       "declaration": {
         "file": "fl.java",
-        "start": 17480,
-        "end": 17485
+        "start": 17440,
+        "end": 17445
       }
     },
     {
@@ -72072,8 +72072,8 @@
       "renamedName": "stackIn_18_0",
       "declaration": {
         "file": "fl.java",
-        "start": 16793,
-        "end": 16805
+        "start": 16753,
+        "end": 16765
       }
     },
     {
@@ -72083,8 +72083,8 @@
       "renamedName": "var13",
       "declaration": {
         "file": "fl.java",
-        "start": 17509,
-        "end": 17514
+        "start": 17469,
+        "end": 17474
       }
     },
     {
@@ -72094,8 +72094,8 @@
       "renamedName": "var14",
       "declaration": {
         "file": "fl.java",
-        "start": 17537,
-        "end": 17542
+        "start": 17497,
+        "end": 17502
       }
     },
     {
@@ -72105,8 +72105,8 @@
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
         "file": "fl.java",
-        "start": 19763,
-        "end": 19789
+        "start": 19723,
+        "end": 19749
       }
     },
     {
@@ -72116,8 +72116,8 @@
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
         "file": "fl.java",
-        "start": 20113,
-        "end": 20139
+        "start": 20073,
+        "end": 20099
       }
     },
     {
@@ -72127,8 +72127,8 @@
       "renamedName": "stackIn_22_0",
       "declaration": {
         "file": "fl.java",
-        "start": 16829,
-        "end": 16841
+        "start": 16789,
+        "end": 16801
       }
     },
     {
@@ -72138,8 +72138,8 @@
       "renamedName": "stackIn_25_0",
       "declaration": {
         "file": "fl.java",
-        "start": 16875,
-        "end": 16887
+        "start": 16835,
+        "end": 16847
       }
     },
     {
@@ -72149,8 +72149,8 @@
       "renamedName": "stackIn_25_1",
       "declaration": {
         "file": "fl.java",
-        "start": 16918,
-        "end": 16930
+        "start": 16878,
+        "end": 16890
       }
     },
     {
@@ -72160,8 +72160,8 @@
       "renamedName": "stackIn_26_2",
       "declaration": {
         "file": "fl.java",
-        "start": 16954,
-        "end": 16966
+        "start": 16914,
+        "end": 16926
       }
     },
     {
@@ -72171,8 +72171,8 @@
       "renamedName": "decompiledCaughtException",
       "declaration": {
         "file": "fl.java",
-        "start": 16993,
-        "end": 17018
+        "start": 16953,
+        "end": 16978
       }
     },
     {
@@ -72182,8 +72182,8 @@
       "renamedName": "var3",
       "declaration": {
         "file": "fl.java",
-        "start": 17058,
-        "end": 17062
+        "start": 17018,
+        "end": 17022
       }
     },
     {
@@ -72193,8 +72193,8 @@
       "renamedName": "var3_ref",
       "declaration": {
         "file": "fl.java",
-        "start": 17096,
-        "end": 17104
+        "start": 17056,
+        "end": 17064
       }
     },
     {
@@ -72490,8 +72490,8 @@
       "renamedName": "var1",
       "declaration": {
         "file": "fl.java",
-        "start": 20803,
-        "end": 20807
+        "start": 20763,
+        "end": 20767
       }
     },
     {
@@ -93049,8 +93049,8 @@
       "renamedName": "var5_int",
       "declaration": {
         "file": "ka.java",
-        "start": 20888,
-        "end": 20896
+        "start": 20838,
+        "end": 20846
       }
     },
     {
@@ -93060,8 +93060,8 @@
       "renamedName": "exception",
       "declaration": {
         "file": "ka.java",
-        "start": 20920,
-        "end": 20929
+        "start": 20870,
+        "end": 20879
       }
     },
     {
@@ -93071,8 +93071,8 @@
       "renamedName": "decompiledCaughtParameter4",
       "declaration": {
         "file": "ka.java",
-        "start": 23042,
-        "end": 23068
+        "start": 22992,
+        "end": 23018
       }
     },
     {
@@ -93082,8 +93082,8 @@
       "renamedName": "decompiledCaughtParameter5",
       "declaration": {
         "file": "ka.java",
-        "start": 23421,
-        "end": 23447
+        "start": 23371,
+        "end": 23397
       }
     },
     {
@@ -93093,8 +93093,8 @@
       "renamedName": "decompiledCaughtParameter6",
       "declaration": {
         "file": "ka.java",
-        "start": 23786,
-        "end": 23812
+        "start": 23736,
+        "end": 23762
       }
     },
     {
@@ -93104,8 +93104,8 @@
       "renamedName": "decompiledCaughtParameter7",
       "declaration": {
         "file": "ka.java",
-        "start": 24148,
-        "end": 24174
+        "start": 24098,
+        "end": 24124
       }
     },
     {
@@ -93115,8 +93115,8 @@
       "renamedName": "decompiledCaughtParameter8",
       "declaration": {
         "file": "ka.java",
-        "start": 25022,
-        "end": 25048
+        "start": 24972,
+        "end": 24998
       }
     },
     {
@@ -93126,8 +93126,8 @@
       "renamedName": "decompiledCaughtParameter9",
       "declaration": {
         "file": "ka.java",
-        "start": 25453,
-        "end": 25479
+        "start": 25403,
+        "end": 25429
       }
     },
     {
@@ -93137,8 +93137,8 @@
       "renamedName": "decompiledCaughtParameter10",
       "declaration": {
         "file": "ka.java",
-        "start": 25840,
-        "end": 25867
+        "start": 25790,
+        "end": 25817
       }
     },
     {
@@ -93148,8 +93148,8 @@
       "renamedName": "throwable",
       "declaration": {
         "file": "ka.java",
-        "start": 20956,
-        "end": 20965
+        "start": 20906,
+        "end": 20915
       }
     },
     {
@@ -93159,8 +93159,8 @@
       "renamedName": "stackIn_3_1",
       "declaration": {
         "file": "ka.java",
-        "start": 20990,
-        "end": 21001
+        "start": 20940,
+        "end": 20951
       }
     },
     {
@@ -93170,8 +93170,8 @@
       "renamedName": "decompiledCaughtException",
       "declaration": {
         "file": "ka.java",
-        "start": 21029,
-        "end": 21054
+        "start": 20979,
+        "end": 21004
       }
     },
     {
@@ -93181,8 +93181,8 @@
       "renamedName": "var7",
       "declaration": {
         "file": "ka.java",
-        "start": 21074,
-        "end": 21078
+        "start": 21024,
+        "end": 21028
       }
     },
     {
@@ -93192,8 +93192,8 @@
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
         "file": "ka.java",
-        "start": 21658,
-        "end": 21684
+        "start": 21608,
+        "end": 21634
       }
     },
     {
@@ -93203,8 +93203,8 @@
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
         "file": "ka.java",
-        "start": 22041,
-        "end": 22067
+        "start": 21991,
+        "end": 22017
       }
     },
     {
@@ -93214,8 +93214,8 @@
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
         "file": "ka.java",
-        "start": 22395,
-        "end": 22421
+        "start": 22345,
+        "end": 22371
       }
     },
     {
@@ -93225,8 +93225,8 @@
       "renamedName": "decompiledCaughtParameter3",
       "declaration": {
         "file": "ka.java",
-        "start": 22680,
-        "end": 22706
+        "start": 22630,
+        "end": 22656
       }
     },
     {
@@ -93456,8 +93456,8 @@
       "renamedName": "var2_int",
       "declaration": {
         "file": "ka.java",
-        "start": 17747,
-        "end": 17755
+        "start": 17697,
+        "end": 17705
       }
     },
     {
@@ -93467,8 +93467,8 @@
       "renamedName": "decompiledCaughtException",
       "declaration": {
         "file": "ka.java",
-        "start": 17781,
-        "end": 17806
+        "start": 17731,
+        "end": 17756
       }
     },
     {
@@ -93478,8 +93478,8 @@
       "renamedName": "decompiledCaughtParameter4",
       "declaration": {
         "file": "ka.java",
-        "start": 19779,
-        "end": 19805
+        "start": 19729,
+        "end": 19755
       }
     },
     {
@@ -93489,8 +93489,8 @@
       "renamedName": "decompiledUncheckedException",
       "declaration": {
         "file": "ka.java",
-        "start": 20023,
-        "end": 20051
+        "start": 19973,
+        "end": 20001
       }
     },
     {
@@ -93500,8 +93500,8 @@
       "renamedName": "decompiledCheckedException",
       "declaration": {
         "file": "ka.java",
-        "start": 20128,
-        "end": 20154
+        "start": 20078,
+        "end": 20104
       }
     },
     {
@@ -93511,8 +93511,8 @@
       "renamedName": "var2",
       "declaration": {
         "file": "ka.java",
-        "start": 17832,
-        "end": 17836
+        "start": 17782,
+        "end": 17786
       }
     },
     {
@@ -93522,8 +93522,8 @@
       "renamedName": "var2_ref",
       "declaration": {
         "file": "ka.java",
-        "start": 17876,
-        "end": 17884
+        "start": 17826,
+        "end": 17834
       }
     },
     {
@@ -93533,8 +93533,8 @@
       "renamedName": "var2_ref2",
       "declaration": {
         "file": "ka.java",
-        "start": 17915,
-        "end": 17924
+        "start": 17865,
+        "end": 17874
       }
     },
     {
@@ -93544,8 +93544,8 @@
       "renamedName": "var3",
       "declaration": {
         "file": "ka.java",
-        "start": 17955,
-        "end": 17959
+        "start": 17905,
+        "end": 17909
       }
     },
     {
@@ -93555,8 +93555,8 @@
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
         "file": "ka.java",
-        "start": 18264,
-        "end": 18290
+        "start": 18214,
+        "end": 18240
       }
     },
     {
@@ -93566,8 +93566,8 @@
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
         "file": "ka.java",
-        "start": 18595,
-        "end": 18621
+        "start": 18545,
+        "end": 18571
       }
     },
     {
@@ -93577,8 +93577,8 @@
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
         "file": "ka.java",
-        "start": 18927,
-        "end": 18953
+        "start": 18877,
+        "end": 18903
       }
     },
     {
@@ -93588,8 +93588,8 @@
       "renamedName": "decompiledCaughtParameter3",
       "declaration": {
         "file": "ka.java",
-        "start": 19410,
-        "end": 19436
+        "start": 19360,
+        "end": 19386
       }
     },
     {
@@ -93841,8 +93841,8 @@
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
         "file": "ka.java",
-        "start": 7718,
-        "end": 7744
+        "start": 7668,
+        "end": 7694
       }
     },
     {
@@ -93863,8 +93863,8 @@
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
         "file": "ka.java",
-        "start": 12555,
-        "end": 12581
+        "start": 12505,
+        "end": 12531
       }
     },
     {
@@ -93874,8 +93874,8 @@
       "renamedName": "decompiledCaughtParameter3",
       "declaration": {
         "file": "ka.java",
-        "start": 16687,
-        "end": 16713
+        "start": 16637,
+        "end": 16663
       }
     },
     {
@@ -93885,8 +93885,8 @@
       "renamedName": "decompiledCaughtParameter4",
       "declaration": {
         "file": "ka.java",
-        "start": 16933,
-        "end": 16959
+        "start": 16883,
+        "end": 16909
       }
     },
     {
@@ -93896,8 +93896,8 @@
       "renamedName": "decompiledUncheckedException",
       "declaration": {
         "file": "ka.java",
-        "start": 17288,
-        "end": 17316
+        "start": 17238,
+        "end": 17266
       }
     },
     {
@@ -93907,8 +93907,8 @@
       "renamedName": "decompiledCheckedException",
       "declaration": {
         "file": "ka.java",
-        "start": 17393,
-        "end": 17419
+        "start": 17343,
+        "end": 17369
       }
     },
     {
@@ -163647,8 +163647,8 @@
       "renamedName": "throwUnchecked",
       "declaration": {
         "file": "fl.java",
-        "start": 21105,
-        "end": 21121
+        "start": 21065,
+        "end": 21081
       }
     },
     {
@@ -163691,8 +163691,8 @@
       "renamedName": "openSocketThroughProxy",
       "declaration": {
         "file": "fl.java",
-        "start": 16632,
-        "end": 16633
+        "start": 16592,
+        "end": 16593
       }
     },
     {
@@ -163724,8 +163724,8 @@
       "renamedName": "clearStaticReferences",
       "declaration": {
         "file": "fl.java",
-        "start": 20727,
-        "end": 20728
+        "start": 20687,
+        "end": 20688
       }
     },
     {
@@ -167574,8 +167574,8 @@
       "renamedName": "throwUnchecked",
       "declaration": {
         "file": "ka.java",
-        "start": 26345,
-        "end": 26361
+        "start": 26295,
+        "end": 26311
       }
     },
     {
@@ -167585,8 +167585,8 @@
       "renamedName": "PlatformTaskDispatcher",
       "declaration": {
         "file": "ka.java",
-        "start": 20799,
-        "end": 20801
+        "start": 20749,
+        "end": 20751
       }
     },
     {
@@ -167596,8 +167596,8 @@
       "renamedName": "isFullscreenAvailable",
       "declaration": {
         "file": "ka.java",
-        "start": 20495,
-        "end": 20496
+        "start": 20445,
+        "end": 20446
       }
     },
     {
@@ -167629,8 +167629,8 @@
       "renamedName": "requestDisplayModes",
       "declaration": {
         "file": "ka.java",
-        "start": 17519,
-        "end": 17520
+        "start": 17469,
+        "end": 17470
       }
     },
     {
@@ -167717,8 +167717,8 @@
       "renamedName": "requestDeclaredMethod",
       "declaration": {
         "file": "ka.java",
-        "start": 20254,
-        "end": 20255
+        "start": 20204,
+        "end": 20205
       }
     },
     {
@@ -167728,8 +167728,8 @@
       "renamedName": "shutdown",
       "declaration": {
         "file": "ka.java",
-        "start": 17703,
-        "end": 17704
+        "start": 17653,
+        "end": 17654
       }
     },
     {
@@ -194898,8 +194898,8 @@
       "renamedName": "throwable",
       "declaration": {
         "file": "fl.java",
-        "start": 21132,
-        "end": 21141
+        "start": 21092,
+        "end": 21101
       }
     },
     {
@@ -195019,8 +195019,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "fl.java",
-        "start": 16638,
-        "end": 16644
+        "start": 16598,
+        "end": 16604
       }
     },
     {
@@ -195030,8 +195030,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "fl.java",
-        "start": 16661,
-        "end": 16667
+        "start": 16621,
+        "end": 16627
       }
     },
     {
@@ -195096,8 +195096,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "fl.java",
-        "start": 20733,
-        "end": 20739
+        "start": 20693,
+        "end": 20699
       }
     },
     {
@@ -205953,8 +205953,8 @@
       "renamedName": "throwable",
       "declaration": {
         "file": "ka.java",
-        "start": 26372,
-        "end": 26381
+        "start": 26322,
+        "end": 26331
       }
     },
     {
@@ -205964,8 +205964,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "ka.java",
-        "start": 20806,
-        "end": 20812
+        "start": 20756,
+        "end": 20762
       }
     },
     {
@@ -205975,8 +205975,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "ka.java",
-        "start": 20821,
-        "end": 20827
+        "start": 20771,
+        "end": 20777
       }
     },
     {
@@ -205986,8 +205986,8 @@
       "renamedName": "param2",
       "declaration": {
         "file": "ka.java",
-        "start": 20833,
-        "end": 20839
+        "start": 20783,
+        "end": 20789
       }
     },
     {
@@ -205997,8 +205997,8 @@
       "renamedName": "param3",
       "declaration": {
         "file": "ka.java",
-        "start": 20849,
-        "end": 20855
+        "start": 20799,
+        "end": 20805
       }
     },
     {
@@ -206008,8 +206008,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "ka.java",
-        "start": 20502,
-        "end": 20508
+        "start": 20452,
+        "end": 20458
       }
     },
     {
@@ -206085,8 +206085,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "ka.java",
-        "start": 17525,
-        "end": 17531
+        "start": 17475,
+        "end": 17481
       }
     },
     {
@@ -206371,8 +206371,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "ka.java",
-        "start": 20262,
-        "end": 20268
+        "start": 20212,
+        "end": 20218
       }
     },
     {
@@ -206382,8 +206382,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "ka.java",
-        "start": 20277,
-        "end": 20283
+        "start": 20227,
+        "end": 20233
       }
     },
     {
@@ -206393,8 +206393,8 @@
       "renamedName": "param2",
       "declaration": {
         "file": "ka.java",
-        "start": 20293,
-        "end": 20299
+        "start": 20243,
+        "end": 20249
       }
     },
     {
@@ -206404,8 +206404,8 @@
       "renamedName": "param3",
       "declaration": {
         "file": "ka.java",
-        "start": 20305,
-        "end": 20311
+        "start": 20255,
+        "end": 20261
       }
     },
     {
@@ -206415,8 +206415,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "ka.java",
-        "start": 17709,
-        "end": 17715
+        "start": 17659,
+        "end": 17665
       }
     },
     {
@@ -329142,8 +329142,8 @@
     {
       "original": "fl.java",
       "renamed": "ProxySocketConnector.java",
-      "inputSha256": "327064de63398230e89d49b64c1a4d27cf371cf5157e56c0d6059e0dceed655c",
-      "outputSha256": "1324d04ac52800e076157437176498f1584358efd0289fed4a1438ff9bad8a28",
+      "inputSha256": "3c93d802ce09cc6fa1d59ab7f332147e2d7653e95a7bd14d80102c05c162c5c9",
+      "outputSha256": "06a347633bed1f1e7097649ca25291f738e2b62936eb23013782ae70f75980d1",
       "edits": [
         {
           "start": 89,
@@ -329517,99 +329517,92 @@
           "renamed": "openDirectSocket"
         },
         {
-          "start": 15822,
-          "end": 15824,
-          "symbol": "C:le",
-          "original": "le",
-          "renamed": "ProxyAuthenticationRequiredException"
-        },
-        {
-          "start": 15857,
-          "end": 15858,
+          "start": 15817,
+          "end": 15818,
           "symbol": "M:fl.a(ILjava/net/Proxy;)Ljava/net/Socket;",
           "original": "a",
           "renamed": "openSocketThroughProxy"
         },
         {
-          "start": 16015,
-          "end": 16017,
+          "start": 15975,
+          "end": 15977,
           "symbol": "C:le",
           "original": "le",
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
-          "start": 16141,
-          "end": 16143,
+          "start": 16101,
+          "end": 16103,
           "symbol": "C:le",
           "original": "le",
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
-          "start": 16489,
-          "end": 16491,
+          "start": 16449,
+          "end": 16451,
           "symbol": "C:fl",
           "original": "fl",
           "renamed": "ProxySocketConnector"
         },
         {
-          "start": 16510,
-          "end": 16526,
+          "start": 16470,
+          "end": 16486,
           "symbol": "M:fl.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 16576,
-          "end": 16577,
+          "start": 16536,
+          "end": 16537,
           "symbol": "M:oe.b(B)Ljava/net/Socket;",
           "original": "b",
           "renamed": "openDirectSocket"
         },
         {
-          "start": 16632,
-          "end": 16633,
+          "start": 16592,
+          "end": 16593,
           "symbol": "M:fl.a(ILjava/net/Proxy;)Ljava/net/Socket;",
           "original": "a",
           "renamed": "openSocketThroughProxy"
         },
         {
-          "start": 17657,
-          "end": 17658,
+          "start": 17617,
+          "end": 17618,
           "symbol": "M:oe.b(B)Ljava/net/Socket;",
           "original": "b",
           "renamed": "openDirectSocket"
         },
         {
-          "start": 19974,
-          "end": 19975,
+          "start": 19934,
+          "end": 19935,
           "symbol": "M:fl.a(Ljava/lang/String;Ljava/lang/String;II)Ljava/net/Socket;",
           "original": "a",
           "renamed": "openHttpProxyTunnel"
         },
         {
-          "start": 20559,
-          "end": 20561,
+          "start": 20519,
+          "end": 20521,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 20562,
-          "end": 20563,
+          "start": 20522,
+          "end": 20523,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 20727,
-          "end": 20728,
+          "start": 20687,
+          "end": 20688,
           "symbol": "M:fl.e(I)V",
           "original": "e",
           "renamed": "clearStaticReferences"
         },
         {
-          "start": 21105,
-          "end": 21121,
+          "start": 21065,
+          "end": 21081,
           "symbol": "M:fl.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
@@ -357475,8 +357468,8 @@
     {
       "original": "ka.java",
       "renamed": "PlatformTaskDispatcher.java",
-      "inputSha256": "0764b455b3da00a7cf2deec213d7954558d461969df527cd8e13334cebbdffd4",
-      "outputSha256": "db7098f437b055b923f381bbd840052a00a47768589cb65142130d75a0a050fb",
+      "inputSha256": "52a803b0f0248e233c89df4522e9b2d6537712e850cbf454eab1a28d236a7d94",
+      "outputSha256": "08ada949929ca4b373b7549f44baf07ad20ed954b72cb40d3f897ac7c4009e50",
       "edits": [
         {
           "start": 69,
@@ -358067,535 +358060,542 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
-          "start": 7576,
-          "end": 7578,
-          "symbol": "C:le",
-          "original": "le",
-          "renamed": "ProxyAuthenticationRequiredException"
-        },
-        {
-          "start": 7613,
-          "end": 7620,
+          "start": 7563,
+          "end": 7570,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 7623,
-          "end": 7625,
+          "start": 7573,
+          "end": 7575,
           "symbol": "C:hh",
           "original": "hh",
           "renamed": "LoginCredentials"
         },
         {
-          "start": 7626,
-          "end": 7627,
+          "start": 7576,
+          "end": 7577,
           "symbol": "M:hh.a(IILjava/lang/String;)Loe;",
           "original": "a",
           "renamed": "createProxySocketConnector"
         },
         {
-          "start": 7637,
-          "end": 7644,
+          "start": 7587,
+          "end": 7594,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 7661,
-          "end": 7668,
+          "start": 7611,
+          "end": 7618,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 7671,
-          "end": 7672,
+          "start": 7621,
+          "end": 7622,
           "symbol": "M:oe.a(B)Ljava/net/Socket;",
           "original": "a",
           "renamed": "openSocket"
         },
         {
-          "start": 7715,
-          "end": 7717,
+          "start": 7665,
+          "end": 7667,
           "symbol": "C:le",
           "original": "le",
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
-          "start": 7860,
-          "end": 7862,
+          "start": 7810,
+          "end": 7812,
           "symbol": "C:le",
           "original": "le",
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
-          "start": 7927,
-          "end": 7934,
+          "start": 7877,
+          "end": 7884,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 8097,
-          "end": 8099,
+          "start": 8047,
+          "end": 8049,
           "symbol": "C:dd",
           "original": "dd",
           "renamed": "ClientClockAndFramePresentation"
         },
         {
-          "start": 8100,
-          "end": 8101,
+          "start": 8050,
+          "end": 8051,
           "symbol": "M:dd.b(I)J",
           "original": "b",
           "renamed": "correctedCurrentTimeMillis"
         },
         {
-          "start": 8214,
-          "end": 8221,
+          "start": 8164,
+          "end": 8171,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 8266,
-          "end": 8273,
+          "start": 8216,
+          "end": 8223,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 8389,
-          "end": 8396,
+          "start": 8339,
+          "end": 8346,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 8428,
-          "end": 8435,
+          "start": 8378,
+          "end": 8385,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 8610,
-          "end": 8617,
+          "start": 8560,
+          "end": 8567,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 8791,
-          "end": 8798,
+          "start": 8741,
+          "end": 8748,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 8830,
-          "end": 8832,
+          "start": 8780,
+          "end": 8782,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 8851,
-          "end": 8867,
+          "start": 8801,
+          "end": 8817,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 9014,
-          "end": 9021,
+          "start": 8964,
+          "end": 8971,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 9056,
-          "end": 9063,
+          "start": 9006,
+          "end": 9013,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 9081,
-          "end": 9083,
+          "start": 9031,
+          "end": 9033,
           "symbol": "C:dj",
           "original": "dj",
           "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
-          "start": 9226,
-          "end": 9233,
+          "start": 9176,
+          "end": 9183,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 9249,
-          "end": 9250,
+          "start": 9199,
+          "end": 9200,
           "symbol": "M:qh.a(I)[I",
           "original": "a",
           "renamed": "listDisplayModes"
         },
         {
-          "start": 9407,
-          "end": 9414,
+          "start": 9357,
+          "end": 9364,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 9504,
-          "end": 9511,
+          "start": 9454,
+          "end": 9461,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 9551,
-          "end": 9558,
+          "start": 9501,
+          "end": 9508,
           "symbol": "F:bk.field_d:I",
           "original": "field_d",
           "renamed": "secondaryIntArgument"
         },
         {
-          "start": 9596,
-          "end": 9603,
+          "start": 9546,
+          "end": 9553,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 9650,
-          "end": 9652,
+          "start": 9600,
+          "end": 9602,
           "symbol": "C:sf",
           "original": "sf",
           "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
-          "start": 9881,
-          "end": 9882,
+          "start": 9831,
+          "end": 9832,
           "symbol": "M:uk.a(III)V",
           "original": "a",
           "renamed": "setCursorPosition"
         },
         {
-          "start": 10024,
-          "end": 10031,
+          "start": 9974,
+          "end": 9981,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 10126,
-          "end": 10133,
+          "start": 10076,
+          "end": 10083,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 10265,
-          "end": 10272,
+          "start": 10215,
+          "end": 10222,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 10310,
-          "end": 10317,
+          "start": 10260,
+          "end": 10267,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 10362,
-          "end": 10363,
+          "start": 10312,
+          "end": 10313,
           "symbol": "M:uk.a(Ljava/awt/Component;IZ)V",
           "original": "a",
           "renamed": "setCursorVisible"
         },
         {
-          "start": 10472,
-          "end": 10474,
+          "start": 10422,
+          "end": 10424,
           "symbol": "C:sf",
           "original": "sf",
           "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
-          "start": 10758,
-          "end": 10765,
+          "start": 10708,
+          "end": 10715,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 10864,
-          "end": 10871,
+          "start": 10814,
+          "end": 10821,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 10915,
-          "end": 10917,
+          "start": 10865,
+          "end": 10867,
           "symbol": "C:sf",
           "original": "sf",
           "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
-          "start": 11130,
-          "end": 11137,
+          "start": 11080,
+          "end": 11087,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 11157,
-          "end": 11164,
+          "start": 11107,
+          "end": 11114,
           "symbol": "F:bk.field_d:I",
           "original": "field_d",
           "renamed": "secondaryIntArgument"
         },
         {
-          "start": 11294,
-          "end": 11296,
+          "start": 11244,
+          "end": 11246,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 11315,
-          "end": 11331,
+          "start": 11265,
+          "end": 11281,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 11510,
-          "end": 11512,
+          "start": 11460,
+          "end": 11462,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 11531,
-          "end": 11547,
+          "start": 11481,
+          "end": 11497,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 11647,
-          "end": 11654,
+          "start": 11597,
+          "end": 11604,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 11820,
-          "end": 11822,
+          "start": 11770,
+          "end": 11772,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 11841,
-          "end": 11857,
+          "start": 11791,
+          "end": 11807,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 12238,
-          "end": 12240,
+          "start": 12188,
+          "end": 12190,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 12259,
-          "end": 12275,
+          "start": 12209,
+          "end": 12225,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 12484,
-          "end": 12491,
+          "start": 12434,
+          "end": 12441,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 12790,
+          "start": 12740,
+          "end": 12747,
+          "symbol": "F:bk.field_f:Ljava/lang/Object;",
+          "original": "field_f",
+          "renamed": "result"
+        },
+        {
+          "start": 12795,
           "end": 12797,
-          "symbol": "F:bk.field_f:Ljava/lang/Object;",
-          "original": "field_f",
-          "renamed": "result"
-        },
-        {
-          "start": 12845,
-          "end": 12847,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 12866,
-          "end": 12882,
+          "start": 12816,
+          "end": 12832,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
         },
         {
-          "start": 13047,
-          "end": 13049,
+          "start": 12997,
+          "end": 12999,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 13050,
-          "end": 13051,
+          "start": 13000,
+          "end": 13001,
           "symbol": "M:ka.a(BLjava/lang/String;Ljava/lang/String;I)Lcb;",
           "original": "a",
           "renamed": "openPreferencesFile"
         },
         {
-          "start": 13083,
-          "end": 13090,
+          "start": 13033,
+          "end": 13040,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 13132,
-          "end": 13139,
+          "start": 13082,
+          "end": 13089,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 13251,
-          "end": 13253,
+          "start": 13201,
+          "end": 13203,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 13254,
-          "end": 13255,
+          "start": 13204,
+          "end": 13205,
           "symbol": "M:ka.a(BLjava/lang/String;Ljava/lang/String;I)Lcb;",
           "original": "a",
           "renamed": "openPreferencesFile"
         },
         {
-          "start": 13292,
-          "end": 13299,
+          "start": 13242,
+          "end": 13249,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 13341,
-          "end": 13348,
+          "start": 13291,
+          "end": 13298,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 13457,
-          "end": 13464,
+          "start": 13407,
+          "end": 13414,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 13509,
-          "end": 13511,
+          "start": 13459,
+          "end": 13461,
           "symbol": "C:dj",
           "original": "dj",
           "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
-          "start": 13657,
-          "end": 13658,
+          "start": 13607,
+          "end": 13608,
           "symbol": "M:qh.a(Ljava/awt/Frame;I)V",
           "original": "a",
           "renamed": "restoreDisplayMode"
         },
         {
-          "start": 13682,
-          "end": 13689,
+          "start": 13632,
+          "end": 13639,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 13885,
-          "end": 13892,
+          "start": 13835,
+          "end": 13842,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 13987,
-          "end": 13994,
+          "start": 13937,
+          "end": 13944,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 14039,
-          "end": 14041,
+          "start": 13989,
+          "end": 13991,
           "symbol": "C:dj",
           "original": "dj",
           "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
-          "start": 14212,
-          "end": 14219,
+          "start": 14162,
+          "end": 14169,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 14254,
-          "end": 14261,
+          "start": 14204,
+          "end": 14211,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 14281,
-          "end": 14288,
+          "start": 14231,
+          "end": 14238,
           "symbol": "F:bk.field_d:I",
           "original": "field_d",
           "renamed": "secondaryIntArgument"
         },
         {
-          "start": 14314,
-          "end": 14321,
+          "start": 14264,
+          "end": 14271,
           "symbol": "F:bk.field_d:I",
           "original": "field_d",
           "renamed": "secondaryIntArgument"
         },
         {
-          "start": 14406,
-          "end": 14407,
+          "start": 14356,
+          "end": 14357,
           "symbol": "M:qh.a(IIILjava/awt/Frame;IB)V",
           "original": "a",
           "renamed": "enterFullscreen"
+        },
+        {
+          "start": 14363,
+          "end": 14370,
+          "symbol": "F:bk.field_d:I",
+          "original": "field_d",
+          "renamed": "secondaryIntArgument"
+        },
+        {
+          "start": 14391,
+          "end": 14398,
+          "symbol": "F:bk.field_e:I",
+          "original": "field_e",
+          "renamed": "intArgument"
         },
         {
           "start": 14413,
@@ -358605,578 +358605,564 @@
           "renamed": "secondaryIntArgument"
         },
         {
-          "start": 14441,
-          "end": 14448,
+          "start": 14434,
+          "end": 14441,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 14463,
-          "end": 14470,
-          "symbol": "F:bk.field_d:I",
-          "original": "field_d",
-          "renamed": "secondaryIntArgument"
-        },
-        {
-          "start": 14484,
-          "end": 14491,
-          "symbol": "F:bk.field_e:I",
-          "original": "field_e",
-          "renamed": "intArgument"
-        },
-        {
-          "start": 14629,
-          "end": 14631,
+          "start": 14579,
+          "end": 14581,
           "symbol": "C:dd",
           "original": "dd",
           "renamed": "ClientClockAndFramePresentation"
         },
         {
-          "start": 14632,
-          "end": 14633,
+          "start": 14582,
+          "end": 14583,
           "symbol": "M:dd.b(I)J",
           "original": "b",
           "renamed": "correctedCurrentTimeMillis"
         },
         {
-          "start": 14758,
-          "end": 14765,
+          "start": 14708,
+          "end": 14715,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 14814,
-          "end": 14821,
+          "start": 14764,
+          "end": 14771,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 14937,
-          "end": 14939,
+          "start": 14887,
+          "end": 14889,
           "symbol": "C:dd",
           "original": "dd",
           "renamed": "ClientClockAndFramePresentation"
         },
         {
-          "start": 14940,
-          "end": 14941,
+          "start": 14890,
+          "end": 14891,
           "symbol": "M:dd.b(I)J",
           "original": "b",
           "renamed": "correctedCurrentTimeMillis"
         },
         {
-          "start": 15071,
-          "end": 15078,
+          "start": 15021,
+          "end": 15028,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 15100,
-          "end": 15107,
+          "start": 15050,
+          "end": 15057,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 15141,
-          "end": 15148,
+          "start": 15091,
+          "end": 15098,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 15175,
-          "end": 15182,
+          "start": 15125,
+          "end": 15132,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 15214,
-          "end": 15221,
+          "start": 15164,
+          "end": 15171,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 15454,
-          "end": 15461,
+          "start": 15404,
+          "end": 15411,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 15807,
-          "end": 15814,
+          "start": 15757,
+          "end": 15764,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 15949,
-          "end": 15956,
+          "start": 15899,
+          "end": 15906,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 15988,
-          "end": 15995,
+          "start": 15938,
+          "end": 15945,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 16170,
-          "end": 16177,
+          "start": 16120,
+          "end": 16127,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 16371,
-          "end": 16378,
+          "start": 16321,
+          "end": 16328,
           "symbol": "F:bk.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "objectArgument"
         },
         {
-          "start": 16500,
-          "end": 16507,
+          "start": 16450,
+          "end": 16457,
           "symbol": "F:bk.field_e:I",
           "original": "field_e",
           "renamed": "intArgument"
         },
         {
-          "start": 16535,
-          "end": 16542,
+          "start": 16485,
+          "end": 16492,
           "symbol": "F:bk.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "result"
         },
         {
-          "start": 16631,
-          "end": 16638,
+          "start": 16581,
+          "end": 16588,
           "symbol": "F:bk.field_b:I",
           "original": "field_b",
           "renamed": "status"
         },
         {
-          "start": 17105,
-          "end": 17112,
+          "start": 17055,
+          "end": 17062,
           "symbol": "F:bk.field_b:I",
           "original": "field_b",
           "renamed": "status"
         },
         {
-          "start": 17516,
-          "end": 17518,
+          "start": 17466,
+          "end": 17468,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "PlatformTask"
         },
         {
-          "start": 17519,
-          "end": 17520,
+          "start": 17469,
+          "end": 17470,
           "symbol": "M:ka.a(I)Lbk;",
           "original": "a",
           "renamed": "requestDisplayModes"
         },
         {
-          "start": 17647,
-          "end": 17648,
+          "start": 17597,
+          "end": 17598,
           "symbol": "M:ka.a(IIIILjava/lang/Object;)Lbk;",
           "original": "a",
           "renamed": "enqueueTask"
         },
         {
-          "start": 17703,
-          "end": 17704,
+          "start": 17653,
+          "end": 17654,
           "symbol": "M:ka.b(I)V",
           "original": "b",
           "renamed": "shutdown"
         },
         {
-          "start": 18040,
-          "end": 18047,
+          "start": 17990,
+          "end": 17997,
           "symbol": "F:ka.field_f:Z",
           "original": "field_f",
           "renamed": "shutdownRequested"
         },
         {
-          "start": 18198,
-          "end": 18205,
+          "start": 18148,
+          "end": 18155,
           "symbol": "F:ka.field_d:Ljava/lang/Thread;",
           "original": "field_d",
           "renamed": "workerThread"
         },
         {
-          "start": 18539,
-          "end": 18540,
+          "start": 18489,
+          "end": 18490,
           "symbol": "M:cb.a(I)V",
           "original": "a",
           "renamed": "close"
         },
         {
-          "start": 18880,
-          "end": 18881,
+          "start": 18830,
+          "end": 18831,
           "symbol": "M:cb.a(I)V",
           "original": "a",
           "renamed": "close"
         },
         {
-          "start": 19359,
-          "end": 19360,
+          "start": 19309,
+          "end": 19310,
           "symbol": "M:cb.a(I)V",
           "original": "a",
           "renamed": "close"
         },
         {
-          "start": 19732,
-          "end": 19733,
+          "start": 19682,
+          "end": 19683,
           "symbol": "M:cb.a(I)V",
           "original": "a",
           "renamed": "close"
         },
         {
-          "start": 20251,
-          "end": 20253,
+          "start": 20201,
+          "end": 20203,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "PlatformTask"
         },
         {
-          "start": 20254,
-          "end": 20255,
+          "start": 20204,
+          "end": 20205,
           "symbol": "M:ka.a(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;I)Lbk;",
           "original": "a",
           "renamed": "requestDeclaredMethod"
         },
         {
-          "start": 20364,
-          "end": 20366,
+          "start": 20314,
+          "end": 20316,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "PlatformTask"
         },
         {
-          "start": 20404,
-          "end": 20405,
+          "start": 20354,
+          "end": 20355,
           "symbol": "M:ka.a(IIIILjava/lang/Object;)Lbk;",
           "original": "a",
           "renamed": "enqueueTask"
         },
         {
-          "start": 20495,
-          "end": 20496,
+          "start": 20445,
+          "end": 20446,
           "symbol": "M:ka.a(B)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
         },
         {
-          "start": 20530,
-          "end": 20537,
+          "start": 20480,
+          "end": 20487,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 20619,
-          "end": 20620,
+          "start": 20569,
+          "end": 20570,
           "symbol": "M:ka.a(B)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
         },
         {
-          "start": 20661,
-          "end": 20668,
+          "start": 20611,
+          "end": 20618,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 20799,
-          "end": 20801,
+          "start": 20749,
+          "end": 20751,
           "symbol": "M:ka.<init>(ILjava/lang/String;IZ)V",
           "original": "ka",
           "renamed": "PlatformTaskDispatcher"
         },
         {
-          "start": 21071,
-          "end": 21073,
+          "start": 21021,
+          "end": 21023,
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "DirectDrawFullscreenManager"
         },
         {
-          "start": 21129,
-          "end": 21136,
+          "start": 21079,
+          "end": 21086,
           "symbol": "F:ka.field_f:Z",
           "original": "field_f",
           "renamed": "shutdownRequested"
         },
         {
-          "start": 21159,
-          "end": 21166,
+          "start": 21109,
+          "end": 21116,
           "symbol": "F:ka.field_h:Lbk;",
           "original": "field_h",
           "renamed": "queueHead"
         },
         {
-          "start": 21188,
-          "end": 21195,
+          "start": 21138,
+          "end": 21145,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 21218,
-          "end": 21225,
+          "start": 21168,
+          "end": 21175,
           "symbol": "F:ka.field_x:Lbk;",
           "original": "field_x",
           "renamed": "queueTail"
         },
         {
-          "start": 21247,
-          "end": 21254,
+          "start": 21197,
+          "end": 21204,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 21473,
-          "end": 21480,
+          "start": 21423,
+          "end": 21430,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 21913,
-          "end": 21920,
+          "start": 21863,
+          "end": 21870,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 23594,
-          "end": 23601,
+          "start": 23544,
+          "end": 23551,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 24348,
-          "end": 24349,
+          "start": 24298,
+          "end": 24299,
           "symbol": "C:e",
           "original": "e",
           "renamed": "CacheFileLocator"
         },
         {
-          "start": 24350,
-          "end": 24351,
+          "start": 24300,
+          "end": 24301,
           "symbol": "M:e.a(ILjava/lang/String;I)V",
           "original": "a",
           "renamed": "initializeCachePath"
         },
         {
-          "start": 24396,
-          "end": 24403,
+          "start": 24346,
+          "end": 24353,
           "symbol": "F:ka.field_n:Z",
           "original": "field_n",
           "renamed": "privilegedTasksEnabled"
         },
         {
-          "start": 24436,
-          "end": 24438,
+          "start": 24386,
+          "end": 24388,
           "symbol": "C:cb",
           "original": "cb",
           "renamed": "BoundedRandomAccessFile"
         },
         {
-          "start": 24439,
-          "end": 24440,
+          "start": 24389,
+          "end": 24390,
           "symbol": "C:e",
           "original": "e",
           "renamed": "CacheFileLocator"
         },
         {
-          "start": 24441,
-          "end": 24442,
+          "start": 24391,
+          "end": 24392,
           "symbol": "M:e.a(Ljava/lang/String;Ljava/lang/String;II)Ljava/io/File;",
           "original": "a",
           "renamed": "resolveLauncherCacheFile"
         },
         {
-          "start": 24530,
-          "end": 24532,
+          "start": 24480,
+          "end": 24482,
           "symbol": "C:cb",
           "original": "cb",
           "renamed": "BoundedRandomAccessFile"
         },
         {
-          "start": 24533,
-          "end": 24534,
+          "start": 24483,
+          "end": 24484,
           "symbol": "C:e",
           "original": "e",
           "renamed": "CacheFileLocator"
         },
         {
-          "start": 24535,
-          "end": 24536,
+          "start": 24485,
+          "end": 24486,
           "symbol": "M:e.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
           "renamed": "resolveCacheFile"
         },
         {
-          "start": 24613,
-          "end": 24615,
+          "start": 24563,
+          "end": 24565,
           "symbol": "C:cb",
           "original": "cb",
           "renamed": "BoundedRandomAccessFile"
         },
         {
-          "start": 24616,
-          "end": 24617,
+          "start": 24566,
+          "end": 24567,
           "symbol": "C:e",
           "original": "e",
           "renamed": "CacheFileLocator"
         },
         {
-          "start": 24618,
-          "end": 24619,
+          "start": 24568,
+          "end": 24569,
           "symbol": "M:e.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
           "renamed": "resolveCacheFile"
         },
         {
-          "start": 24696,
-          "end": 24698,
+          "start": 24646,
+          "end": 24648,
           "symbol": "C:cb",
           "original": "cb",
           "renamed": "BoundedRandomAccessFile"
         },
         {
-          "start": 24811,
-          "end": 24813,
+          "start": 24761,
+          "end": 24763,
           "symbol": "C:cb",
           "original": "cb",
           "renamed": "BoundedRandomAccessFile"
         },
         {
-          "start": 24814,
-          "end": 24815,
+          "start": 24764,
+          "end": 24765,
           "symbol": "C:e",
           "original": "e",
           "renamed": "CacheFileLocator"
         },
         {
-          "start": 24816,
-          "end": 24817,
+          "start": 24766,
+          "end": 24767,
           "symbol": "M:e.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
           "renamed": "resolveCacheFile"
         },
         {
-          "start": 24904,
-          "end": 24911,
+          "start": 24854,
+          "end": 24861,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 24962,
-          "end": 24963,
+          "start": 24912,
+          "end": 24913,
           "symbol": "C:f",
           "original": "f",
           "renamed": "MicrosoftDirectSoundBackend",
           "kind": "class-name-literal"
         },
         {
-          "start": 25238,
-          "end": 25245,
+          "start": 25188,
+          "end": 25195,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 25274,
-          "end": 25276,
+          "start": 25224,
+          "end": 25226,
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "DirectDrawFullscreenManager"
         },
         {
-          "start": 25380,
-          "end": 25382,
+          "start": 25330,
+          "end": 25332,
           "symbol": "C:dj",
           "original": "dj",
           "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
-          "start": 25652,
-          "end": 25659,
+          "start": 25602,
+          "end": 25609,
           "symbol": "F:ka.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
         },
         {
-          "start": 25707,
-          "end": 25709,
+          "start": 25657,
+          "end": 25659,
           "symbol": "C:sf",
           "original": "sf",
           "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
-          "start": 25781,
-          "end": 25783,
+          "start": 25731,
+          "end": 25733,
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "Win32CursorManager"
         },
         {
-          "start": 26026,
-          "end": 26033,
+          "start": 25976,
+          "end": 25983,
           "symbol": "F:ka.field_f:Z",
           "original": "field_f",
           "renamed": "shutdownRequested"
         },
         {
-          "start": 26056,
-          "end": 26063,
+          "start": 26006,
+          "end": 26013,
           "symbol": "F:ka.field_d:Ljava/lang/Thread;",
           "original": "field_d",
           "renamed": "workerThread"
         },
         {
-          "start": 26110,
-          "end": 26117,
+          "start": 26060,
+          "end": 26067,
           "symbol": "F:ka.field_d:Ljava/lang/Thread;",
           "original": "field_d",
           "renamed": "workerThread"
         },
         {
-          "start": 26148,
-          "end": 26155,
+          "start": 26098,
+          "end": 26105,
           "symbol": "F:ka.field_d:Ljava/lang/Thread;",
           "original": "field_d",
           "renamed": "workerThread"
         },
         {
-          "start": 26186,
-          "end": 26193,
+          "start": 26136,
+          "end": 26143,
           "symbol": "F:ka.field_d:Ljava/lang/Thread;",
           "original": "field_d",
           "renamed": "workerThread"
         },
         {
-          "start": 26345,
-          "end": 26361,
+          "start": 26295,
+          "end": 26311,
           "symbol": "M:ka.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
@@ -435779,11 +435765,11 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/starcannon"
     },
-    "rulesSha256": "70b9ab8e0e0a3a83c5100a97383fa3f49df7ec1f771574762dff6851651132cb",
+    "rulesSha256": "d86104f6d0d9eb59a0dd828cea76d41f82fc0cde14b70834c1270170aa2d9f20",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
-    "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
-    "outputTreeSha256": "40df835bf3bbf3b78c78da885e55ba9c8f692df7b31eec15cc937bb58d24c2bd",
-    "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
+    "inputTreeSha256": "48f456e65011a71828ea095589e67112a93d9e9ea331c04c257ada0ea4d06bc6",
+    "outputTreeSha256": "4f50f6603d85a3a703937404ce0d9c5c0f9dc81c7aad87b5ef5cdec988c6fa63",
+    "jdk": "openjdk version \"11.0.33.1\" 2026-11-17\nOpenJDK Runtime Environment (build 11.0.33.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.33.1+1, mixed mode)",
     "classpath": [
       {
         "name": "funorb-stubs.jar",
@@ -435793,7 +435779,7 @@
     "verification": {
       "originalCompiles": true,
       "renamedCompiles": true,
-      "bindingsCompared": 137870,
+      "bindingsCompared": 137868,
       "overrideFamiliesChecked": 375,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
@@ -435805,6 +435791,34 @@
         "status": "not-run",
         "note": "Naming-only pass; no gameplay core fixtures."
       }
+    },
+    "baseInputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
+    "inputPreparation": {
+      "kind": "javac-identical-class-files",
+      "tool": {
+        "repository": "Kreijstal/java-tools",
+        "commit": "3b5273705f70e0422090a2a58b97e7d9008b00b3",
+        "script": "scripts/remove-checked-catch-anchors.js"
+      },
+      "compiler": "javac 11.0.33.1",
+      "release": "8",
+      "compiledClasses": 288,
+      "classTreeSha256": "d9aaab03ad046202cc4da115e96aa55aeb07d648281fdf54b25c83929e893c27",
+      "inputSourceTreeSha256": "e110e23a56b637cc6273bc62c9f709af7df2a29ad60a2db6f8534c5d2eb95e29",
+      "outputSourceTreeSha256": "a699427e25f96279b3b10821ae642c53e470f469b2ef792bfd23a6756a103fcb",
+      "removed": [
+        {
+          "file": "fl.java",
+          "line": 412,
+          "type": "le"
+        },
+        {
+          "file": "ka.java",
+          "line": 225,
+          "type": "le"
+        }
+      ],
+      "retained": []
     }
   },
   "generators": {

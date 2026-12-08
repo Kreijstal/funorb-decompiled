@@ -10945,22 +10945,49 @@
         "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
         "subdirectory": "games/starcannon"
       },
-      "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
+      "inputTreeSha256": "48f456e65011a71828ea095589e67112a93d9e9ea331c04c257ada0ea4d06bc6",
       "sources": {
         "files": 287,
-        "sha256": "40df835bf3bbf3b78c78da885e55ba9c8f692df7b31eec15cc937bb58d24c2bd"
+        "sha256": "4f50f6603d85a3a703937404ce0d9c5c0f9dc81c7aad87b5ef5cdec988c6fa63"
       },
       "dictionary": {
         "path": "decompilation/starcannon-naming.json",
-        "sha256": "b386e2ada40a86dd9c031bd16746c345ced7fd816267031432db6236414af457"
+        "sha256": "3a129ed8599851e953edbb3e9c41da4c8d5a26c26b7cccfe1ccbbacd2a2f4942"
       },
       "readingGuide": {
         "path": "games/starcannon/README.md",
-        "sha256": "f23ab57230c2880c3e5cd05d25f6769d0e9dc9027b9237bbf971747b4d9bad6a"
+        "sha256": "f746507a68169f0deaa9297667856009a762d27643fa65d2722777da58a0830d"
       },
-      "rulesSha256": "70b9ab8e0e0a3a83c5100a97383fa3f49df7ec1f771574762dff6851651132cb",
+      "rulesSha256": "d86104f6d0d9eb59a0dd828cea76d41f82fc0cde14b70834c1270170aa2d9f20",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
+      },
+      "inputPreparation": {
+        "kind": "javac-identical-class-files",
+        "tool": {
+          "repository": "Kreijstal/java-tools",
+          "commit": "3b5273705f70e0422090a2a58b97e7d9008b00b3",
+          "script": "scripts/remove-checked-catch-anchors.js"
+        },
+        "compiler": "javac 11.0.33.1",
+        "release": "8",
+        "compiledClasses": 288,
+        "classTreeSha256": "d9aaab03ad046202cc4da115e96aa55aeb07d648281fdf54b25c83929e893c27",
+        "inputSourceTreeSha256": "e110e23a56b637cc6273bc62c9f709af7df2a29ad60a2db6f8534c5d2eb95e29",
+        "outputSourceTreeSha256": "a699427e25f96279b3b10821ae642c53e470f469b2ef792bfd23a6756a103fcb",
+        "removed": [
+          {
+            "file": "fl.java",
+            "line": 412,
+            "type": "le"
+          },
+          {
+            "file": "ka.java",
+            "line": 225,
+            "type": "le"
+          }
+        ],
+        "retained": []
       }
     },
     "pixelate": {
@@ -13028,7 +13055,7 @@
         },
         "publishedSources": {
           "files": 287,
-          "sha256": "40df835bf3bbf3b78c78da885e55ba9c8f692df7b31eec15cc937bb58d24c2bd"
+          "sha256": "4f50f6603d85a3a703937404ce0d9c5c0f9dc81c7aad87b5ef5cdec988c6fa63"
         }
       },
       "steelsentinels": {

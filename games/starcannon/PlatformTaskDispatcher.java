@@ -222,7 +222,6 @@ final class PlatformTaskDispatcher implements Runnable {
                       throw new IOException();
                     }
                     try {
-                      if (false) throw (ProxyAuthenticationRequiredException) null;
                       var8.result = LoginCredentials.createProxySocketConnector(91, var8.intArgument, (String) (var8.objectArgument)).openSocket((byte) -42);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;

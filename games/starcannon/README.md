@@ -3,3 +3,5 @@
 This pass names 287 reviewed classes in 287 source files. Unresolved roles keep their original names.
 
 Start at `StarCannon`; the shared engine (nodes, hash table, packet buffer, sockets, sprites) uses the same role names as other FunOrb games.
+
+The export removes 2 dead checked-catch placeholders after javac produces byte-identical class files for the complete game. Run `node readable/reproduce-starcannon.mjs --check` from dekobloko-work to replay the proof.

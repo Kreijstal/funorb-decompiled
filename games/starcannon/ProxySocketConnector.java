@@ -409,7 +409,6 @@ final class ProxySocketConnector extends SocketConnector {
           var10 = var8[var9];
           var11 = (java.net.Proxy) (var10);
           try {
-            if (false) throw (ProxyAuthenticationRequiredException) null;
             var12 = this.openSocketThroughProxy(-56426768, var11);
             if (var12 != null) {
               stackIn_24_0 = var12;
