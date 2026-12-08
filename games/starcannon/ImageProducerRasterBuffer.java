@@ -122,25 +122,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     }
 
     public final boolean imageUpdate(java.awt.Image param0, int param1, int param2, int param3, int param4, int param5) {
-        RuntimeException var7 = null;
-        RuntimeException stackIn_4_0 = null;
-        StringBuilder stackIn_4_1 = null;
-        String stackIn_5_2 = null;
-        RuntimeException decompiledCaughtException = null;
-        try {
-          return true;
-        } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
-          decompiledCaughtException = decompiledCaughtParameter0;
-          var7 = decompiledCaughtException;
-          stackIn_4_0 = var7;
-          stackIn_4_1 = new StringBuilder().append("mg.imageUpdate(");
-          if (param0 == null) {
-            stackIn_5_2 = "null";
-          } else {
-            stackIn_5_2 = "{...}";
-          }
-          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
-        }
+        return true;
     }
 
     final static void writeRankingRequestPacket(boolean param0, SolidSpriteFactoryAndAppletState param1, int param2) {

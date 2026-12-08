@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inputTreeSha256": "202c7444df69bc53af8b8586c2512b3dc7cbfce71297e8ea77b0c62d85d3c3c6",
+  "inputTreeSha256": "d36209d13bd2d3b48c701c77ead7cafea5c6a18fd33f7bc4ca54fc67b9e9d29c",
   "positionUnits": "UTF-16 code units in original source",
   "rules": [
     {
@@ -108152,8 +108152,8 @@
       "renamedName": "var1_int",
       "declaration": {
         "file": "mg.java",
-        "start": 7861,
-        "end": 7869
+        "start": 6923,
+        "end": 6931
       }
     },
     {
@@ -108163,8 +108163,8 @@
       "renamedName": "var1",
       "declaration": {
         "file": "mg.java",
-        "start": 7900,
-        "end": 7904
+        "start": 6962,
+        "end": 6966
       }
     },
     {
@@ -108174,8 +108174,8 @@
       "renamedName": "stackIn_6_0",
       "declaration": {
         "file": "mg.java",
-        "start": 7925,
-        "end": 7936
+        "start": 6987,
+        "end": 6998
       }
     },
     {
@@ -108185,8 +108185,8 @@
       "renamedName": "stackIn_9_0",
       "declaration": {
         "file": "mg.java",
-        "start": 7954,
-        "end": 7965
+        "start": 7016,
+        "end": 7027
       }
     },
     {
@@ -108196,8 +108196,8 @@
       "renamedName": "stackIn_14_0",
       "declaration": {
         "file": "mg.java",
-        "start": 7983,
-        "end": 7995
+        "start": 7045,
+        "end": 7057
       }
     },
     {
@@ -108207,8 +108207,8 @@
       "renamedName": "stackIn_18_0",
       "declaration": {
         "file": "mg.java",
-        "start": 8013,
-        "end": 8025
+        "start": 7075,
+        "end": 7087
       }
     },
     {
@@ -108218,8 +108218,8 @@
       "renamedName": "stackIn_22_0",
       "declaration": {
         "file": "mg.java",
-        "start": 8043,
-        "end": 8055
+        "start": 7105,
+        "end": 7117
       }
     },
     {
@@ -108229,8 +108229,8 @@
       "renamedName": "decompiledCaughtException",
       "declaration": {
         "file": "mg.java",
-        "start": 8086,
-        "end": 8111
+        "start": 7148,
+        "end": 7173
       }
     },
     {
@@ -108240,8 +108240,8 @@
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
         "file": "mg.java",
-        "start": 9116,
-        "end": 9142
+        "start": 8178,
+        "end": 8204
       }
     },
     {
@@ -108449,8 +108449,8 @@
       "renamedName": "runtimeException",
       "declaration": {
         "file": "mg.java",
-        "start": 10195,
-        "end": 10211
+        "start": 9257,
+        "end": 9273
       }
     },
     {
@@ -108482,8 +108482,8 @@
       "renamedName": "var3",
       "declaration": {
         "file": "mg.java",
-        "start": 6713,
-        "end": 6717
+        "start": 5775,
+        "end": 5779
       }
     },
     {
@@ -108493,8 +108493,8 @@
       "renamedName": "stackIn_2_0",
       "declaration": {
         "file": "mg.java",
-        "start": 6738,
-        "end": 6749
+        "start": 5800,
+        "end": 5811
       }
     },
     {
@@ -108504,8 +108504,8 @@
       "renamedName": "stackIn_4_0",
       "declaration": {
         "file": "mg.java",
-        "start": 6767,
-        "end": 6778
+        "start": 5829,
+        "end": 5840
       }
     },
     {
@@ -108515,8 +108515,8 @@
       "renamedName": "stackIn_7_0",
       "declaration": {
         "file": "mg.java",
-        "start": 6809,
-        "end": 6820
+        "start": 5871,
+        "end": 5882
       }
     },
     {
@@ -108526,8 +108526,8 @@
       "renamedName": "stackIn_7_1",
       "declaration": {
         "file": "mg.java",
-        "start": 6851,
-        "end": 6862
+        "start": 5913,
+        "end": 5924
       }
     },
     {
@@ -108537,8 +108537,8 @@
       "renamedName": "stackIn_8_2",
       "declaration": {
         "file": "mg.java",
-        "start": 6886,
-        "end": 6897
+        "start": 5948,
+        "end": 5959
       }
     },
     {
@@ -108548,8 +108548,8 @@
       "renamedName": "decompiledCaughtException",
       "declaration": {
         "file": "mg.java",
-        "start": 6931,
-        "end": 6956
+        "start": 5993,
+        "end": 6018
       }
     },
     {
@@ -108559,8 +108559,8 @@
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
         "file": "mg.java",
-        "start": 7218,
-        "end": 7244
+        "start": 6280,
+        "end": 6306
       }
     },
     {
@@ -108570,8 +108570,8 @@
       "renamedName": "var3",
       "declaration": {
         "file": "mg.java",
-        "start": 5833,
-        "end": 5837
+        "start": 4895,
+        "end": 4899
       }
     },
     {
@@ -108581,8 +108581,8 @@
       "renamedName": "runtimeException",
       "declaration": {
         "file": "mg.java",
-        "start": 6112,
-        "end": 6128
+        "start": 5174,
+        "end": 5190
       }
     },
     {
@@ -108592,74 +108592,8 @@
       "renamedName": "runtimeException",
       "declaration": {
         "file": "mg.java",
-        "start": 10937,
-        "end": 10953
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#0",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#0",
-      "originalName": "var7",
-      "renamedName": "var7",
-      "declaration": {
-        "file": "mg.java",
-        "start": 4816,
-        "end": 4820
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#1",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#1",
-      "originalName": "stackIn_4_0",
-      "renamedName": "stackIn_4_0",
-      "declaration": {
-        "file": "mg.java",
-        "start": 4854,
-        "end": 4865
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#2",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#2",
-      "originalName": "stackIn_4_1",
-      "renamedName": "stackIn_4_1",
-      "declaration": {
-        "file": "mg.java",
-        "start": 4896,
-        "end": 4907
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#3",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#3",
-      "originalName": "stackIn_5_2",
-      "renamedName": "stackIn_5_2",
-      "declaration": {
-        "file": "mg.java",
-        "start": 4931,
-        "end": 4942
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#4",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#4",
-      "originalName": "decompiledCaughtException",
-      "renamedName": "decompiledCaughtException",
-      "declaration": {
-        "file": "mg.java",
-        "start": 4976,
-        "end": 5001
-      }
-    },
-    {
-      "symbol": "L:mg.imageUpdate(Ljava/awt/Image;IIIII)Z#5",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.imageUpdate(Ljava/awt/Image;IIIII)Z#5",
-      "originalName": "decompiledCaughtParameter0",
-      "renamedName": "decompiledCaughtParameter0",
-      "declaration": {
-        "file": "mg.java",
-        "start": 5091,
-        "end": 5117
+        "start": 9999,
+        "end": 10015
       }
     },
     {
@@ -108680,8 +108614,8 @@
       "renamedName": "runtimeException",
       "declaration": {
         "file": "mg.java",
-        "start": 6456,
-        "end": 6472
+        "start": 5518,
+        "end": 5534
       }
     },
     {
@@ -170181,8 +170115,8 @@
       "renamedName": "ImageProducerRasterBuffer",
       "declaration": {
         "file": "mg.java",
-        "start": 7797,
-        "end": 7799
+        "start": 6859,
+        "end": 6861
       }
     },
     {
@@ -170192,8 +170126,8 @@
       "renamedName": "pollAccountDialogInputResult",
       "declaration": {
         "file": "mg.java",
-        "start": 7832,
-        "end": 7833
+        "start": 6894,
+        "end": 6895
       }
     },
     {
@@ -170214,8 +170148,8 @@
       "renamedName": "initialize",
       "declaration": {
         "file": "mg.java",
-        "start": 9363,
-        "end": 9364
+        "start": 8425,
+        "end": 8426
       }
     },
     {
@@ -170236,8 +170170,8 @@
       "renamedName": "computeCrc32Prefix",
       "declaration": {
         "file": "mg.java",
-        "start": 6644,
-        "end": 6645
+        "start": 5706,
+        "end": 5707
       }
     },
     {
@@ -170258,8 +170192,8 @@
       "renamedName": "writeRankingRequestPacket",
       "declaration": {
         "file": "mg.java",
-        "start": 5779,
-        "end": 5780
+        "start": 4841,
+        "end": 4842
       }
     },
     {
@@ -170269,8 +170203,8 @@
       "renamedName": "addConsumer",
       "declaration": {
         "file": "mg.java",
-        "start": 10618,
-        "end": 10629
+        "start": 9680,
+        "end": 9691
       }
     },
     {
@@ -170280,8 +170214,8 @@
       "renamedName": "clearStaticReferences",
       "declaration": {
         "file": "mg.java",
-        "start": 10416,
-        "end": 10417
+        "start": 9478,
+        "end": 9479
       }
     },
     {
@@ -170335,8 +170269,8 @@
       "renamedName": "startProduction",
       "declaration": {
         "file": "mg.java",
-        "start": 6317,
-        "end": 6332
+        "start": 5379,
+        "end": 5394
       }
     },
     {
@@ -213697,8 +213631,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 7839,
-        "end": 7845
+        "start": 6901,
+        "end": 6907
       }
     },
     {
@@ -213730,8 +213664,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 9369,
-        "end": 9375
+        "start": 8431,
+        "end": 8437
       }
     },
     {
@@ -213741,8 +213675,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "mg.java",
-        "start": 9381,
-        "end": 9387
+        "start": 8443,
+        "end": 8449
       }
     },
     {
@@ -213752,8 +213686,8 @@
       "renamedName": "param2",
       "declaration": {
         "file": "mg.java",
-        "start": 9408,
-        "end": 9414
+        "start": 8470,
+        "end": 8476
       }
     },
     {
@@ -213763,8 +213697,8 @@
       "renamedName": "param3",
       "declaration": {
         "file": "mg.java",
-        "start": 9420,
-        "end": 9426
+        "start": 8482,
+        "end": 8488
       }
     },
     {
@@ -213818,8 +213752,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 6650,
-        "end": 6656
+        "start": 5712,
+        "end": 5718
       }
     },
     {
@@ -213829,8 +213763,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "mg.java",
-        "start": 6665,
-        "end": 6671
+        "start": 5727,
+        "end": 5733
       }
     },
     {
@@ -213840,8 +213774,8 @@
       "renamedName": "param2",
       "declaration": {
         "file": "mg.java",
-        "start": 6678,
-        "end": 6684
+        "start": 5740,
+        "end": 5746
       }
     },
     {
@@ -213862,8 +213796,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 5789,
-        "end": 5795
+        "start": 4851,
+        "end": 4857
       }
     },
     {
@@ -213873,8 +213807,8 @@
       "renamedName": "param1",
       "declaration": {
         "file": "mg.java",
-        "start": 5800,
-        "end": 5806
+        "start": 4862,
+        "end": 4868
       }
     },
     {
@@ -213884,8 +213818,8 @@
       "renamedName": "param2",
       "declaration": {
         "file": "mg.java",
-        "start": 5812,
-        "end": 5818
+        "start": 4874,
+        "end": 4880
       }
     },
     {
@@ -213895,8 +213829,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 10659,
-        "end": 10665
+        "start": 9721,
+        "end": 9727
       }
     },
     {
@@ -213906,8 +213840,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 10422,
-        "end": 10428
+        "start": 9484,
+        "end": 9490
       }
     },
     {
@@ -214016,8 +213950,8 @@
       "renamedName": "param0",
       "declaration": {
         "file": "mg.java",
-        "start": 6362,
-        "end": 6368
+        "start": 5424,
+        "end": 5430
       }
     },
     {
@@ -371448,8 +371382,8 @@
     {
       "original": "mg.java",
       "renamed": "ImageProducerRasterBuffer.java",
-      "inputSha256": "c6dc246f2f3aada02ff48970bc5de9634e33810eed0df0b1d32f3537c00e45ad",
-      "outputSha256": "df634a20d47113b0dabcc723c4626c233ad0462e04bd48453bf40d982e7932b1",
+      "inputSha256": "22bc2a4da552a3844f42e50687778ff7cfd2ac1490949114188ff87a11485090",
+      "outputSha256": "0e3dd6fa89529191f8df231b2eb0452372a6fc6356664f5d424ad676bc4c10f8",
       "edits": [
         {
           "start": 71,
@@ -371760,393 +371694,379 @@
           "renamed": "publishPixelsToConsumer"
         },
         {
-          "start": 5480,
-          "end": 5482,
-          "symbol": "C:sd",
-          "original": "sd",
-          "renamed": "ClientExceptionSupport"
-        },
-        {
-          "start": 5483,
-          "end": 5484,
-          "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
-          "original": "a",
-          "renamed": "wrapClientException"
-        },
-        {
-          "start": 5779,
-          "end": 5780,
+          "start": 4841,
+          "end": 4842,
           "symbol": "M:mg.a(ZLoj;I)V",
           "original": "a",
           "renamed": "writeRankingRequestPacket"
         },
         {
-          "start": 5797,
-          "end": 5799,
+          "start": 4859,
+          "end": 4861,
           "symbol": "C:oj",
           "original": "oj",
           "renamed": "SolidSpriteFactoryAndAppletState"
         },
         {
-          "start": 5830,
-          "end": 5832,
+          "start": 4892,
+          "end": 4894,
           "symbol": "C:ia",
           "original": "ia",
           "renamed": "BitPacketBuffer"
         },
         {
-          "start": 5951,
-          "end": 5952,
+          "start": 5013,
+          "end": 5014,
           "symbol": "C:d",
           "original": "d",
           "renamed": "PlayfieldEffect"
         },
         {
-          "start": 5977,
-          "end": 5978,
+          "start": 5039,
+          "end": 5040,
           "symbol": "M:ia.d(BI)V",
           "original": "d",
           "renamed": "writeCipheredByte"
         },
         {
-          "start": 6014,
-          "end": 6015,
+          "start": 5076,
+          "end": 5077,
           "symbol": "M:rb.a(II)V",
           "original": "a",
           "renamed": "writeByte"
         },
         {
-          "start": 6053,
-          "end": 6054,
+          "start": 5115,
+          "end": 5116,
           "symbol": "M:rb.a(II)V",
           "original": "a",
           "renamed": "writeByte"
         },
         {
-          "start": 6148,
-          "end": 6150,
+          "start": 5210,
+          "end": 5212,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 6151,
-          "end": 6152,
+          "start": 5213,
+          "end": 5214,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 6492,
-          "end": 6494,
+          "start": 5554,
+          "end": 5556,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 6495,
-          "end": 6496,
+          "start": 5557,
+          "end": 5558,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 6644,
-          "end": 6645,
+          "start": 5706,
+          "end": 5707,
           "symbol": "M:mg.a(I[BB)I",
           "original": "a",
           "renamed": "computeCrc32Prefix"
         },
         {
-          "start": 7036,
-          "end": 7038,
+          "start": 6098,
+          "end": 6100,
           "symbol": "C:rj",
           "original": "rj",
           "renamed": "PendingAchievementStatusRequest"
         },
         {
-          "start": 7039,
-          "end": 7040,
+          "start": 6101,
+          "end": 6102,
           "symbol": "M:rj.a(IIB[B)I",
           "original": "a",
           "renamed": "computeCrc32"
         },
         {
-          "start": 7624,
-          "end": 7626,
+          "start": 6686,
+          "end": 6688,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 7627,
-          "end": 7628,
+          "start": 6689,
+          "end": 6690,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 7797,
-          "end": 7799,
+          "start": 6859,
+          "end": 6861,
           "symbol": "M:mg.<init>()V",
           "original": "mg",
           "renamed": "ImageProducerRasterBuffer"
         },
         {
-          "start": 7832,
-          "end": 7833,
+          "start": 6894,
+          "end": 6895,
           "symbol": "M:mg.a(B)I",
           "original": "a",
           "renamed": "pollAccountDialogInputResult"
         },
         {
-          "start": 8144,
-          "end": 8146,
+          "start": 7206,
+          "end": 7208,
           "symbol": "C:ti",
           "original": "ti",
           "renamed": "ArchiveProvider"
         },
         {
-          "start": 8155,
-          "end": 8156,
+          "start": 7217,
+          "end": 7218,
           "symbol": "M:uj.a(BZII)Z",
           "original": "a",
           "renamed": "processPointerInput"
         },
         {
-          "start": 8176,
-          "end": 8178,
+          "start": 7238,
+          "end": 7240,
           "symbol": "C:ob",
           "original": "ob",
           "renamed": "SecondaryNodeDequeIterator"
         },
         {
-          "start": 8188,
-          "end": 8190,
+          "start": 7250,
+          "end": 7252,
           "symbol": "C:cl",
           "original": "cl",
           "renamed": "AlternateUsernameLoginCredentials"
         },
         {
-          "start": 8211,
-          "end": 8213,
+          "start": 7273,
+          "end": 7275,
           "symbol": "C:ti",
           "original": "ti",
           "renamed": "ArchiveProvider"
         },
         {
-          "start": 8222,
-          "end": 8223,
+          "start": 7284,
+          "end": 7285,
           "symbol": "M:tc.h(I)V",
           "original": "h",
           "renamed": "advanceDialogs"
         },
         {
-          "start": 8250,
-          "end": 8252,
+          "start": 7312,
+          "end": 7314,
           "symbol": "C:ad",
           "original": "ad",
           "renamed": "LabeledWidgetContainer"
         },
         {
-          "start": 8253,
-          "end": 8254,
+          "start": 7315,
+          "end": 7316,
           "symbol": "M:ad.e(B)Z",
           "original": "e",
           "renamed": "pollKeyEvent"
         },
         {
-          "start": 8282,
-          "end": 8284,
+          "start": 7344,
+          "end": 7346,
           "symbol": "C:ti",
           "original": "ti",
           "renamed": "ArchiveProvider"
         },
         {
-          "start": 8293,
-          "end": 8294,
+          "start": 7355,
+          "end": 7356,
           "symbol": "M:uj.a(IIC)Z",
           "original": "a",
           "renamed": "processKeyInput"
         },
         {
-          "start": 8295,
-          "end": 8297,
+          "start": 7357,
+          "end": 7359,
           "symbol": "C:lb",
           "original": "lb",
           "renamed": "MeshVertexData"
         },
         {
-          "start": 8360,
-          "end": 8362,
+          "start": 7422,
+          "end": 7424,
           "symbol": "C:md",
           "original": "md",
           "renamed": "AccountNameNormalization"
         },
         {
-          "start": 8403,
-          "end": 8405,
+          "start": 7465,
+          "end": 7467,
           "symbol": "C:md",
           "original": "md",
           "renamed": "AccountNameNormalization"
         },
         {
-          "start": 8427,
-          "end": 8429,
+          "start": 7489,
+          "end": 7491,
           "symbol": "C:fd",
           "original": "fd",
           "renamed": "GraphicsAndResumeMenuLabels"
         },
         {
-          "start": 8430,
-          "end": 8431,
+          "start": 7492,
+          "end": 7493,
           "symbol": "M:fd.a(II)V",
           "original": "a",
           "renamed": "setAccountDialogResult"
         },
         {
-          "start": 8544,
-          "end": 8545,
+          "start": 7606,
+          "end": 7607,
           "symbol": "C:s",
           "original": "s",
           "renamed": "LoginCredentialType"
         },
         {
-          "start": 8684,
-          "end": 8686,
+          "start": 7746,
+          "end": 7748,
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "AccountCreationPhaseAndText"
         },
         {
-          "start": 8720,
-          "end": 8722,
+          "start": 7782,
+          "end": 7784,
           "symbol": "C:ie",
           "original": "ie",
           "renamed": "AlphaWidgetContainer"
         },
         {
-          "start": 8734,
-          "end": 8736,
+          "start": 7796,
+          "end": 7798,
           "symbol": "C:jl",
           "original": "jl",
           "renamed": "MenuScreen"
         },
         {
-          "start": 8838,
-          "end": 8840,
+          "start": 7900,
+          "end": 7902,
           "symbol": "C:qa",
           "original": "qa",
           "renamed": "LoadingTextAndDialogState"
         },
         {
-          "start": 8849,
-          "end": 8850,
+          "start": 7911,
+          "end": 7912,
           "symbol": "M:qb.b(Z)Z",
           "original": "b",
           "renamed": "hasValidationResponse"
         },
         {
-          "start": 8950,
-          "end": 8952,
+          "start": 8012,
+          "end": 8014,
           "symbol": "C:uh",
           "original": "uh",
           "renamed": "DualLinkNode"
         },
         {
-          "start": 8964,
-          "end": 8966,
+          "start": 8026,
+          "end": 8028,
           "symbol": "C:jl",
           "original": "jl",
           "renamed": "MenuScreen"
         },
         {
-          "start": 9272,
-          "end": 9274,
+          "start": 8334,
+          "end": 8336,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 9275,
-          "end": 9276,
+          "start": 8337,
+          "end": 8338,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 9363,
-          "end": 9364,
+          "start": 8425,
+          "end": 8426,
           "symbol": "M:mg.a(IILjava/awt/Component;I)V",
           "original": "a",
           "renamed": "initialize"
         },
         {
-          "start": 9765,
-          "end": 9766,
+          "start": 8827,
+          "end": 8828,
           "symbol": "M:mg.a(Z)V",
           "original": "a",
           "renamed": "publishPixelsToConsumer"
         },
         {
-          "start": 9869,
-          "end": 9870,
+          "start": 8931,
+          "end": 8932,
           "symbol": "M:mg.a(Z)V",
           "original": "a",
           "renamed": "publishPixelsToConsumer"
         },
         {
-          "start": 9973,
-          "end": 9974,
+          "start": 9035,
+          "end": 9036,
           "symbol": "M:mg.a(Z)V",
           "original": "a",
           "renamed": "publishPixelsToConsumer"
         },
         {
-          "start": 10152,
-          "end": 10153,
+          "start": 9214,
+          "end": 9215,
           "symbol": "M:tk.b(I)V",
           "original": "b",
           "renamed": "setAsRasterTarget"
         },
         {
-          "start": 10231,
-          "end": 10233,
+          "start": 9293,
+          "end": 9295,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 10234,
-          "end": 10235,
+          "start": 9296,
+          "end": 9297,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 10416,
-          "end": 10417,
+          "start": 9478,
+          "end": 9479,
           "symbol": "M:mg.c(I)V",
           "original": "c",
           "renamed": "clearStaticReferences"
         },
         {
-          "start": 10973,
-          "end": 10975,
+          "start": 10035,
+          "end": 10037,
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ClientExceptionSupport"
         },
         {
-          "start": 10976,
-          "end": 10977,
+          "start": 10038,
+          "end": 10039,
           "symbol": "M:sd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lii;",
           "original": "a",
           "renamed": "wrapClientException"
         },
         {
-          "start": 11234,
-          "end": 11236,
+          "start": 10296,
+          "end": 10298,
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "AccountCreationPhaseAndText"
@@ -435717,10 +435637,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/starcannon"
     },
-    "rulesSha256": "941047d39709ea80a09630800f5a1a1216ea1483e901bbdb258340e9fa383b0e",
+    "rulesSha256": "c70d2eafa0a0e11645212eb2f7cdcf9297f6ebb4c17927df9902659b48048737",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
-    "inputTreeSha256": "202c7444df69bc53af8b8586c2512b3dc7cbfce71297e8ea77b0c62d85d3c3c6",
-    "outputTreeSha256": "c637ec9c35440fc9b581f4829a5b2a43dca80a5870014966e7bedc208ccd0598",
+    "inputTreeSha256": "d36209d13bd2d3b48c701c77ead7cafea5c6a18fd33f7bc4ca54fc67b9e9d29c",
+    "outputTreeSha256": "f7945c8b8b1fff751ad033320f46d3a06802dd8ec612eebb36e115613b17b18d",
     "jdk": "openjdk version \"11.0.33.1\" 2026-11-17\nOpenJDK Runtime Environment (build 11.0.33.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.33.1+1, mixed mode)",
     "classpath": [
       {
@@ -435731,7 +435651,7 @@
     "verification": {
       "originalCompiles": true,
       "renamedCompiles": true,
-      "bindingsCompared": 137862,
+      "bindingsCompared": 137811,
       "overrideFamiliesChecked": 375,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
@@ -435741,7 +435661,7 @@
       "runtimeEquivalenceVerified": false,
       "gameplayCore": {
         "status": "not-run",
-        "note": "Naming-only pass; no gameplay core fixtures."
+        "note": "No gameplay core fixtures."
       }
     },
     "baseInputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
@@ -435800,7 +435720,49 @@
           "type": "le"
         }
       ],
-      "retained": []
+      "retained": [],
+      "catchRemoval": {
+        "kind": "original-exception-table-reachability",
+        "file": "mg.java",
+        "classSha256": "002f5df1fcff965ed2e137229671aa0006682592185d23cc482301ce142cdb1d",
+        "compiler": {
+          "commit": "8977c237c0f4e470b2ea29ebfd96985f1fc4dbf2",
+          "sourceArchiveSha256": "b869493f81391d2d7aa1ec5f2ff464671f11e48e55148bcb0e0fcb205b1f16e2"
+        },
+        "proof": {
+          "owner": "mg",
+          "name": "imageUpdate",
+          "descriptor": "(Ljava/awt/Image;IIIII)Z",
+          "removableRows": [
+            {
+              "index": 0,
+              "startPc": 0,
+              "endPc": 1,
+              "handlerPc": 2,
+              "catchType": "java/lang/RuntimeException",
+              "reason": "exception-types-disjoint",
+              "possibleExceptionRoots": [
+                "java/lang/Error"
+              ],
+              "protectedInstructionCount": 1
+            },
+            {
+              "index": 1,
+              "startPc": 4,
+              "endPc": 27,
+              "handlerPc": 27,
+              "catchType": "java/lang/RuntimeException",
+              "reason": "unreachable-protected-range"
+            }
+          ],
+          "unreachableHandlerPcs": [
+            2,
+            27
+          ]
+        },
+        "inputMethodSha256": "80da3742acc29d3367014b2c16d31447fd72f97bc92c4f847b17b3a937645da3",
+        "outputMethodSha256": "ed17e54398c09f0e8f783dcdc153b3064159ab688fd53c576910d5f03149e6e2"
+      }
     }
   },
   "generators": {
