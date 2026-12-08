@@ -105,10 +105,7 @@ public final class StarCannon extends NetworkGameClient {
                         {
                             stackIn_147_0 = FullscreenFocusCanvas.field_c[var3];
                             stackIn_3_0 = stackIn_147_0;
-                            if (false) {
-                                statePc = 147;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 3. */
                                 {
                                     if (stackIn_3_0 == null) {
@@ -149,10 +146,7 @@ public final class StarCannon extends NetworkGameClient {
                         {
                             stackIn_147_0 = FullscreenFocusCanvas.field_c[var3];
                             stackIn_14_0 = stackIn_147_0;
-                            if (false) {
-                                statePc = 147;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 14. */
                                 {
                                     if (stackIn_14_0 == null) {
@@ -232,10 +226,7 @@ public final class StarCannon extends NetworkGameClient {
                             stackIn_27_0 = stackIn_163_0;
                             stackIn_163_1 = FullscreenFocusCanvas.field_c[var3];
                             stackIn_27_1 = stackIn_163_1;
-                            if (false) {
-                                statePc = 163;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 27. */
                                 {
                                     if (stackIn_27_0 == stackIn_27_1) {
@@ -304,10 +295,7 @@ public final class StarCannon extends NetworkGameClient {
                         {
                             stackIn_147_0 = FullscreenFocusCanvas.field_c[var3];
                             stackIn_37_0 = stackIn_147_0;
-                            if (false) {
-                                statePc = 147;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 37. */
                                 {
                                     if (stackIn_37_0 == null) {
@@ -504,10 +492,7 @@ public final class StarCannon extends NetworkGameClient {
                             stackIn_71_0 = stackIn_77_0;
                             stackIn_77_1 = ~ClientExceptionSupport.field_c;
                             stackIn_71_1 = stackIn_77_1;
-                            if (false) {
-                                statePc = 77;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 71. */
                                 {
                                     if (stackIn_71_0 <= stackIn_71_1) {
@@ -820,10 +805,7 @@ public final class StarCannon extends NetworkGameClient {
                             stackIn_124_0 = stackIn_133_0;
                             stackIn_133_1 = -11;
                             stackIn_124_1 = stackIn_133_1;
-                            if (false) {
-                                statePc = 133;
-                                continue scanLoop1;
-                            } else {
+                            {
                                 /* Inlined CFG state: 124. */
                                 {
                                     if (stackIn_124_0 > stackIn_124_1) {
